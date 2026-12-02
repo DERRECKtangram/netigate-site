@@ -1,0 +1,16 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import Saas from '../../components/pages/Saas.astro';
+import { useTranslations } from '../../i18n/ui';
+import { NON_DEFAULT_LOCALES } from '../../i18n/config.js';
+
+export function getStaticPaths() {
+  return NON_DEFAULT_LOCALES.map((lang) => ({ params: { lang } }));
+}
+
+const { lang } = Astro.params;
+const t = useTranslations(lang);
+---
+<BaseLayout lang={lang} title={t('meta.saas.title')} description={t('meta.saas.description')}>
+  <Saas lang={lang} />
+</BaseLayout>

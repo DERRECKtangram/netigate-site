@@ -1,0 +1,39 @@
+---
+import { useTranslations, localizePath } from '../i18n/ui';
+import { NAV } from '../i18n/routes.js';
+
+const { lang } = Astro.props;
+const t = useTranslations(lang);
+const year = new Date().getFullYear();
+const copyright = t('footer.copyright').replace('{year}', String(year));
+---
+<footer class="site-footer">
+  <div class="container site-footer__grid">
+    <div class="site-footer__brand">
+      <img src="/images/logo_w.png" alt={t('site.companyName')} width="180" height="47" />
+      <p>{t('footer.description')}</p>
+      <a href={`mailto:${t('site.email')}`} class="site-footer__mail">{t('site.email')}</a>
+    </div>
+    <nav class="site-footer__nav" aria-label="Footer">
+      {NAV.map((item) => (
+        <a href={localizePath('/' + item.slug, lang)}>{t(item.navKey)}</a>
+      ))}
+    </nav>
+  </div>
+  <div class="site-footer__bar">
+    <div class="container">{copyright}</div>
+  </div>
+</footer>
+
+<style>
+  .site-footer { background: var(--bg-dark); color: rgba(255,255,255,.72); margin-top: 20px; }
+  .site-footer__grid { display: grid; grid-template-columns: 1.6fr 1fr; gap: 40px; padding: 56px 20px 40px; }
+  .site-footer__brand img { height: 42px; width: auto; margin-bottom: 18px; }
+  .site-footer__brand p { max-width: 460px; font-size: .95rem; line-height: 1.8; margin: 0 0 16px; }
+  .site-footer__mail { color: var(--brand); font-weight: 600; }
+  .site-footer__nav { display: flex; flex-direction: column; gap: 10px; }
+  .site-footer__nav a { color: rgba(255,255,255,.78); font-size: .95rem; }
+  .site-footer__nav a:hover { color: #fff; }
+  .site-footer__bar { border-top: 1px solid rgba(255,255,255,.1); font-size: .85rem; padding: 18px 0; color: rgba(255,255,255,.55); }
+  @media (max-width: 720px) { .site-footer__grid { grid-template-columns: 1fr; gap: 28px; } }
+</style>

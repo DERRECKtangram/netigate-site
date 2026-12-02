@@ -1,0 +1,8 @@
+{
+  "_comment": "Per-locale list of dotted keys that are human-approved and must never be overwritten by `npm run translate --force`. Example: \"vi\": [\"home.heroText\", \"about.intro\"]",
+  "zh-CN": [],
+  "en": [],
+  "vi": [],
+  "th": [],
+  "ja": []
+}

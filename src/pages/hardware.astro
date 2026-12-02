@@ -1,0 +1,11 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import Hardware from '../components/pages/Hardware.astro';
+import { useTranslations } from '../i18n/ui';
+import { DEFAULT_LOCALE } from '../i18n/config.js';
+const lang = DEFAULT_LOCALE;
+const t = useTranslations(lang);
+---
+<BaseLayout lang={lang} title={t('meta.hardware.title')} description={t('meta.hardware.description')}>
+  <Hardware lang={lang} />
+</BaseLayout>

@@ -1,0 +1,76 @@
+---
+import { useTranslations, localizePath } from '../i18n/ui';
+import { NAV } from '../i18n/routes.js';
+import LanguageSwitcher from './LanguageSwitcher.astro';
+
+const { lang } = Astro.props;
+const t = useTranslations(lang);
+const currentBase = Astro.url.pathname;
+---
+<header class="site-header" data-header>
+  <div class="container site-header__inner">
+    <a class="brand" href={localizePath('/', lang)} aria-label={t('site.companyName')}>
+      <img src="/images/logo_t.png" alt={t('site.companyName')} width="170" height="43" />
+    </a>
+
+    <nav class="nav" data-nav aria-label="Main">
+      <ul>
+        {NAV.map((item) => {
+          const href = localizePath('/' + item.slug, lang);
+          const active = currentBase === href || currentBase === href + '/';
+          return (
+            <li><a href={href} class={active ? 'is-active' : ''}>{t(item.navKey)}</a></li>
+          );
+        })}
+      </ul>
+    </nav>
+
+    <div class="site-header__right">
+      <LanguageSwitcher lang={lang} />
+      <button class="burger" type="button" aria-label="Menu" data-burger>
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<style>
+  .site-header {
+    position: sticky; top: 0; z-index: 50; background: rgba(255,255,255,.96);
+    backdrop-filter: saturate(140%) blur(8px); border-bottom: 1px solid var(--line);
+  }
+  .site-header__inner { display: flex; align-items: center; justify-content: space-between; gap: 18px; height: 72px; }
+  .brand img { height: 40px; width: auto; }
+  .nav ul { display: flex; gap: 4px; list-style: none; margin: 0; padding: 0; }
+  .nav a {
+    display: inline-block; padding: 9px 14px; border-radius: 8px; font-weight: 600;
+    font-size: .95rem; color: var(--ink); transition: color .15s, background .15s;
+  }
+  .nav a:hover { color: var(--brand); background: var(--bg-soft); }
+  .nav a.is-active { color: var(--brand); }
+  .site-header__right { display: flex; align-items: center; gap: 12px; }
+  .burger { display: none; flex-direction: column; gap: 5px; width: 40px; height: 40px;
+    align-items: center; justify-content: center; background: transparent; border: 1px solid var(--line);
+    border-radius: 10px; cursor: pointer; }
+  .burger span { width: 20px; height: 2px; background: var(--ink); border-radius: 2px; transition: .2s; }
+
+  @media (max-width: 960px) {
+    .burger { display: flex; }
+    .nav {
+      position: absolute; left: 0; right: 0; top: 72px; background: #fff;
+      border-bottom: 1px solid var(--line); box-shadow: var(--shadow);
+      max-height: 0; overflow: hidden; transition: max-height .28s ease;
+    }
+    .nav[data-open] { max-height: 70vh; }
+    .nav ul { flex-direction: column; padding: 10px 16px; gap: 2px; }
+    .nav a { padding: 12px 10px; display: block; }
+  }
+</style>
+
+<script>
+  const burger = document.querySelector('[data-burger]');
+  const nav = document.querySelector('[data-nav]');
+  burger?.addEventListener('click', () => {
+    nav?.toggleAttribute('data-open');
+  });
+</script>

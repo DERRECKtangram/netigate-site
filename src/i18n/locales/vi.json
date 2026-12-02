@@ -1,0 +1,341 @@
+{
+  "site": {
+    "brand": "TANGRAM",
+    "companyName": "NETIGATE Co., Ltd.",
+    "companyShort": "NETIGATE",
+    "email": "service@tangram.tw"
+  },
+  "nav": {
+    "home": "Trang chủ",
+    "solutions": "Giải pháp",
+    "hardware": "Phần cứng",
+    "software": "Phần mềm",
+    "saas": "SaaS",
+    "support": "Hỗ trợ",
+    "news": "Tin tức",
+    "about": "Giới thiệu",
+    "contact": "Liên hệ",
+    "dataQuery": "Tra cứu dữ liệu",
+    "language": "Ngôn ngữ"
+  },
+  "buttons": {
+    "more": "MORE",
+    "learnMore": "Tìm hiểu thêm",
+    "readMore": "Đọc tiếp",
+    "moreNews": "Thêm tin tức",
+    "submit": "Gửi",
+    "agree": "Đồng ý",
+    "backHome": "Về trang chủ"
+  },
+  "home": {
+    "heroTitle": "TANGRAM IoT Solution",
+    "heroText": "Giải pháp IoT trọn gói, triển khai nhanh chóng và dễ dàng cho thiết bị của bạn. Kết nối ứng dụng di động với TANGRAM để tích hợp những sản phẩm thông minh, giá trị gia tăng cao và tạo ra giá trị mới.",
+    "saasTitle": "SaaS Services",
+    "saasText": "Dịch vụ phát triển SaaS giúp các nhà cung cấp phần cứng và firmware IoT nhanh chóng triển khai dịch vụ IoT, mang đến cho khách hàng bộ sản phẩm IoT trọn vẹn gồm PaaS và SaaS.",
+    "slogan": "Người đồng hành trên chặng cuối của hành trình xây dựng IoT cho doanh nghiệp.",
+    "companyName": "NETIGATE Co., Ltd.",
+    "companyText": "Quy tụ nhân lực ICT từ ngành công nghiệp, chính phủ, học thuật và nghiên cứu, chúng tôi xây dựng thương hiệu TANGRAM cùng loạt sản phẩm IoT, nhằm giải quyết bài toán tích hợp liên lĩnh vực của máy công cụ.",
+    "bestSolutionTitle": "Mang đến giải pháp hoàn chỉnh nhất",
+    "bestSolutionText": "Với kiến trúc mô-đun No-Code/Low-Code dùng chung, giải pháp TANGRAM IoT giúp nhà sản xuất thiết bị tích hợp sẵn (Built-in) TANGRAM một cách mượt mà.",
+    "digitalTitle": "Giải quyết hiệu quả các thách thức của chuyển đổi số",
+    "digitalText1": "Bên cạnh tích hợp cơ điện truyền thống, nhà sản xuất thiết bị còn cần đội ngũ R&D về mạch điện tử, phần mềm, thu thập dữ liệu và xây dựng nền tảng đám mây — mỗi mảng đều là một rào cản không dễ vượt qua.",
+    "digitalText2": "NETIGATE mang đến giải pháp tích hợp thông minh toàn diện và mô-đun hóa, kiến tạo hệ sinh thái IoT nhanh chóng với chi phí thấp, giải quyết những điểm nghẽn then chốt.",
+    "archTitle": "Kiến trúc IoT toàn diện",
+    "archText": "Khung phát triển mô-đun IoT toàn diện, từ Spot Sensor, thiết bị Edge Computing, ứng dụng di động đến IoT Cloud. Giải pháp trọn gói giúp thiết bị nhanh chóng bổ sung dịch vụ IoT và trở thành máy móc thông minh đích thực.",
+    "arTitle": "TANGRAM x AR (Thực tế tăng cường)",
+    "arText": "Nền tảng giá trị gia tăng theo mô hình thuê bao, kết nối nhà sản xuất với khách hàng. Cung cấp dịch vụ bảo trì và chẩn đoán từ xa, giúp chuyển giao nhanh tri thức của thợ lành nghề và cải thiện khả năng tích hợp liên lĩnh vực.",
+    "aiTitle": "TANGRAM x AI (Trí tuệ nhân tạo)",
+    "aiText": "Hỗ trợ phân tích dữ liệu nhằm nâng cao kiểm soát chất lượng, độ chính xác, bảo trì dự đoán, tuổi thọ và hiệu suất của sản phẩm.",
+    "newsTitle": "Trung tâm tin tức",
+    "newsText": "NETIGATE hướng tới hiện thực hóa sản xuất hàng loạt, đồng hành cùng doanh nghiệp trong hành trình chuyển đổi số và IoT. Chúng tôi cung cấp các giải pháp ứng dụng IoT và thúc đẩy công nghệ IoT mới thông qua những sự kiện và liên minh quan trọng."
+  },
+  "news": {
+    "items": [
+      {
+        "date": "2026/10/05",
+        "title": "Tham gia Triển lãm Ứng dụng AI & Sản xuất Thông minh Đài Trung 2026"
+      },
+      {
+        "date": "2023/11/20",
+        "title": "NETIGATE ra mắt \"Giải pháp SaaS tự động phát hiện và giám sát phát thải carbon Tangram\""
+      },
+      {
+        "date": "2023/04/26",
+        "title": "NETIGATE hợp tác với Microsoft tăng tốc chuyển đổi thông minh cho Tornos (Thụy Sĩ)"
+      },
+      {
+        "date": "2022/02/16",
+        "title": "Will see you soon at TIMTOS x TMTS 2022"
+      },
+      {
+        "date": "2022/01/20",
+        "title": "Hệ thống AIoT \"mô-đun hóa\" giúp dữ liệu OT trên dây chuyền lên tiếng"
+      },
+      {
+        "date": "2021/08/04",
+        "title": "Song động cơ máy thông minh + sản xuất thông minh: hợp nhất IT+OT thúc đẩy chuyển đổi số"
+      }
+    ]
+  },
+  "solutions": {
+    "title": "Giải pháp",
+    "intro": "Với kiến trúc mô-đun, TANGRAM mang đến giải pháp giám sát IoT toàn diện cho máy công cụ, nhà máy công nghiệp và chuỗi bán lẻ.",
+    "categories": [
+      {
+        "name": "Giải pháp IoT cho máy công cụ",
+        "items": [
+          "Giám sát IoT toàn máy CNC",
+          "Giám sát IoT vít-me bi",
+          "Giám sát nhiệt độ thân máy",
+          "Giám sát chất lượng dung dịch cắt gọt",
+          "Giám sát IoT ổ dao",
+          "Giám sát IoT máy ép thủy lực",
+          "Giám sát IoT làm mát qua trục",
+          "Giám sát IoT máy làm lạnh",
+          "Tủ dao thông minh IoT",
+          "Tủ khuôn thông minh IoT"
+        ]
+      },
+      {
+        "name": "Giải pháp IoT cho nhà máy công nghiệp",
+        "items": [
+          "Giám sát IoT quản lý nhu cầu điện năng",
+          "Giải pháp IoT chiếu sáng thông minh",
+          "Giải pháp IoT quạt thông gió nhà máy",
+          "Giám sát IoT cầu trục",
+          "Giám sát IoT chất lượng không khí",
+          "Giám sát IoT chất lượng nước",
+          "Giám sát IoT thiết bị HVAC"
+        ]
+      },
+      {
+        "name": "Giải pháp cho bán lẻ & chuỗi cửa hàng",
+        "items": [
+          "Giám sát IoT quản lý nhu cầu điện năng",
+          "Giải pháp IoT chiếu sáng thông minh",
+          "Giải pháp IoT quạt thông gió",
+          "Giám sát IoT chất lượng không khí",
+          "Giám sát IoT chất lượng nước",
+          "Giám sát IoT thiết bị HVAC"
+        ]
+      },
+      {
+        "name": "Giải pháp đám mây Gian hàng Công nghiệp Tcloud",
+        "items": []
+      }
+    ]
+  },
+  "hardware": {
+    "title": "Phần cứng",
+    "intro": "Từ cảm biến đến thiết bị Edge Computing, phần cứng TANGRAM giúp thiết bị nhanh chóng có kết nối IoT và khả năng thu thập dữ liệu.",
+    "cards": [
+      {
+        "name": "Thiết bị IoT",
+        "desc": "Thiết bị Edge Computing và cổng (gateway) TANGRAM, hỗ trợ nhiều chuẩn không dây và nguồn điện, nhanh chóng bổ sung kết nối cho thiết bị."
+      },
+      {
+        "name": "Cảm biến",
+        "desc": "Nhiều loại Spot Sensor cho rung động, nhiệt độ, dòng điện…, thu thập chính xác dữ liệu vận hành của thiết bị."
+      }
+    ]
+  },
+  "software": {
+    "title": "Phần mềm",
+    "intro": "Từ phần mềm tùy chỉnh, nền tảng AI Agent đến CRM và hệ thống đám mây — một bộ dịch vụ phần mềm trọn vẹn cho doanh nghiệp.",
+    "products": [
+      {
+        "name": "Trung tâm Demo phần mềm tùy chỉnh",
+        "desc": "Phần mềm tùy chỉnh theo nhu cầu ngành, kèm trình diễn thực tế."
+      },
+      {
+        "name": "Nền tảng AI agent SAI-A 2.0",
+        "desc": "Giải pháp triển khai AI doanh nghiệp một cửa, biến tri thức, dữ liệu và dịch vụ của bạn thành trợ lý thông minh tức thì."
+      },
+      {
+        "name": "Pipedrive CRM",
+        "desc": "Theo dõi quy trình bán hàng, tối ưu khách hàng tiềm năng, quản lý giao dịch bằng AI và tự động hóa toàn bộ quy trình bán hàng."
+      },
+      {
+        "name": "Hệ thống EMS văn bản AI SAI",
+        "desc": "Kết hợp thu thập dữ liệu lớn với mô hình AI tại chỗ, dùng đối thoại tạo sinh để nhanh chóng có kết quả."
+      },
+      {
+        "name": "Nền tảng đám mây",
+        "desc": "TANGRAM IoT Cloud — truy cập mọi thiết bị và dữ liệu cảm biến từ một nền tảng."
+      },
+      {
+        "name": "APP",
+        "desc": "TANGRAM APP dễ dùng, trang WIDGET mô-đun tùy chỉnh hiển thị trạng thái thiết bị theo thời gian thực."
+      }
+    ]
+  },
+  "saas": {
+    "title": "SaaS",
+    "intro": "Dịch vụ đám mây theo mô hình thuê bao giúp nhà sản xuất thiết bị áp dụng IoT, quản lý kho vận và năng lượng mà không cần tự xây dựng hệ thống.",
+    "products": [
+      {
+        "name": "Tangram AIOT Cloud",
+        "desc": "Đám mây IoT truy cập mọi thiết bị và dữ liệu cảm biến từ một nền tảng."
+      },
+      {
+        "name": "Tangram WMS Cloud",
+        "desc": "Hệ thống quản lý kho trên đám mây, tối ưu tồn kho và luồng xuất nhập."
+      },
+      {
+        "name": "Tangram E3MS Cloud",
+        "desc": "Hệ thống giám sát năng lượng và môi trường, theo dõi điện năng và phát thải carbon."
+      }
+    ]
+  },
+  "support": {
+    "title": "Hỗ trợ",
+    "intro": "Tài liệu vận hành và hướng dẫn cho TANGRAM APP, nền tảng và phần cứng, giúp bạn bắt đầu nhanh chóng.",
+    "category": "Tài liệu APP",
+    "docs": [
+      "Cách thêm thiết bị",
+      "Cách thêm máy",
+      "Cách thêm nhà máy",
+      "Cách tra cứu lịch sử dữ liệu cảm biến",
+      "Cách cập nhật firmware",
+      "Cách cấu hình kết nối mạng",
+      "Cách thu thập dữ liệu cảm biến tốc độ cao",
+      "Cách xử lý tín hiệu dữ liệu cảm biến",
+      "Cách chạy FFT trên dữ liệu cảm biến",
+      "Sử dụng máy đo rung"
+    ]
+  },
+  "about": {
+    "title": "Giới thiệu",
+    "brandTitle": "NETIGATE",
+    "lead": "Đối tác IoT đáng tin cậy của bạn",
+    "intro": "Liên minh IoT Máy công cụ TANGRAM được thành lập bởi một nhóm nhà sản xuất linh kiện máy công cụ, và NETIGATE ra đời ngày 6 tháng 9 năm 2018. Là một liên minh IoT kiến trúc mở, không độc quyền, chúng tôi quy tụ nhân lực ICT từ ngành công nghiệp, chính phủ, học thuật và nghiên cứu để giải quyết bài toán tích hợp liên lĩnh vực của máy công cụ. Với các SME đang chuyển đổi số, TANGRAM tích hợp nhanh vào sản phẩm công nghiệp để tạo ra giá trị thế hệ mới; đồng thời xây dựng giao thức và kiến trúc hệ thống chuẩn hóa, hướng tới khái niệm 'tài sản chung' nhằm đóng góp cho hệ sinh thái IoT.",
+    "valuesTitle": "Giá trị cốt lõi",
+    "values": [
+      {
+        "title": "Nền tảng công nghệ vững chắc",
+        "desc": "Năng lực tích hợp dọc phần mềm, phần cứng, firmware, nền tảng và App, cùng hơn mười năm kinh nghiệm ngành của nhà sáng lập, mang lại thế mạnh R&D nội bộ, tùy chỉnh, linh hoạt thiết kế và giá trị gia tăng cao."
+      },
+      {
+        "title": "Không độc quyền",
+        "desc": "TANGRAM chú trọng xây dựng hệ sinh thái; khởi đầu từ hệ sinh thái máy công cụ và mở rộng sang thiết bị dân dụng/thương mại, logistics chuỗi lạnh và nông nghiệp thông minh, đáp ứng nhu cầu thị trường đa dạng."
+      },
+      {
+        "title": "Tư duy đổi mới",
+        "desc": "Công nghệ thay đổi từng ngày, TANGRAM luôn bắt kịp, thấu hiểu điểm nghẽn của ngành và kết hợp năng lực IT+OT để đưa ra giải pháp tối ưu."
+      },
+      {
+        "title": "End to End",
+        "desc": "Tích hợp sâu phần cứng–phần mềm là năng lực cốt lõi — cảm biến, thiết bị thông minh, App, nền tảng đám mây — cùng 27 mô-đun chức năng, giúp IoT đơn giản hơn."
+      }
+    ],
+    "milestonesTitle": "Cột mốc",
+    "milestones": [
+      {
+        "date": "2021/08",
+        "title": "Được chọn vào Chương trình tăng tốc 5G của Chunghwa Telecom",
+        "desc": "Đã tích hợp WiFi/BLE/NB-IoT/Cat.M1, đang tích cực tích hợp sản phẩm và dịch vụ kiến trúc 5G để phát triển các ứng dụng 5G + AIoT."
+      },
+      {
+        "date": "2021/03",
+        "title": "Được chọn vào Chương trình tăng tốc tăng trưởng khởi nghiệp PwC lần 3",
+        "desc": "Thông qua hợp tác nguồn lực với PwC, tiến tới quy mô lớn hơn và hoàn tất vòng gọi vốn thiên thần đầu năm 2021."
+      },
+      {
+        "date": "2020/12",
+        "title": "OpenHouse Nhà máy thông minh",
+        "desc": "Cùng Foxconn, Digiwin, Holdwell và nhiều nhà cung cấp giải pháp tích hợp dọc trình diễn ứng dụng IoT giải quyết vấn đề tại hiện trường gia công thực tế."
+      },
+      {
+        "date": "2020/10",
+        "title": "Được chọn Microsoft for Startups (Giai đoạn 2)",
+        "desc": "Hợp tác với chương trình tăng tốc toàn cầu của Microsoft, đưa Trung tâm Đổi mới IoT và tài nguyên Azure vào để nâng cao năng lực đội ngũ."
+      },
+      {
+        "date": "2019/10",
+        "title": "Triển lãm AMTS",
+        "desc": "22 công ty kết hợp IT+OT trình diễn ứng dụng TANGRAM và đề xuất nền tảng dịch vụ bảo trì AR."
+      },
+      {
+        "date": "2019/03",
+        "title": "Triển lãm TIMTOS",
+        "desc": "Trình diễn sản phẩm mới cùng 13 công ty, nhúng trong 18 loại ứng dụng linh kiện — cột mốc đầu tiên của NETIGATE."
+      }
+    ]
+  },
+  "contact": {
+    "title": "Liên hệ",
+    "intro": "Hãy liên hệ để tìm hiểu giải pháp TANGRAM IoT có thể gia tăng giá trị cho thiết bị của bạn ra sao.",
+    "email": "service@tangram.tw",
+    "offices": [
+      {
+        "city": "Đài Trung",
+        "address": "Tầng 4, Số 837, Đoạn 4, Đường Yatan, Quận Daya, Đài Trung, Đài Loan",
+        "phone": "(04) 2565-1872",
+        "fax": "(04) 2565-1889"
+      },
+      {
+        "city": "Thượng Hải",
+        "address": "Tầng 5, Số 2925, Đường Trung Sơn Bắc, Quận Phổ Đà, Thượng Hải",
+        "phone": "+86-21-5290-1470",
+        "phone2": "+86-186-1678-8437"
+      }
+    ],
+    "form": {
+      "title": "Mẫu yêu cầu",
+      "category": "Loại yêu cầu",
+      "company": "Tên công ty",
+      "name": "Người liên hệ",
+      "gender": "Giới tính",
+      "male": "Nam",
+      "female": "Nữ",
+      "email": "Email",
+      "phone": "Điện thoại",
+      "fax": "Số fax",
+      "address": "Địa chỉ",
+      "content": "Nội dung",
+      "privacy": "Tôi đồng ý với Chính sách bảo mật",
+      "captcha": "Mã xác minh",
+      "submit": "Gửi"
+    }
+  },
+  "footer": {
+    "description": "NETIGATE vận hành một liên minh IoT kiến trúc mở, không độc quyền, kết hợp nhân lực OT và IT để giải quyết các vấn đề tích hợp liên lĩnh vực — trân trọng mời các nhà sản xuất thiết bị cùng tham gia.",
+    "copyright": "© {year} NETIGATE Co., Ltd. Bảo lưu mọi quyền.",
+    "rights": "Bảo lưu mọi quyền.",
+    "cookie": "Tiếp tục duyệt trang nghĩa là bạn đồng ý với việc sử dụng cookie."
+  },
+  "meta": {
+    "home": {
+      "title": "NETIGATE Co., Ltd. | TANGRAM IoT Solution",
+      "description": "Giải pháp IoT một cửa TANGRAM giúp nhà sản xuất thiết bị áp dụng IoT, bảo trì từ xa AR và phân tích dữ liệu AI."
+    },
+    "solutions": {
+      "title": "Giải pháp | NETIGATE",
+      "description": "Giải pháp giám sát IoT hoàn chỉnh cho máy công cụ, nhà máy công nghiệp và chuỗi bán lẻ."
+    },
+    "hardware": {
+      "title": "Phần cứng | NETIGATE",
+      "description": "Thiết bị IoT và cảm biến TANGRAM giúp nhanh chóng bổ sung kết nối cho thiết bị."
+    },
+    "software": {
+      "title": "Phần mềm | NETIGATE",
+      "description": "Phần mềm tùy chỉnh, AI Agent, CRM và nền tảng đám mây — bộ dịch vụ phần mềm hoàn chỉnh."
+    },
+    "saas": {
+      "title": "SaaS | NETIGATE",
+      "description": "Dịch vụ đám mây theo thuê bao: AIoT, kho vận và quản lý năng lượng/môi trường."
+    },
+    "support": {
+      "title": "Hỗ trợ | NETIGATE",
+      "description": "Tài liệu và hướng dẫn cho TANGRAM APP, nền tảng và phần cứng."
+    },
+    "about": {
+      "title": "Giới thiệu | NETIGATE",
+      "description": "Liên minh IoT Máy công cụ TANGRAM và tầm nhìn, giá trị, cột mốc của NETIGATE."
+    },
+    "contact": {
+      "title": "Liên hệ | NETIGATE",
+      "description": "Thông tin liên hệ văn phòng Đài Trung và Thượng Hải cùng mẫu yêu cầu."
+    }
+  }
+}

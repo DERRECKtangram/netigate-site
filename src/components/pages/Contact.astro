@@ -1,0 +1,68 @@
+---
+import { useTranslations } from '../../i18n/ui';
+const { lang } = Astro.props;
+const t = useTranslations(lang);
+const offices = t('contact.offices') ?? [];
+const f = t('contact.form');
+const email = t('contact.email');
+---
+<section class="page-hero">
+  <div class="container">
+    <h1>{t('contact.title')}</h1>
+    <p>{t('contact.intro')}</p>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container grid grid--2 contact">
+    <!-- Offices -->
+    <div class="contact__info">
+      {offices.map((o) => (
+        <div class="office">
+          <h3>{o.city}</h3>
+          <p class="office__addr">{o.address}</p>
+          <p class="office__line">☎ {o.phone}{o.phone2 ? ` · ${o.phone2}` : ''}</p>
+          {o.fax && <p class="office__line">FAX {o.fax}</p>}
+        </div>
+      ))}
+      <a class="contact__mail" href={`mailto:${email}`}>✉ {email}</a>
+    </div>
+
+    <!-- Inquiry form (wire the action to your backend / mailer) -->
+    <form class="contact__form" method="post" action="#" novalidate>
+      <h3 class="contact__form-title">{f.title}</h3>
+      <label>{f.category}<input type="text" name="category" /></label>
+      <label>{f.company}<input type="text" name="company" /></label>
+      <label>{f.name}<input type="text" name="name" required /></label>
+      <fieldset class="contact__gender">
+        <legend>{f.gender}</legend>
+        <label class="radio"><input type="radio" name="gender" value="m" /> {f.male}</label>
+        <label class="radio"><input type="radio" name="gender" value="f" /> {f.female}</label>
+      </fieldset>
+      <label>{f.email}<input type="email" name="email" required /></label>
+      <label>{f.phone}<input type="tel" name="phone" /></label>
+      <label>{f.address}<input type="text" name="address" /></label>
+      <label class="full">{f.content}<textarea name="content" rows="4"></textarea></label>
+      <label class="checkbox"><input type="checkbox" name="privacy" required /> {f.privacy}</label>
+      <button class="btn btn--solid" type="submit">{f.submit}</button>
+    </form>
+  </div>
+</section>
+
+<style>
+  .office { padding: 0 0 22px; border-bottom: 1px solid var(--line); margin-bottom: 22px; }
+  .office h3 { margin: 0 0 8px; color: var(--brand-dark); }
+  .office__addr { margin: 0 0 6px; color: var(--ink); }
+  .office__line { margin: 2px 0; color: var(--ink-soft); font-size: .95rem; }
+  .contact__mail { display:inline-block; color: var(--brand); font-weight: 700; margin-top: 4px; }
+  .contact__form { background:#fff; border:1px solid var(--line); border-radius: var(--radius); padding: 28px; box-shadow: var(--shadow-sm); display:grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+  .contact__form-title, .contact__form .full, .contact__gender, .checkbox, .contact__form > button { grid-column: 1 / -1; }
+  .contact__form-title { margin: 0; }
+  .contact__form label { display:flex; flex-direction:column; gap:6px; font-size:.9rem; font-weight:600; color:#1c2b38; }
+  .contact__form input, .contact__form textarea { font: inherit; padding:10px 12px; border:1px solid var(--line); border-radius:9px; background:var(--bg-soft); }
+  .contact__form input:focus, .contact__form textarea:focus { outline:none; border-color: var(--brand); background:#fff; }
+  .contact__gender { border:0; padding:0; margin:0; display:flex; gap:20px; align-items:center; }
+  .contact__gender legend { font-weight:600; font-size:.9rem; padding:0; }
+  .radio, .checkbox { flex-direction:row !important; align-items:center; gap:8px; font-weight:500 !important; }
+  @media (max-width: 760px){ .contact__form { grid-template-columns: 1fr; } }
+</style>

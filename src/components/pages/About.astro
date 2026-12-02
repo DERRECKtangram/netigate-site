@@ -1,0 +1,69 @@
+---
+import { useTranslations } from '../../i18n/ui';
+const { lang } = Astro.props;
+const t = useTranslations(lang);
+const values = t('about.values') ?? [];
+const milestones = t('about.milestones') ?? [];
+---
+<section class="page-hero">
+  <div class="container">
+    <p class="eyebrow" style="color:var(--brand)">{t('about.brandTitle')}</p>
+    <h1>{t('about.lead')}</h1>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container about__intro">
+    <p class="lead">{t('about.intro')}</p>
+  </div>
+</section>
+
+<section class="section section--soft">
+  <div class="container">
+    <h2 class="section-title">{t('about.valuesTitle')}</h2>
+    <div class="grid grid--4" style="margin-top:28px">
+      {values.map((v, i) => (
+        <article class="card value">
+          <span class="value__num">{String(i + 1).padStart(2, '0')}</span>
+          <h3>{v.title}</h3>
+          <p>{v.desc}</p>
+        </article>
+      ))}
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
+    <h2 class="section-title">{t('about.milestonesTitle')}</h2>
+    <ol class="timeline">
+      {milestones.map((m) => (
+        <li class="timeline__item">
+          <div class="timeline__dot" aria-hidden="true"></div>
+          <time class="timeline__date">{m.date}</time>
+          <div class="timeline__body">
+            <h3>{m.title}</h3>
+            <p>{m.desc}</p>
+          </div>
+        </li>
+      ))}
+    </ol>
+  </div>
+</section>
+
+<style>
+  .about__intro { max-width: 900px; }
+  .value { position: relative; }
+  .value__num { font-family: var(--font-head); font-weight: 800; font-size: 1.1rem; color: var(--brand); opacity:.5; }
+  .value h3 { margin:.3em 0 .5em; font-size: 1.1rem; }
+  .timeline { list-style:none; margin: 28px 0 0; padding: 0 0 0 10px; position: relative; }
+  .timeline::before { content:""; position:absolute; left: 10px; top: 6px; bottom: 6px; width: 2px; background: var(--line); }
+  .timeline__item { position: relative; display: grid; grid-template-columns: 120px 1fr; gap: 24px; padding: 0 0 30px 34px; }
+  .timeline__dot { position:absolute; left: 3px; top: 6px; width: 16px; height: 16px; border-radius:50%; background:#fff; border: 3px solid var(--brand); }
+  .timeline__date { font-weight: 700; color: var(--brand-dark); }
+  .timeline__body h3 { margin: 0 0 6px; font-size: 1.1rem; }
+  .timeline__body p { margin: 0; color: var(--ink-soft); }
+  @media (max-width: 760px){
+    .timeline__item { grid-template-columns: 1fr; gap: 6px; }
+  }
+</style>

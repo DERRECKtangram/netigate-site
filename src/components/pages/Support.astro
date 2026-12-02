@@ -1,0 +1,43 @@
+---
+import { useTranslations } from '../../i18n/ui';
+const { lang } = Astro.props;
+const t = useTranslations(lang);
+const docs = t('support.docs') ?? [];
+const category = t('support.category');
+---
+<section class="page-hero">
+  <div class="container">
+    <h1>{t('support.title')}</h1>
+    <p>{t('support.intro')}</p>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
+    <ul class="docs">
+      {docs.map((d) => (
+        <li class="docs__item">
+          <span class="docs__icon" aria-hidden="true">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5M9 13h6M9 17h6"/></svg>
+          </span>
+          <div>
+            <p class="docs__title">{d}</p>
+            <p class="docs__cat">{category}</p>
+          </div>
+          <span class="docs__arrow" aria-hidden="true">↗</span>
+        </li>
+      ))}
+    </ul>
+  </div>
+</section>
+
+<style>
+  .docs { list-style:none; margin:0; padding:0; display:grid; grid-template-columns: repeat(2,1fr); gap:14px; }
+  .docs__item { display:flex; align-items:center; gap:16px; background:#fff; border:1px solid var(--line); border-radius:12px; padding:18px; transition: border-color .15s, transform .15s; cursor:pointer; }
+  .docs__item:hover { border-color: var(--brand); transform: translateY(-2px); }
+  .docs__icon { flex:none; width:40px; height:40px; display:inline-flex; align-items:center; justify-content:center; border-radius:10px; background: rgba(0,169,218,.1); color: var(--brand); }
+  .docs__title { margin:0; font-weight:600; color:#1c2b38; }
+  .docs__cat { margin:2px 0 0; font-size:.82rem; color: var(--ink-soft); }
+  .docs__arrow { margin-left:auto; color: var(--ink-soft); }
+  @media (max-width:760px){ .docs { grid-template-columns:1fr; } }
+</style>

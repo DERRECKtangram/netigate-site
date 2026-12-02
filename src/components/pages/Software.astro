@@ -1,0 +1,23 @@
+---
+import { useTranslations } from '../../i18n/ui';
+const { lang } = Astro.props;
+const t = useTranslations(lang);
+const products = t('software.products') ?? [];
+---
+<section class="page-hero">
+  <div class="container">
+    <h1>{t('software.title')}</h1>
+    <p>{t('software.intro')}</p>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container grid grid--3">
+    {products.map((p) => (
+      <article class="card">
+        <h3>{p.name}</h3>
+        <p>{p.desc}</p>
+      </article>
+    ))}
+  </div>
+</section>

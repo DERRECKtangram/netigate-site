@@ -1,0 +1,32 @@
+---
+import { useTranslations } from '../../i18n/ui';
+const { lang } = Astro.props;
+const t = useTranslations(lang);
+const products = t('saas.products') ?? [];
+---
+<section class="page-hero">
+  <div class="container">
+    <h1>{t('saas.title')}</h1>
+    <p>{t('saas.intro')}</p>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container grid grid--3">
+    {products.map((p) => (
+      <article class="card saas-card">
+        <span class="saas-card__tag">SaaS</span>
+        <h3>{p.name}</h3>
+        <p>{p.desc}</p>
+      </article>
+    ))}
+  </div>
+</section>
+
+<style>
+  .saas-card { position: relative; }
+  .saas-card__tag {
+    display:inline-block; font-size:.72rem; font-weight:700; letter-spacing:.1em;
+    color:#fff; background: var(--brand); padding:3px 10px; border-radius:999px; margin-bottom:12px;
+  }
+</style>

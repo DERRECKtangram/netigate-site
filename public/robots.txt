@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://www.netigate.com/sitemap-index.xml

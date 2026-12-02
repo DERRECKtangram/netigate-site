@@ -1,0 +1,22 @@
+{
+  "name": "netigate-site",
+  "type": "module",
+  "version": "1.0.0",
+  "description": "NETIGATE 網聯科技 多語系官網 (Astro i18n: zh-TW / zh-CN / en / vi / th / ja)",
+  "scripts": {
+    "dev": "astro dev",
+    "start": "astro dev",
+    "build": "astro build",
+    "preview": "astro preview",
+    "astro": "astro",
+    "translate": "node scripts/translate.mjs",
+    "translate:check": "node scripts/translate.mjs --check"
+  },
+  "dependencies": {
+    "astro": "^4.15.0",
+    "@astrojs/sitemap": "^3.1.6"
+  },
+  "devDependencies": {
+    "dotenv": "^16.4.5"
+  }
+}

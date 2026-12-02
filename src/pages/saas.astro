@@ -1,0 +1,11 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import Saas from '../components/pages/Saas.astro';
+import { useTranslations } from '../i18n/ui';
+import { DEFAULT_LOCALE } from '../i18n/config.js';
+const lang = DEFAULT_LOCALE;
+const t = useTranslations(lang);
+---
+<BaseLayout lang={lang} title={t('meta.saas.title')} description={t('meta.saas.description')}>
+  <Saas lang={lang} />
+</BaseLayout>

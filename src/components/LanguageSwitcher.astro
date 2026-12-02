@@ -1,0 +1,65 @@
+---
+import { LOCALES, LOCALE_LABELS } from '../i18n/config.js';
+import { localizePath, unlocalizePath } from '../i18n/ui';
+
+const { lang } = Astro.props;
+const basePath = unlocalizePath(Astro.url.pathname);
+---
+<div class="lang" data-lang-switcher>
+  <button class="lang__btn" type="button" aria-haspopup="true" aria-expanded="false">
+    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+      <circle cx="12" cy="12" r="9" /><path d="M3 12h18M12 3a15 15 0 0 1 0 18M12 3a15 15 0 0 0 0 18" />
+    </svg>
+    <span>{LOCALE_LABELS[lang]}</span>
+    <svg class="lang__chev" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg>
+  </button>
+  <ul class="lang__menu" role="menu">
+    {LOCALES.map((loc) => (
+      <li role="none">
+        <a role="menuitem" href={localizePath(basePath, loc)} hreflang={loc}
+           class={loc === lang ? 'is-active' : ''} lang={loc}>
+          {LOCALE_LABELS[loc]}
+        </a>
+      </li>
+    ))}
+  </ul>
+</div>
+
+<style>
+  .lang { position: relative; }
+  .lang__btn {
+    display: inline-flex; align-items: center; gap: 7px; cursor: pointer;
+    background: transparent; border: 1px solid var(--line); border-radius: 999px;
+    padding: 7px 13px; font: inherit; color: var(--ink); font-size: .9rem; font-weight: 600;
+  }
+  .lang__btn:hover { border-color: var(--brand); color: var(--brand); }
+  .lang__chev { transition: transform .2s ease; }
+  .lang[data-open] .lang__chev { transform: rotate(180deg); }
+  .lang__menu {
+    position: absolute; right: 0; top: calc(100% + 8px); min-width: 160px;
+    background: #fff; border: 1px solid var(--line); border-radius: 12px;
+    box-shadow: var(--shadow); list-style: none; margin: 0; padding: 6px;
+    opacity: 0; visibility: hidden; transform: translateY(-6px);
+    transition: all .18s ease; z-index: 60;
+  }
+  .lang[data-open] .lang__menu { opacity: 1; visibility: visible; transform: translateY(0); }
+  .lang__menu a { display: block; padding: 9px 12px; border-radius: 8px; font-size: .92rem; color: var(--ink); }
+  .lang__menu a:hover { background: var(--bg-soft); color: var(--brand); }
+  .lang__menu a.is-active { color: var(--brand); font-weight: 700; }
+</style>
+
+<script>
+  document.querySelectorAll('[data-lang-switcher]').forEach((el) => {
+    const btn = el.querySelector('.lang__btn');
+    btn?.addEventListener('click', (e) => {
+      e.stopPropagation();
+      const open = el.hasAttribute('data-open');
+      document.querySelectorAll('[data-lang-switcher]').forEach((o) => o.removeAttribute('data-open'));
+      if (!open) { el.setAttribute('data-open', ''); btn.setAttribute('aria-expanded', 'true'); }
+      else btn.setAttribute('aria-expanded', 'false');
+    });
+  });
+  document.addEventListener('click', () =>
+    document.querySelectorAll('[data-lang-switcher]').forEach((o) => o.removeAttribute('data-open'))
+  );
+</script>
