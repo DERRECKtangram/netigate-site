@@ -796,7 +796,12 @@
    "slug": "39",
    "title": "CME0的GATEWAY設定",
    "html": "",
-   "files": [],
+   "files": [
+    {
+     "name": "CME0-GW-APP設定.pdf (830.5 KB)",
+     "url": "https://www.netigate.com/file-download/service/A745FCD7-0723-4D5B-B1CA-DC7833B570CD"
+    }
+   ],
    "source": "https://www.netigate.com/service/tangram-iiot-vendor-app-deocument/39/cme0的gateway設定",
    "key": "support/39"
   },
@@ -896,7 +901,56 @@
    "slug": "40",
    "title": "TANGRAM EDM",
    "html": "<div class=\"row\"><div class=\"col\"><figure><a href=\"https://www.netigate.com/file-download/service/42132D6F-A6C3-49FE-94F7-CF0F99EFB0EE\"><img loading=\"lazy\" alt=\"\" src=\"https://www.netigate.com/file/service-html/40/C6CBCBD3301E4506A682D2CEAD750CE4.jpeg\"></a></figure><p><a href=\"https://www.netigate.com/file-download/service/42132D6F-A6C3-49FE-94F7-CF0F99EFB0EE\">IOT&#160;物聯網平台DM</a></p></div><div class=\"col\"><figure><a href=\"https://www.netigate.com/file-download/service/BD93713C-EBDB-4A81-BCE1-F328793C267F\"><img loading=\"lazy\" alt=\"\" src=\"https://www.netigate.com/file/service-html/40/A324BC6EE35A4463BF26BBDC83E65C94.jpeg\"></a></figure><p><a href=\"https://www.netigate.com/file-download/service/BD93713C-EBDB-4A81-BCE1-F328793C267F\">EMS&#160;能源管理 DM</a></p></div><div class=\"col\"><figure><a href=\"https://www.netigate.com/file-download/service/8C5B3706-04BC-45B8-82E5-D51A6B91A201\"><img loading=\"lazy\" alt=\"\" src=\"https://www.netigate.com/file/service-html/40/F34EE9574F1A403AB90F9F00BCB407B2.jpeg\"></a></figure><p><a href=\"https://www.netigate.com/file-download/service/8C5B3706-04BC-45B8-82E5-D51A6B91A201\">EMS AI&#160;智慧分析 DM</a></p></div></div><div class=\"row\"><div class=\"col\"><figure><a href=\"https://www.netigate.com/file-download/service/EE8416B9-4FBE-4B3A-A4CE-0BB84F02D32F\"><img loading=\"lazy\" alt=\"\" src=\"https://www.netigate.com/file/service-html/40/5F2DFEBEDBA04F0CB1777290D1685C92.jpeg\"></a></figure><p><a href=\"https://www.netigate.com/file-download/service/EE8416B9-4FBE-4B3A-A4CE-0BB84F02D32F\">網聯IOT DM</a></p></div><div class=\"col\"><figure><a href=\"https://www.netigate.com/file-download/service/376C8DDF-3BD2-4FBA-A88A-7475E9F3CC30\"><img loading=\"lazy\" alt=\"\" src=\"https://www.netigate.com/file/service-html/40/20B63D04C16D49B99904C2A87C417712.jpeg\"></a></figure><p><a href=\"https://www.netigate.com/file-download/service/376C8DDF-3BD2-4FBA-A88A-7475E9F3CC30\">網聯IOT結合AI&#160;解決方案</a></p></div><div class=\"col\"><figure><a href=\"https://www.netigate.com/file-download/service/C52C92D3-863F-44AE-877C-8375CE9E5DF4\"><img loading=\"lazy\" alt=\"\" src=\"https://www.netigate.com/file/service-html/40/B366A46507C54539BA546193CA531717.jpeg\"></a></figure><p><a href=\"https://www.netigate.com/file-download/service/C52C92D3-863F-44AE-877C-8375CE9E5DF4\">生成式地端AI解決方案</a></p></div></div><div class=\"row\"><div class=\"col\"><figure><a href=\"https://www.netigate.com/file-download/service/2E30D128-2D07-44CA-99F7-75EAE1A7658E\"><img loading=\"lazy\" alt=\"\" src=\"https://www.netigate.com/file/service-html/40/B1F88346C2C942E888DDD22105B4B922.jpeg\"></a></figure><p><a href=\"https://www.netigate.com/file-download/service/2E30D128-2D07-44CA-99F7-75EAE1A7658E\">震動應用於流體轉速偵測</a></p></div><div class=\"col\"><figure><a href=\"https://www.netigate.com/file-download/service/A4D95D11-D84A-4383-9E43-F52547C762EC\"><img loading=\"lazy\" alt=\"\" src=\"https://www.netigate.com/file/service-html/40/8328F5FDB01B4C9AB921DC377502BBDE.jpeg\"></a></figure><p><a href=\"https://www.netigate.com/file-download/service/A4D95D11-D84A-4383-9E43-F52547C762EC\">完整DM</a></p></div><div class=\"col\"><figure><a href=\"https://www.netigate.com/file-download/service/AD3CE7E7-F344-4FA0-9336-A164E2B41992\"><img loading=\"lazy\" alt=\"\" src=\"https://www.netigate.com/file/service-html/40/A050214BD201444B811A3DB5E4124614.jpeg\"></a></figure><p><a href=\"https://www.netigate.com/file-download/service/AD3CE7E7-F344-4FA0-9336-A164E2B41992\">碳排監控解決方案</a></p></div></div>",
-   "files": [],
+   "files": [
+    {
+     "name": "IOT DM.pdf (1.5 MB)",
+     "url": "https://www.netigate.com/file-download/service/42132D6F-A6C3-49FE-94F7-CF0F99EFB0EE"
+    },
+    {
+     "name": "IoT DM(EN).pdf (1.4 MB)",
+     "url": "https://www.netigate.com/file-download/service/AA73AD0D-B000-4FF2-8215-90E373153E13"
+    },
+    {
+     "name": "EMS DM.pdf (6.3 MB)",
+     "url": "https://www.netigate.com/file-download/service/BD93713C-EBDB-4A81-BCE1-F328793C267F"
+    },
+    {
+     "name": "EMS DM(EN).pdf (6.4 MB)",
+     "url": "https://www.netigate.com/file-download/service/F6B8F49A-D090-4143-A640-2FF8A150417E"
+    },
+    {
+     "name": "EMS AI DM.pdf (2.6 MB)",
+     "url": "https://www.netigate.com/file-download/service/8C5B3706-04BC-45B8-82E5-D51A6B91A201"
+    },
+    {
+     "name": "EMS AI DM(EN).pdf (2.8 MB)",
+     "url": "https://www.netigate.com/file-download/service/C91E86AD-1C62-4308-971D-212FE96B20DC"
+    },
+    {
+     "name": "DM-final.pdf (1.1 MB)",
+     "url": "https://www.netigate.com/file-download/service/EE8416B9-4FBE-4B3A-A4CE-0BB84F02D32F"
+    },
+    {
+     "name": "AI應用於齒輪箱.png (1.1 MB)",
+     "url": "https://www.netigate.com/file-download/service/376C8DDF-3BD2-4FBA-A88A-7475E9F3CC30"
+    },
+    {
+     "name": "型錄 AIPC.pdf (5.4 MB)",
+     "url": "https://www.netigate.com/file-download/service/C52C92D3-863F-44AE-877C-8375CE9E5DF4"
+    },
+    {
+     "name": "流體XAI.pdf (4.2 MB)",
+     "url": "https://www.netigate.com/file-download/service/2E30D128-2D07-44CA-99F7-75EAE1A7658E"
+    },
+    {
+     "name": "打破數據孤島DM.pdf (7 MB)",
+     "url": "https://www.netigate.com/file-download/service/A4D95D11-D84A-4383-9E43-F52547C762EC"
+    },
+    {
+     "name": "碳排監控解決方案.jpg (4 MB)",
+     "url": "https://www.netigate.com/file-download/service/AD3CE7E7-F344-4FA0-9336-A164E2B41992"
+    }
+   ],
    "source": "https://www.netigate.com/service/tangram-iot-edm/40/tangram-edm",
    "key": "support/40"
   },
