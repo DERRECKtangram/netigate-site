@@ -1,5 +1,4 @@
 import { defineConfig } from 'astro/config';
-import sitemap from '@astrojs/sitemap';
 import { LOCALES, DEFAULT_LOCALE } from './src/i18n/config.js';
 
 // Production URL — change to your real domain before deploying.
@@ -17,8 +16,9 @@ export default defineConfig({
       prefixDefaultLocale: false,
     },
   },
-  // Plain sitemap of all pages. Per-page hreflang alternates are emitted in
-  // BaseLayout.astro, so SEO locale signalling is covered without the sitemap
-  // i18n option (which crashed @astrojs/sitemap's build:done hook).
-  integrations: [sitemap()],
+  // No sitemap integration: @astrojs/sitemap's build:done hook crashed against
+  // this project's i18n config. Per-page hreflang + canonical are emitted in
+  // BaseLayout.astro, so locale signalling for SEO is already covered. A
+  // sitemap.xml can be re-added later with a known-compatible setup.
+  integrations: [],
 });
