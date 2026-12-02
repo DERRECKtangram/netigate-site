@@ -80,8 +80,9 @@ function clean(node) {
   }
   return out.innerHTML.replace(/ /g, ' ').replace(/\s+/g, ' ').replace(/> </g, '><').trim();
 }
-const files = (d) => [...d.querySelectorAll('a[href*="file-download"]')]
-  .map((a) => ({ name: a.textContent.replace(/\s+/g, ' ').trim(), url: absu(a.getAttribute('href')) }))
+const files = (d) => [...d.querySelectorAll('a')]
+  .filter((a) => /file-download/.test(a.getAttribute('href') || a.getAttribute('data-href') || ''))
+  .map((a) => ({ name: a.textContent.replace(/\s+/g, ' ').trim(), url: absu(a.getAttribute('href') || a.getAttribute('data-href')) }))
   .filter((f, i, arr) => f.name && arr.findIndex((x) => x.url === f.url) === i);
 
 async function productPage(u) {

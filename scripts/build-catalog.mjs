@@ -31,7 +31,7 @@ sections.solutions = { categories: SOL.map(([k, name]) => ({
   items: (raw.solutions[k]?.items ?? []).map((p) => add({
     section: 'solutions', category: k, slug: slugify(p.code || p.title),
     title: p.title, code: p.code, thumb: p.thumb ?? p.images?.[0] ?? null, images: p.images,
-    teaser: clip(textOf(p.summary).replace(/^產品介紹$/, '')) || undefined,
+    teaser: clip(textOf(p.summary).replace(/^(產品介紹|購買)$/, '').replace(p.title, '').trim()) || undefined,
     summary: p.summary, tabs: p.tabs, files: p.files, source: p.url,
   })),
 })) };
@@ -66,9 +66,8 @@ sections.software = { items: swKeys };
 const SUP = [['app', 'APP 相關文件'], ['vendor-app', 'Vendor APP 相關文件'], ['cloud', '平台相關文件'], ['installation', '硬體安裝與操作'], ['edm', 'EDM 型錄下載']];
 sections.support = { categories: SUP.map(([k, name]) => {
   const c = raw.support[k] ?? { items: [], files: [] };
-  const docItems = k === 'edm' ? [] : c.items;
-  const files = [...(c.files ?? []), ...(k === 'edm' ? c.items.flatMap((i) => i.files ?? []) : [])]
-    .filter((f, i, arr) => arr.findIndex((x) => x.url === f.url) === i);
+  const docItems = c.items;
+  const files = (c.files ?? []).filter((f, i, arr) => arr.findIndex((x) => x.url === f.url) === i);
   return {
     key: k, name, files,
     items: docItems.map((a) => add({
