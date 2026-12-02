@@ -17,19 +17,8 @@ export default defineConfig({
       prefixDefaultLocale: false,
     },
   },
-  integrations: [
-    sitemap({
-      i18n: {
-        defaultLocale: DEFAULT_LOCALE,
-        locales: {
-          'zh-TW': 'zh-Hant',
-          'zh-CN': 'zh-Hans',
-          en: 'en',
-          vi: 'vi',
-          th: 'th',
-          ja: 'ja',
-        },
-      },
-    }),
-  ],
+  // Plain sitemap of all pages. Per-page hreflang alternates are emitted in
+  // BaseLayout.astro, so SEO locale signalling is covered without the sitemap
+  // i18n option (which crashed @astrojs/sitemap's build:done hook).
+  integrations: [sitemap()],
 });
