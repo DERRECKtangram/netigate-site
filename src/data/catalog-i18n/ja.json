@@ -1,0 +1,228 @@
+{
+ "cat:solutions/machine-tool": {
+  "name": "工作機械 IoT ソリューション"
+ },
+ "cat:solutions/industrial-factory": {
+  "name": "工場向け IoT ソリューション"
+ },
+ "cat:solutions/retail": {
+  "name": "小売・チェーン店向けソリューション"
+ },
+ "cat:solutions/tcloud": {
+  "name": "クラウドマーケット（工業館）ソリューション"
+ },
+ "cat:hardware/devices": {
+  "name": "IoT デバイス"
+ },
+ "cat:hardware/sensors": {
+  "name": "センサー"
+ },
+ "cat:support/app": {
+  "name": "APP 関連ドキュメント"
+ },
+ "cat:support/vendor-app": {
+  "name": "Vendor APP 関連ドキュメント"
+ },
+ "cat:support/cloud": {
+  "name": "プラットフォーム関連ドキュメント"
+ },
+ "cat:support/installation": {
+  "name": "ハードウェアの設置と操作"
+ },
+ "cat:support/edm": {
+  "name": "EDM・カタログダウンロード"
+ },
+ "solutions/screw-iot-surveillance-solution": {
+  "title": "ボールねじ IoT 監視ソリューション"
+ },
+ "solutions/cutting-fluid-quality-surveillance-solution": {
+  "title": "切削液品質監視ソリューション"
+ },
+ "solutions/printbed-temperature-control-surveillance-solution": {
+  "title": "ベッド温度監視ソリューション"
+ },
+ "solutions/tgm-esg1": {
+  "title": "電力デマンド・カーボン算定ソリューション",
+  "teaser": "NB-IoT 無線で電力デマンドを監視。アプリ、LED 表示、負荷制御で省エネと脱炭素を実現。"
+ },
+ "solutions/freezer-iot-surveillance-solution": {
+  "title": "冷凍庫 IoT 監視ソリューション"
+ },
+ "solutions/tangram-tcloud-solution": {
+  "title": "エネルギー管理・CO₂ 排出分析ソリューション 2.0"
+ },
+ "hardware/tgm-cej0": {
+  "title": "組込み型マルチセンシング スマート IoT デバイス",
+  "teaser": "Bluetooth 5.1、振動・温度・騒音・回転数センサー内蔵、IP54、電池駆動の小型設計。"
+ },
+ "hardware/tgm-cme0": {
+  "title": "モバイル型スマート産業用 IoT ゲートウェイ",
+  "teaser": "BT・Wi-Fi・NB-IoT/CAT-M 対応、RS-485 Modbus、センサー内蔵、IP54、予備電池搭載。"
+ },
+ "hardware/tgm-wms-c0001": {
+  "title": "スマート部品ボックス 25 区画（重量計測付き）",
+  "teaser": "i-Shuter：ロードセルで 25 区画の数量を管理、アプリ監視、ERP 連携、在庫アラート。"
+ },
+ "hardware/tgm-sen-phhv1401ma0": {
+  "teaser": "水質分析 – pH (A)"
+ },
+ "hardware/tgm-sen-phhq1401ma0": {
+  "teaser": "水質分析 – pH (B)"
+ },
+ "hardware/tgm-sen-orpn2000ma0": {
+  "teaser": "水質分析 – ORP"
+ },
+ "hardware/tgm-sen-domglr20ma0": {
+  "teaser": "水質分析 – 溶存酸素"
+ },
+ "hardware/tgm-sen-llulstopva0": {
+  "teaser": "液位 – 超音波 (A)"
+ },
+ "hardware/tgm-sen-llulsbotma0": {
+  "teaser": "液位 – 超音波 (B)"
+ },
+ "hardware/tgm-sen-tmrtdpt1ma0": {
+  "teaser": "温度 – 白金測温抵抗体 Pt100/Pt1000"
+ },
+ "hardware/tgm-sen-tmdig051ma0": {
+  "teaser": "温度 – 1-Wire デジタル"
+ },
+ "software/demo": {
+  "title": "カスタムソフトウェア デモセンター",
+  "teaser": "業界ニーズに合わせたカスタムソフトウェアを実機デモでご紹介。"
+ },
+ "software/sai-a-ai-agent": {
+  "title": "SAI-A 2.0 AI エージェント プラットフォーム",
+  "teaser": "企業向けワンストップ AI 導入。ナレッジやデータを即座にスマートアシスタントへ。"
+ },
+ "software/pipedrive-crm": {
+  "title": "Pipedrive CRM",
+  "teaser": "営業パイプラインの管理、AI による商談管理、営業プロセスの自動化。"
+ },
+ "software/sai-ems": {
+  "title": "SAI AI テキスト EMS システム",
+  "teaser": "ビッグデータとオンプレミス AI を組み合わせ、生成 AI 対話で素早く回答。"
+ },
+ "software/cloud-platform": {
+  "title": "クラウドプラットフォーム",
+  "teaser": "TANGRAM IoT Cloud：すべてのデバイスとセンサーデータを一元管理。"
+ },
+ "software/app": {
+  "title": "APP",
+  "teaser": "TANGRAM APP：ウィジェットを自由に配置し、設備状況をリアルタイムで把握。"
+ },
+ "support/11": {
+  "title": "デバイスの追加方法"
+ },
+ "support/34": {
+  "title": "機械の追加方法"
+ },
+ "support/35": {
+  "title": "工場エリアの追加方法"
+ },
+ "support/9": {
+  "title": "センサー履歴データの照会方法"
+ },
+ "support/14": {
+  "title": "ファームウェアの更新方法"
+ },
+ "support/15": {
+  "title": "ネットワーク接続の設定"
+ },
+ "support/23": {
+  "title": "センサー高速データ収集の方法"
+ },
+ "support/24": {
+  "title": "センサーデータの信号処理"
+ },
+ "support/25": {
+  "title": "センサーデータの FFT 演算"
+ },
+ "support/26": {
+  "title": "振動計の機能と使い方"
+ },
+ "support/16": {
+  "title": "プロジェクトのバインド方法"
+ },
+ "support/17": {
+  "title": "プロジェクトの再バインド方法"
+ },
+ "support/31": {
+  "title": "デバイスの MQTT サーバー設定"
+ },
+ "support/39": {
+  "title": "CME0 ゲートウェイ設定"
+ },
+ "support/18": {
+  "title": "製品カテゴリの作成"
+ },
+ "support/19": {
+  "title": "製品の追加"
+ },
+ "support/20": {
+  "title": "センサー定義ファイルの追加"
+ },
+ "support/21": {
+  "title": "プロジェクトの作成"
+ },
+ "support/22": {
+  "title": "アラーム設定"
+ },
+ "support/27": {
+  "title": "センサーデータの照会"
+ },
+ "support/37": {
+  "title": "デバイスセンサーデータのダウンロード"
+ },
+ "support/28": {
+  "title": "CEJ0 の電池交換"
+ },
+ "support/29": {
+  "title": "CEJ0 のウェイクアップ"
+ },
+ "support/40": {
+  "title": "TANGRAM EDM"
+ },
+ "news/38": {
+  "title": "2026 台中 AI 応用・スマート製造展に出展",
+  "teaser": "宣鑫企業と網聯科技が AI 搭載コンプレッサーでグリーンなスマート工場を提案。"
+ },
+ "news/tangram-saas": {
+  "title": "網聯科技「Tangram CO₂ 排出自動監視 SaaS」を発表"
+ },
+ "news/news": {
+  "title": "網聯科技とマイクロソフト、スイス Tornos の機械スマート化を加速"
+ },
+ "news/22": {
+  "teaser": "TIMTOS 2022 のパートナーブースで TANGRAM と SquareONE の実例をご覧ください。"
+ },
+ "news/aiot-ot": {
+  "title": "モジュール型 AIoT で生産ラインの OT データを活用"
+ },
+ "news/2021": {
+  "title": "Microsoft DevDays Asia 2021 で網聯科技がポストコロナの課題を共有"
+ },
+ "about/about-tangram": {
+  "title": "網聯科技について"
+ },
+ "about/agentbrand": {
+  "title": "取扱ブランド",
+  "teaser": "網聯科技が取り扱う海外ブランドと製品。"
+ },
+ "about/tangramiot": {
+  "title": "販売パートナー サービスセンター",
+  "teaser": "TANGRAM の販売パートナーとサービス拠点。"
+ },
+ "about/cooperation": {
+  "title": "協業モデル",
+  "teaser": "装置メーカー・システムインテグレーターとの協業の形。"
+ },
+ "about/certification": {
+  "title": "認証",
+  "teaser": "網聯科技の製品・サービスが取得した認証。"
+ },
+ "about/patent": {
+  "title": "特許",
+  "teaser": "TANGRAM IoT 技術に関する特許。"
+ }
+}

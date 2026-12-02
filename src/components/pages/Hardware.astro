@@ -1,8 +1,11 @@
 ---
 import { useTranslations } from '../../i18n/ui';
+import { getCategories, getItem } from '../../lib/catalog';
+import ItemCard from '../ItemCard.astro';
 const { lang } = Astro.props;
 const t = useTranslations(lang);
-const cards = t('hardware.cards') ?? [];
+const intro = t('hardware.cards') ?? [];
+const categories = getCategories('hardware', lang);
 ---
 <section class="page-hero">
   <div class="container">
@@ -11,13 +14,14 @@ const cards = t('hardware.cards') ?? [];
   </div>
 </section>
 
-<section class="section">
-  <div class="container grid grid--2">
-    {cards.map((c) => (
-      <article class="card">
-        <h3>{c.name}</h3>
-        <p>{c.desc}</p>
-      </article>
-    ))}
-  </div>
-</section>
+{categories.map((cat, i) => (
+  <section class={i % 2 ? 'section section--soft' : 'section'} id={cat.key}>
+    <div class="container">
+      <h2 class="section-title">{intro[i]?.name ?? cat.name}</h2>
+      {intro[i]?.desc && <p class="section-intro">{intro[i].desc}</p>}
+      <div class="grid grid--4">
+        {cat.items.map((k) => <ItemCard lang={lang} item={getItem(k, lang)} />)}
+      </div>
+    </div>
+  </section>
+))}

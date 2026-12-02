@@ -1,8 +1,9 @@
 ---
+import { getSectionItems } from '../../lib/catalog';
 import { useTranslations, localizePath } from '../../i18n/ui';
 const { lang } = Astro.props;
 const t = useTranslations(lang);
-const news = (t('news.items') ?? []).slice(0, 6);
+const news = getSectionItems('news', lang).slice(0, 6);
 const features = [
   { key: 'arch', icon: 'network' },
   { key: 'ar', icon: 'ar' },
@@ -111,16 +112,16 @@ const icons: Record<string, string> = {
         <p class="eyebrow">{t('nav.news')}</p>
         <h2 class="section-title">{t('home.newsTitle')}</h2>
       </div>
-      <a class="btn" href={localizePath('/', lang)}>{t('buttons.moreNews')} <span class="arrow">→</span></a>
+      <a class="btn" href={localizePath('/news', lang)}>{t('buttons.moreNews')} <span class="arrow">→</span></a>
     </div>
     <p class="section-intro">{t('home.newsText')}</p>
     <ul class="news">
       {news.map((n) => (
-        <li class="news__item">
+        <li><a class="news__item" href={n.external ?? localizePath(`/news/${n.slug}`, lang)} target={n.external ? '_blank' : undefined} rel={n.external ? 'noopener' : undefined}>
           <time>{n.date}</time>
           <span>{n.title}</span>
           <span class="news__more">{t('buttons.readMore')} →</span>
-        </li>
+        </a></li>
       ))}
     </ul>
   </div>
@@ -144,6 +145,7 @@ const icons: Record<string, string> = {
   .news__head { display:flex; justify-content:space-between; align-items:flex-end; gap:20px; }
   .news { list-style:none; margin:16px 0 0; padding:0; border-top:1px solid var(--line); }
   .news__item { display:grid; grid-template-columns: 110px 1fr auto; gap:18px; align-items:center; padding:18px 4px; border-bottom:1px solid var(--line); }
+  .news__item:hover > span:nth-child(2) { color: var(--brand-dark); }
   .news__item time { color: var(--brand); font-weight:600; font-size:.9rem; }
   .news__item > span:nth-child(2) { font-weight:600; color:#1c2b38; }
   .news__more { color: var(--ink-soft); font-size:.85rem; white-space:nowrap; }

@@ -1,9 +1,9 @@
 ---
-import { useTranslations } from '../../i18n/ui';
+import { useTranslations, localizePath } from '../../i18n/ui';
+import { getCategories, getItem } from '../../lib/catalog';
 const { lang } = Astro.props;
 const t = useTranslations(lang);
-const docs = t('support.docs') ?? [];
-const category = t('support.category');
+const categories = getCategories('support', lang);
 ---
 <section class="page-hero">
   <div class="container">
@@ -14,30 +14,56 @@ const category = t('support.category');
 
 <section class="section">
   <div class="container">
-    <ul class="docs">
-      {docs.map((d) => (
-        <li class="docs__item">
-          <span class="docs__icon" aria-hidden="true">
-            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5M9 13h6M9 17h6"/></svg>
-          </span>
-          <div>
-            <p class="docs__title">{d}</p>
-            <p class="docs__cat">{category}</p>
-          </div>
-          <span class="docs__arrow" aria-hidden="true">↗</span>
-        </li>
-      ))}
-    </ul>
+    <nav class="sup__nav">
+      {categories.map((c) => <a href={'#' + c.key}>{c.name}</a>)}
+    </nav>
+    {categories.map((cat) => (
+      <div class="sup__block" id={cat.key}>
+        <h2 class="sup__name">{cat.name}</h2>
+        {cat.items.length > 0 && (
+          <ul class="docs">
+            {cat.items.map((k) => { const d = getItem(k, lang)!; return (
+              <li>
+                <a class="docs__item" href={localizePath(`/support/${d.slug}`, lang)}>
+                  <span class="docs__icon" aria-hidden="true">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5M9 13h6M9 17h6"/></svg>
+                  </span>
+                  <div>
+                    <p class="docs__title">{d.title}</p>
+                    <p class="docs__cat">{cat.name}</p>
+                  </div>
+                  <span class="docs__arrow" aria-hidden="true">→</span>
+                </a>
+              </li>
+            ); })}
+          </ul>
+        )}
+        {(cat.files ?? []).length > 0 && (
+          <ul class="sup__files">
+            {cat.files!.map((f) => <li><a href={f.url} target="_blank" rel="noopener">📄 {f.name}</a></li>)}
+          </ul>
+        )}
+      </div>
+    ))}
   </div>
 </section>
 
 <style>
+  .sup__nav { display:flex; flex-wrap:wrap; gap:8px; margin-bottom: 12px; }
+  .sup__nav a { padding: 6px 14px; border:1px solid var(--line); border-radius: 999px; font-size:.9rem; font-weight:600; color: var(--brand-dark); }
+  .sup__nav a:hover { border-color: var(--brand); }
+  .sup__block { padding: 28px 0; border-bottom:1px solid var(--line); scroll-margin-top: 90px; }
+  .sup__block:last-child { border-bottom: 0; }
+  .sup__name { font-size: 1.25rem; margin: 0 0 16px; color: var(--brand-dark); }
   .docs { list-style:none; margin:0; padding:0; display:grid; grid-template-columns: repeat(2,1fr); gap:14px; }
-  .docs__item { display:flex; align-items:center; gap:16px; background:#fff; border:1px solid var(--line); border-radius:12px; padding:18px; transition: border-color .15s, transform .15s; cursor:pointer; }
+  .docs__item { display:flex; align-items:center; gap:16px; background:#fff; border:1px solid var(--line); border-radius:12px; padding:18px; transition: border-color .15s, transform .15s; }
   .docs__item:hover { border-color: var(--brand); transform: translateY(-2px); }
   .docs__icon { flex:none; width:40px; height:40px; display:inline-flex; align-items:center; justify-content:center; border-radius:10px; background: rgba(0,169,218,.1); color: var(--brand); }
   .docs__title { margin:0; font-weight:600; color:#1c2b38; }
   .docs__cat { margin:2px 0 0; font-size:.82rem; color: var(--ink-soft); }
   .docs__arrow { margin-left:auto; color: var(--ink-soft); }
-  @media (max-width:760px){ .docs { grid-template-columns:1fr; } }
+  .sup__files { list-style:none; margin: 16px 0 0; padding:0; display:grid; grid-template-columns: repeat(2,1fr); gap:8px 20px; }
+  .sup__files a { color: var(--brand-dark); font-weight:600; }
+  .sup__files a:hover { text-decoration: underline; }
+  @media (max-width:760px){ .docs, .sup__files { grid-template-columns:1fr; } }
 </style>

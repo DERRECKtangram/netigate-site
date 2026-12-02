@@ -340,6 +340,20 @@
     "contact": {
       "title": "お問い合わせ | NETIGATE",
       "description": "台中・上海拠点の連絡先とお問い合わせフォーム。"
+    },
+    "news": {
+      "title": "ニュース | NETIGATE",
+      "description": "NETIGATE の最新ニュース、展示会、提携情報。"
     }
+  },
+  "detail": {
+    "zhOnly": "このページの詳細は現在、繁体字中国語のみでご提供しています。",
+    "inquire": "この項目について問い合わせる",
+    "files": "ダウンロード",
+    "back": "一覧に戻る",
+    "viewDetail": "詳細を見る",
+    "subpages": "詳しく見る",
+    "docs": "ドキュメント",
+    "allNews": "すべてのニュース"
   }
 }

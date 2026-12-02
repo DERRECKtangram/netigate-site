@@ -12,6 +12,7 @@ export const PAGES = [
   { slug: 'software', navKey: 'nav.software' },
   { slug: 'saas', navKey: 'nav.saas' },
   { slug: 'support', navKey: 'nav.support' },
+  { slug: 'news', navKey: 'nav.news' },
   { slug: 'about', navKey: 'nav.about' },
   { slug: 'contact', navKey: 'nav.contact' },
 ];
@@ -23,6 +24,7 @@ export const NAV = [
   { slug: 'software', navKey: 'nav.software' },
   { slug: 'saas', navKey: 'nav.saas' },
   { slug: 'support', navKey: 'nav.support' },
+  { slug: 'news', navKey: 'nav.news' },
   { slug: 'about', navKey: 'nav.about' },
   { slug: 'contact', navKey: 'nav.contact' },
 ];

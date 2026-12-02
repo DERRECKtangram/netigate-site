@@ -1,0 +1,41 @@
+---
+import { useTranslations, localizePath } from '../../i18n/ui';
+import { getSectionItems } from '../../lib/catalog';
+const { lang } = Astro.props;
+const t = useTranslations(lang);
+const items = getSectionItems('news', lang);
+---
+<section class="page-hero">
+  <div class="container">
+    <h1>{t('nav.news')}</h1>
+    <p>{t('home.newsText')}</p>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container news-list">
+    {items.map((n) => (
+      <a class="news-card" href={n.external ?? localizePath(`/news/${n.slug}`, lang)} target={n.external ? '_blank' : undefined} rel={n.external ? 'noopener' : undefined}>
+        {n.thumb && <img src={n.thumb} alt={n.title} loading="lazy" />}
+        <div>
+          <time>{n.date}</time>
+          <h2>{n.title}</h2>
+          {n.teaser && <p>{n.teaser}</p>}
+          <span class="news-card__more">{t('buttons.readMore')} →</span>
+        </div>
+      </a>
+    ))}
+  </div>
+</section>
+
+<style>
+  .news-list { display:grid; gap: 22px; }
+  .news-card { display:grid; grid-template-columns: 280px 1fr; gap: 26px; align-items:start; padding: 22px; border:1px solid var(--line); border-radius: var(--radius); background:#fff; transition: border-color .15s, transform .15s; }
+  .news-card:hover { border-color: var(--brand); transform: translateY(-2px); }
+  .news-card img { width:100%; aspect-ratio: 16/10; object-fit: cover; border-radius: 10px; background: var(--bg-soft); }
+  .news-card time { color: var(--brand); font-weight:600; font-size:.9rem; }
+  .news-card h2 { font-size: 1.2rem; margin: 6px 0 8px; }
+  .news-card p { margin:0; color: var(--ink-soft); display:-webkit-box; -webkit-line-clamp:3; -webkit-box-orient:vertical; overflow:hidden; }
+  .news-card__more { display:inline-block; margin-top:10px; color: var(--brand); font-weight:700; font-size:.9rem; }
+  @media (max-width: 760px){ .news-card { grid-template-columns: 1fr; } }
+</style>

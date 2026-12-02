@@ -340,6 +340,20 @@
     "contact": {
       "title": "联系我们 | 网联科技",
       "description": "台中与上海据点联系信息及咨询表单。"
+    },
+    "news": {
+      "title": "新闻中心 | 网联科技",
+      "description": "网联科技最新消息、展览与合作动态。"
     }
+  },
+  "detail": {
+    "zhOnly": "本页详细内容目前仅提供繁体中文版本。",
+    "inquire": "询问此项目",
+    "files": "文件下载",
+    "back": "返回列表",
+    "viewDetail": "查看详情",
+    "subpages": "更多介绍",
+    "docs": "文件",
+    "allNews": "所有新闻"
   }
 }

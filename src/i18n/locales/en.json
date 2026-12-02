@@ -340,6 +340,20 @@
     "contact": {
       "title": "Contact | NETIGATE",
       "description": "Taichung and Shanghai office contact details and inquiry form."
+    },
+    "news": {
+      "title": "News | NETIGATE",
+      "description": "Latest news, exhibitions and partnerships from NETIGATE."
     }
+  },
+  "detail": {
+    "zhOnly": "The detailed content of this page is currently available in Traditional Chinese only.",
+    "inquire": "Inquire about this",
+    "files": "Downloads",
+    "back": "Back to list",
+    "viewDetail": "View details",
+    "subpages": "Learn more",
+    "docs": "Documents",
+    "allNews": "All news"
   }
 }

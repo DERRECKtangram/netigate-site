@@ -1,7 +1,10 @@
 ---
+import { getSectionItems } from '../../lib/catalog';
+import ItemCard from '../ItemCard.astro';
 import { useTranslations } from '../../i18n/ui';
 const { lang } = Astro.props;
 const t = useTranslations(lang);
+const subpages = getSectionItems('about', lang).filter((it) => it.slug !== 'about-tangram');
 const values = t('about.values') ?? [];
 const milestones = t('about.milestones') ?? [];
 ---
@@ -50,6 +53,17 @@ const milestones = t('about.milestones') ?? [];
     </ol>
   </div>
 </section>
+
+{subpages.length > 0 && (
+  <section class="section section--soft">
+    <div class="container">
+      <h2 class="section-title">{t('detail.subpages')}</h2>
+      <div class="grid grid--3" style="margin-top:28px">
+        {subpages.map((it) => <ItemCard lang={lang} item={it} />)}
+      </div>
+    </div>
+  </section>
+)}
 
 <style>
   .about__intro { max-width: 900px; }

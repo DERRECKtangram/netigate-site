@@ -56,6 +56,10 @@ const email = t('contact.email');
 
 <script>
   const form = document.querySelector<HTMLFormElement>('[data-contact-form]');
+  const subject = new URLSearchParams(location.search).get('subject');
+  if (form && subject) {
+    (form.elements.namedItem('category') as HTMLInputElement).value = subject;
+  }
   if (form) {
     const status = form.querySelector<HTMLElement>('[data-contact-status]')!;
     const btn = form.querySelector<HTMLButtonElement>('button[type="submit"]')!;

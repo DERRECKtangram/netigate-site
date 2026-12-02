@@ -1,0 +1,13 @@
+---
+import { localizePath, useTranslations } from '../i18n/ui';
+const { lang, item, showThumb = true } = Astro.props;
+const t = useTranslations(lang);
+---
+<a class="card card--link" href={item.external ?? localizePath(`/${item.section}/${item.slug}`, lang)} target={item.external ? '_blank' : undefined} rel={item.external ? 'noopener' : undefined}>
+  {showThumb && item.thumb && <img class="card__thumb" src={item.thumb} alt={item.title} loading="lazy" />}
+  <h3>{item.title}</h3>
+  {item.code && item.section === 'hardware' && <p class="card__code">{item.code}</p>}
+  {item.date && <p class="card__code">{item.date}</p>}
+  {item.teaser && <p>{item.teaser}</p>}
+  <span class="card__more">{t('detail.viewDetail')} {item.external ? '↗' : '→'}</span>
+</a>

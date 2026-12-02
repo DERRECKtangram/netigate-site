@@ -340,6 +340,20 @@
     "contact": {
       "title": "Liên hệ | NETIGATE",
       "description": "Thông tin liên hệ văn phòng Đài Trung và Thượng Hải cùng mẫu yêu cầu."
+    },
+    "news": {
+      "title": "Tin tức | NETIGATE",
+      "description": "Tin tức, triển lãm và hợp tác mới nhất của NETIGATE."
     }
+  },
+  "detail": {
+    "zhOnly": "Nội dung chi tiết của trang này hiện chỉ có bằng tiếng Trung phồn thể.",
+    "inquire": "Hỏi về mục này",
+    "files": "Tải xuống",
+    "back": "Quay lại danh sách",
+    "viewDetail": "Xem chi tiết",
+    "subpages": "Tìm hiểu thêm",
+    "docs": "Tài liệu",
+    "allNews": "Tất cả tin tức"
   }
 }

@@ -1,0 +1,228 @@
+{
+ "cat:solutions/machine-tool": {
+  "name": "โซลูชัน IoT สำหรับเครื่องมือกล"
+ },
+ "cat:solutions/industrial-factory": {
+  "name": "โซลูชัน IoT สำหรับโรงงานอุตสาหกรรม"
+ },
+ "cat:solutions/retail": {
+  "name": "โซลูชันสำหรับธุรกิจค้าปลีกและร้านค้าเครือข่าย"
+ },
+ "cat:solutions/tcloud": {
+  "name": "โซลูชันคลาวด์ในตลาดคลาวด์ภาคอุตสาหกรรม"
+ },
+ "cat:hardware/devices": {
+  "name": "อุปกรณ์ IoT"
+ },
+ "cat:hardware/sensors": {
+  "name": "เซ็นเซอร์"
+ },
+ "cat:support/app": {
+  "name": "เอกสาร APP"
+ },
+ "cat:support/vendor-app": {
+  "name": "เอกสาร Vendor APP"
+ },
+ "cat:support/cloud": {
+  "name": "เอกสารแพลตฟอร์ม"
+ },
+ "cat:support/installation": {
+  "name": "การติดตั้งและใช้งานฮาร์ดแวร์"
+ },
+ "cat:support/edm": {
+  "name": "ดาวน์โหลด EDM และแคตตาล็อก"
+ },
+ "solutions/screw-iot-surveillance-solution": {
+  "title": "โซลูชันตรวจสอบ IoT สำหรับบอลสกรู"
+ },
+ "solutions/cutting-fluid-quality-surveillance-solution": {
+  "title": "โซลูชันตรวจสอบคุณภาพน้ำมันหล่อเย็นตัด"
+ },
+ "solutions/printbed-temperature-control-surveillance-solution": {
+  "title": "โซลูชันตรวจสอบอุณหภูมิโต๊ะเครื่อง"
+ },
+ "solutions/tgm-esg1": {
+  "title": "โซลูชันจัดการความต้องการไฟฟ้าและบัญชีคาร์บอน",
+  "teaser": "ตรวจสอบความต้องการไฟฟ้าแบบไร้สาย NB-IoT พร้อมแอป จอ LED และการควบคุมตัดโหลด ช่วยลดค่าไฟและคาร์บอน"
+ },
+ "solutions/freezer-iot-surveillance-solution": {
+  "title": "โซลูชันตรวจสอบ IoT ห้องเย็น"
+ },
+ "solutions/tangram-tcloud-solution": {
+  "title": "ระบบจัดการพลังงานและวิเคราะห์คาร์บอน 2.0"
+ },
+ "hardware/tgm-cej0": {
+  "title": "อุปกรณ์ IoT อัจฉริยะแบบฝังพร้อมเซ็นเซอร์หลายชนิด",
+  "teaser": "Bluetooth 5.1 เซ็นเซอร์การสั่น อุณหภูมิ เสียง และความเร็วในตัว IP54 ใช้แบตเตอรี่ ขนาดเล็ก"
+ },
+ "hardware/tgm-cme0": {
+  "title": "เกตเวย์ IoT อุตสาหกรรมอัจฉริยะแบบเคลื่อนที่",
+  "teaser": "รองรับ BT, Wi-Fi และ NB-IoT/CAT-M, RS-485 Modbus, เซ็นเซอร์ในตัว, IP54 และแบตเตอรี่สำรอง"
+ },
+ "hardware/tgm-wms-c0001": {
+  "title": "กล่องชิ้นส่วนอัจฉริยะ 25 ช่อง (พร้อมชั่งน้ำหนัก)",
+  "teaser": "โซลูชัน i-Shuter: นับจำนวนด้วยโหลดเซลล์ 25 ช่อง ดูผ่านแอป เชื่อม ERP และแจ้งเตือนสต็อกต่ำ"
+ },
+ "hardware/tgm-sen-phhv1401ma0": {
+  "teaser": "คุณภาพน้ำ – pH (A)"
+ },
+ "hardware/tgm-sen-phhq1401ma0": {
+  "teaser": "คุณภาพน้ำ – pH (B)"
+ },
+ "hardware/tgm-sen-orpn2000ma0": {
+  "teaser": "คุณภาพน้ำ – ORP"
+ },
+ "hardware/tgm-sen-domglr20ma0": {
+  "teaser": "คุณภาพน้ำ – ออกซิเจนละลาย"
+ },
+ "hardware/tgm-sen-llulstopva0": {
+  "teaser": "ระดับของเหลว – อัลตราโซนิก (A)"
+ },
+ "hardware/tgm-sen-llulsbotma0": {
+  "teaser": "ระดับของเหลว – อัลตราโซนิก (B)"
+ },
+ "hardware/tgm-sen-tmrtdpt1ma0": {
+  "teaser": "อุณหภูมิ – RTD Pt100/Pt1000"
+ },
+ "hardware/tgm-sen-tmdig051ma0": {
+  "teaser": "อุณหภูมิ – ดิจิทัล 1-Wire"
+ },
+ "software/demo": {
+  "title": "ศูนย์สาธิตซอฟต์แวร์ตามสั่ง",
+  "teaser": "ซอฟต์แวร์ที่ออกแบบตามอุตสาหกรรมของคุณ พร้อมการสาธิตจริง"
+ },
+ "software/sai-a-ai-agent": {
+  "title": "แพลตฟอร์ม AI Agent SAI-A 2.0",
+  "teaser": "โซลูชันติดตั้ง AI สำหรับองค์กรแบบครบวงจร เปลี่ยนความรู้และข้อมูลเป็นผู้ช่วยอัจฉริยะ"
+ },
+ "software/pipedrive-crm": {
+  "title": "Pipedrive CRM",
+  "teaser": "ติดตามไปป์ไลน์การขาย จัดการดีลด้วย AI และทำให้กระบวนการขายเป็นอัตโนมัติ"
+ },
+ "software/sai-ems": {
+  "title": "ระบบ EMS ข้อความด้วย AI ของ SAI",
+  "teaser": "ผสานข้อมูลขนาดใหญ่กับโมเดล AI ภายในองค์กร ได้คำตอบผ่านการสนทนาเชิงสร้างสรรค์"
+ },
+ "software/cloud-platform": {
+  "title": "แพลตฟอร์มคลาวด์",
+  "teaser": "TANGRAM IoT Cloud: เข้าถึงอุปกรณ์และข้อมูลเซ็นเซอร์ทั้งหมดจากแพลตฟอร์มเดียว"
+ },
+ "software/app": {
+  "title": "APP",
+  "teaser": "แอป TANGRAM พร้อมวิดเจ็ตปรับแต่งได้ ดูสถานะเครื่องจักรแบบเรียลไทม์"
+ },
+ "support/11": {
+  "title": "วิธีเพิ่มอุปกรณ์"
+ },
+ "support/34": {
+  "title": "วิธีเพิ่มเครื่องจักร"
+ },
+ "support/35": {
+  "title": "วิธีเพิ่มพื้นที่โรงงาน"
+ },
+ "support/9": {
+  "title": "วิธีค้นหาข้อมูลย้อนหลังของเซ็นเซอร์"
+ },
+ "support/14": {
+  "title": "วิธีอัปเดตเฟิร์มแวร์"
+ },
+ "support/15": {
+  "title": "การตั้งค่าการเชื่อมต่อเครือข่าย"
+ },
+ "support/23": {
+  "title": "การเก็บข้อมูลเซ็นเซอร์ความเร็วสูง"
+ },
+ "support/24": {
+  "title": "การประมวลผลสัญญาณข้อมูลเซ็นเซอร์"
+ },
+ "support/25": {
+  "title": "การคำนวณ FFT ของข้อมูลเซ็นเซอร์"
+ },
+ "support/26": {
+  "title": "การใช้งานเครื่องวัดการสั่นสะเทือน"
+ },
+ "support/16": {
+  "title": "วิธีผูกโปรเจกต์"
+ },
+ "support/17": {
+  "title": "วิธีผูกโปรเจกต์ใหม่"
+ },
+ "support/31": {
+  "title": "การตั้งค่าเซิร์ฟเวอร์ MQTT ของอุปกรณ์"
+ },
+ "support/39": {
+  "title": "การตั้งค่าเกตเวย์ CME0"
+ },
+ "support/18": {
+  "title": "สร้างหมวดหมู่สินค้า"
+ },
+ "support/19": {
+  "title": "เพิ่มสินค้า"
+ },
+ "support/20": {
+  "title": "เพิ่มไฟล์นิยามเซ็นเซอร์"
+ },
+ "support/21": {
+  "title": "สร้างโปรเจกต์"
+ },
+ "support/22": {
+  "title": "การตั้งค่าการแจ้งเตือน"
+ },
+ "support/27": {
+  "title": "ค้นหาข้อมูลเซ็นเซอร์"
+ },
+ "support/37": {
+  "title": "ดาวน์โหลดข้อมูลเซ็นเซอร์ของอุปกรณ์"
+ },
+ "support/28": {
+  "title": "การเปลี่ยนแบตเตอรี่ CEJ0"
+ },
+ "support/29": {
+  "title": "การปลุก CEJ0"
+ },
+ "support/40": {
+  "title": "TANGRAM EDM"
+ },
+ "news/38": {
+  "title": "NETIGATE ในงาน AI & Smart Manufacturing ไถจง 2026",
+  "teaser": "Hsuan Hsin และ NETIGATE นำเสนอคอมเพรสเซอร์อากาศที่ขับเคลื่อนด้วย AI สำหรับโรงงานอัจฉริยะสีเขียว"
+ },
+ "news/tangram-saas": {
+  "title": "NETIGATE เปิดตัว SaaS ตรวจวัดการปล่อยคาร์บอนอัตโนมัติ Tangram"
+ },
+ "news/news": {
+  "title": "NETIGATE ร่วมกับ Microsoft เร่งการเปลี่ยนผ่านเครื่องจักรอัจฉริยะให้ Tornos"
+ },
+ "news/22": {
+  "teaser": "เยี่ยมชมบูธพันธมิตรในงาน TIMTOS 2022 เพื่อชม TANGRAM และ SquareONE"
+ },
+ "news/aiot-ot": {
+  "title": "ระบบ AIoT แบบโมดูลทำให้ข้อมูล OT ในสายการผลิตมีความหมาย"
+ },
+ "news/2021": {
+  "title": "Microsoft DevDays Asia 2021 เชิญ NETIGATE แบ่งปันความท้าทายยุคหลังโควิด"
+ },
+ "about/about-tangram": {
+  "title": "เกี่ยวกับ NETIGATE"
+ },
+ "about/agentbrand": {
+  "title": "แบรนด์ที่เป็นตัวแทนจำหน่าย",
+  "teaser": "แบรนด์และผลิตภัณฑ์ต่างประเทศที่ NETIGATE เป็นตัวแทน"
+ },
+ "about/tangramiot": {
+  "title": "ศูนย์บริการตัวแทนจำหน่าย",
+  "teaser": "พันธมิตรจัดจำหน่ายและจุดบริการ TANGRAM"
+ },
+ "about/cooperation": {
+  "title": "รูปแบบความร่วมมือ",
+  "teaser": "รูปแบบความร่วมมือกับผู้ผลิตอุปกรณ์และผู้รวมระบบ"
+ },
+ "about/certification": {
+  "title": "การรับรอง",
+  "teaser": "การรับรองของผลิตภัณฑ์และบริการ NETIGATE"
+ },
+ "about/patent": {
+  "title": "สิทธิบัตร",
+  "teaser": "สิทธิบัตรเกี่ยวกับเทคโนโลยี IoT ของ TANGRAM"
+ }
+}

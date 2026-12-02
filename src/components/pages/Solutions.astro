@@ -1,8 +1,10 @@
 ---
 import { useTranslations } from '../../i18n/ui';
+import { getCategories, getItem } from '../../lib/catalog';
+import ItemCard from '../ItemCard.astro';
 const { lang } = Astro.props;
 const t = useTranslations(lang);
-const categories = t('solutions.categories') ?? [];
+const categories = getCategories('solutions', lang);
 ---
 <section class="page-hero">
   <div class="container">
@@ -14,31 +16,19 @@ const categories = t('solutions.categories') ?? [];
 <section class="section">
   <div class="container sol">
     {categories.map((cat) => (
-      <div class="sol__block">
+      <div class="sol__block" id={cat.key}>
         <h2 class="sol__name">{cat.name}</h2>
-        {cat.items && cat.items.length > 0 ? (
-          <ul class="sol__items">
-            {cat.items.map((it) => (<li>{it}</li>))}
-          </ul>
-        ) : (
-          <p class="sol__empty">—</p>
-        )}
+        <div class="grid grid--3">
+          {cat.items.map((k) => <ItemCard lang={lang} item={getItem(k, lang)} />)}
+        </div>
       </div>
     ))}
   </div>
 </section>
 
 <style>
-  .sol__block { padding: 30px 0; border-bottom: 1px solid var(--line); }
+  .sol__block { padding: 30px 0; border-bottom: 1px solid var(--line); scroll-margin-top: 90px; }
   .sol__block:last-child { border-bottom: 0; }
   .sol__name { font-size: 1.3rem; color: var(--brand-dark); margin: 0 0 18px; display: flex; align-items: center; gap: 12px; }
   .sol__name::before { content:""; width: 8px; height: 22px; background: var(--brand); border-radius: 3px; }
-  .sol__items { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(3,1fr); gap: 12px; }
-  .sol__items li {
-    background: var(--bg-soft); border: 1px solid var(--line); border-radius: 10px;
-    padding: 14px 16px; font-weight: 600; color: #1c2b38; font-size: .95rem;
-    transition: border-color .15s, transform .15s;
-  }
-  .sol__items li:hover { border-color: var(--brand); transform: translateY(-2px); }
-  @media (max-width: 860px){ .sol__items { grid-template-columns: 1fr; } }
 </style>

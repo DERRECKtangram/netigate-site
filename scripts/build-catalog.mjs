@@ -14,6 +14,8 @@ const firstImg = (html = '') => html.match(/<img[^>]+src="([^"]+)"/)?.[1] ?? nul
 const teaserFrom = (t, title) => clip(String(t ?? '').replace(title ?? '', '').replace(/\d{4}-\d{2}-\d{2}( \d{2}:\d{2}:\d{2})?/g, '').replace(/READ MORE/gi, '').replace(/\s+/g, ' ').trim());
 
 function add(it) {
+  // drop download links that the body already shows inline
+  if (it.files && it.html) it.files = it.files.filter((f) => !it.html.includes(f.url.split('/').pop()));
   const key = `${it.section}/${it.slug}`;
   if (items[key]) { it.slug = `${it.slug}-2`; return add(it); }
   it.key = key; items[key] = it; return key;

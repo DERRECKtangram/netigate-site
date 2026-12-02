@@ -1,0 +1,228 @@
+{
+ "cat:solutions/machine-tool": {
+  "name": "Giải pháp IoT cho máy công cụ"
+ },
+ "cat:solutions/industrial-factory": {
+  "name": "Giải pháp IoT cho nhà máy công nghiệp"
+ },
+ "cat:solutions/retail": {
+  "name": "Giải pháp cho bán lẻ và chuỗi cửa hàng"
+ },
+ "cat:solutions/tcloud": {
+  "name": "Giải pháp đám mây – Chợ đám mây công nghiệp"
+ },
+ "cat:hardware/devices": {
+  "name": "Thiết bị IoT"
+ },
+ "cat:hardware/sensors": {
+  "name": "Cảm biến"
+ },
+ "cat:support/app": {
+  "name": "Tài liệu APP"
+ },
+ "cat:support/vendor-app": {
+  "name": "Tài liệu Vendor APP"
+ },
+ "cat:support/cloud": {
+  "name": "Tài liệu nền tảng"
+ },
+ "cat:support/installation": {
+  "name": "Lắp đặt và vận hành phần cứng"
+ },
+ "cat:support/edm": {
+  "name": "Tải EDM & catalogue"
+ },
+ "solutions/screw-iot-surveillance-solution": {
+  "title": "Giải pháp giám sát IoT trục vít me"
+ },
+ "solutions/cutting-fluid-quality-surveillance-solution": {
+  "title": "Giải pháp giám sát chất lượng dung dịch cắt gọt"
+ },
+ "solutions/printbed-temperature-control-surveillance-solution": {
+  "title": "Giải pháp giám sát nhiệt độ bàn máy"
+ },
+ "solutions/tgm-esg1": {
+  "title": "Giải pháp quản lý nhu cầu điện và kiểm kê carbon",
+  "teaser": "Giám sát nhu cầu điện qua NB-IoT không dây, ứng dụng di động, bảng LED và điều khiển cắt tải giúp tiết kiệm năng lượng."
+ },
+ "solutions/freezer-iot-surveillance-solution": {
+  "title": "Giải pháp giám sát IoT kho đông lạnh"
+ },
+ "solutions/tangram-tcloud-solution": {
+  "title": "Hệ thống quản lý năng lượng & phân tích phát thải carbon 2.0"
+ },
+ "hardware/tgm-cej0": {
+  "title": "Thiết bị IoT thông minh đa cảm biến nhúng",
+  "teaser": "Bluetooth 5.1, cảm biến rung/nhiệt/tiếng ồn/tốc độ tích hợp, IP54, dùng pin, nhỏ gọn."
+ },
+ "hardware/tgm-cme0": {
+  "title": "Gateway IoT công nghiệp thông minh di động",
+  "teaser": "Kết nối BT, Wi-Fi, NB-IoT/CAT-M, RS-485 Modbus, cảm biến tích hợp, IP54 và pin dự phòng."
+ },
+ "hardware/tgm-wms-c0001": {
+  "title": "Tủ linh kiện thông minh 25 ngăn (có cân)",
+  "teaser": "Giải pháp i-Shuter: đếm bằng cảm biến tải cho 25 ngăn, giám sát qua app, tích hợp ERP và cảnh báo tồn kho."
+ },
+ "hardware/tgm-sen-phhv1401ma0": {
+  "teaser": "Chất lượng nước – pH (A)"
+ },
+ "hardware/tgm-sen-phhq1401ma0": {
+  "teaser": "Chất lượng nước – pH (B)"
+ },
+ "hardware/tgm-sen-orpn2000ma0": {
+  "teaser": "Chất lượng nước – ORP"
+ },
+ "hardware/tgm-sen-domglr20ma0": {
+  "teaser": "Chất lượng nước – oxy hòa tan"
+ },
+ "hardware/tgm-sen-llulstopva0": {
+  "teaser": "Mức chất lỏng – siêu âm (A)"
+ },
+ "hardware/tgm-sen-llulsbotma0": {
+  "teaser": "Mức chất lỏng – siêu âm (B)"
+ },
+ "hardware/tgm-sen-tmrtdpt1ma0": {
+  "teaser": "Nhiệt độ – RTD Pt100/Pt1000"
+ },
+ "hardware/tgm-sen-tmdig051ma0": {
+  "teaser": "Nhiệt độ – số 1-Wire"
+ },
+ "software/demo": {
+  "title": "Trung tâm demo phần mềm tùy chỉnh",
+  "teaser": "Phần mềm tùy chỉnh theo ngành, kèm bản demo thực tế."
+ },
+ "software/sai-a-ai-agent": {
+  "title": "Nền tảng AI Agent SAI-A 2.0",
+  "teaser": "Triển khai AI doanh nghiệp trọn gói, biến tri thức và dữ liệu thành trợ lý thông minh."
+ },
+ "software/pipedrive-crm": {
+  "title": "Pipedrive CRM",
+  "teaser": "Theo dõi quy trình bán hàng, quản lý giao dịch bằng AI và tự động hóa bán hàng."
+ },
+ "software/sai-ems": {
+  "title": "Hệ thống EMS văn bản AI SAI",
+  "teaser": "Kết hợp dữ liệu lớn và mô hình AI tại chỗ, truy vấn bằng hội thoại tạo sinh."
+ },
+ "software/cloud-platform": {
+  "title": "Nền tảng đám mây",
+  "teaser": "TANGRAM IoT Cloud: truy cập mọi thiết bị và dữ liệu cảm biến trên một nền tảng."
+ },
+ "software/app": {
+  "title": "APP",
+  "teaser": "Ứng dụng TANGRAM với widget tùy chỉnh, theo dõi thiết bị theo thời gian thực."
+ },
+ "support/11": {
+  "title": "Cách thêm thiết bị"
+ },
+ "support/34": {
+  "title": "Cách thêm máy"
+ },
+ "support/35": {
+  "title": "Cách thêm khu nhà máy"
+ },
+ "support/9": {
+  "title": "Cách tra cứu lịch sử cảm biến"
+ },
+ "support/14": {
+  "title": "Cách cập nhật firmware"
+ },
+ "support/15": {
+  "title": "Cài đặt kết nối mạng"
+ },
+ "support/23": {
+  "title": "Thu thập dữ liệu cảm biến tốc độ cao"
+ },
+ "support/24": {
+  "title": "Xử lý tín hiệu dữ liệu cảm biến"
+ },
+ "support/25": {
+  "title": "Phân tích FFT dữ liệu cảm biến"
+ },
+ "support/26": {
+  "title": "Sử dụng chức năng đo rung"
+ },
+ "support/16": {
+  "title": "Cách liên kết dự án"
+ },
+ "support/17": {
+  "title": "Cách liên kết lại dự án"
+ },
+ "support/31": {
+  "title": "Cài đặt máy chủ MQTT cho thiết bị"
+ },
+ "support/39": {
+  "title": "Cài đặt gateway CME0"
+ },
+ "support/18": {
+  "title": "Tạo danh mục sản phẩm"
+ },
+ "support/19": {
+  "title": "Thêm sản phẩm"
+ },
+ "support/20": {
+  "title": "Thêm tệp định nghĩa cảm biến"
+ },
+ "support/21": {
+  "title": "Tạo dự án"
+ },
+ "support/22": {
+  "title": "Cài đặt cảnh báo"
+ },
+ "support/27": {
+  "title": "Tra cứu dữ liệu cảm biến"
+ },
+ "support/37": {
+  "title": "Tải dữ liệu cảm biến thiết bị"
+ },
+ "support/28": {
+  "title": "Thay pin CEJ0"
+ },
+ "support/29": {
+  "title": "Đánh thức CEJ0"
+ },
+ "support/40": {
+  "title": "TANGRAM EDM"
+ },
+ "news/38": {
+  "title": "NETIGATE tại Triển lãm AI & Sản xuất thông minh Đài Trung 2026",
+  "teaser": "Hsuan Hsin và NETIGATE giới thiệu máy nén khí ứng dụng AI cho nhà máy xanh."
+ },
+ "news/tangram-saas": {
+  "title": "NETIGATE ra mắt SaaS giám sát phát thải carbon tự động Tangram"
+ },
+ "news/news": {
+  "title": "NETIGATE và Microsoft thúc đẩy chuyển đổi thông minh cho Tornos (Thụy Sĩ)"
+ },
+ "news/22": {
+  "teaser": "Ghé thăm gian hàng đối tác tại TIMTOS 2022 để xem TANGRAM và SquareONE."
+ },
+ "news/aiot-ot": {
+  "title": "Hệ thống AIoT mô-đun giúp dữ liệu OT dây chuyền lên tiếng"
+ },
+ "news/2021": {
+  "title": "Microsoft DevDays Asia 2021 mời NETIGATE chia sẻ thách thức hậu đại dịch"
+ },
+ "about/about-tangram": {
+  "title": "Về NETIGATE"
+ },
+ "about/agentbrand": {
+  "title": "Thương hiệu phân phối",
+  "teaser": "Các thương hiệu quốc tế do NETIGATE phân phối."
+ },
+ "about/tangramiot": {
+  "title": "Trung tâm dịch vụ đối tác",
+  "teaser": "Đối tác phân phối và điểm dịch vụ TANGRAM."
+ },
+ "about/cooperation": {
+  "title": "Mô hình hợp tác",
+  "teaser": "Cách chúng tôi hợp tác với nhà sản xuất thiết bị và nhà tích hợp hệ thống."
+ },
+ "about/certification": {
+  "title": "Chứng nhận",
+  "teaser": "Các chứng nhận của sản phẩm và dịch vụ NETIGATE."
+ },
+ "about/patent": {
+  "title": "Bằng sáng chế",
+  "teaser": "Các bằng sáng chế liên quan đến công nghệ IoT TANGRAM."
+ }
+}

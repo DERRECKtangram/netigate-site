@@ -1,0 +1,185 @@
+{
+ "cat:solutions/machine-tool": {
+  "name": "工具机 IoT 解决方案"
+ },
+ "cat:solutions/industrial-factory": {
+  "name": "工业工厂 IoT 解决方案"
+ },
+ "cat:solutions/retail": {
+  "name": "零售业、连锁店解决方案"
+ },
+ "cat:solutions/tcloud": {
+  "name": "云市集工业馆云端解决方案"
+ },
+ "cat:hardware/devices": {
+  "name": "物联网装置"
+ },
+ "cat:hardware/sensors": {
+  "name": "传感器"
+ },
+ "cat:support/app": {
+  "name": "APP 相关文件"
+ },
+ "cat:support/vendor-app": {
+  "name": "Vendor APP 相关文件"
+ },
+ "cat:support/cloud": {
+  "name": "平台相关文件"
+ },
+ "cat:support/installation": {
+  "name": "硬件安装与操作"
+ },
+ "cat:support/edm": {
+  "name": "EDM 型录下载"
+ },
+ "solutions/screw-iot-surveillance-solution": {
+  "title": "螺杆 IoT 监控方案"
+ },
+ "solutions/cutting-fluid-quality-surveillance-solution": {
+  "title": "切削液品质监控解决方案"
+ },
+ "solutions/printbed-temperature-control-surveillance-solution": {
+  "title": "床台温度监控解决方案"
+ },
+ "solutions/tgm-esg1": {
+  "title": "电能需量及碳盘查解决方案"
+ },
+ "solutions/freezer-iot-surveillance-solution": {
+  "title": "冷冻库 IoT 监控解决方案"
+ },
+ "solutions/tangram-tcloud-solution": {
+  "title": "能源管理系统｜碳排计算分析 电能需量及碳盘查管理解决方案 2.0"
+ },
+ "hardware/tgm-cej0": {
+  "title": "嵌入式多重感知智能物联网装置"
+ },
+ "hardware/tgm-cme0": {
+  "title": "移动型智能工业物联网网关"
+ },
+ "hardware/tgm-wms-c0001": {
+  "title": "智能料件盒 25 柜（含重量）"
+ },
+ "software/demo": {
+  "title": "定制化软件 Demo 展示中心"
+ },
+ "software/sai-a-ai-agent": {
+  "title": "SAI-A 2.0 AI agent 平台"
+ },
+ "software/pipedrive-crm": {
+  "title": "Pipedrive CRM"
+ },
+ "software/sai-ems": {
+  "title": "赛亚 SAI 人工智能文本 EMS 系统"
+ },
+ "software/cloud-platform": {
+  "title": "云端平台"
+ },
+ "software/app": {
+  "title": "APP"
+ },
+ "support/11": {
+  "title": "如何新增装置"
+ },
+ "support/34": {
+  "title": "如何新增机台"
+ },
+ "support/35": {
+  "title": "如何新增厂区"
+ },
+ "support/9": {
+  "title": "如何查询传感器历史数据"
+ },
+ "support/14": {
+  "title": "如何更新固件"
+ },
+ "support/15": {
+  "title": "设置网络连接方式"
+ },
+ "support/23": {
+  "title": "如何进行传感器高速数据采集"
+ },
+ "support/24": {
+  "title": "如何进行传感器数据的信号处理"
+ },
+ "support/25": {
+  "title": "如何进行传感器数据的 FFT 运算"
+ },
+ "support/26": {
+  "title": "振动计的功能使用"
+ },
+ "support/16": {
+  "title": "如何绑定项目"
+ },
+ "support/17": {
+  "title": "如何重新绑定项目"
+ },
+ "support/31": {
+  "title": "设置装置的 MQTT 服务器"
+ },
+ "support/39": {
+  "title": "CME0 的 Gateway 设置"
+ },
+ "support/18": {
+  "title": "建立产品类别"
+ },
+ "support/19": {
+  "title": "新增产品"
+ },
+ "support/20": {
+  "title": "新增传感器定义档"
+ },
+ "support/21": {
+  "title": "建立项目"
+ },
+ "support/22": {
+  "title": "告警设置"
+ },
+ "support/27": {
+  "title": "查询传感器数据"
+ },
+ "support/37": {
+  "title": "装置传感器数据下载"
+ },
+ "support/28": {
+  "title": "CEJ0 电池更换"
+ },
+ "support/29": {
+  "title": "CEJ0 唤醒"
+ },
+ "support/40": {
+  "title": "TANGRAM EDM"
+ },
+ "news/38": {
+  "title": "2026 台中 AI 应用暨智能制造展参展"
+ },
+ "news/tangram-saas": {
+  "title": "网联科技推出「Tangram 碳排放自动侦测监控 SaaS 解决方案」"
+ },
+ "news/news": {
+  "title": "网联科技携手微软，为瑞士百年大厂托纳斯加速机台智能转型"
+ },
+ "news/aiot-ot": {
+  "title": "「模块化」AIoT 系统让产线 OT 数据发声"
+ },
+ "news/2021": {
+  "title": "微软 2021 亚太技术年会邀请网联科技等伙伴分享后疫时代的全新挑战"
+ },
+ "about/about-tangram": {
+  "title": "网联科技"
+ },
+ "about/agentbrand": {
+  "title": "其他品牌代理"
+ },
+ "about/tangramiot": {
+  "title": "经销伙伴服务中心"
+ },
+ "about/cooperation": {
+  "title": "合作模式"
+ },
+ "about/certification": {
+  "title": "相关认证"
+ },
+ "about/patent": {
+  "title": "专利"
+ }
+}
