@@ -17,13 +17,17 @@ jobs:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
         with: { node-version: 20 }
-      - run: npm i --no-save --no-audit --no-fund linkedom@0.18
+      - name: Install linkedom only (not the site's deps)
+        run: |
+          mkdir -p /tmp/ld && cd /tmp/ld && npm init -y >/dev/null && npm i --no-audit --no-fund linkedom@0.18
+          ln -s /tmp/ld/node_modules "$GITHUB_WORKSPACE/node_modules"
       - run: node scripts/import-legacy.mjs
       - run: node scripts/build-catalog.mjs
       - name: Commit result
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          rm -f node_modules
           git add src/data/legacy-raw.json src/data/catalog.json
           git diff --cached --quiet && exit 0
           git commit -m "chore: import legacy netigate.com content"
