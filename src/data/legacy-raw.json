@@ -1,0 +1,793 @@
+{
+ "importedAt": "2026-12-02T07:01:10.278Z",
+ "solutions": {
+  "machine-tool": {
+   "items": [
+    {
+     "url": "https://www.netigate.com/solution-product/machine-tool-iot-solutions/no.screw_iot_surveillance_solution/螺桿iot監控方案",
+     "title": "螺桿IoT監控方案",
+     "code": "screw_Iot_surveillance_solution",
+     "images": [
+      "https://www.netigate.com/file/product-photo/d9abf51b41a446a2b8431b46a3e8e63f.jpg"
+     ],
+     "summary": "",
+     "tabs": [
+      {
+       "name": "方案說明",
+       "html": "<div class=\"col\"><figure><img loading=\"lazy\" alt=\"\" src=\"https://www.netigate.com/file/product-tab-html/5/F018A4EF434241AE994E75210D189422.jpeg\"></figure></div><div class=\"col\"><hr></div><div class=\"col\"><figure><img loading=\"lazy\" alt=\"\" src=\"https://www.netigate.com/file/product-tab-html/5/B772B14D074E4FBC8E3EBE46260246F3.jpeg\"></figure></div><div class=\"col\"><figure><img loading=\"lazy\" alt=\"\" src=\"https://www.netigate.com/file/product-tab-html/5/42B0CDE1AB004713A6FB9CADBE4E8FC6.jpeg\"></figure></div><div class=\"col\"><hr></div><div class=\"col\"><figure><img loading=\"lazy\" alt=\"\" src=\"https://www.netigate.com/file/product-tab-html/5/917FE70EAA2349BCA4AFB7EA111D19A8.jpeg\"></figure></div>"
+      }
+     ],
+     "files": [],
+     "thumb": "https://www.netigate.com/file/product-photo/d9abf51b41a446a2b8431b46a3e8e63f.jpg"
+    },
+    {
+     "url": "https://www.netigate.com/solution-product/machine-tool-iot-solutions/no.cutting_fluid_quality_surveillance_solution/切削液品質監控解決方案",
+     "title": "切削液品質監控解決方案",
+     "code": "cutting_fluid_quality_surveillance_solution",
+     "images": [
+      "https://www.netigate.com/file/product-photo/829e4388ce4d4fdfb10856b0b61465f9.jpg"
+     ],
+     "summary": "",
+     "tabs": [
+      {
+       "name": "方案說明",
+       "html": "<div class=\"col\"><figure><img loading=\"lazy\" alt=\"\" src=\"https://www.netigate.com/file/product-tab-html/40/31FC9D9A26F3489FBCE58FE0817F7A8C.jpeg\"></figure></div><div class=\"col\"><hr></div><div class=\"col\"><figure><img loading=\"lazy\" alt=\"\" src=\"https://www.netigate.com/file/product-tab-html/40/977511EE53974CAE81275D380332B4FE.jpeg\"></figure></div><div class=\"col\"><figure><img loading=\"lazy\" alt=\"\" src=\"https://www.netigate.com/file/product-tab-html/40/20EA1E730F314CA38A3DCB88631B95DD.jpeg\"></figure></div>"
+      }
+     ],
+     "files": [],
+     "thumb": "https://www.netigate.com/file/product-photo/829e4388ce4d4fdfb10856b0b61465f9.jpg"
+    },
+    {
+     "url": "https://www.netigate.com/solution-product/machine-tool-iot-solutions/no.printbed_temperature_control_surveillance_solution/床台溫度監控解決方案",
+     "title": "床台溫度監控解決方案",
+     "code": "printbed_temperature_control_surveillance_solution",
+     "images": [
+      "https://www.netigate.com/file/product-photo/4358552c63d04e86b0b1bce768ed934c.jpg"
+     ],
+     "summary": "",
+     "tabs": [
+      {
+       "name": "方案說明",
+       "html": "<div class=\"col\"><figure><img loading=\"lazy\" alt=\"\" src=\"https://www.netigate.com/file/product-tab-html/38/E8738E9095F2401A9B675B1D5A908B4E.jpeg\"></figure></div><div class=\"col\"><hr></div><div class=\"col\"><figure><img loading=\"lazy\" alt=\"\" src=\"https://www.netigate.com/file/product-tab-html/38/9591B5A7C10C4C0E8322B6739C632ABB.jpeg\"></figure></div><div class=\"col\"><figure><img loading=\"lazy\" alt=\"\" src=\"https://www.netigate.com/file/product-tab-html/38/EAB6F16B134A4D14944C716C1CE5BB7C.jpeg\"></figure></div>"
+      }
+     ],
+     "files": [],
+     "thumb": "https://www.netigate.com/file/product-photo/4358552c63d04e86b0b1bce768ed934c.jpg"
+    }
+   ]
+  },
+  "industrial-factory": {
+   "items": [
+    {
+     "url": "https://www.netigate.com/solution-product/industrial-factory-iot-solutions/no.tgm-esg1/電能需量及碳盤查解決方案",
+     "title": "電能需量及碳盤查解決方案",
+     "code": "TGM-ESG1",
+     "images": [
+      "https://www.netigate.com/file/product-photo/4d8e6891498740979dde6b17f1a07a40.jpg",
+      "https://www.netigate.com/file/product-photo/bdf35269bfa84d7fbbf8915fb5d29382.jpg",
+      "https://www.netigate.com/file/product-photo/2902d73ee5d6499397075dfdf558d8e2.jpg",
+      "https://www.netigate.com/file/product-photo/d630b138e1184be493eb9353a64dcf5c.jpg"
+     ],
+     "summary": "<p>電能需量及炭盤查解決方案</p><p>提升企業競爭力，輕鬆實現節能減碳的高效管理解決方案！<br><br>隨著節能減碳成為企業責無旁貸的挑戰，您是否在尋找一套省心、高效且易於管理的電能需求解決方案？我們的系統正是您需要的答案！<br><br>掌握用電，就是掌握競爭優勢！<br><br>智能NB-IoT無線連接：無需煩惱網路佈建和資安問題，安裝方便，隨裝即用！您將不再因複雜的內網對接而頭疼。<br><br>一目了然的中文App：透過全中文化介面，非技術背景也能輕鬆上手，老闆們更能隨時隨地透過手機查看電力狀態，讓用電情況一手掌握！<br><br>超低故障率 + 極速施工：系統穩定運行，免除繁瑣的佈線施工，導入速度快，零中斷，讓您的日常營運不受影響！<br><br>精準時間校正：定時對接台電需量數據，幫助您實時掌控用電需求，節省不必要的超約成本！<br><br>全方位電控箱保護：內建電控箱保護設備，大型LED顯示看板即時顯示用電量，三色桿燈隨時提醒用電狀態，更保留三組控制點支援卸載功能，確保您的系統穩定高效。</p>",
+     "tabs": [
+      {
+       "name": "方案內容",
+       "html": "<div class=\"col\"><figure><img loading=\"lazy\" alt=\"\" src=\"https://www.netigate.com/file/product-tab-html/314/D7A2D5DEE12A4C68B7CA329D1085D6CC.jpeg\"></figure></div><div class=\"col\"><figure><img loading=\"lazy\" alt=\"\" src=\"https://www.netigate.com/file/product-tab-html/314/6957D001219A4764A0D3C64D2C8BFEC7.jpeg\"></figure></div><div class=\"col\"><figure><img loading=\"lazy\" alt=\"\" src=\"https://www.netigate.com/file/product-tab-html/314/8218C9ED5E8B4C269DC5153A8EFDCB51.jpeg\"></figure></div><div class=\"col\"><figure><img loading=\"lazy\" alt=\"\" src=\"https://www.netigate.com/file/product-tab-html/314/EAE676F77983450BA1B6203B30E03213.jpeg\"></figure></div>"
+      },
+      {
+       "name": "APP 顯示範例",
+       "html": "<div class=\"col\"><figure><img loading=\"lazy\" alt=\"\" src=\"https://www.netigate.com/file/product-tab-html/316/A1D5DE5B0E004D8BADE5318A8D7E1A5E.jpeg\"></figure></div><div class=\"col\"><figure><img loading=\"lazy\" alt=\"\" src=\"https://www.netigate.com/file/product-tab-html/316/62B9967BF9DF4916A8439485DF3D3EFE.jpeg\"></figure></div>"
+      },
+      {
+       "name": "平台顯示畫面",
+       "html": "<div class=\"col\"><figure><img loading=\"lazy\" alt=\"\" src=\"https://www.netigate.com/file/product-tab-html/317/0884956508024B1DA515B13759EFD6ED.jpeg\"></figure></div><div class=\"col\"><figure><img loading=\"lazy\" alt=\"\" src=\"https://www.netigate.com/file/product-tab-html/317/D302619416BD4EC68BECA76FAA9E3C64.jpeg\"></figure></div>"
+      },
+      {
+       "name": "產品規格",
+       "html": "<div class=\"col\"><figure><img loading=\"lazy\" alt=\"\" src=\"https://www.netigate.com/file/product-tab-html/318/D4B772A1EFD9462D901B5F05E2181D04.jpeg\"></figure></div><div class=\"col\"><figure><img loading=\"lazy\" alt=\"\" src=\"https://www.netigate.com/file/product-tab-html/318/A1FF3B4162814332A5801B6496457868.jpeg\"></figure></div>"
+      },
+      {
+       "name": "應用案例-熱處理設備",
+       "html": "<div class=\"col\"><figure><img loading=\"lazy\" alt=\"\" src=\"https://www.netigate.com/file/product-tab-html/315/5A848DB20F7F48EBB843CC675502C182.jpeg\"></figure></div><div class=\"col\"><figure><img loading=\"lazy\" alt=\"\" src=\"https://www.netigate.com/file/product-tab-html/315/A03283E69C574B00B3CB7727113798D2.jpeg\"></figure></div><div class=\"col\"><figure><img loading=\"lazy\" alt=\"\" src=\"https://www.netigate.com/file/product-tab-html/315/B9D6FE013B6B46A28135998E54104C88.jpeg\"></figure></div>"
+      }
+     ],
+     "files": [],
+     "thumb": "https://www.netigate.com/file/product-photo/4d8e6891498740979dde6b17f1a07a40.jpg"
+    }
+   ]
+  },
+  "retail": {
+   "items": [
+    {
+     "url": "https://www.netigate.com/solution-product/retail-iot-solutions/no.freezer_iot_surveillance_solution/冷凍庫iot監控解決方案",
+     "title": "冷凍庫IoT監控解決方案",
+     "code": "freezer_IoT_surveillance_solution",
+     "images": [
+      "https://www.netigate.com/file/product-photo/d5260afdec254e599fd39694f1e125d8.jpg"
+     ],
+     "summary": "<p>產品介紹</p>",
+     "tabs": [
+      {
+       "name": "方案說明",
+       "html": "<div class=\"col\"><figure><img loading=\"lazy\" alt=\"\" src=\"https://www.netigate.com/file/product-tab-html/128/BD8BD245FE7C4A79B7D31719DBEA9327.jpeg\"></figure></div><div class=\"col\"><figure><img loading=\"lazy\" alt=\"\" src=\"https://www.netigate.com/file/product-tab-html/128/E56B33D8DE4B445C9EFE9B0657693FD9.jpeg\"></figure></div><div class=\"col\"><figure><img loading=\"lazy\" alt=\"\" src=\"https://www.netigate.com/file/product-tab-html/128/40B6C884276D45D9BEFC5D8434157957.jpeg\"></figure></div><div class=\"col\"><figure><img loading=\"lazy\" alt=\"\" src=\"https://www.netigate.com/file/product-tab-html/128/9F0D87F736014894A1236FD414B2E77B.jpeg\"></figure></div>"
+      }
+     ],
+     "files": [],
+     "thumb": "https://www.netigate.com/file/product-photo/d5260afdec254e599fd39694f1e125d8.jpg"
+    }
+   ]
+  },
+  "tcloud": {
+   "items": [
+    {
+     "url": "https://www.netigate.com/solution-product/tcloud-industry-solution/no.tangram_tcloud_solution/能源管理系統|碳排計算分析-電能需量及碳盤查管理解決方案20",
+     "title": "能源管理系統|碳排計算分析 電能需量及碳盤查管理解決方案2.0",
+     "code": "tangram_tcloud_solution",
+     "images": [
+      "https://www.netigate.com/file/product-photo/f8d103a12bce44fbb32c82680d064fd6.jpeg"
+     ],
+     "summary": "<p><a class=\"btn\" target=\"_blank\" href=\"https://proj05.ekm.org.tw/CMS/useron_oldv2.html\">購買</a></p>",
+     "tabs": [
+      {
+       "name": "方案說明",
+       "html": "<div class=\"col\"><h3>113年度雲市集工業館數位點數補助計畫</h3><p>申請期間：即日起至點數額度 止。<br>對象：中小型製造業者。 <br>補助內容： 申請通過後，可獲得 雲市集工業館數位點數 10萬點（相當於10萬元）。 <br>自籌比例： 廠商自付費用 不得低於總費用的二分之一（50%）。 <br>&#160;申請方式： 於本計畫 線上系統填寫申請表，經資格審查通過後即可獲補助。</p></div><div class=\"col\"><figure><img loading=\"lazy\" alt=\"\" src=\"https://www.netigate.com/file/product-tab-html/326/C4D5427BCB6E47B79EC3FD7F5BDCAB91.jpeg\"></figure></div><div class=\"col\"><figure><img loading=\"lazy\" alt=\"\" src=\"https://www.netigate.com/file/product-tab-html/326/A845408F670349839824493846A09376.jpeg\"></figure></div><div class=\"col\"><figure><img loading=\"lazy\" alt=\"\" src=\"https://www.netigate.com/file/product-tab-html/326/2C8FBD9B4DA2442888A1BB26ABE6E7D5.jpeg\"></figure></div><div class=\"col\"><figure><img loading=\"lazy\" alt=\"\" src=\"https://www.netigate.com/file/product-tab-html/326/EB685EBAF7524362A49FB02EE927DC00.jpeg\"></figure></div><div class=\"col\"><figure><img loading=\"lazy\" alt=\"\" src=\"https://www.netigate.com/file/product-tab-html/326/136F658D23014231A623AC0A10D90803.jpeg\"></figure></div><div class=\"col\"><figure><img loading=\"lazy\" alt=\"\" src=\"https://www.netigate.com/file/product-tab-html/326/B6F30EA53A454BA5AB8AB7E41A0DF21F.jpeg\"></figure></div><div class=\"col\"><hr></div>"
+      }
+     ],
+     "files": [],
+     "thumb": "https://www.netigate.com/file/product-photo/f8d103a12bce44fbb32c82680d064fd6.jpeg"
+    }
+   ]
+  }
+ },
+ "hardware": {
+  "devices": {
+   "items": [
+    {
+     "url": "https://www.netigate.com/product/devices/no.tgm-cej0/嵌入式多重感知智慧物聯網裝置",
+     "title": "嵌入式多重感知智慧物聯網裝置",
+     "code": "TGM-CEJ0",
+     "images": [
+      "https://www.netigate.com/file/product-photo/9df530dd7eae4c589d052a158dfbf89d.jpg",
+      "https://www.netigate.com/file/product-photo/66f82b552d3c4267b07a4c01eeebef06.jpg",
+      "https://www.netigate.com/file/product-photo/c4f2b45aa55c4831aa89f068c709a53c.jpeg"
+     ],
+     "summary": "<p>藍牙5.1的無線傳輸介面，具低耗電與遠距傳輸的特性。</p><p>內建感測器：振動、溫度、噪音、轉速常用感測器<br>防水防塵：整機防水, 支持IP54<br>異常紀錄：Flash 紀錄異常資(256K空間)<br>快速安装：內置一次性3V鋰離子電池，輕巧免接線, 安裝簡易<br>時間異常監測：可定時或由感應器喚醒做異常資料擷取 <br>體積小：體積小(35.8*38.8*19.4 mm)，包含感應器、電路板、電池可嵌入在有空間限制的物體上</p>",
+     "tabs": [
+      {
+       "name": "產品功能",
+       "html": "<div class=\"row\"><div class=\"col\"><h3>內建感測器</h3><p>振動、溫度、噪音、轉速常用感測器.</p></div><div class=\"col\"><h3>防水防塵</h3><p>整機防水, 支持IP54</p></div></div><div class=\"row\"><div class=\"col\"><h3>異常紀錄 </h3><p>Flash 紀錄異常資訊(256K空間)</p></div><div class=\"col\"><h3>快速安装</h3><p>快速安装</p></div></div><div class=\"row\"><div class=\"col\"><h3>時間異常監測 </h3><p>可定時或由感應器喚醒做異常資料擷取 </p></div><div class=\"col\"><h3>體積小</h3><p>體積小(35.8*38.8*19.4 mm)，包含感應器、電路板、電池可嵌入在有空間限制的物體上 </p></div></div>"
+      },
+      {
+       "name": "產品特點",
+       "html": "<div class=\"row\"><div class=\"row\"><div class=\"col\"><figure><img loading=\"lazy\" alt=\"\" src=\"https://www.netigate.com/file/product-tab-html/18/08420ECE8C3E4617BC20C2F480F73516.jpeg\"></figure></div><div class=\"col\"><p>內建工業使用高規格感應器，包含溫度、振動、噪音、轉速，涵蓋客戶實際應用需求 </p></div></div><div class=\"row\"><div class=\"col\"><figure><img loading=\"lazy\" alt=\"\" src=\"https://www.netigate.com/file/product-tab-html/18/FD3D604E0BF34271BA5DC6402B99BE66.jpeg\"></figure></div><div class=\"col\"><p>藍牙5.1的無線傳輸介面，具低耗電與遠距傳輸的特性 </p></div></div></div><div class=\"row\"><div class=\"row\"><div class=\"col\"><figure><img loading=\"lazy\" alt=\"\" src=\"https://www.netigate.com/file/product-tab-html/18/86EA5D91F0664CEAA422A5B0D57D628E.jpeg\"></figure></div><div class=\"col\"><p>產品體積小，且具有高規格品質特性，適用於空間限制與環境嚴苛的場域</p></div></div><div class=\"row\"><div class=\"col\"><figure><img loading=\"lazy\" alt=\"\" src=\"https://www.netigate.com/file/product-tab-html/18/CD3DA56741D64C4A8EB7D2ED617DC739.jpeg\"></figure></div><div class=\"col\"><p>可定時或由感應器喚醒做異常資料擷取</p></div></div></div>"
+      },
+      {
+       "name": "產品架構圖",
+       "html": "<div class=\"col\"><figure><img loading=\"lazy\" alt=\"\" src=\"https://www.netigate.com/file/product-tab-html/19/FB41E1FDF7394CEE85702D5356C0A1E5.jpeg\"></figure></div>"
+      },
+      {
+       "name": "相關影片",
+       "html": "<div class=\"col\"><iframe loading=\"lazy\" allowfullscreen src=\"https://www.youtube.com/embed/l9uT8YQrZjM\"></iframe></div>"
+      }
+     ],
+     "files": [],
+     "thumb": "https://www.netigate.com/file/product-photo/9df530dd7eae4c589d052a158dfbf89d.jpg",
+     "teaser": "嵌入式多重感知智慧物聯網裝置 內建感測器：振動、溫度、噪音、轉速常用感測器防水防塵：整機防水, 支持IP54異常紀錄：Flash 紀錄異常資(256K空間)快速安装：內置一次性3V鋰離子電池，輕巧免接線, 安裝簡易時間異常監測：可定時或由感應器喚醒做異常資料擷取 體積小：體積小(35.8*38.8*19.4 mm)，包含感應器、電路板、電池可嵌入在有空間限制的物體上"
+    },
+    {
+     "url": "https://www.netigate.com/product/devices/no.tgm-cme0/移動型智慧工業物聯網閘道器",
+     "title": "移動型智慧工業物聯網閘道器",
+     "code": "TGM-CME0",
+     "images": [
+      "https://www.netigate.com/file/product-photo/d1c5da6dcac840fa98c11abdd341a1a2.jpg",
+      "https://www.netigate.com/file/product-photo/24505cce1d464cbab42bab7e30b0a71a.jpg",
+      "https://www.netigate.com/file/product-photo/9a5103f2ac964aefbf5b43a3b25a43cf.jpg"
+     ],
+     "summary": "<p>豐富的無線介面，支援BT與WiFi, 增加使用上的擴充性，支援NB-IoT和CAT-M(升級), 具備戶外移動性<br>內建感測器：振動、溫度、噪音常用感測器<br>防水防塵：整機防水, 支持IP54<br>異常紀錄：內有Micro SD card 紀錄異常資訊<br>快速安装：內建備用電池, 可做緊急狀態使用, 且提供外部裝置電源，安裝簡易，上電即可使用</p>",
+     "tabs": [
+      {
+       "name": "產品特色",
+       "html": "<div class=\"row\"><div class=\"col\"><h3>內建感測器</h3><p>振動、溫度、噪音常用感測器&#160;</p></div><div class=\"col\"><h3>防水防塵</h3><p>整機防水, 支持IP54</p></div></div><div class=\"row\"><div class=\"col\"><h3>異常紀錄 </h3><p>內有Micro SD card 紀錄異常資訊</p></div><div class=\"col\"><h3>快速安装</h3><p>內建備用電池, 可做緊急狀態使用, 且提供外部裝置電源，安裝簡易，上電即可使用</p></div></div>"
+      },
+      {
+       "name": "產品功能",
+       "html": "<div class=\"row\"><div class=\"row\"><div class=\"col\"><figure><img loading=\"lazy\" alt=\"\" src=\"https://www.netigate.com/file/product-tab-html/22/0B8248725E4C41F2964AA1EF79A743F8.jpeg\"></figure></div><div class=\"col\"><p>豐富的無線介面，包含WiFi、BT、CAT-NB1/M1可以提供不同距離的資料傳輸與應用彈性 </p></div></div><div class=\"row\"><div class=\"col\"><figure><img loading=\"lazy\" alt=\"\" src=\"https://www.netigate.com/file/product-tab-html/22/506964C0FF3F48FC976C5D91832CA4AA.jpeg\"></figure></div><div class=\"col\"><p>提供廣域CAT-NB1/M1無線通訊界面，不會受限於中繼器達到隨插即用的功能 </p></div></div></div><div class=\"row\"><div class=\"row\"><div class=\"col\"><figure><img loading=\"lazy\" alt=\"\" src=\"https://www.netigate.com/file/product-tab-html/22/04F34CCDD1A248A896D42171027B66DF.jpeg\"></figure></div><div class=\"col\"><p>實體RS-485連線介面搭配Modbus協定，可滿足客戶既有應用需求Tangram協定簡化應用安裝時的複雜度，自動偵測外接感應器並分配ID加快應用場域的佈建 </p></div></div><div class=\"row\"><div class=\"col\"><figure><img loading=\"lazy\" alt=\"\" src=\"https://www.netigate.com/file/product-tab-html/22/8C5A6F8D4032491BB9631F7B198177EF.jpeg\"></figure></div><div class=\"col\"><p>基本的核心系統規格搭配外部應用的擴充能力，進而具備高度的彈性可滿足多數客戶的需求 </p></div></div></div>"
+      },
+      {
+       "name": "產品架構圖",
+       "html": "<div class=\"col\"><figure><img loading=\"lazy\" alt=\"\" src=\"https://www.netigate.com/file/product-tab-html/23/6B1381489ECC4604A96A53E6E3E61F24.jpeg\"></figure></div>"
+      },
+      {
+       "name": "應用場景",
+       "html": "<div class=\"row\"><div class=\"col\"><p>Smart Device<br>智能產線設備</p><figure><img loading=\"lazy\" alt=\"\" src=\"https://www.netigate.com/file/product-tab-html/42/60A7F71DCAA0447CAA0AC0057797D9D1.jpeg\"></figure></div><div class=\"col\"><p>Smart Components<br>智慧零組件</p><figure><img loading=\"lazy\" alt=\"\" src=\"https://www.netigate.com/file/product-tab-html/42/5173D588274448E8AA63D42958A62412.jpeg\"></figure></div><div class=\"col\"><p>Smart Factory<br>智慧工廠</p><figure><img loading=\"lazy\" alt=\"\" src=\"https://www.netigate.com/file/product-tab-html/42/3E46A3211597483FB2E367EDF23798A8.jpeg\"></figure></div></div>"
+      },
+      {
+       "name": "相關影片",
+       "html": "<div class=\"col\"><iframe loading=\"lazy\" allowfullscreen src=\"https://www.youtube.com/embed/l9uT8YQrZjM?rel=0\"></iframe></div>"
+      }
+     ],
+     "files": [],
+     "thumb": "https://www.netigate.com/file/product-photo/d1c5da6dcac840fa98c11abdd341a1a2.jpg",
+     "teaser": "移動型智慧工業物聯網閘道器 豐富的無線介面，支援BT與WiFi, 增加使用上的擴充性，支援NB-IoT和CAT-M(升級), 具備戶外移動性內建感測器：振動、溫度、噪音常用感測器防水防塵：整機防水, 支持IP54異常紀錄：內有Micro SD card 紀錄異常資訊快速安装：內建備用電池, 可做緊急狀態使用, 且提供外部裝置電源，安裝簡易，上電即可使用"
+    },
+    {
+     "url": "https://www.netigate.com/product/devices/no.tgm-wms-c0001/智能料件盒25櫃(含重量)",
+     "title": "智能料件盒25櫃(含重量)",
+     "code": "TGM-WMS-C0001",
+     "images": [
+      "https://www.netigate.com/file/product-photo/7b3bd209751c4c028eae9586544fa353.jpg",
+      "https://www.netigate.com/file/product-photo/430fcb8a8c074c7590971de9103d7e4f.jpg",
+      "https://www.netigate.com/file/product-photo/debf4e71a36442f2be62e9001bd451e5.jpg",
+      "https://www.netigate.com/file/product-photo/e5f2668f86304a65a959ca6b75f13d2c.jpg"
+     ],
+     "summary": "<p>i-Shuter智能零件盒物聯網方案</p><p>「i-Shuter智能零件盒物聯網方案」提供一站式的物聯網解決方案，充分利用公有雲架構，無需自建雲端系統，實現低成本、高效能的物料管理。我們的產品不僅滿足了您的基本物料資訊維護需求，同時也透過尖端的荷重感測器資訊進行存取數量運算和顯示，讓您隨時掌握物件資訊狀況。<br><br>透過我們的方案，一個主機就能進行對25個零件盒的數量監控。您可以通過APP或IOT裝置，隨時瞭解零件盒的運作狀況，包含商品資訊、數量資料和設備狀態資料，同時可查詢雲端歷史資料，以有效追蹤交易取料紀錄。此外，我們的解決方案還能整合ERP倉管資材系統，當庫存量低於告警值時，會自動補充通知，有效提升原物料的周轉率。<br><br>此外，我們的智能零件盒物聯網方案可完美搭配廠內的精實生產組裝線，透過引導APP，實現現場倉的物料即時管理、快速找料、補料和看板管理應用。物料資訊可串連ERP庫存系統、製令領料和盤點系統，實現IT與OT資產管理的有效連接。<br><br>我們的方案也為未來下一階段的設備租賃商模提供了基礎架構，有助於建立高資材無人店商的新商模，並開創“採購電商服務平台”的第一哩路。選擇i-Shuter智能零件盒物聯網方案，讓您的工業管理更加智能化，更具效率。</p>",
+     "tabs": [
+      {
+       "name": "產品特色",
+       "html": "<div class=\"col\"><p>以下是我們的「i-Shuter智能零件盒物聯網方案」的主要特點和功能：</p><ol><li><b>基本資訊維護</b>：系統具有維護物料基本資訊的能力。&#160;<br><br></li><li><b>公有雲架構</b>：利用公有雲，避免自行架設雲端系統，實現低成本整合零件盒上雲方案。&#160;<br><br></li><li><b>荷重感測器應用</b>：軟體可以搭接荷重元感測器資訊，進行存取數量運算與顯示。<br><br></li><li><b>實時監控</b>：一個主機可監控25個零件盒的數量，透過APP與IOT裝置接收零件盒運作情形。<br><br></li><li><b>資訊管理</b>：提供商品資訊、數量資料、設備狀態資料，可查詢雲端歷史資料，有效追蹤交易取料紀錄。<br><br></li><li><b>ERP整合</b>：整合ERP倉管資材系統，庫存量告警後會有補充通知，提升原物料周轉率。<br><br></li><li><b>生產線應用</b>：可搭配廠內精實生產組裝線，引導APP進行現場倉的物料即時管理、快速找料、補料、看板管理應用。<br><br></li><li><b>資產管理</b>：物料資訊可串連ERP庫存系統、製令領料、盤點系統，有效進行IT與OT資產管理。<br><br></li><li><b>未來商業模式</b>：具備未來設備租賃商模的基礎架構，建立高資材無人店商新商模，開創“採購電商服務平台”的先鋒。<br></li></ol></div>"
+      },
+      {
+       "name": "Demo 影片",
+       "html": "<div class=\"col\"><iframe loading=\"lazy\" allowfullscreen src=\"https://www.youtube.com/embed/sy1hAoBO3zc?rel=0\"></iframe></div>"
+      },
+      {
+       "name": "產品功能",
+       "html": "<div class=\"col\"><figure><img loading=\"lazy\" alt=\"\" src=\"https://www.netigate.com/file/product-tab-html/322/448FFF4E363E4BEC990ED2B8D9A90CC9.jpeg\"></figure></div><div class=\"col\"><figure><img loading=\"lazy\" alt=\"\" src=\"https://www.netigate.com/file/product-tab-html/322/3E64C8B4C4724AE4B9F78B5B19730370.jpeg\"></figure></div>"
+      },
+      {
+       "name": "產品架構圖",
+       "html": "<div class=\"col\"><figure><img loading=\"lazy\" alt=\"\" src=\"https://www.netigate.com/file/product-tab-html/323/A9E4BEC95B2C45E385A56814DDD1CBE1.jpeg\"></figure></div><div class=\"col\"><figure><img loading=\"lazy\" alt=\"\" src=\"https://www.netigate.com/file/product-tab-html/323/2D31D2D1D9664341BFD83E1F72E33095.jpeg\"></figure></div>"
+      },
+      {
+       "name": "軟體介面",
+       "html": "<div class=\"col\"><figure><img loading=\"lazy\" alt=\"\" src=\"https://www.netigate.com/file/product-tab-html/324/8B9211EF69A04BFEB1FE530E8DC66DB9.jpeg\"></figure></div><div class=\"col\"><figure><img loading=\"lazy\" alt=\"\" src=\"https://www.netigate.com/file/product-tab-html/324/FCA2FA4DC52649E499E84C9DA18BF2E9.jpeg\"></figure></div><div class=\"col\"><figure><img loading=\"lazy\" alt=\"\" src=\"https://www.netigate.com/file/product-tab-html/324/FA83403480DF476F8B8D88403762B936.jpeg\"></figure></div>"
+      },
+      {
+       "name": "成功案例",
+       "html": "<div class=\"row\"><div class=\"col\"><figure><img loading=\"lazy\" alt=\"\" src=\"https://www.netigate.com/file/product-tab-html/325/8BBE789BD6F94AF994F69E9CBFB2D620.jpeg\"></figure></div><div class=\"col\"><h3>結合ESG與 WMS (warehouse management system) 痛點轉化為創新思維，帶來顯著的節能減碳效益<br><br></h3><ul><li><b>客戶痛點</b>：隨著客戶需求的日漸增長，傳統的收納櫃、工具櫃、料件盒等已無法滿足客戶的需求。然而，將傳統收納解決方案升級為智能零件盒方案的技術挑戰，以及如何創新增加客戶數位服務層面的價值，一直是業者的難題。<br></li><li><br></li><li><b>創新思維與解決方案</b>：網聯科技引進了物聯網(IoT)技術，將普通的零件盒升級為具有即時監控和預測料件數量功能的智能零件盒。除了解決料件與現場倉庫即時庫存調配問題，此一方案還利用異質系統API串接MES製造執行系統、ERP企業資源規劃系統等上位系統，實現設備資材低於庫存量的預測性告警通知加值服務。&#160;<br><br></li><li><b>成果與預期效益</b>：網聯科技的解決方案為業者帶來了顯著的效益。預估一年可以減少國內外出差派遣成本達184萬，同時提高與客戶的溝通效率，節省28.8萬的人事成本。<br><br>更重要的是，此解決方案還將減少年碳排量約4.95噸，達到明顯的節能減碳效果。網聯科技協助業者成功地將傳統產品進行數位化轉型，並預計將年營收提高1500萬。<br></li></ul></div></div>"
+      }
+     ],
+     "files": [],
+     "thumb": "https://www.netigate.com/file/product-photo/7b3bd209751c4c028eae9586544fa353.jpg",
+     "teaser": "智能料件盒25櫃(含重量) 「i-Shuter智能零件盒物聯網方案」提供一站式的物聯網解決方案，充分利用公有雲架構，無需自建雲端系統，實現低成本、高效能的物料管理。我們的產品不僅滿足了您的基本物料資訊維護需求，同時也透過尖端的荷重感測器資訊進行存取數量運算和顯示，讓您隨時掌握物件資訊狀況。透過我們的方案，一個主機就能進行對25個零件盒的數量監控。您可以通過APP或IOT裝置，隨時瞭解零件盒的運作狀況，包含商品資訊、數量資料和設備狀態資料，同時可查詢雲端歷史資料，以有效追蹤交易取料紀錄。此外，我們的解決方案還能整合ERP倉管資材系統，當庫存量低於告警值時，會自動補充通知，有效提升原物料的周轉率。此外，我們的智能零件盒物聯網方案可完美搭配廠內的精實生產組裝線，透過引導APP，實現現場倉的物料即時管理、快速找料、補料和看板管理應用。物料資訊可串連ERP庫存系統、製令領料和盤點系統，實現IT與OT資產管理的有效連接。我們的方案也為未來下一階段的設備租賃商模提供了基礎架構，有助於建立高資材無人店商的新商模，並開創“採購電商服務平台”的第一哩路。選擇i-Shuter智能零件盒物聯網方案，讓您的工業管理更加智能化，更具效率。"
+    }
+   ]
+  },
+  "sensors": {
+   "items": [
+    {
+     "url": "https://www.netigate.com/product/sensors/no.tgm-sen-phhv1401ma0/tgm-sen-phhv1401ma0",
+     "title": "TGM-SEN-PHHV1401MA0",
+     "code": "TGM-SEN-PHHV1401MA0",
+     "images": [
+      "https://www.netigate.com/file/product-photo/894cb746ff9f41d4841cd749dfd621a7.jpg"
+     ],
+     "summary": "<p>水質分析感測器</p><p>種類：水質分析<br>形式：PH(A)</p> 0 ~ 14PH精度： ±0.1PH溫度量測範圍： 0 ~ 60℃液接面： 聚四氟㇠烯工作電壓： DC12V~24V",
+     "tabs": [
+      {
+       "name": "產品規格",
+       "html": "<div class=\"row\"><div class=\"col\"><table><tbody><tr><td>編號<br></td><td>TGM-SEN-PHHV1401MA0<br></td></tr><tr><td>種類<br></td><td>水質分析<br></td></tr><tr><td>形式<br></td><td>PH(A)<br></td></tr><tr><td>一般規格<br></td><td>0 ~ 14PH<br>精度：±0.1PH<br>溫度量測範圍：0 ~ 60℃<br>液接面：聚四氟㇠烯<br>工作電壓：DC12V~24V<br></td></tr></tbody></table></div><div class=\"col\"><table><tbody><tr><td>通訊協議</td><td>RS485 Modbus RTU<br></td></tr><tr><td>適用性參考說明</td><td>工具機零組件使用<br></td></tr><tr><td>備註</td><td>感測器 + 轉換器<br></td></tr></tbody></table></div></div>"
+      }
+     ],
+     "files": [],
+     "thumb": "https://www.netigate.com/file/product-photo/894cb746ff9f41d4841cd749dfd621a7.jpg",
+     "teaser": "TGM-SEN-PHHV1401MA0 種類：水質分析形式：PH(A)"
+    },
+    {
+     "url": "https://www.netigate.com/product/sensors/no.tgm-sen-phhq1401ma0/tgm-sen-phhq1401ma0",
+     "title": "TGM-SEN-PHHQ1401MA0",
+     "code": "TGM-SEN-PHHQ1401MA0",
+     "images": [
+      "https://www.netigate.com/file/product-photo/0b5d430bbb094512bd39cfc8ddc21061.jpg"
+     ],
+     "summary": "<p>水質分析感測器</p><p>種類：水質分析<br>形式：PH(B)</p> 0 ~ 14PH精度： ±0.1PH溫度量測範圍： 0 ~ 60℃接面： 聚四氟㇠烯作電壓： DC9V~30V",
+     "tabs": [
+      {
+       "name": "產品規格",
+       "html": "<div class=\"row\"><div class=\"col\"><table><tbody><tr><td>編號<br></td><td>TGM-SEN-PHHQ1401MA0<br></td></tr><tr><td>種類<br></td><td>水質分析<br></td></tr><tr><td>形式<br></td><td>PH(B)<br></td></tr><tr><td>一般規格<br></td><td>0 ~ 14PH<br>精度: ±0.1PH<br>溫度量測範圍: 0 ~ 60℃<br>接面: 聚四氟㇠烯<br>作電壓: DC9V~30V<br></td></tr></tbody></table></div><div class=\"col\"><table><tbody><tr><td>引腳定義<br></td><td>棕線：DC9V~30V<br>藍線： DC0V(I-)<br>灰線：4mA~20mA(I+)<br>白線：RS485A<br>黑線：RS485B<br>綠色：屏蔽線<br></td></tr><tr><td>通訊協議</td><td>RS485 Modbus RTU<br>4 ~ 20mA<br>雙規格都有提供&#160;<br></td></tr><tr><td>適用性參考說明</td><td>養殖業使用<br></td></tr><tr><td>備註</td><td>(感測器 + 轉換器)㇐體<br></td></tr></tbody></table></div></div>"
+      }
+     ],
+     "files": [],
+     "thumb": "https://www.netigate.com/file/product-photo/0b5d430bbb094512bd39cfc8ddc21061.jpg",
+     "teaser": "TGM-SEN-PHHQ1401MA0 種類：水質分析形式：PH(B)"
+    },
+    {
+     "url": "https://www.netigate.com/product/sensors/no.tgm-sen-orpn2000ma0/tgm-sen-orpn2000ma0",
+     "title": "TGM-SEN-ORPN2000MA0",
+     "code": "TGM-SEN-ORPN2000MA0",
+     "images": [
+      "https://www.netigate.com/file/product-photo/7e6c47f056924dc4b270b9d99765ee5e.jpg"
+     ],
+     "summary": "<p>水質分析感測器</p><p>種類：水質分析<br>形式：ORP</p> 量測範圍： -2000mV ~ 2000mV溫度量測範圍： 0 ~ 70℃液接面： 聚四氟㇠烯工作電壓： DC9V~30V",
+     "tabs": [
+      {
+       "name": "產品規格",
+       "html": "<div class=\"row\"><div class=\"col\"><table><tbody><tr><td>編號<br></td><td>TGM-SEN-ORPN2000MA0<br></td></tr><tr><td>種類<br></td><td>水質分析<br></td></tr><tr><td>形式<br></td><td>ORP<br></td></tr><tr><td>一般規格<br></td><td>量測範圍：-2000mV ~ 2000mV<br>溫度量測範圍：0 ~ 70℃<br>液接面：聚四氟㇠烯<br>工作電壓：DC9V~30V<br></td></tr></tbody></table></div><div class=\"col\"><table><tbody><tr><td>引腳定義<br></td><td>棕線：DC9V~30V<br>藍線：DC0V(I-)<br>灰線：4mA~20mA(I+)<br>白線：RS485A<br>黑線：RS485B<br>綠色：屏蔽線<br></td></tr><tr><td>通訊協議</td><td>RS485 Modbus RTU<br>4 ~ 20mA<br>雙規格都有提供<br><br></td></tr><tr><td>適用性參考說明</td><td>養殖業使用<br>ORP(氧化還原電位)：<br>電位越高，氧化性越強，<br>電位越低，氧化性越低<br></td></tr><tr><td>備註</td><td>(感測器 + 轉換器)㇐體<br></td></tr></tbody></table></div></div>"
+      }
+     ],
+     "files": [],
+     "thumb": "https://www.netigate.com/file/product-photo/7e6c47f056924dc4b270b9d99765ee5e.jpg",
+     "teaser": "TGM-SEN-ORPN2000MA0 種類：水質分析形式：ORP"
+    },
+    {
+     "url": "https://www.netigate.com/product/sensors/no.tgm-sen-domglr20ma0/tgm-sen-domglr20ma0",
+     "title": "TGM-SEN-DOMGLR20MA0",
+     "code": "TGM-SEN-DOMGLR20MA0",
+     "images": [
+      "https://www.netigate.com/file/product-photo/b44a0a4deae64d3386d2147f7a01582d.jpg"
+     ],
+     "summary": "<p>水質分析感測器</p><p>種類：水質分析<br>形式：溶解氧</p> 0.00 ~ 20.00mg/L精度： 2%溫度量測範圍： 0 ~ 60℃靈敏度： 量程的±0.05%介質流速： 15 ~ 30L/h工作電壓： DC9V~30V",
+     "tabs": [
+      {
+       "name": "產品特色",
+       "html": "<div class=\"row\"><div class=\"col\"><table><tbody><tr><td>編號<br></td><td>TGM-SEN-DOMGLR20MA0<br></td></tr><tr><td>種類<br></td><td>水質分析<br><br><br><br><br><br><br></td></tr><tr><td>形式<br></td><td>溶解氧&#160;<br></td></tr><tr><td>一般規格<br></td><td>0.00 ~ 20.00mg/L<br>精度：2%<br>溫度量測範圍：0 ~ 60℃<br>靈敏度: 量程的±0.05%<br>介質流速：15 ~ 30L/h<br>工作電壓：DC9V~30V<br></td></tr></tbody></table></div><div class=\"col\"><table><tbody><tr><td>引腳定義<br></td><td>棕線: DC9V~30V<br>藍線: DC0V(I-)<br>灰線: 4mA~20mA(I+)<br>白線: RS485A<br>黑線: RS485B<br>綠色: 屏蔽線<br></td></tr><tr><td>通訊協議</td><td>RS485 Modbus RTU<br>4 ~ 20mA<br>雙規格都有提供<br></td></tr><tr><td>備註</td><td>備註：(感測器 + 轉換器)㇐體<br></td></tr></tbody></table></div></div>"
+      }
+     ],
+     "files": [],
+     "thumb": "https://www.netigate.com/file/product-photo/b44a0a4deae64d3386d2147f7a01582d.jpg",
+     "teaser": "TGM-SEN-DOMGLR20MA0 種類：水質分析形式：溶解氧"
+    },
+    {
+     "url": "https://www.netigate.com/product/sensors/no.tgm-sen-llulstopva0/tgm-sen-llulstopva0",
+     "title": "TGM-SEN-LLULSTOPVA0",
+     "code": "TGM-SEN-LLULSTOPVA0",
+     "images": [
+      "https://www.netigate.com/file/product-photo/14fedcc10a9e4ee8b5576fc48912eac8.jpg"
+     ],
+     "summary": "<p>液位分析感測器</p><p>種類：液位<br>形式：超音波(A)</p> 偵測介質： 空氣偵測範圍： 1cm ~ 150cm角度： 60度偵測精度： ±2cm工作電壓： DC3-5.5V",
+     "tabs": [
+      {
+       "name": "產品規格",
+       "html": "<div class=\"row\"><div class=\"col\"><table><tbody><tr><td>編號<br></td><td>TGM-SEN-LLULSTOPVA0<br></td></tr><tr><td>種類<br></td><td>液位<br></td></tr><tr><td>形式<br></td><td>超音波(A)<br></td></tr></tbody></table></div><div class=\"col\"><table><tbody><tr><td>一般規格</td><td>1. 偵測介質: 空氣<br>2. 偵測範圍: 1cm ~ 150cm<br>3. 角度: 60度<br>4. 偵測精度: ±2cm<br>5. 工作電壓: DC3-5.5V</td></tr><tr><td>適用性參考說明</td><td>頂部安裝</td></tr></tbody></table></div></div>"
+      }
+     ],
+     "files": [],
+     "thumb": "https://www.netigate.com/file/product-photo/14fedcc10a9e4ee8b5576fc48912eac8.jpg",
+     "teaser": "TGM-SEN-LLULSTOPVA0 種類：液位形式：超音波(A)"
+    },
+    {
+     "url": "https://www.netigate.com/product/sensors/no.tgm-sen-llulsbotma0/tgm-sen-llulstopva0",
+     "title": "TGM-SEN-LLULSTOPVA0",
+     "code": "TGM-SEN-LLULSBOTMA0",
+     "images": [
+      "https://www.netigate.com/file/product-photo/d6fe62d4181b477b92ff31775525294e.jpg"
+     ],
+     "summary": "<p>液位分析感測器</p><p>種類：液位<br>形式：超音波(B)</p> 偵測介質： 水偵測範圍： 5cm ~ 200cm盲區： ≦ 5cm偵測精度： ±2cm工作電壓： DC10V~36V",
+     "tabs": [
+      {
+       "name": "產品規格",
+       "html": "<div class=\"row\"><div class=\"col\"><table><tbody><tr><td>編號<br></td><td>TGM-SEN-LLULSBOTMA0<br></td></tr><tr><td>種類<br></td><td>液位<br></td></tr><tr><td>形式<br></td><td>超音波(B)<br></td></tr><tr><td>一般規格<br></td><td>1. 偵測介質: 水<br>2. 偵測範圍: 5cm ~ 200cm<br>3. 盲區: ≦ 5cm<br>4. 偵測精度: ±2cm<br>5. 工作電壓: DC10V~36V<br></td></tr></tbody></table></div><div class=\"col\"><table><tbody><tr><td>引腳定義<br></td><td>紅線: DC10V~36V<br>黑線: GND<br>黃線: RS485A<br>白線: RS485B<br></td></tr><tr><td>通訊協議</td><td>RS485 Modbus RTU</td></tr><tr><td>適用性參考說明</td><td>底部安裝</td></tr><tr><td>備註</td><td>板子帶殼</td></tr></tbody></table></div></div>"
+      }
+     ],
+     "files": [],
+     "thumb": "https://www.netigate.com/file/product-photo/d6fe62d4181b477b92ff31775525294e.jpg",
+     "teaser": "TGM-SEN-LLULSTOPVA0 種類：液位形式：超音波(B)"
+    },
+    {
+     "url": "https://www.netigate.com/product/sensors/no.tgm-sen-tmrtdpt1ma0/tgm-sen-tmrtdpt1ma0",
+     "title": "TGM-SEN-TMRTDPT1MA0",
+     "code": "TGM-SEN-TMRTDPT1MA0",
+     "images": [
+      "https://www.netigate.com/file/product-photo/e0983d5ff44645258891206dabf2e9e5.jpg"
+     ],
+     "summary": "<p>溫度感測器</p><p>種類：溫度<br>形式：白金電阻100Ω或1000Ω</p> 範圍： -199.9℃ ~ 600.0℃精度： &lt; ±0.5℃(全量程)分辨率： 0.1℃工作電壓： DC10V~30V",
+     "tabs": [
+      {
+       "name": "產品規格",
+       "html": "<div class=\"row\"><div class=\"col\"><table><tbody><tr><td>編號<br></td><td>TGM-SEN-TMRTDPT1MA0<br></td></tr><tr><td>種類<br></td><td>溫度<br></td></tr><tr><td>形式<br></td><td>白金電阻100Ω或1000Ω<br></td></tr><tr><td>一般規格<br></td><td>範圍：-199.9℃ ~ 600.0℃<br>精度：&lt; ±0.5℃(全量程)<br>分辨率：0.1℃<br>工作電壓：DC10V~30V<br></td></tr></tbody></table></div><div class=\"col\"><table><tbody><tr><td>通訊協議</td><td>RS485 Modbus RTU&#160;<br></td></tr><tr><td>適用性參考說明</td><td>PT100感測器頭<br>㇐般客戶自行提供<br></td></tr><tr><td>備註</td><td>板子帶殼<br></td></tr></tbody></table></div></div>"
+      }
+     ],
+     "files": [],
+     "thumb": "https://www.netigate.com/file/product-photo/e0983d5ff44645258891206dabf2e9e5.jpg",
+     "teaser": "TGM-SEN-TMRTDPT1MA0 種類：溫度形式：白金電阻100Ω或1000Ω"
+    },
+    {
+     "url": "https://www.netigate.com/product/sensors/no.tgm-sen-tmdig051ma0/tgm-sen-tmdig051ma0",
+     "title": "TGM-SEN-TMDIG051MA0",
+     "code": "TGM-SEN-TMDIG051MA0",
+     "images": [
+      "https://www.netigate.com/file/product-photo/f1f23591eb1e409399623f49a4ccc136.jpg"
+     ],
+     "summary": "<p>溫度感測器</p><p>種類：溫度<br><br>形式：<br>Digital: 1 Wire<br>半導體數位溫度IC<br>Silicon IC: DS18B20</p> 範圍： -50℃ ~ 120℃精度： ±0.2℃ ~ ±0.5℃工作電壓： DC4.5V~5.2V",
+     "tabs": [
+      {
+       "name": "產品規格",
+       "html": "<div class=\"row\"><div class=\"col\"><table><tbody><tr><td>編號<br></td><td>TGM-SEN-TMDIG051MA0<br></td></tr><tr><td>種類<br></td><td>溫度<br></td></tr><tr><td>形式<br></td><td>Digital: 1 Wire<br>半導體數位溫度IC<br>Silicon IC: DS18B20<br></td></tr><tr><td>一般規格<br></td><td>範圍: -50℃ ~ 120℃<br>精度: ±0.2℃ ~ ±0.5℃<br>工作電壓: DC4.5V~5.2V<br></td></tr></tbody></table></div><div class=\"col\"><table><tbody><tr><td>引腳定義<br></td><td>RSDS12：<br>紅線:DC4.5V~5.2V<br>綠線: GND<br>黃線: RS485A<br></td></tr><tr><td>通訊協議</td><td>RS485 Modbus RTU<br></td></tr><tr><td>適用性參考說明</td><td>RSDS5：感測器頭<br>分兩種型式可選<br>1.1. 圓頭棒形</td></tr><tr><td>備註</td><td>板子帶殼</td></tr></tbody></table></div></div>"
+      }
+     ],
+     "files": [],
+     "thumb": "https://www.netigate.com/file/product-photo/f1f23591eb1e409399623f49a4ccc136.jpg",
+     "teaser": "TGM-SEN-TMDIG051MA0 種類：溫度形式：Digital: 1 Wire半導體數位溫度ICSilicon IC: DS18B20"
+    }
+   ]
+  }
+ },
+ "software": [
+  {
+   "url": "https://www.netigate.com/software-service-info/software-service/31/2026-03-19/sai-a-20-ai-agent-平台",
+   "title": "SAI-A 2.0 AI agent 平台",
+   "date": "2026-03-19",
+   "html": "<div class=\"row\"><div class=\"col\"><h3>一站式企業 AI 部署解決方案</h3><p>讓您的知識、資料與服務，即刻化身智慧助手 </p><p>不只是聊天機器人，更是您的專屬企業大腦與超級數位員工！面對缺工時代，將企業內部知識轉化為最具價值的數位資產，全面釋放團隊生產力。</p><p><a class=\"btn\" href=\"https://cdn.netigate.com/contact-us\">立即咨詢</a></p></div><div class=\"col\"><figure><img loading=\"lazy\" alt=\"\" src=\"https://www.netigate.com/file/info-html/31/7D1FD8FF9E844BB2B2C8DAA75CB3DA2C.jpeg\"></figure></div></div><div class=\"col\"><h2>企業數位轉型，您是否也面臨以下挑戰？</h2></div><div class=\"row\"><div class=\"col\"><figure><img loading=\"lazy\" alt=\"\" src=\"https://www.netigate.com/file/info-html/31/856A74DDAC6D43B285A98BC76D2B39D9.jpeg\"></figure><h3>知識難以傳承</h3><p>&#160;新人培訓成本高昂，內部規章與技術手冊<br>散落各處，傳統檢索耗時且不精準。</p></div><div class=\"col\"><figure><img loading=\"lazy\" alt=\"\" src=\"https://www.netigate.com/file/info-html/31/25A850E437FF4FE4B756692DA1CF0D7C.jpeg\"></figure><h3>系統孤島無法連動</h3><p>&#160;AI 只能「聊天」，無法實際執行如查詢資料庫、寄送email等跨系統任務。</p></div><div class=\"col\"><figure><img loading=\"lazy\" alt=\"\" src=\"https://www.netigate.com/file/info-html/31/3BF41E31CB3D4528BE57AB15B4B9BC27.jpeg\"></figure><h3>資安與幻覺疑慮</h3><p>擔心機密外洩不敢上雲，<br>且 AI 回答若不精準將嚴重影響服務品質。</p></div></div><div class=\"col\"><hr></div><div class=\"col\"><h2>核心功能&amp;解決方案&#160; </h2><p>六大核心優勢，全面提升企業 AI 管理效率</p></div><div class=\"row\"><div class=\"col\"><figure><img loading=\"lazy\" alt=\"\" src=\"https://www.netigate.com/file/info-html/31/AACF33B774FE40FAB7AA0EA4C84809A1.jpeg\"></figure></div><div class=\"col\"><h3>AI agent 聊天機器人</h3><p><i>零工程師也能快速部署！自訂角色、語氣、記憶長度，一鍵部署至 LINE、API 或企業網頁。</i></p><ul><li>設定專屬歡迎訊息與預設「快速對話按鈕」，引導使用者進入對話流程</li><li>精確控制模型行為與上下文記憶長度，確保回答品質一致</li><li>將 Agent 綁定指定知識庫與 MCP 外部工具，實現專屬任務分工</li><li>支援對話記錄匯出及外部通道紀錄檢視，便於後續品質追蹤</li></ul></div></div><div class=\"col\"><hr></div><div class=\"row\"><div class=\"col\"><h3>MCP管理</h3><p><i>支援最新 MCP 協議，無縫串接 PostgreSQL、Google Drive 與 Email，讓 AI 具備跨系統「執行力」</i></p><ul><li>支援 STDIO 或 SSE 通訊協議，靈活連接各類外部伺服器</li><li>系統自動探測伺服器提供的工具清單，免去手動逐一設定</li><li>提供測試介面驗證工具參數與執行結果，確認無誤後再開放指定 Agent 使用</li></ul></div><div class=\"col\"><figure><img loading=\"lazy\" alt=\"\" src=\"https://www.netigate.com/file/info-html/31/904FBEEF60E14DC29B2570BD581F9839.jpeg\"></figure></div></div><div class=\"col\"><hr></div><div class=\"row\"><div class=\"col\"><figure><img loading=\"lazy\" alt=\"\" src=\"https://www.netigate.com/file/info-html/31/2102B0E53C5F4B46A7FC0739B4B9B7CE.jpeg\"></figure></div><div class=\"col\"><h3>戰情儀表板</h3><p><i>即時追蹤總對話量、活躍機器人數、熱門問題與用戶滿意度，協助高階主管一眼洞悉市場痛點，持續迭代優化</i></p> 核心指標監控 追蹤總對話數、活躍機器人數、知識庫處理檔案數及整體使用者滿意度 活動與趨勢 即時展示最新對話、上傳事件、Agent 更新紀錄，並統整本週「熱門問題」排行榜 對話反饋管理 集中收集好評／差評，可依 Agent 名稱與時間範圍（今天／本週／本月）篩選檢視 </div></div><div class=\"col\"><hr></div><div class=\"row\"><div class=\"col\"><h3>智慧知識庫</h3><p><i> 支援 PDF、Word、Excel 及圖片上傳。提供「原子 (Atomic)」與「標準 (Standard)」雙檢索策略，動態驗證精準度，大幅降低 AI 幻覺。</i></p><ul><li>支援文件上傳並排程處理，大量資料自動消化入庫</li><li>提供「原子（Atomic）」與「標準（Standard）」兩種檢索策略，適應不同長度文本&#160;</li><li>內建「測試檢索」工具：可設定最大結果數與最小相似度閾值，動態驗證檢索精準度&#160;</li><li>系統可利用 LLM 自動解析結構化資料欄位並產生描述，進一步提升檢索準確度</li></ul></div><div class=\"col\"><figure><img loading=\"lazy\" alt=\"\" src=\"https://www.netigate.com/file/info-html/31/B97B2065CBAD4110941FE98F8DE9B0D3.jpeg\"></figure></div></div><div class=\"col\"><hr></div><div class=\"row\"><div class=\"col\"><figure><img loading=\"lazy\" alt=\"\" src=\"https://www.netigate.com/file/info-html/31/847D3BD883194E13875D7E6FA67ADEC1.jpeg\"></figure></div><div class=\"col\"><h3>使用者與權限管理</h3><p> 銀行級資安控管，打造值得信賴的專屬大腦。</p><p><b>三層式身分與存取管理 (IAM)： </b><br>具備「網域管理員 ➔ 群組管理員 ➔ 一般使用者」嚴謹架構，權責層級分明<br><b>實體資料隔離：</b><br>研發、財務等各部門知識資產完全隔離，杜絕跨部門資訊洩漏<br><b>細粒度資源管控：</b><br>同一使用者可對不同 Agent 設定專屬的檢視、設定或管理權限，確保系統攻擊面最小化<br><b>嚴格密碼安全規範：<br></b>需含大小寫英文字母、數字及特殊字元</p></div></div><div class=\"col\"><hr></div><div class=\"row\"><div class=\"col\"><h3>對話反饋管理</h3><p>數據驅動持續迭代，精準掌握每一句對話的服務品質。</p> Agent 篩選 依據特定的 Agent 名稱進行篩選，以查看該 Agent 處理的對話反饋紀錄。 回饋類型篩選 選擇篩選「好評」或「差評」的對話紀錄。 時間範圍篩選 可選擇預設的時間區間來過濾紀錄，包括：今天／這週／這個月。 </div><div class=\"col\"><figure><img loading=\"lazy\" alt=\"\" src=\"https://www.netigate.com/file/info-html/31/B1F2D6A0AF0545128AE4A62E36AF9765.jpeg\"></figure></div></div><div class=\"col\"><h3>數位轉型的 ROI 關鍵</h3><p>SAI-A 2.0 不是一筆軟體花費，而是投資報酬率極高的數位轉型關鍵！</p></div><div class=\"row\"><div class=\"col\"><img loading=\"lazy\" alt=\"\" src=\"https://www.netigate.com/file/info-html/31/863C28D2295F47D790763963C6A23FF6.jpeg\"><h3>釋放人力</h3><p>AI 接管基礎客服與資料檢索工作，<br>讓專業人才聚焦高價值決策與創新。</p></div><div class=\"col\"><img loading=\"lazy\" alt=\"\" src=\"https://www.netigate.com/file/info-html/31/1DFA309757F54E2AAEBDA3224300DD8D.jpeg\"><h3>持續優化</h3><p>透過差評篩選快速定位問題，進而優化知識庫或調整 Agent 提示詞。</p></div><div class=\"col\"><img loading=\"lazy\" alt=\"\" src=\"https://www.netigate.com/file/info-html/31/E12C1EE78E144CF1955ED65CC58B3B5C.jpeg\"><h3>資料安全</h3><p>三層權限架構確保群組資料隔離，<br>搭配嚴格密碼安全策略。</p></div></div><div class=\"col\"><h2>常見問題 FAQ</h2></div><div class=\"row\"> Q1：SAI-A 2.0 與一般的 ChatGPT 或其他聊天機器人有什麼不同？ ⌄ SAI-A 2.0 不僅是能對話的機器人，更具備「執行力」。它能透過高精準 RAG 技術化身企業內部知識大腦，更支援最新 MCP (Model Context Protocol) 協議，能直接串接外部工具執行任務（如讀取 PostgreSQL 資料庫、撈取 Google Drive 檔案或觸發發送 Email）。同時具備完善的企業級三層權限管理與戰情儀表板，是專為企業營運打造的超級數位員工。 Q2：企業將內部機密資料（如研發圖紙、財報）上傳，安全嗎？各部門資料會不會混雜？ ⌄ 非常安全。SAI-A 2.0 採用銀行級資安控管與「三層式身分與存取管理（網域 ➔ 群組 ➔ 一般使用者）」架構。系統提供嚴格的「實體資料隔離」，研發、人資、財務等各部門的知識資產完全獨立，員工僅能查詢所屬群組的內容，徹底杜絕跨部門資訊洩漏風險。 Q3：系統如何避免 AI 亂編答案（AI 幻覺），確保回覆品質？ ⌄ SAI-A 2.0 針對資料檢索進行深度優化，提供「原子（Atomic）」與「標準（Standard）」雙檢索策略來適應不同長度文本，並能自動為結構化欄位生成 Metadata 描述以提升語意對齊精度。系統也內建「測試檢索」工具，讓管理者設定最小相似度閾值動態驗證精準度，大幅降低 AI 幻覺的發生率。 Q4：我們現有的企業系統（如資料庫）可以跟 SAI-A 2.0 串接嗎？ ⌄ 可以的。SAI-A 2.0 支援 STDIO 或 SSE 通訊協議，可靈活連接各類外部伺服器。同時具備「自動化探測機制」，系統可直接獲取外部伺服器提供的工具清單，免去手動逐一設定的麻煩，大幅縮短開發與串接週期。 Q5：導入後，主管如何評估 AI 的真實成效與投資報酬率（ROI）？ ⌄ 系統內建視覺化「戰情儀表板」，管理者可即時追蹤總對話數、活躍機器人數及整體使用者滿意度。獨特的「對話反饋管理」會統整每週熱門問題排行榜，並集中收集用戶的好評與差評，幫助高階主管一眼洞悉市場痛點與知識庫缺口，讓優化軌跡完全可量化。 Q6：如果我們公司沒有工程師，可以自行設定與部署嗎？ ⌄ 完全沒問題！SAI-A 2.0 是一站式解決方案，不需要工程師即可快速部署。您可以透過直覺的介面自訂 Agent 的角色提示詞（Prompt）、語氣及記憶長度，並能一鍵部署至 LINE 官方帳號、RESTful API 或企業網頁嵌入（Web UI Embed），無縫上線多渠道智慧客服。 Q7：知識庫支援上傳哪些格式的文件？ ⌄ 系統支援多種常見的企業文件格式，包含非結構化的 PDF、Word（DOCX）；結構化的 Excel、CSV；甚至支援圖片上傳（PNG、JPG），單個檔案最大可達 50MB，圖片最大可達 10MB。系統會自動解析並優化檢索，將大量資料自動消化入庫。 </div>",
+   "files": [],
+   "thumb": "https://www.netigate.com/file/info-photo/35f751d2b9254aeb8008ffe786171dee.png",
+   "teaser": "SAI-A 2.0 AI agent 平台 一站式企業 AI 部署解決方案，讓您的知識、資料與服務，即刻化身智慧助手。 2026-03-19 10:56:00 READ MORE"
+  },
+  {
+   "url": "https://www.netigate.com/software-service-info/software-service/30/2025-05-06/pipedrive-crm",
+   "title": "Pipedrive CRM",
+   "date": "2025-05-06",
+   "html": "<div class=\"col\"><p><a class=\"btn\" target=\"_blank\" href=\"https://app.pipedrive.com/affiliate/pdp-netigate?utm_content=copy_text&utm_medium=partners_program&utm_source=NETIGATE&utm_term=pdp-netigate\">點擊試用</a></p></div><div class=\"col\"><h3>簡單有效、能幫助成交的 CRM 工具</h3><p>Pipedrive 讓你能追蹤銷售流程、優化潛在客戶、用 AI 管理交易並將整個銷售過程自動化，以便將專注力放在銷售上。</p></div><div class=\"col\"><figure><img loading=\"lazy\" alt=\"\" src=\"https://www.netigate.com/file/info-html/30/DD12217837AA4ED488A86DD68348C84C.jpeg\"></figure></div><div class=\"col\"><figure><img loading=\"lazy\" alt=\"\" src=\"https://www.netigate.com/file/info-html/30/ABF568A1A245468B80D8B4B2697EC9CD.jpeg\"></figure></div><div class=\"row\"><div class=\"col\"><figure><img loading=\"lazy\" alt=\"\" src=\"https://www.netigate.com/file/info-html/30/A51A718E3C9542BB8D71283F94F0276A.jpeg\"></figure></div><div class=\"col\"><h3>用自動化潛在客戶關係培養節省許多時間</h3><p>有了自動化銷售對話及幫助你專心服務對的潛在客戶的 AI 提示，就再也不會錯失後續追蹤。<br><br>Pipedrive 是我找到最棒的工具！從電子郵件追蹤到工作流程自動化、以及令人耳目一新的整合，Pipedrive 提供豐富的功能，幫助我們超越銷售目標。<br>Nirmal Gyanwali<br>Nirmal Web Studio 總經理</p></div></div><div class=\"row\"><div class=\"col\"><h3>利用銷售洞察分析推動策略 </h3><p>藉由 AI 的建議，深入即時銷售報告，徹底了解銷售漏斗的細節。Pipedrive 的預測、目標設定、團隊監控及進階銷售指標工具能幫助你快速做出明智的決定。<br><br>Pipedrive 讓我們能立即存取資料，所以不只是收入提高到四倍，我們還能準確預測收入。<br>Suds Singh<br>Interesting Content 的創辦人暨總經理</p></div><div class=\"col\"><figure><img loading=\"lazy\" alt=\"\" src=\"https://www.netigate.com/file/info-html/30/110A4367D1454BD1B88C2944EF07F321.jpeg\"></figure></div></div><div class=\"row\"><div class=\"col\"><figure><img loading=\"lazy\" alt=\"\" src=\"https://www.netigate.com/file/info-html/30/D26D3CC973684FBCB1636BCA87D73105.jpeg\"></figure></div><div class=\"col\"><h3>為你的事業量身打造 CRM 工具</h3><p>無縫切換到能配合你買家旅程每個階段的銷售工具。Pipedrive 提供的遠不只銷售流程而已。<br><br>Pipedrive 能貼合我們的需求，這點讓我很滿意。Pipedrive 和其他 CRM 解決方案不同，它能符合我們的需要，而不是逼我們遷就用它有的功能。<br>Franziska Palumbo-Seidel<br>Key Search執行長暨創始人</p></div></div>",
+   "files": [],
+   "thumb": "https://www.netigate.com/file/info-photo/4150f3ca077d4ee9b1f97341b1590b69.jpeg",
+   "teaser": "Pipedrive CRM Pipedrive 讓你能追蹤銷售流程、優化潛在客戶、用 AI 管理交易並將整個銷售過程自動化，以便將專注力放在銷售上。 2025-05-06 12:14:00 READ MORE"
+  },
+  {
+   "url": "https://www.netigate.com/software-service-info/software-service/29/2021-08-04/賽亞sai-人工智慧文本ems系統",
+   "title": "賽亞SAI 人工智慧文本EMS系統",
+   "date": "2021-08-04",
+   "html": "<div class=\"row\"><div class=\"col\"><figure><a target=\"_blank\" href=\"https://www.youtube.com/watch?v=uXaYIEJX5-Y\"><img loading=\"lazy\" alt=\"\" src=\"https://www.netigate.com/file/info-html/29/243293EC6F004B89895C45386549919E.jpeg\"></a></figure></div><div class=\"col\"><h3>EMS 賽亞AI平台</h3><p>利用 IoT 大數據結合機械學習與 AI 模型，主要優勢包括： <br>實時數據：即時監控與分析，加快決策速度。<br>預測性維護：提前預測設備故障，減少停機時間。 <br>成本節省：優化資源分配，降低能耗與運營成本。 <br>提高效率：自動檢測流程問題，提升生產效率。 <br>產品質量提升：早期發現製造缺陷，降低次品率。 <br>環保管理：優化能源使用，減少碳排放，支持 ESG 目標。</p></div></div><div class=\"row\"><div class=\"col\"><h3>文本 賽亞AI平台</h3><p>先進 AI 模型：使用自然語言模型 ，並針對中文用語，讓 AI 模式做最適化的調配，再深入分析和綜合複雜的製造數據。<br>使用您的文件自訂訓練：讓客戶可以直接以現在公司內部的手冊、生產報告和操作規範（PDF 和 Word 格式）來做訓練。<br>自然語言介面：用日常語言與 AI 互動，並且能夠結合查詢 TANGRAM IOT上的能源與環控資訊，或您公司的私有資料。<br>完全本地端運算處理：所有數據均在現場處理，確保最大的安全性和符合行業合規標準。&#160;</p></div><div class=\"col\"><figure><img loading=\"lazy\" alt=\"\" src=\"https://www.netigate.com/file/info-html/29/39CD86D77ADA438E94466BC92FFA9EFA.jpeg\"></figure></div></div><div class=\"row\"><div class=\"col\"><figure><img loading=\"lazy\" alt=\"\" src=\"https://www.netigate.com/file/info-html/29/08D33985521442D2A45C4F712F6039D2.jpeg\"></figure></div><div class=\"col\"><h3>&#160;賽亞AI平台&#160;權限管理</h3><p>個性化資訊推送：根據角色自動顯示相關內容，提升工作效率。<br>動態回應：即時提供精準建議，幫助快速決策。<br>靈活權限管理：不同角色查看不同內容，保障安全性。 <br>設定簡單，操作容易：直觀設計，無需專業技術即可快速上手。<br>提升決策效率：自動分析洞察，支持高效決策。 <br>降低溝通成本：精準資訊傳遞，促進團隊高效協作</p></div></div><div class=\"row\"><div class=\"col\"><h3>賽亞AI平台 輕鬆打造企業內部AI系統</h3><p>自定義AI流程：使用者可自由設計並拉出AI操作流程，滿足個性化需求。<br>參數微調：支持用戶對AI模型進行參數微調，確保結果更加精準且符合公司內部需求。<br>靈活應用：平台適應性強，能根據具體場景靈活部署AI助手，提升內部運營效率。<br>易於操作：直觀界面讓使用者能輕鬆上手，即使非技術人員也能順利配置流程。<br>內部AI助理：適合企業內部使用，增強員工自主性，助力數位轉型。<br><br><b>賽亞AI平台 解鎖無限可能</b><br><br>自動化運營：提升效率，減少人力投入。<br>數據驅動決策：提供精準洞察，快速決策。<br>靈活調整：可自定義流程，適應業務需求。<br>提升協作：減少溝通成本，促進部門協作。<br>持續優化：AI自我學習，不斷提升效能。 成本控制：優化資源分配，降低運營成本。</p></div><div class=\"col\"><figure><img loading=\"lazy\" alt=\"\" src=\"https://www.netigate.com/file/info-html/29/2AD263FA8E2A4ACB8394BA40EA742E12.jpeg\"></figure></div></div>",
+   "files": [],
+   "thumb": "https://www.netigate.com/file/info-photo/ad228701ae4543b5b1819b8f8f70fe69.png",
+   "teaser": "賽亞SAI 人工智慧文本EMS系統 透過大數據收集與地端AI模型結合，利用生成式對話，快速獲得所需結果。 2021-08-04 10:54:00 READ MORE"
+  },
+  {
+   "url": "https://www.netigate.com/software-service-info/software-service/7/2021-08-04/雲端平台",
+   "title": "雲端平台",
+   "date": "2021-08-04",
+   "html": "<div class=\"row\"><div class=\"col\"><figure><img loading=\"lazy\" alt=\"\" src=\"https://www.netigate.com/file/info-html/7/444D5EB711E9449EA7591A97CCACACFB.jpeg\"></figure></div><div class=\"col\"><h3>TANGRAM IoT Cloud </h3><p>從單一平臺存取 所有不同裝置與感測資料</p><p>提供符合物聯網國際ＯＧＣ標準之API，讓使用者可透過簡單的API，將資料上傳至平臺，安全且有效率。平臺使用RESTful、MQTT、WebSocket、CoAP與Kafka 做為協定，並使用JSON當作資料交換格式，提供使用者最簡便且快速的方法與平臺介接。 </p></div></div><div class=\"row\"><div class=\"col\"><figure><img loading=\"lazy\" alt=\"\" src=\"https://www.netigate.com/file/info-html/7/23E4C70028DF4DF1ACC7EC54401C2D4E.jpeg\"></figure></div><div class=\"col\"><h3>Dashboard<br></h3><h3>&#160;- 設備狀況資訊管理可視化 </h3><ul><li>透過設備控制器資訊或佈建感測器收集到的數據，記錄於雲端伺服器。</li><li>簡單、快速、安全的服務與環境，多樣化的應用元件與協定，降低裝物聯網維運成本，提高建置效率</li><li>24小時即時監控系統，伺服器一狀況與排除，服務零時差<br></li></ul></div></div><div class=\"row\"><div class=\"col\"><h3>Raw Data <br></h3><h3>&#160;- 增加洞察力和分析疊加 </h3><ul><li>可以提供下載(CSV)供未來感測<b>巨量資料分析</b>的重要資訊</li><li>具備通訊、雲端化、雙向金鑰及通訊編碼解碼<b>資訊安全防護</b>機制</li><li>傳輸應用協定：RESTful/MQTT資料格式，採用Open Source架構，可供未來開發人員串接系統資訊應用&#160;<br></li></ul></div><div class=\"col\"><figure><img loading=\"lazy\" alt=\"\" src=\"https://www.netigate.com/file/info-html/7/2F3ACCD0AD6C4D1DA3880AF0CDA329AB.jpeg\"></figure></div></div><div class=\"col\"><hr></div><div class=\"col\"><h2>服務特色</h2></div><div class=\"row\"><div class=\"col\"><figure><img loading=\"lazy\" alt=\"\" src=\"https://www.netigate.com/file/info-html/7/610067000683499B8F41BC0E29EE9CC9.jpeg\"></figure><p>裝置連網&#160;</p></div><div class=\"col\"><figure><img loading=\"lazy\" alt=\"\" src=\"https://www.netigate.com/file/info-html/7/B850B28A07BE4886AD646CBC41C99136.jpeg\"></figure><p>應用發展&#160;</p></div><div class=\"col\"><figure><img loading=\"lazy\" alt=\"\" src=\"https://www.netigate.com/file/info-html/7/1908388D0BDE4750B5BA5E1E2AC9937D.jpeg\"></figure><p>PaaS環境&#160;</p></div><div class=\"col\"><figure><img loading=\"lazy\" alt=\"\" src=\"https://www.netigate.com/file/info-html/7/FFBE16DAF6414594B82317974776E2B9.jpeg\"></figure><p>資訊安全&#160;</p></div><div class=\"col\"><figure><img loading=\"lazy\" alt=\"\" src=\"https://www.netigate.com/file/info-html/7/6D5662C25F684CC3A945249338629D75.jpeg\"></figure><p>數據分析&#160;</p></div></div>",
+   "files": [],
+   "thumb": "https://www.netigate.com/file/info-photo/d421bd62e9854985975b0ab742a62952.jpg",
+   "teaser": "雲端平台 TANGRAM IoT Cloud從單一平臺存取所有不同裝置與感測資料 2021-08-04 10:54:00 READ MORE"
+  },
+  {
+   "url": "https://www.netigate.com/software-service-info/software-service/9/2021-08-04/app",
+   "title": "APP",
+   "date": "2021-08-04",
+   "html": "<div class=\"row\"><div class=\"col\"><figure><img loading=\"lazy\" alt=\"\" src=\"https://www.netigate.com/file/info-html/9/3F93B981ED964F62BE3E0018D73FF229.jpeg\"></figure></div><div class=\"col\"><h3>TANGRAM APP </h3><p>快速上手模組化自訂WIDGET頁面<br>隨時掌握設備狀態<br></p><p>White-Label 客製化，打造專屬APP，並透過手機、平板來提供設備的智慧化功能，取得設備使用參數，創造新產值 </p></div></div><div class=\"row\"><div class=\"col\"><h3>提供加工現場慣用殺手級應用功能模組</h3><ul><li>使用者可自訂頁面，針對設備特定功能與UI進行客製化</li><li>透過應用燈號資訊及板端系統狀態，可隨時掌握設備及裝置狀態</li><li>可檢視設備裝置發生異常即恢復正常紀錄Log <br></li><li>提供專屬應用程式，例如高頻感測資訊收錄<br></li></ul></div><div class=\"col\"><figure><img loading=\"lazy\" alt=\"\" src=\"https://www.netigate.com/file/info-html/9/AC9918C94CE644B4B938F3322E4CBD6D.jpeg\"></figure></div></div><div class=\"col\"><p>除了單一產品領域外，在各領域產業也可透過採用TANGRAM SDK 架構整合物聯網生態系，及跨領域不同階層資料串連，發揮最有價值鏈部分。</p></div><div class=\"col\"><figure><img loading=\"lazy\" alt=\"\" src=\"https://www.netigate.com/file/info-html/9/C29EC1EA0C32400DA52CEC0F82C71B4B.jpeg\"></figure></div>",
+   "files": [],
+   "thumb": "https://www.netigate.com/file/info-photo/67a5828bef9549fe99747bba56e670a9.jpg",
+   "teaser": "APP TANGRAM APP快速上手模組化自訂WIDGET頁面可即時了解設備情況 2021-08-04 10:05:00 READ MORE"
+  }
+ ],
+ "support": {
+  "app": {
+   "name": "APP相關文件",
+   "files": [],
+   "items": [
+    {
+     "url": "https://www.netigate.com/service/tangram-app-related-document/11/如何新增裝置",
+     "title": "如何新增裝置",
+     "date": null,
+     "html": "<div class=\"col\"><h3>如何新增裝置</h3><p>Tangram系統安裝完成後需下載 Tangram IIoT APP始可使用。(點擊下方連結可下載Tangram IIoT APP)</p></div><div class=\"row\"><div class=\"col\"><figure><img loading=\"lazy\" alt=\"\" src=\"https://www.netigate.com/file/service-html/11/A3790349AC3F4D658F15AC5F7E77A737.jpeg\"></figure><p>進入APP後需先選取資訊並登入帳號。</p></div><div class=\"col\"><figure><img loading=\"lazy\" alt=\"\" src=\"https://www.netigate.com/file/service-html/11/8512F58A6EAC40B79FCAFC8E96EC9E1C.jpeg\"></figure><p>點選下方TANGRAM圖示。</p></div></div><div class=\"row\"><div class=\"col\"><figure><img loading=\"lazy\" alt=\"\" src=\"https://www.netigate.com/file/service-html/11/C7B73301AC4C439F8F05D95C355E600E.jpeg\"></figure><p>選取DEVICE並點選右上方+號。</p></div><div class=\"col\"><figure><img loading=\"lazy\" alt=\"\" src=\"https://www.netigate.com/file/service-html/11/FEB6F6B7242A4AA2A6EF6DBE7FA23773.jpeg\"></figure><p>加入方式有三:<br>1.檢測:使用藍芽掃描附近裝置點選加入<br>2.輸入:裝置tangram_id加入<br>3.二維碼:掃描設備QR code加入&#160;</p></div></div><div class=\"col\"><p><a class=\"btn\" target=\"_blank\" href=\"https://apps.apple.com/tw/app/tangram-iiot/id1480182975\">IOS版</a><a class=\"btn\" target=\"_blank\" href=\"https://play.google.com/store/apps/details?id=tw.tangramiiot.user\">Android 版</a></p></div>",
+     "files": []
+    },
+    {
+     "url": "https://www.netigate.com/service/tangram-app-related-document/34/如何新增機台",
+     "title": "如何新增機台",
+     "date": null,
+     "html": "<div class=\"col\"><h3>如何新增機台</h3><p>Tangram系統安裝完成後需下載 Tangram IIoT APP始可使用。(點擊下方連結可下載Tangram IIoT APP)</p></div><div class=\"row\"><div class=\"col\"><figure><img loading=\"lazy\" alt=\"\" src=\"https://www.netigate.com/file/service-html/34/1B0952969BA145DDB42816928C567854.jpeg\"></figure><p>進入APP後需先選取資訊並登入帳號。</p></div><div class=\"col\"><figure><img loading=\"lazy\" alt=\"\" src=\"https://www.netigate.com/file/service-html/34/BB2247182C2042C4A6912D019B8AE131.jpeg\"></figure><p>點選下方TANGRAM圖示。</p></div></div><div class=\"row\"><div class=\"col\"><figure><img loading=\"lazy\" alt=\"\" src=\"https://www.netigate.com/file/service-html/34/2F9CCDA5547B43EB990843CD2D220653.jpeg\"></figure><p>選取MACHINE並點選右上方+號。<br>(此功能為同一機台內有複數裝置，可依機台分類，方便查看)</p></div><div class=\"col\"><figure><img loading=\"lazy\" alt=\"\" src=\"https://www.netigate.com/file/service-html/34/5EF7C13298AA47E7A319FF1EBC507D5F.jpeg\"></figure><p>程序:<br>1.挑選照片、輸入名稱<br>2.將已加入裝置拖拉到已配置區<br>3.確認&#160;</p></div></div><div class=\"col\"><p><a class=\"btn\" target=\"_blank\" href=\"https://apps.apple.com/tw/app/tangram-iiot/id1480182975\">IOS 版</a><a class=\"btn\" target=\"_blank\" href=\"https://play.google.com/store/apps/details?id=tw.tangramiiot.user\">Android 版</a></p></div>",
+     "files": []
+    },
+    {
+     "url": "https://www.netigate.com/service/tangram-app-related-document/35/如何新增廠區",
+     "title": "如何新增廠區",
+     "date": null,
+     "html": "<div class=\"col\"><h3>如何新增廠區</h3><p>Tangram系統安裝完成後需下載 Tangram IIoT APP始可使用。(點擊下方連結可下載Tangram IIoT APP)</p></div><div class=\"row\"><div class=\"col\"><figure><img loading=\"lazy\" alt=\"\" src=\"https://www.netigate.com/file/service-html/35/5AB9E470E89A46128218B65B97B172FF.jpeg\"></figure><p>進入APP後需先選取資訊並登入帳號。</p></div><div class=\"col\"><figure><img loading=\"lazy\" alt=\"\" src=\"https://www.netigate.com/file/service-html/35/73D0BC53EB3F4BA18F485AE8B4A1031A.jpeg\"></figure><p>點選下方TANGRAM圖示。</p></div></div><div class=\"row\"><div class=\"col\"><figure><img loading=\"lazy\" alt=\"\" src=\"https://www.netigate.com/file/service-html/35/E93B983D7EF44648B536C5BE839C884D.jpeg\"></figure><p>選取FACTORY並點選右上方+號。<br>(此功能為同一廠區內有複數機台，可建置分類多個廠區方便查看)</p></div><div class=\"col\"><figure><img loading=\"lazy\" alt=\"\" src=\"https://www.netigate.com/file/service-html/35/8B107E435C7D485587D2F89D5A6155FC.jpeg\"></figure><p>程序:<br>1.挑選照片、輸入名稱<br>2.將已加入機台拖拉到已配置區<br>3.確認&#160;</p></div></div><div class=\"col\"><p><a class=\"btn\" target=\"_blank\" href=\"https://apps.apple.com/tw/app/tangram-iiot/id1480182975\">IOS 版</a><a class=\"btn\" target=\"_blank\" href=\"https://play.google.com/store/apps/details?id=tw.tangramiiot.user\">Android 版</a></p></div>",
+     "files": []
+    },
+    {
+     "url": "https://www.netigate.com/service/tangram-app-related-document/9/如何查詢感測器歷史資料",
+     "title": "如何查詢感測器歷史資料",
+     "date": null,
+     "html": "<div class=\"col\"><h3>如何查詢感測器歷史資料</h3><p>欲從手機APP查看感測器歷史資料可參考。</p></div><div class=\"row\"><div class=\"col\"><figure><img loading=\"lazy\" alt=\"\" src=\"https://www.netigate.com/file/service-html/9/D08985D4DD494529BB452B88A35B4187.jpeg\"></figure></div><div class=\"col\"><h3>主畫面</h3><p>APP端進入主畫面之後可選擇雲端歷史或是設備歷史。</p></div></div><div class=\"row\"><div class=\"col\"><figure><img loading=\"lazy\" alt=\"\" src=\"https://www.netigate.com/file/service-html/9/D1E7AADAB0614277828B6D68AE8DED8B.jpeg\"></figure></div><div class=\"col\"><h3>設備歷史</h3><p>選用設備歷史需在近端連接裝置(使用藍芽連線)，選取感測器後選擇紀錄(最近的資料筆數)始可查看(同一感測器近端資料僅能查看一次)。</p></div></div><div class=\"row\"><div class=\"col\"><figure><img loading=\"lazy\" alt=\"\" src=\"https://www.netigate.com/file/service-html/9/18297FBFD5214D21BB24AFF000D46F0A.jpeg\"></figure></div><div class=\"col\"><h3>雲端歷史</h3><p>選擇感測器、起訖時間及數據間隔時間即可以折線圖表示。(顯示數據為設定開始時間算起共10000筆資料)</p></div></div>",
+     "files": []
+    },
+    {
+     "url": "https://www.netigate.com/service/tangram-app-related-document/14/如何更新韌體",
+     "title": "如何更新韌體",
+     "date": null,
+     "html": "<div class=\"col\"><h3>如何更新韌體</h3><p>快速方便進行韌體或演算法更新裝置<br>1.平台設定更新資訊。<br>2.OTA 技術方式無線更新升級裝置 。</p></div><div class=\"row\"><div class=\"col\"><figure><img loading=\"lazy\" alt=\"\" src=\"https://www.netigate.com/file/service-html/14/B67901F66DC647B8BB8439023B0A02E0.jpeg\"></figure></div><div class=\"col\"><h3>韌體更新</h3><p>進入裝置後選取韌體更新。</p></div></div><div class=\"row\"><div class=\"col\"><figure><img loading=\"lazy\" alt=\"\" src=\"https://www.netigate.com/file/service-html/14/AD8702C48EA84C56BA14EBF8A6AE9A50.jpeg\"></figure></div><div class=\"col\"><h3>實施更新</h3><p>更新時須至裝置旁以藍芽連線，連線後須先檢查韌體版本，並開啟Wi-Fi，如需認證點擊通過即可。</p></div></div>",
+     "files": []
+    },
+    {
+     "url": "https://www.netigate.com/service/tangram-app-related-document/15/設定網路連線方式",
+     "title": "設定網路連線方式",
+     "date": null,
+     "html": "<div class=\"col\"><h3>設定網路連線方式</h3><p>欲使感測器資料上傳雲端平台需先設定網路連線方式並確實連線始可上傳。</p></div><div class=\"row\"><div class=\"col\"><figure><img loading=\"lazy\" alt=\"\" src=\"https://www.netigate.com/file/service-html/15/9E05EAE7F0A14E70AB224CB0ED7025B3.jpeg\"></figure></div><div class=\"col\"><h3>設定網路連線方式</h3><p>選取Wi-Fi/NB-IoT功能進入設定。</p></div></div><div class=\"row\"><div class=\"col\"><figure><img loading=\"lazy\" alt=\"\" src=\"https://www.netigate.com/file/service-html/15/95DF2FAF77EE4FE58AA61460F00AE338.jpeg\"></figure></div><div class=\"col\"><h3>選擇連線方式</h3><p>可選用Wi-Fi模式(須確實輸入Wi-Fi名稱及密碼)或NB-IoT模式(需插入SIM卡)，設定完成後須待數秒即可連線。</p></div></div><div class=\"row\"><div class=\"col\"><figure><img loading=\"lazy\" alt=\"\" src=\"https://www.netigate.com/file/service-html/15/986F77FB29AA4E99BB7AD21AAA3593FE.jpeg\"></figure></div><div class=\"col\"><h3>設定完成</h3><p>設定完成後可至自定義葉面確認是否成功連線。</p></div></div>",
+     "files": []
+    },
+    {
+     "url": "https://www.netigate.com/service/tangram-app-related-document/23/如何進行感測器高速資料擷取",
+     "title": "如何進行感測器高速資料擷取",
+     "date": null,
+     "html": "<div class=\"col\"><h3>如何進行感測器高速資料擷取</h3><p>可於設定條件內實施高速資料擷取。</p></div><div class=\"row\"><div class=\"row\"><div class=\"col\"><figure><img loading=\"lazy\" alt=\"\" src=\"https://www.netigate.com/file/service-html/23/BEE4BB20414F4A25A606F2AF94944C87.jpeg\"></figure></div><div class=\"col\"><p>選取紀錄數據並進入專家模式。</p></div></div><div class=\"row\"><div class=\"col\"><figure><img loading=\"lazy\" alt=\"\" src=\"https://www.netigate.com/file/service-html/23/BD626EBEC51540CE9D158E8A8FC9ACF3.jpeg\"></figure></div><div class=\"col\"><p>選擇感測器及設定測試秒數、採樣率，紀錄完成需下載該檔案方能使用。</p></div></div></div><div class=\"row\"><div class=\"row\"><div class=\"col\"><figure><img loading=\"lazy\" alt=\"\" src=\"https://www.netigate.com/file/service-html/23/6474F04F2A0A4E78BDB02B2A42B6D755.jpeg\"></figure></div><div class=\"col\"><p>下載後的檔案儲存在TANGRAM文件中。</p></div></div><div class=\"row\"><div class=\"col\"><figure><img loading=\"lazy\" alt=\"\" src=\"https://www.netigate.com/file/service-html/23/DB7C774D160E48C793D46DAF01A84883.jpeg\"></figure></div><div class=\"col\"><p>點擊檔案即可進入操作。</p></div></div></div>",
+     "files": []
+    },
+    {
+     "url": "https://www.netigate.com/service/tangram-app-related-document/24/如何進行感測器資料的訊號處理",
+     "title": "如何進行感測器資料的訊號處理",
+     "date": null,
+     "html": "<div class=\"col\"><h3>如何進行感測器資料的訊號處理</h3><p>下載感測器資料須做特殊處理時可參考。</p></div><div class=\"row\"><div class=\"row\"><div class=\"col\"><figure><img loading=\"lazy\" alt=\"\" src=\"https://www.netigate.com/file/service-html/24/30DB2DE9333E44F184769979DBF68027.jpeg\"></figure></div><div class=\"col\"><p>下載資料後點擊TANGRAM文件功能。</p></div></div><div class=\"row\"><div class=\"col\"><figure><img loading=\"lazy\" alt=\"\" src=\"https://www.netigate.com/file/service-html/24/EB9B9DDAAD99443D8027BB9615B7EEF6.jpeg\"></figure></div><div class=\"col\"><p>點擊文件選取訊號工具箱。</p></div></div></div><div class=\"row\"><div class=\"row\"><div class=\"col\"><figure><img loading=\"lazy\" alt=\"\" src=\"https://www.netigate.com/file/service-html/24/94CE5B78551B4B89AE7F9F1B9BD3ABB2.jpeg\"></figure></div><div class=\"col\"><p>點擊右上方+號即會出現可處理訊號方式。</p></div></div><div class=\"row\"><div class=\"col\"><figure><img loading=\"lazy\" alt=\"\" src=\"https://www.netigate.com/file/service-html/24/91EC919DDE4E405E87620B6FF7C61FC2.jpeg\"></figure></div><div class=\"col\"><p>設定完成後點擊下方執行鍵即可。</p></div></div></div>",
+     "files": []
+    },
+    {
+     "url": "https://www.netigate.com/service/tangram-app-related-document/25/如何進行感測器資料的fft運算",
+     "title": "如何進行感測器資料的FFT運算",
+     "date": null,
+     "html": "<div class=\"col\"><h3>如何進行感測器資料的FFT運算</h3><p>可將感測器資料以APP進行FFT運算。</p></div><div class=\"row\"><div class=\"row\"><div class=\"col\"><figure><img loading=\"lazy\" alt=\"\" src=\"https://www.netigate.com/file/service-html/25/E57EDC662421407BB2ECE930961B0907.jpeg\"></figure></div><div class=\"col\"><p>下載資料後點擊TANGRAM文件功能。</p></div></div><div class=\"row\"><div class=\"col\"><figure><img loading=\"lazy\" alt=\"\" src=\"https://www.netigate.com/file/service-html/25/89973F589CCD419AB4174B4F96AD0CB1.jpeg\"></figure></div><div class=\"col\"><p>點擊文件選取訊號工具箱。</p></div></div></div><div class=\"row\"><div class=\"row\"><div class=\"col\"><figure><img loading=\"lazy\" alt=\"\" src=\"https://www.netigate.com/file/service-html/25/46C3729D8F4D43E3BA7311C5800D35D9.jpeg\"></figure></div><div class=\"col\"><p>點擊結果。</p></div></div><div class=\"row\"><div class=\"col\"><figure><img loading=\"lazy\" alt=\"\" src=\"https://www.netigate.com/file/service-html/25/6C517A2823D54B37B1251AFA07BF7F6A.jpeg\"></figure></div><div class=\"col\"><p>點擊分析。</p></div></div></div><div class=\"row\"><div class=\"row\"><div class=\"col\"><figure><img loading=\"lazy\" alt=\"\" src=\"https://www.netigate.com/file/service-html/25/4958D767E93745499F1735D61FD9EC2D.jpeg\"></figure></div><div class=\"col\"><p>可依需求自行選取需轉換方式，最後點擊執行即可。</p></div></div><div class=\"row\"><div class=\"col\"><figure><img loading=\"lazy\" alt=\"\" src=\"https://www.netigate.com/file/service-html/25/188B71DDC5C4468C985F27A500C5169D.jpeg\"></figure></div><div class=\"col\"><p>執行後顯示如圖。</p></div></div></div>",
+     "files": []
+    },
+    {
+     "url": "https://www.netigate.com/service/tangram-app-related-document/26/振動計的功能使用",
+     "title": "振動計的功能使用",
+     "date": null,
+     "html": "<div class=\"col\"><h3>振動計的功能使用</h3><p>可將振動數據化。</p></div><div class=\"row\"><div class=\"row\"><div class=\"col\"><figure><img loading=\"lazy\" alt=\"\" src=\"https://www.netigate.com/file/service-html/26/517001286B204AF8B5304EDFEADAD100.jpeg\"></figure></div><div class=\"col\"><p>開啟APP選取裝置後點擊振動計功能。(需Tangram主機有振動計感測器才可使用)</p></div></div><div class=\"row\"><div class=\"col\"><figure><img loading=\"lazy\" alt=\"\" src=\"https://www.netigate.com/file/service-html/26/7F796F697D5D48A6BF072DECA6B7BBE1.jpeg\"></figure></div><div class=\"col\"><p>可依據使用者需求自行設定顯示方式。</p></div></div></div><div class=\"row\"><div class=\"col\"><figure><img loading=\"lazy\" alt=\"\" src=\"https://www.netigate.com/file/service-html/26/8C40E3997DA348BF89E2C4AB5D4F55A9.jpeg\"></figure></div><div class=\"col\"><p>開始後畫面如圖。</p></div></div>",
+     "files": []
+    }
+   ]
+  },
+  "vendor-app": {
+   "name": "Vendor APP相關文件",
+   "files": [],
+   "items": [
+    {
+     "url": "https://www.netigate.com/service/tangram-iiot-vendor-app-deocument/16/如何綁定專案",
+     "title": "如何綁定專案",
+     "date": null,
+     "html": "<div class=\"col\"><h3>如何綁定專案</h3><p>裝置安裝完成後，需綁定專案始可使用。</p></div><div class=\"row\"><div class=\"row\"><div class=\"col\"><figure><img loading=\"lazy\" alt=\"\" src=\"https://www.netigate.com/file/service-html/16/FAE6F1EFE2D0433BAC586EF4F91657C1.jpeg\"></figure></div><div class=\"col\"><p>開啟APP Vendor版並登入帳號，選取Binding Settings功能。(目前僅Android系統能下載此版本)</p></div></div><div class=\"row\"><div class=\"col\"><figure><img loading=\"lazy\" alt=\"\" src=\"https://www.netigate.com/file/service-html/16/3420521037A44543B06FEFEDAABC2010.jpeg\"></figure></div><div class=\"col\"><p>選取Get Tangram ID功能。</p></div></div></div><div class=\"row\"><div class=\"row\"><div class=\"col\"><figure><img loading=\"lazy\" alt=\"\" src=\"https://www.netigate.com/file/service-html/16/26FF7A417014455F80B0D997FEF1E35C.jpeg\"></figure></div><div class=\"col\"><p>選取產品。</p></div></div><div class=\"row\"><div class=\"col\"><figure><img loading=\"lazy\" alt=\"\" src=\"https://www.netigate.com/file/service-html/16/7F26FFD55D0E4A51911BB75BFA2CD668.jpeg\"></figure></div><div class=\"col\"><p>選取欲綁定專案。</p></div></div></div><div class=\"row\"><div class=\"row\"><div class=\"col\"><figure><img loading=\"lazy\" alt=\"\" src=\"https://www.netigate.com/file/service-html/16/3A8D203B3D7B4802A3D0C578F7C39C1C.jpeg\"></figure></div><div class=\"col\"><p>選取欲綁定Tangram 主機MAC ID。(需開啟藍芽才能連線綁定)</p></div></div><div class=\"row\"><div class=\"col\"><figure><img loading=\"lazy\" alt=\"\" src=\"https://www.netigate.com/file/service-html/16/0B7E4809D5934BA6B325523F783360C1.jpeg\"></figure></div><div class=\"col\"><p>輸入貴司欲安裝我司感測器並販售的產品-序號 (若無則輸入我司感測器序號)並綁定。</p></div></div></div><div class=\"row\"><div class=\"col\"><figure><img loading=\"lazy\" alt=\"\" src=\"https://www.netigate.com/file/service-html/16/9D472C435CCB4C44A0CFAC5DC4E65417.jpeg\"></figure></div><div class=\"col\"><p>完成綁定後即可使用裝置。</p></div></div><div class=\"col\"><p><a class=\"btn\" target=\"_blank\" href=\"https://play.google.com/store/apps/details?id=tw.tangramiiot.vendor\">TANGRAM IIoT - Vendor</a></p></div>",
+     "files": []
+    },
+    {
+     "url": "https://www.netigate.com/service/tangram-iiot-vendor-app-deocument/17/如何重新綁定專案",
+     "title": "如何重新綁定專案",
+     "date": null,
+     "html": "<div class=\"col\"><h3>如何重新綁定專案</h3><p>當感測器增加或減少以及需要更換專案綁定時使用。(需在近端以藍芽方式連線)</p></div><div class=\"row\"><div class=\"row\"><div class=\"col\"><figure><img loading=\"lazy\" alt=\"\" src=\"https://www.netigate.com/file/service-html/17/84130042FFEF4EE487AA357ECFDF450B.jpeg\"></figure></div><div class=\"col\"><p>開啟APP Vendor版並登入帳號，選取Scan Device功能。(目前僅Android系統能下載此版本)</p></div></div><div class=\"row\"><div class=\"col\"><figure><img loading=\"lazy\" alt=\"\" src=\"https://www.netigate.com/file/service-html/17/1822CC6807A2466F8D1D2E3FBB4EC684.jpeg\"></figure></div><div class=\"col\"><p>點選需要重新綁定之Tangram主機。</p></div></div></div><div class=\"row\"><div class=\"row\"><div class=\"col\"><figure><img loading=\"lazy\" alt=\"\" src=\"https://www.netigate.com/file/service-html/17/9006DB031BA04A71ABC7308BCD276B91.jpeg\"></figure></div><div class=\"col\"><p>點選Rebind功能。</p></div></div><div class=\"row\"><div class=\"col\"><figure><img loading=\"lazy\" alt=\"\" src=\"https://www.netigate.com/file/service-html/17/DDA686B33DF942C7BA6A9EDE39682945.jpeg\"></figure></div><div class=\"col\"><p>點擊Rebind按鈕。</p></div></div></div><div class=\"row\"><div class=\"row\"><div class=\"col\"><figure><img loading=\"lazy\" alt=\"\" src=\"https://www.netigate.com/file/service-html/17/B5D5F75DA1C74599B050DFF758401D54.jpeg\"></figure></div><div class=\"col\"><p>解除綁定成功後會自動跳至此畫面，可直接選取產品對同一台Tangram主機進行綁定。</p></div></div><div class=\"row\"><div class=\"col\"><figure><img loading=\"lazy\" alt=\"\" src=\"https://www.netigate.com/file/service-html/17/19544342EB8E4D89BEBB53AEFBB3BF32.jpeg\"></figure></div><div class=\"col\"><p>選取欲綁定專案。</p></div></div></div><div class=\"row\"><div class=\"row\"><div class=\"col\"><figure><img loading=\"lazy\" alt=\"\" src=\"https://www.netigate.com/file/service-html/17/1B08B9B203B94E61A79EAA519707A436.jpeg\"></figure></div><div class=\"col\"><p>選取欲綁定Tangram 主機MAC ID。</p></div></div><div class=\"row\"><div class=\"col\"><figure><img loading=\"lazy\" alt=\"\" src=\"https://www.netigate.com/file/service-html/17/03A29C84B62144D5AA0D1882D935AB09.jpeg\"></figure></div><div class=\"col\"><p>輸入產品序號並綁定。</p></div></div></div><div class=\"row\"><div class=\"col\"><figure><img loading=\"lazy\" alt=\"\" src=\"https://www.netigate.com/file/service-html/17/5DA201AE17274BCDA140E0360791D1F3.jpeg\"></figure></div><div class=\"col\"><p>完成綁定後即可使用裝置。</p></div></div><div class=\"col\"><p><a class=\"btn\" target=\"_blank\" href=\"https://play.google.com/store/apps/details?id=tw.tangramiiot.vendor\">TANGRAM IIoT - Vendor</a></p></div>",
+     "files": []
+    },
+    {
+     "url": "https://www.netigate.com/service/tangram-iiot-vendor-app-deocument/31/設定裝置的mqtt-伺服器",
+     "title": "設定裝置的MQTT 伺服器",
+     "date": null,
+     "html": "<div class=\"col\"><h3>設定裝置的MQTT 伺服器</h3><p>可透過MQTT將收集資訊上傳至私有雲。</p></div><div class=\"row\"><div class=\"col\"><figure><img loading=\"lazy\" alt=\"\" src=\"https://www.netigate.com/file/service-html/31/8E354ADFFD854634BF5725A894CFE45F.jpeg\"></figure></div><div class=\"col\"><h3>MQTT Server</h3><p>首先確定裝置紅框三資訊。</p></div></div><div class=\"row\"><div class=\"row\"><div class=\"col\"><figure><img loading=\"lazy\" alt=\"\" src=\"https://www.netigate.com/file/service-html/31/4C3032C8821545D4B382E295F6253372.jpeg\"></figure></div><div class=\"col\"><p>點選Mqtt Settinds圖示進入設定。</p></div></div><div class=\"row\"><div class=\"col\"><figure><img loading=\"lazy\" alt=\"\" src=\"https://www.netigate.com/file/service-html/31/C941B6BD07DB4DD78E0A1378742EE7AC.jpeg\"></figure></div><div class=\"col\"><p>依據MQTT Server端資料進行設定，設定完成後始運作。</p></div></div></div>",
+     "files": []
+    },
+    {
+     "url": "https://www.netigate.com/service/tangram-iiot-vendor-app-deocument/39/cme0的gateway設定",
+     "title": "CME0的GATEWAY設定",
+     "date": null,
+     "html": "",
+     "files": []
+    }
+   ]
+  },
+  "cloud": {
+   "name": "平台相關文件",
+   "files": [],
+   "items": [
+    {
+     "url": "https://www.netigate.com/service/tangram-cloud-doc/18/建立產品類別",
+     "title": "建立產品類別",
+     "date": null,
+     "html": "<div class=\"col\"><h3>建立產品類別</h3><p>建立產品類別用以區分產品，方便建立產品。</p></div><div class=\"row\"><div class=\"col\"><figure><img loading=\"lazy\" alt=\"\" src=\"https://www.netigate.com/file/service-html/18/E71DD8B4EF164BB38AB1C120BE63CBA2.jpeg\"></figure></div><div class=\"col\"><h3>進入平台</h3><p>輸入帳號密碼並登入。</p></div></div><div class=\"row\"><div class=\"col\"><figure><img loading=\"lazy\" alt=\"\" src=\"https://www.netigate.com/file/service-html/18/5984AF0E7D374AD7988B188A99BE9FC2.jpeg\"></figure></div><div class=\"col\"><h3>進入頁面</h3><p>點選左圖紅框區均可進入新增頁面。</p></div></div><div class=\"row\"><div class=\"col\"><figure><img loading=\"lazy\" alt=\"\" src=\"https://www.netigate.com/file/service-html/18/3D62A8BA5A76486A8641C4301B80CA67.jpeg\"></figure></div><div class=\"col\"><h3>新增產品類別</h3><p>輸入產品類別資訊並建立。</p></div></div><div class=\"col\"><p><a class=\"btn\" target=\"_blank\" href=\"https://tangramiot.com/iot/\">TANGRAM IoT Cloud</a></p></div>",
+     "files": []
+    },
+    {
+     "url": "https://www.netigate.com/service/tangram-cloud-doc/19/新增產品",
+     "title": "新增產品",
+     "date": null,
+     "html": "<div class=\"col\"><h3>建立產品</h3><p>建立詳細產品資訊供用戶參考。</p></div><div class=\"row\"><div class=\"col\"><figure><img loading=\"lazy\" alt=\"\" src=\"https://www.netigate.com/file/service-html/19/E8E769D6D40A454E87EC1EF0CEBF7D96.jpeg\"></figure></div><div class=\"col\"><h3>進入平台</h3><p>輸入帳號密碼並登入。</p></div></div><div class=\"row\"><div class=\"col\"><figure><img loading=\"lazy\" alt=\"\" src=\"https://www.netigate.com/file/service-html/19/1E4AFA756493447ABFC18CAE64F994BA.jpeg\"></figure></div><div class=\"col\"><h3>進入頁面</h3><p>點選左圖紅框區均可進入新增頁面。</p></div></div><div class=\"row\"><div class=\"col\"><figure><img loading=\"lazy\" alt=\"\" src=\"https://www.netigate.com/file/service-html/19/DC7C6E10209349C8A0D0D49FD0A5509B.jpeg\"></figure></div><div class=\"col\"><h3>建立產品</h3><p>輸入產品相關資訊並建立。</p></div></div><div class=\"col\"><p><a class=\"btn\" target=\"_blank\" href=\"https://tangramiot.com/iot/\">TANGRAM IoT Cloud</a></p></div>",
+     "files": []
+    },
+    {
+     "url": "https://www.netigate.com/service/tangram-cloud-doc/20/新增感測器定義檔",
+     "title": "新增感測器定義檔",
+     "date": null,
+     "html": "<div class=\"col\"><h3>新增感測器定義檔<br></h3><p>根據Tangram主機所安裝之感測器建立定義檔。</p></div><div class=\"row\"><div class=\"col\"><figure><img loading=\"lazy\" alt=\"\" src=\"https://www.netigate.com/file/service-html/20/961EA221C13F410EA5CA23ABDF091DE9.jpeg\"></figure></div><div class=\"col\"><h3>進入平台</h3><p>輸入帳號密碼並登入。</p></div></div><div class=\"row\"><div class=\"col\"><figure><img loading=\"lazy\" alt=\"\" src=\"https://www.netigate.com/file/service-html/20/D4878E515A9443EA8848C64FCDF56EEA.jpeg\"></figure></div><div class=\"col\"><h3>進入頁面</h3><p>點選左圖紅框區均可進入新增頁面。</p></div></div><div class=\"row\"><div class=\"col\"><figure><img loading=\"lazy\" alt=\"\" src=\"https://www.netigate.com/file/service-html/20/8E8B42178F4547CA9FE4BE43F09F8CAE.jpeg\"></figure></div><div class=\"col\"><h3>設定定義檔</h3><p>先選取Tangram版號，輸入定義檔名稱並選取外接感測器通訊介面，最後加入感測器資料。</p></div></div><div class=\"row\"><div class=\"col\"><figure><img loading=\"lazy\" alt=\"\" src=\"https://www.netigate.com/file/service-html/20/E7398E3D95614A3CBB6123A639FE1ADA.jpeg\"></figure></div><div class=\"col\"><h3>編輯資料</h3><p>依需求編輯感測器附屬資料並儲存。</p></div></div><div class=\"col\"><p><a class=\"btn\" target=\"_blank\" href=\"https://tangramiot.com/iot/\">TANGRAM IoT Cloud</a></p></div>",
+     "files": []
+    },
+    {
+     "url": "https://www.netigate.com/service/tangram-cloud-doc/21/建立專案",
+     "title": "建立專案",
+     "date": null,
+     "html": "<div class=\"col\"><h3>建立專案</h3><p>綁定Tangram須建立對應的專案，建立後也方便查看資料。</p></div><div class=\"row\"><div class=\"col\"><figure><img loading=\"lazy\" alt=\"\" src=\"https://www.netigate.com/file/service-html/21/34C580FE280046589D01DF6E5D8B587D.jpeg\"></figure></div><div class=\"col\"><h3>進入平台</h3><p>輸入帳號密碼並登入。</p></div></div><div class=\"row\"><div class=\"col\"><figure><img loading=\"lazy\" alt=\"\" src=\"https://www.netigate.com/file/service-html/21/ED72E347A1C94AA6B5C04538E8C5F5E0.jpeg\"></figure></div><div class=\"col\"><h3>進入頁面</h3><p>點選左圖紅框區均可進入新增頁面。</p></div></div><div class=\"row\"><div class=\"col\"><figure><img loading=\"lazy\" alt=\"\" src=\"https://www.netigate.com/file/service-html/21/DC85C614B49D425D812766C7D2250ED5.jpeg\"></figure></div><div class=\"col\"><h3>建立專案</h3><p>選取產品及感測器定義檔後輸入專案名稱及相關資料即可。</p></div></div><div class=\"col\"><p><a class=\"btn\" target=\"_blank\" href=\"https://tangramiot.com/iot/\">TANGRAM IoT Cloud</a></p></div>",
+     "files": []
+    },
+    {
+     "url": "https://www.netigate.com/service/tangram-cloud-doc/22/告警設置",
+     "title": "告警設置",
+     "date": null,
+     "html": "<div class=\"col\"><h3>設置告警</h3><p>可依據使用者需求自行設置告警閥值。</p></div><div class=\"row\"><div class=\"col\"><figure><img loading=\"lazy\" alt=\"\" src=\"https://www.netigate.com/file/service-html/22/8D40FB0899F941E5BD4A59563285B825.jpeg\"></figure></div><div class=\"col\"><h3>進入平台</h3><p>輸入帳號密碼並登入。</p></div></div><div class=\"row\"><div class=\"col\"><figure><img loading=\"lazy\" alt=\"\" src=\"https://www.netigate.com/file/service-html/22/40FB90F761B4408285948D812A12A70E.jpeg\"></figure></div><div class=\"col\"><h3>進入頁面</h3><p>點選左圖紅框區均可進入新增頁面。</p></div></div><div class=\"row\"><div class=\"col\"><figure><img loading=\"lazy\" alt=\"\" src=\"https://www.netigate.com/file/service-html/22/344AA31F70A04B0E920B4346E9A372B4.jpeg\"></figure></div><div class=\"col\"><h3>設定告警規則</h3><p>可依使用者需求自行設定。</p></div></div><div class=\"col\"><p><a class=\"btn\" target=\"_blank\" href=\"https://tangramiot.com/iot/\">TANGRAM IoT Cloud</a></p></div>",
+     "files": []
+    },
+    {
+     "url": "https://www.netigate.com/service/tangram-cloud-doc/27/查詢感測器資料",
+     "title": "查詢感測器資料",
+     "date": null,
+     "html": "<div class=\"col\"><h3>查詢感測器資料</h3><p>平台上可查詢感測器自安裝完成後所有資料。</p></div><div class=\"row\"><div class=\"col\"><figure><img loading=\"lazy\" alt=\"\" src=\"https://www.netigate.com/file/service-html/27/ADB838B4C20D45E6BA759B03B47104E9.jpeg\"></figure></div><div class=\"col\"><h3>進入平台</h3><p>輸入帳號密碼並登入。</p></div></div><div class=\"row\"><div class=\"col\"><figure><img loading=\"lazy\" alt=\"\" src=\"https://www.netigate.com/file/service-html/27/CE8BD0D6BA1949E6A59FE4582C71BCB7.jpeg\"></figure></div><div class=\"col\"><h3>進入專案頁面</h3><p>點選左圖紅框區均可進入專案頁面後，選取欲查詢專案之代碼或名稱。</p></div></div><div class=\"row\"><div class=\"col\"><figure><img loading=\"lazy\" alt=\"\" src=\"https://www.netigate.com/file/service-html/27/D4A1CE29BB544FA69938C970B33B4E1C.jpeg\"></figure></div><div class=\"col\"><h3>進入感測器頁面</h3><p>點選裝置名稱(紅框區)可進入感測器頁面。</p></div></div><div class=\"row\"><div class=\"col\"><figure><img loading=\"lazy\" alt=\"\" src=\"https://www.netigate.com/file/service-html/27/8C259EBD27134D4D9DC9FB15D62A52A3.jpeg\"></figure></div><div class=\"col\"><h3>即時數據</h3><p>此頁面為感測器上傳即時數據，點選歷史資料(紅框區)即可查看感測器歷史紀錄。</p></div></div><div class=\"row\"><div class=\"col\"><figure><img loading=\"lazy\" alt=\"\" src=\"https://www.netigate.com/file/service-html/27/A7A08D4F4011459D828D650734F39F39.jpeg\"></figure></div><div class=\"col\"><h3>設定範圍</h3><p>選取欲查詢範圍後點擊查詢即會出現開始時間後500筆資料，點擊查詢右方圖示則轉換成折線圖。</p></div></div><div class=\"row\"><div class=\"col\"><figure><img loading=\"lazy\" alt=\"\" src=\"https://www.netigate.com/file/service-html/27/587C81538F234BD6954061FCF09AC39F.jpeg\"></figure></div><div class=\"col\"><h3>查看數據</h3><p>滑鼠置於折線圖中可觀看該點感測資料。</p></div></div>",
+     "files": []
+    },
+    {
+     "url": "https://www.netigate.com/service/tangram-cloud-doc/37/裝置感測器資料下載",
+     "title": "裝置感測器資料下載",
+     "date": null,
+     "html": "<div class=\"col\"><h3>裝置感測器資料下載</h3><p>可將感測器資料下載用以數據研究。</p></div><div class=\"row\"><div class=\"col\"><figure><img loading=\"lazy\" alt=\"\" src=\"https://www.netigate.com/file/service-html/37/E63644FA12B54B5DB4A77AD9C75F6314.jpeg\"></figure></div><div class=\"col\"><h3>進入平台</h3><p>輸入帳號密碼並登入。</p></div></div><div class=\"row\"><div class=\"col\"><figure><img loading=\"lazy\" alt=\"\" src=\"https://www.netigate.com/file/service-html/37/E9F490F3A1DD4835A66F7792E6C69DE2.jpeg\"></figure></div><div class=\"col\"><h3>進入專案頁面</h3><p>點選左圖紅框區均可進入專案頁面後，選取欲查詢專案之代碼或名稱。</p></div></div><div class=\"row\"><div class=\"col\"><figure><img loading=\"lazy\" alt=\"\" src=\"https://www.netigate.com/file/service-html/37/621BA4CCFC6A4071AC1797298BA1226A.jpeg\"></figure></div><div class=\"col\"><h3>進入感測器頁面</h3><p>點選裝置名稱(紅框區)可進入感測器頁面。</p></div></div><div class=\"row\"><div class=\"col\"><figure><img loading=\"lazy\" alt=\"\" src=\"https://www.netigate.com/file/service-html/37/0972B157D5BF4B719496D14F5080D97E.jpeg\"></figure></div><div class=\"col\"><h3>感測器歷史紀錄</h3><p>點選歷史資料(紅框區)可進入感測器歷史紀錄頁面。</p></div></div><div class=\"row\"><div class=\"col\"><figure><img loading=\"lazy\" alt=\"\" src=\"https://www.netigate.com/file/service-html/37/9182D4F73E6F403F8281D861518AD60E.jpeg\"></figure></div><div class=\"col\"><h3>設定範圍並下載</h3><p>選取欲查詢範圍後點擊查詢即會出現開始時間後500筆資料，點擊下方匯出CSV即可下載。</p></div></div>",
+     "files": []
+    }
+   ]
+  },
+  "installation": {
+   "name": "硬體安裝與操作",
+   "files": [],
+   "items": [
+    {
+     "url": "https://www.netigate.com/service/iot-device-installation-setup/28/cej0電池更換",
+     "title": "CEJ0電池更換",
+     "date": null,
+     "html": "<div class=\"col\"><h3>CEJ0電池更換</h3><p>電池電量不足需更換時，按此步驟更換。</p></div><div class=\"row\"><div class=\"col\"><figure><img loading=\"lazy\" alt=\"\" src=\"https://www.netigate.com/file/service-html/28/F9ABCAAC95214AEDBAD4B68BD031DD49.jpeg\"></figure></div><div class=\"col\"><p>卸下上方四顆螺絲。</p></div></div><div class=\"row\"><div class=\"col\"><figure><img loading=\"lazy\" alt=\"\" src=\"https://www.netigate.com/file/service-html/28/6C7832CE7B6E497084278F59EAB02A5B.jpeg\"></figure></div><div class=\"col\"><p>取下底座，透過本體標籤右下方凹槽將上下兩物件拆開。</p></div></div><div class=\"row\"><div class=\"col\"><figure><img loading=\"lazy\" alt=\"\" src=\"https://www.netigate.com/file/service-html/28/AB840995D62E422CB6E67CAB6A55549A.jpeg\"></figure></div><div class=\"col\"><p>拆解後更換電池，電池正極面朝上。(電池輕放即可，不可用力擠壓)</p></div></div><div class=\"row\"><div class=\"col\"><figure><img loading=\"lazy\" alt=\"\" src=\"https://www.netigate.com/file/service-html/28/6C6B6D74C220427AB7EE864D4A3D001E.jpeg\"></figure></div><div class=\"col\"><p>將機體依反向步驟組裝即可。</p></div></div>",
+     "files": []
+    },
+    {
+     "url": "https://www.netigate.com/service/iot-device-installation-setup/29/cej0喚醒",
+     "title": "CEJ0喚醒",
+     "date": null,
+     "html": "<div class=\"col\"><h3>CEJ0喚醒</h3><p>可使裝置甦醒用以連接或進入深度睡眠以省電。</p></div><div class=\"row\"><div class=\"col\"><figure><img loading=\"lazy\" alt=\"\" src=\"https://www.netigate.com/file/service-html/29/1FAF315E6A7A4A3B8BBF0A11396282C9.jpeg\"></figure></div><div class=\"col\"><h3>深度睡眠喚醒</h3><p>先用磁鐵靠近CEJ0 (紅色區塊)進行喚醒程序 ，狀態為約5秒慢閃綠燈。(淺睡眠將於每次亮燈時進行資料捉取與異常偵測)&#160;</p></div></div><div class=\"row\"><div class=\"col\"><figure><img loading=\"lazy\" alt=\"\" src=\"https://www.netigate.com/file/service-html/29/985E8EAC6C8444BBB6EECE00F9893625.jpeg\"></figure></div><div class=\"col\"><h3>進入深度睡眠 </h3><p>用磁鐵靠近CEJ0 (紅色區塊) 10 秒 ，移開後狀態由綠燈常亮變為燈滅。(深度睡眠後將不作任何感測及異常偵測)</p></div></div>",
+     "files": []
+    }
+   ]
+  },
+  "edm": {
+   "name": "EDM",
+   "files": [],
+   "items": [
+    {
+     "url": "https://www.netigate.com/service/tangram-iot-edm/40/tangram-edm",
+     "title": "TANGRAM EDM",
+     "date": null,
+     "html": "<div class=\"row\"><div class=\"col\"><figure><a href=\"https://www.netigate.com/file-download/service/42132D6F-A6C3-49FE-94F7-CF0F99EFB0EE\"><img loading=\"lazy\" alt=\"\" src=\"https://www.netigate.com/file/service-html/40/C6CBCBD3301E4506A682D2CEAD750CE4.jpeg\"></a></figure><p><a href=\"https://www.netigate.com/file-download/service/42132D6F-A6C3-49FE-94F7-CF0F99EFB0EE\">IOT&#160;物聯網平台DM</a></p></div><div class=\"col\"><figure><a href=\"https://www.netigate.com/file-download/service/BD93713C-EBDB-4A81-BCE1-F328793C267F\"><img loading=\"lazy\" alt=\"\" src=\"https://www.netigate.com/file/service-html/40/A324BC6EE35A4463BF26BBDC83E65C94.jpeg\"></a></figure><p><a href=\"https://www.netigate.com/file-download/service/BD93713C-EBDB-4A81-BCE1-F328793C267F\">EMS&#160;能源管理 DM</a></p></div><div class=\"col\"><figure><a href=\"https://www.netigate.com/file-download/service/8C5B3706-04BC-45B8-82E5-D51A6B91A201\"><img loading=\"lazy\" alt=\"\" src=\"https://www.netigate.com/file/service-html/40/F34EE9574F1A403AB90F9F00BCB407B2.jpeg\"></a></figure><p><a href=\"https://www.netigate.com/file-download/service/8C5B3706-04BC-45B8-82E5-D51A6B91A201\">EMS AI&#160;智慧分析 DM</a></p></div></div><div class=\"row\"><div class=\"col\"><figure><a href=\"https://www.netigate.com/file-download/service/EE8416B9-4FBE-4B3A-A4CE-0BB84F02D32F\"><img loading=\"lazy\" alt=\"\" src=\"https://www.netigate.com/file/service-html/40/5F2DFEBEDBA04F0CB1777290D1685C92.jpeg\"></a></figure><p><a href=\"https://www.netigate.com/file-download/service/EE8416B9-4FBE-4B3A-A4CE-0BB84F02D32F\">網聯IOT DM</a></p></div><div class=\"col\"><figure><a href=\"https://www.netigate.com/file-download/service/376C8DDF-3BD2-4FBA-A88A-7475E9F3CC30\"><img loading=\"lazy\" alt=\"\" src=\"https://www.netigate.com/file/service-html/40/20B63D04C16D49B99904C2A87C417712.jpeg\"></a></figure><p><a href=\"https://www.netigate.com/file-download/service/376C8DDF-3BD2-4FBA-A88A-7475E9F3CC30\">網聯IOT結合AI&#160;解決方案</a></p></div><div class=\"col\"><figure><a href=\"https://www.netigate.com/file-download/service/C52C92D3-863F-44AE-877C-8375CE9E5DF4\"><img loading=\"lazy\" alt=\"\" src=\"https://www.netigate.com/file/service-html/40/B366A46507C54539BA546193CA531717.jpeg\"></a></figure><p><a href=\"https://www.netigate.com/file-download/service/C52C92D3-863F-44AE-877C-8375CE9E5DF4\">生成式地端AI解決方案</a></p></div></div><div class=\"row\"><div class=\"col\"><figure><a href=\"https://www.netigate.com/file-download/service/2E30D128-2D07-44CA-99F7-75EAE1A7658E\"><img loading=\"lazy\" alt=\"\" src=\"https://www.netigate.com/file/service-html/40/B1F88346C2C942E888DDD22105B4B922.jpeg\"></a></figure><p><a href=\"https://www.netigate.com/file-download/service/2E30D128-2D07-44CA-99F7-75EAE1A7658E\">震動應用於流體轉速偵測</a></p></div><div class=\"col\"><figure><a href=\"https://www.netigate.com/file-download/service/A4D95D11-D84A-4383-9E43-F52547C762EC\"><img loading=\"lazy\" alt=\"\" src=\"https://www.netigate.com/file/service-html/40/8328F5FDB01B4C9AB921DC377502BBDE.jpeg\"></a></figure><p><a href=\"https://www.netigate.com/file-download/service/A4D95D11-D84A-4383-9E43-F52547C762EC\">完整DM</a></p></div><div class=\"col\"><figure><a href=\"https://www.netigate.com/file-download/service/AD3CE7E7-F344-4FA0-9336-A164E2B41992\"><img loading=\"lazy\" alt=\"\" src=\"https://www.netigate.com/file/service-html/40/A050214BD201444B811A3DB5E4124614.jpeg\"></a></figure><p><a href=\"https://www.netigate.com/file-download/service/AD3CE7E7-F344-4FA0-9336-A164E2B41992\">碳排監控解決方案</a></p></div></div>",
+     "files": []
+    }
+   ]
+  }
+ },
+ "news": [
+  {
+   "url": "https://www.netigate.com/info/news/38/2026-10-05/2026台中ai應用暨智慧製造展參展",
+   "title": "2026台中AI應用暨智慧製造展參展",
+   "date": "2026-10-05",
+   "html": "<div class=\"col\"><p>2026台中AI應用暨智慧製造展於10月4日圓滿落幕。國內空壓機領導大廠「宣鑫企業有限公司」攜手工業物聯網專家「網聯科技股份有限公司」共同參展，展現傳統動力設備結合前瞻物聯網與人工智慧（AI）技術的落地成果，為製造業邁向智慧轉型與節能減碳提供具體解方，現場吸引眾多業界買家與專家熱烈交流。<br><br>空壓機素有「製造業第四大公用動力」之稱，耗電量佔廠房營運成本極大比重。宣鑫企業長年專注於高效能、高穩定性空壓系統研發與製造；為響應全球智慧製造與ESG淨零趨勢，宣鑫與網聯科技深化合作，藉由網聯自主研發的「tangramIOT」智慧聯網設備，全面打通底層設備數據串接。<br><br>展會期間，雙方展示了整合 tangramIOT 數據採集、邊緣運算至雲端平台的整套智慧監控架構：</p><ul><li>精準設備數據採集：透過 tangramIOT 模組，即時擷取空壓機運轉壓力、流量、振動、溫度與能耗等關鍵參數。</li><li>雲端邊緣協同平台：數據即時加密回傳至雲端管理平台，實現多設備、跨廠區集中可視化監控。</li><li>AI 智慧預測與節能維運：導入 AI 演算法進行即時能耗分析、故障早期預警與健康診斷，協助工廠避免非預期停機，同時優化供氣效能以大幅降低碳排。</li></ul></div><div class=\"col\"><p>宣鑫企業表示，製造業面臨數位轉型與碳定價雙重壓力，單純提升機械效率已不足以滿足市場需求。透過與網聯科技的跨域結合，宣鑫空壓機從硬體供應升級為具備「智慧大腦」的整合方案，讓產線管理者無論身在何處，皆能一手掌握設備健康狀態與能源消耗曲線。<br><br>網聯科技指出，移動型智慧工業物聯網閘道器TANGRAM 具備高相容性與快速部署特性，搭配雲端 AI 技術，能夠大幅降低傳統工廠導入物聯網的門檻與成本。本次與宣鑫企業的緊密合作，正是OT（營運技術）與IT（資訊技術）深度融合的最佳範例。<br><br>未來，雙方將持續推動更多產業垂直應用，結合AI自主調控與碳足跡追蹤功能，協助台灣及全球製造業建構高效率、低能耗的次世代智慧工廠。</p><br></div>",
+   "files": [],
+   "thumb": null,
+   "teaser": "宣鑫企業攜手網聯科技亮相2026台中智慧製造展 AI賦能空壓機打造綠色智慧工廠新標竿"
+  },
+  {
+   "url": "https://www.netigate.com/info/news/22/2022-02-16/will-see-you-soon-at-timtos-x-tmts-2022",
+   "title": "Will see you soon at TIMTOS x TMTS 2022",
+   "date": "2022-02-16",
+   "html": "<div class=\"col\"><p>2022 #TIMTOSxTMTS工具機聯展 將在2/21(一)～2/26(六) 10點~18點隆重登場拉🎊<br>歡迎各位蒞臨參觀以下夥伴攤位了解TNAGRAM 和 SquareONE的相關實際應用唷🎉🎉</p></div><div class=\"col\"><figure><img loading=\"lazy\" alt=\"\" src=\"https://www.netigate.com/file/info-html/22/07E7656CDDA8463F887774291EF8D6DB.jpeg\"></figure></div>",
+   "files": [],
+   "thumb": null,
+   "teaser": "網聯科技參展 2022 TIMTOS 工具機聯展，歡迎各位蒞臨參觀以下夥伴攤位了解TNAGRAM 和 SquareONE的相關實際應用．"
+  }
+ ],
+ "newsList": [
+  {
+   "href": "https://www.netigate.com/info/news/38/2026-10-05/2026%E5%8F%B0%E4%B8%ADai%E6%87%89%E7%94%A8%E6%9A%A8%E6%99%BA%E6%85%A7%E8%A3%BD%E9%80%A0%E5%B1%95%E5%8F%83%E5%B1%95",
+   "title": "2026台中AI應用暨智慧製造展參展",
+   "date": "2026-10-05",
+   "thumb": null,
+   "teaser": "宣鑫企業攜手網聯科技亮相2026台中智慧製造展 AI賦能空壓機打造綠色智慧工廠新標竿"
+  },
+  {
+   "href": "https://www.ctee.com.tw/news/20231120701711-431202",
+   "title": "網聯科技推出「Tangram 碳排放自動偵測監控 SaaS 解決方案」",
+   "date": "2023-11-20",
+   "thumb": null,
+   "teaser": "用 AIoT 技術，協助金屬、塑膠、熱處理等產業，邁向數位綠能雙軌轉型"
+  },
+  {
+   "href": "https://www.bnext.com.tw/article/72210/microsoft_tornos",
+   "title": "網聯科技攜手微軟 ，為瑞士百年大廠托納斯加速機台智慧轉型",
+   "date": "2023-04-26",
+   "thumb": null,
+   "teaser": "瑞士托納斯集團為全球走心式車床和多軸車床領導者之一，以品質、精度、耐用性和安全性著稱，產品聚焦在汽車、電子、高階鐘錶與醫療等高精密零件製造等領域，並提供客製化方案。為推動工業4.0數位轉型，在台灣微軟與經濟部技術處共同成立的物聯網卓越中心協助下，整合網聯科技 TANGRAM 工業物聯網解決方案，共同打造智慧複合走心式車床，為台灣精密機械產業的智慧升級寫下成功的一頁。"
+  },
+  {
+   "href": "https://www.netigate.com/info/news/22/2022-02-16/will-see-you-soon-at-timtos-x-tmts-2022",
+   "title": "Will see you soon at TIMTOS x TMTS 2022",
+   "date": "2022-02-16",
+   "thumb": null,
+   "teaser": "網聯科技參展 2022 TIMTOS 工具機聯展，歡迎各位蒞臨參觀以下夥伴攤位了解TNAGRAM 和 SquareONE的相關實際應用．"
+  },
+  {
+   "href": "https://buzzorange.com/techorange/2022/01/20/taya_microsoft_aiot/",
+   "title": "「模組化」AIoT 系統讓產線OT 數據發聲",
+   "date": "2022-01-20",
+   "thumb": null,
+   "teaser": "網聯科技助力大雅廚具實現傳產轉型，應對客製化需求，提升生產效率與裝修協作。我們以AIoT技術與模組化IoT平台為核心，解決產線非預期性停機問題，實現預知維護保養，同時結合IT創新「服務與工程管理系統」確保裝修順利如期交屋。進一步推動製造業數位轉型。"
+  },
+  {
+   "href": "https://www.limedia.tw/tech/22350/",
+   "title": "微軟 2021 亞太技術年會登場邀請網聯科技等夥伴分享在後疫時代所面臨的全新挑戰",
+   "date": "2021-08-11",
+   "thumb": null,
+   "teaser": "參加DevDays Asia亞太技術年會，了解網聯科技如何協助產業數位轉型和應對後疫時代挑戰，以微軟Azure平台與TANGRAM IoT解決方案驅動創新與國際競爭力。"
+  }
+ ],
+ "about": [
+  {
+   "url": "https://www.netigate.com/about/about-tangram",
+   "title": "網聯科技",
+   "date": null,
+   "html": "<div class=\"col\"><h2>您值得信賴的物聯網合作夥伴 </h2></div><div class=\"col\"><hr></div><div class=\"row\"><div class=\"col\"><figure><img loading=\"lazy\" alt=\"\" src=\"https://www.netigate.com/file/about-html/6/114C3528158341F890DDD5255A14AF5D.jpeg\"></figure></div><div class=\"col\"><p>TANGRAM 工具機物聯網聯盟是由一群工具機零組件製造商聯合成，並進一步於107年09月06日成立網聯科技。是一個無排他性，開放架構的物聯網聯盟，結合產官學研等相關資通訊人才組成的團隊，期望解決工具機跨領域不同階層整合問題。針對中小企業廠商積極進行數位轉型，TANGRAM將快速融入工業產品，創造下一世代價值。以及創造TANGRAM品牌，並推出一系列相關物聯網商品，因此TANGRAM也是產品、制定標準化通訊協定與系統架構，希望塑造一個共同財概念為台灣物聯網盡一份心力。 </p></div></div><div class=\"col\"><hr></div><div class=\"row\"><div class=\"col\"><h3>Values</h3></div><div class=\"col\"><h3>技術深厚</h3><p>兼具軟、硬、韌體、平台和App的垂直整合能力，再加上創辦人十餘年豐厚的產業背景，網聯科技不僅具備自主研發和客製化的優勢，更增加了設計彈性，提升附加價值</p></div><div class=\"col\"><h3>無排他性</h3><p>TANGRAM解決方案著重生態系建立，目前由於創辦人本業為工具機相關產業，故從工具機生態系著手，並積極推向民生商用設備、冷鏈物流設備及智慧農業科技等，可滿足不同應用的市場需求 </p></div></div><div class=\"row\"><div class=\"col\"><h3>創新思維 </h3><p>科技日新月異，TANGRAM與時俱進，了解產業痛點並結合IT+OT解決能力，提出最佳解決方案 </p></div><div class=\"col\"><h3>End to End </h3><p>高度整合軟硬體為核心技術能力，包含感測器、智慧載具、APP、雲端平台，並搭配27種功能模組，使物聯網更簡單了 </p></div></div><div class=\"col\"><hr></div><div class=\"col\"><h2>Milestones</h2></div><div class=\"col\"><div class=\"row\"><div class=\"col\"><p><b>2021/08</b></p></div><div class=\"row\"><div class=\"col\"><h3>入選中華電信5G加速器</h3><p>目前已整合 WiFi/BLE/NB-IoT/Cat.M1 等通訊技術，後續積極整合5G 架構相關產品與服務，因此期望能攜手中華電信 5G 加速器，發展 5G＋人工智慧物聯網各式應用。</p></div><div class=\"col\"><figure><img loading=\"lazy\" alt=\"\" src=\"https://www.netigate.com/file/about-html/6/58FC09B27E1A478BB32D92F8D8EA0604.jpeg\"></figure></div></div></div><div class=\"row\"><div class=\"col\"><p><b>2021/03</b></p></div><div class=\"row\"><div class=\"col\"><h3>入選資誠第三屆創業成長加速器</h3><p>透過與PwC 資源整合，邁向嶄新且更具規模化的經營之路，也已於2021年初完成天使輪募資。</p></div><div class=\"col\"><figure><img loading=\"lazy\" alt=\"\" src=\"https://www.netigate.com/file/about-html/6/56119EA4FC1841739FA4ABCC411772AD.jpeg\"></figure></div></div></div><div class=\"row\"><div class=\"col\"><p><b>2020/12</b></p></div><div class=\"row\"><div class=\"col\"><h3>智慧工廠OpenHouse </h3><p>與鴻海集團、鼎新電腦、豪力輝等多家垂直整合解決方案提供廠商共同展出在實際加工場域如何應用物聯網解決現場問題。</p></div><div class=\"col\"><figure><img loading=\"lazy\" alt=\"\" src=\"https://www.netigate.com/file/about-html/6/8EC07BAF01D64057BB8B985A4FF59530.jpeg\"></figure></div></div></div><div class=\"row\"><div class=\"col\"><p><b>2020/10</b></p></div><div class=\"row\"><div class=\"col\"><h3>入選微軟新創二期</h3><p>與微軟全球加速器平台合作，將微軟物聯網創新中心及其公司Azure的資源引入，幫助提升團隊整體實力。</p></div><div class=\"col\"><figure><img loading=\"lazy\" alt=\"\" src=\"https://www.netigate.com/file/about-html/6/18BE0D56B013477D8291D1F13565B0D7.jpeg\"></figure></div></div></div><div class=\"row\"><div class=\"col\"><p><b>2019/10</b></p></div><div class=\"row\"><div class=\"col\"><h3>AMTS展覽</h3><p>22家廠商聯合IT+OT，展出TANGRAM應用，並提出AR維修應用服務平台。</p></div><div class=\"col\"><figure><img loading=\"lazy\" alt=\"\" src=\"https://www.netigate.com/file/about-html/6/3C5E9DA1851049A1A288034E9AD967E4.jpeg\"></figure></div></div></div><div class=\"row\"><div class=\"col\"><p><b>2019/03</b></p></div><div class=\"row\"><div class=\"col\"><h3>TIMTOS展覽</h3><p>聯合13家廠商一同展出新產品，並嵌入於18種零組件應用，為網聯科技第一個里程碑。</p></div><div class=\"col\"><figure><img loading=\"lazy\" alt=\"\" src=\"https://www.netigate.com/file/about-html/6/33494A62949E417EBC5E1593C1950B65.jpeg\"></figure></div></div></div><div class=\"row\"><div class=\"col\"><p><b>2019/03</b></p></div><div class=\"row\"><div class=\"col\"><h3>第二次聯盟會議<br>參與家數：22家<br></h3><p>進行TANGRAM-prototype開發與測試應用。<br>系統具備三種無線通訊、二種供電方式支援13種以上感測資料。<br>支援不同上位裝置包含IPC、PLC、手機、伺服器與平台。<br>提出無線多對多系統架構。</p></div><div class=\"col\"><figure><img loading=\"lazy\" alt=\"\" src=\"https://www.netigate.com/file/about-html/6/D5790A4ED3E7436D8D0242087C6A9BF0.jpeg\"></figure></div></div></div><div class=\"row\"><div class=\"col\"><p><b>2019/03</b></p></div><div class=\"row\"><div class=\"col\"><h3>第一次聯盟會議<br>參與家數：12家<br></h3><p>完成感測模組規格與需求資料收集。<br>制定TANGRAM硬體與軟體格式與規範架構，實現TANGRAM硬體電路。</p></div><div class=\"col\"><figure><img loading=\"lazy\" alt=\"\" src=\"https://www.netigate.com/file/about-html/6/A3689E034DB14BEAB6B88B93F6EFCA7A.jpeg\"></figure></div></div></div><div class=\"row\"><div class=\"col\"><p><b>2019/03</b></p></div><div class=\"col\"><h3>創立聯盟<br>參與家數：6家<br></h3><p>由力碩及豪力輝兩家發起，結合六家零組件廠商，參考德國工業展產學研協會模式，提出工具機物聯網架構。<br>整合學術與法人能量進行技術支援開發。</p></div></div></div>",
+   "files": [],
+   "slug": "about-tangram"
+  },
+  {
+   "url": "https://www.netigate.com/about/agentbrand",
+   "title": "其他品牌代理",
+   "date": null,
+   "html": "<div class=\"col\"><p>網聯科技代理兩大國際品牌——Tiliter 與 Pipedrive，協助企業提升營運效率與智慧化程度。Tiliter 為澳洲新創，專注於AI影像辨識技術，廣泛應用於零售秤重、自助結帳與場域監控，實現快速、無條碼商品識別。Pipedrive 則是來自美國的 CRM 軟體，提供可視化銷售流程與自動化功能，深受全球中小企業青睞。透過整合這兩項產品，網聯科技協助客戶從現場數據收集到業務管理全面數位轉型，並提供在地化導入與技術支援服務。</p></div><div class=\"row\"><div class=\"col\"><figure><a target=\"_blank\" href=\"https://www.tiliter.com/\"><img loading=\"lazy\" alt=\"\" src=\"https://www.netigate.com/file/about-html/20/A176AE76759C410DB19D1851BC67C294.jpeg\"></a></figure></div><div class=\"col\"><h3>Tiliter</h3><p>創立時間：​2017 年<br>總部：​澳洲雪梨<br>全球據點：​除了澳洲外，Tiliter 也在德國慕尼黑和美國紐約設有辦公室，服務遍及 9 個國家<br><br>主要優勢包括：<br>能夠快速識別新鮮蔬果、麵包等，應用於零售自助結帳與秤重系統。<br><b>高速識別：</b>​在不到 1 秒內準確識別商品，準確率超過 99%。<br><b>降低人為錯誤與損耗：​</b>有效防止錯誤輸入與潛在的偷竊行為。<br><b>減少塑膠包裝：</b>​透過無需條碼的識別技術，協助零售商減少對塑膠包裝的依賴。<br><b>即插即用：</b>​可輕鬆整合至現有的 POS 系統，無需大幅更改 IT 架構。<br><br>Tiliter 的技術已被多家大型零售商採用<br>Woolworths：​澳洲最大的連鎖超市之一，在其 1,100 家門市中導入 Tiliter 的 AI 技術。 <br>Countdown：​紐西蘭的主要超市連鎖品牌。 <br>Westside Market：​美國紐約的零售商</p></div></div><div class=\"row\"><div class=\"col\"><h3>pipedrive</h3><p>創立時間：​2010 年<br>總部：​美國紐約市<br>全球據點：​在歐洲和美國設有多個辦公室，包括塔林、塔圖、里斯本、倫敦、布拉格、柏林、都柏林、里加，以及佛羅里達州的聖彼得堡等地<br><br>​<b>可視化銷售流程：</b>​透過拖放式的界面，清晰呈現銷售管道的每個階段，便於追蹤和管理。<br><b>自動化工作流程：​</b>自動化重複性任務，如跟進提醒、任務分配等，提升團隊效率。<br><b>強大的報告與分析功能：</b>​提供可自訂的銷售報告和預測，協助企業做出數據驅動的決策。<br><b>廣泛的整合能力：</b>​支援超過 400 種第三方應用程式的整合，包括 Gmail、Outlook、Slack、Zoom 等，擴展功能性。<br><b>行動應用支援：​</b>提供 iOS 和 Android 的行動應用程式，讓銷售人員隨時隨地管理客戶關係。 ​</p></div><div class=\"col\"><figure><a target=\"_blank\" href=\"https://app.pipedrive.com/affiliate/pdp-netigate?utm_content=copy_text&utm_medium=partners_program&utm_source=NETIGATE&utm_term=pdp-netigate\"><img loading=\"lazy\" alt=\"\" src=\"https://www.netigate.com/file/about-html/20/9260CEAAD0CD461BB7F41B789F87777F.jpeg\"></a></figure></div></div>",
+   "files": [],
+   "slug": "agentbrand"
+  },
+  {
+   "url": "https://www.netigate.com/about/tangramiot",
+   "title": "經銷夥伴服務中心",
+   "date": null,
+   "html": "<div class=\"row\"><div class=\"col\"><figure><img loading=\"lazy\" alt=\"經銷夥伴服務中心\" src=\"https://www.netigate.com/file/about-html/2/5EE72C373DD6401391D4EF5FED5A0AFC.jpeg\"></figure></div><div class=\"col\"><p>經銷商需要登入 Tangram AIoT 系統操作，請<a target=\"_blank\" href=\"https://www.tangramaiot.com/#/login\">點此登入</a>。 <br>如果有興趣加入經銷夥伴的行列，歡迎寫信到 support@netigate.com。</p></div></div>",
+   "files": [],
+   "slug": "tangramiot"
+  },
+  {
+   "url": "https://www.netigate.com/about/cooperation",
+   "title": "合作模式",
+   "date": null,
+   "html": "<div class=\"row\"><div class=\"col\"><h3>B2B2C</h3><p>整機由各個零部件組構成，由下而上建立完整的生態系</p><p>設備製造廠<br>零組件製造廠&#160;</p><p>還有更多..</p><p><a class=\"btn\" href=\"https://www.netigate.com/contact-us\">Contact Us</a></p></div><div class=\"col\"><h3>B2C&#160;<br></h3><p>技術領域完整及發展面向規模化，也朝向其他產業設備整合</p><p>零售業<br>物流業<br>農牧業<br>商用設備<br>大眾公共設施</p><p>還有更多..</p><p><a class=\"btn\" href=\"https://www.netigate.com/contact-us\">CONTACT US</a></p></div><div class=\"col\"><h3>B2S2C&#160;<br></h3><p>整合出具有付附加價值的IoT設備</p><p>工具機整機廠<br>SI廠商<br>大型設備廠</p><p>還有更多..</p><p><a class=\"btn\" href=\"https://www.netigate.com/contact-us\">CONTACT US</a></p></div></div><div class=\"col\"><hr></div><div class=\"col\"><h2>合作夥伴 </h2></div><div class=\"row\"><div class=\"col\"><figure><img loading=\"lazy\" alt=\"\" src=\"https://www.netigate.com/file/about-html/7/E24093C44C024F318155FABACDE53F14.jpeg\"></figure></div><div class=\"col\"><figure><img loading=\"lazy\" alt=\"\" src=\"https://www.netigate.com/file/about-html/7/234D33AE32F94C90A82E1D88D614A848.jpeg\"></figure></div><div class=\"col\"><figure><img loading=\"lazy\" alt=\"\" src=\"https://www.netigate.com/file/about-html/7/B2F633A56F9D4C978A0FC4D1DC01FF9C.jpeg\"></figure></div><div class=\"col\"><figure><img loading=\"lazy\" alt=\"\" src=\"https://www.netigate.com/file/about-html/7/746F33CD27184935B47EA01DA65F4BDB.jpeg\"></figure></div><div class=\"col\"><figure><img loading=\"lazy\" alt=\"\" src=\"https://www.netigate.com/file/about-html/7/74B2A004C9884F58806BBA607631B78B.jpeg\"></figure></div></div><div class=\"col\"><hr></div><div class=\"row\"><div class=\"col\"><figure><img loading=\"lazy\" alt=\"\" src=\"https://www.netigate.com/file/about-html/7/0A31D21025F24FA0B7F2D757776C139A.jpeg\"></figure><h3>整機<br>加工機&#160;</h3><p>一次解決多家零組件廠溝通資訊及具有價值的功能模組</p></div><div class=\"col\"><figure><img loading=\"lazy\" alt=\"\" src=\"https://www.netigate.com/file/about-html/7/8D6C4F683D3B456A963D6E924307E0B2.jpeg\"></figure><h3>零組件<br>冷卻機&#160;</h3><p>結合IoT遠端管理系統和TANGRAM專屬App，客戶將不受時、地、物的限制，立即監控機台運轉或停機狀態&#160;</p></div><div class=\"col\"><figure><img loading=\"lazy\" alt=\"\" src=\"https://www.netigate.com/file/about-html/7/64482763242C486696A3B06300C9A953.jpeg\"></figure><h3>零組件<br>家庭用、工業用及商業用泵浦產品</h3><p>智能水泵監測系統可透過連結TANGRAM，即時收集水泵相關數據，掌握第一手消息</p></div><div class=\"col\"><figure><img loading=\"lazy\" alt=\"\" src=\"https://www.netigate.com/file/about-html/7/516F61C242BE4E33BEB134F5430F186E.jpeg\"></figure><h3>零組件<br>內置式無線傳輸的微型裝置</h3><p>將主軸的第一手資訊即時回饋到工具機上控系統，即時監控&#160;</p></div></div><div class=\"col\"><hr></div><div class=\"row\"><div class=\"col\"><figure><img loading=\"lazy\" alt=\"\" src=\"https://www.netigate.com/file/about-html/7/77297C4F362B44CCB8EFF7AA657452C7.jpeg\"></figure><h3>零組件<br>橫向銑頭、動力刀座</h3><p>增加線上監控刀座狀態的功能，滿足在工業4.0的自動化產線的高可靠度需求&#160;</p></div><div class=\"col\"><figure><img loading=\"lazy\" alt=\"\" src=\"https://www.netigate.com/file/about-html/7/4B4620A473E0469882AD92C0F4CA4058.jpeg\"></figure><h3>零組件<br>變頻節能液壓、水壓整合工業4.0之相關應用</h3><p>結合TANGRAM與各供應商共同整合工業4.0大數據分析應用，將問題點收斂到某一機台、某一元件、某一步驟，讓維修問題更加智慧簡化</p></div><div class=\"col\"><figure><img loading=\"lazy\" alt=\"\" src=\"https://www.netigate.com/file/about-html/7/BE507D2D0537423A9C8500CF1A6862B1.jpeg\"></figure><h3>冷鏈業<br>各大通路 - 冷凍櫃</h3><p>可於20分鐘快速反應失溫故障對應策略，降低冰品損失</p></div><div class=\"col\"><figure><img loading=\"lazy\" alt=\"\" src=\"https://www.netigate.com/file/about-html/7/310B7F9A780A41AF90B612A32DBD5933.jpeg\"></figure><h3>廚具製造業<br>產線自動化<br></h3><p>透過技術經驗及感測器資訊，減輕人員巡檢壓力，並可累積相關數據供後續判讀及分析</p></div></div><div class=\"col\"><hr></div><div class=\"col\"><h2>需求導向流程 </h2></div><div class=\"col\"><figure><img loading=\"lazy\" alt=\"\" src=\"https://www.netigate.com/file/about-html/7/612DE8FCF5FD434FB83F42B7554EFDA7.jpeg\"></figure></div><div class=\"col\"><hr></div><div class=\"row\"><div class=\"col\"><p><b>為您的設備提供物聯網解決方案? </b></p></div><div class=\"col\"><p><a class=\"btn\" href=\"https://www.netigate.com/contact-us\">聯絡我們</a></p></div></div>",
+   "files": [],
+   "slug": "cooperation"
+  },
+  {
+   "url": "https://www.netigate.com/about/certification",
+   "title": "相關認證",
+   "date": null,
+   "html": "<div class=\"row\"><div class=\"col\"><figure><img loading=\"lazy\" alt=\"\" src=\"https://www.netigate.com/file/about-html/8/1F9D30848F1440D6947862C7C0937AB8.jpeg\"></figure></div><div class=\"col\"><figure><img loading=\"lazy\" alt=\"\" src=\"https://www.netigate.com/file/about-html/8/AD6BBB9417C544E7AFB92047012D27F2.jpeg\"></figure></div></div>",
+   "files": [],
+   "slug": "certification"
+  },
+  {
+   "url": "https://www.netigate.com/about/patent",
+   "title": "專利",
+   "date": null,
+   "html": "<div class=\"row\"><div class=\"col\"><figure><img loading=\"lazy\" alt=\"\" src=\"https://www.netigate.com/file/about-html/5/7928A1B7726D448B9B8D67758AC3F60B.jpeg\"></figure></div><div class=\"row\"><h2>2020經濟部能量登錄</h2><div class=\"col\"><h4>AU3 自動化生產製造</h4><p>302.自動監控系統建立（含工程網路）<br>305.生產技術資料庫之建立</p></div><div class=\"col\"><h4>AU4 自動化系統整合規劃</h4><p>405.物聯網系統應用在自動化系統整合規劃</p></div></div></div><div class=\"row\"><div class=\"col\"><figure><img loading=\"lazy\" alt=\"\" src=\"https://www.netigate.com/file/about-html/5/45AC4B90242845ADBD3B445C5214C761.jpeg\"></figure></div><div class=\"col\"><figure><img loading=\"lazy\" alt=\"\" src=\"https://www.netigate.com/file/about-html/5/7CDE75FDABB24C8BBAF2971B51D07905.jpeg\"></figure></div></div>",
+   "files": [],
+   "slug": "patent"
+  }
+ ],
+ "log": [
+  "machine-tool: 3",
+  "industrial-factory: 1",
+  "retail: 1",
+  "tcloud: 1",
+  "devices: 3",
+  "sensors: 8",
+  "software: 5",
+  "app: 10",
+  "vendor-app: 4",
+  "cloud: 7",
+  "installation: 2",
+  "edm: 1",
+  "news list: 6"
+ ],
+ "softwareExtra": [
+  {
+   "href": "https://demo.center.netigate-tech.com/",
+   "title": "客製化軟體 Demo 展示中心"
+  }
+ ],
+ "privacy": {
+  "url": "https://www.netigate.com/privacy",
+  "date": null,
+  "html": "",
+  "files": []
+ }
+}
