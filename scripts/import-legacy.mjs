@@ -85,6 +85,19 @@ const files = (d) => [...d.querySelectorAll('a')]
   .map((a) => ({ name: a.textContent.replace(/\s+/g, ' ').trim(), url: absu(a.getAttribute('href') || a.getAttribute('data-href')) }))
   .filter((f, i, arr) => f.name && arr.findIndex((x) => x.url === f.url) === i);
 
+// Download links, read from the raw HTML (more robust than the DOM here).
+// Returns { [serviceId]: [{name,url}] } for FAQ-style listing pages, plus '_' for the page.
+function filesByEntry(html) {
+  const out = { _: [] };
+  const parts = html.split(/data-html="\/vt-load-html\/service\/(\d+)"/);
+  const grab = (chunk) => [...chunk.matchAll(/<a[^>]+href="([^"]*file-download[^"]+)"[^>]*title="([^"]+)"/g)]
+    .map((m) => ({ name: m[2].replace(/&amp;/g, '&').trim(), url: new URL(m[1].replace(/^\/?(service\/)?file-download/, '/file-download'), ABS).href }))
+    .filter((f, i, arr) => arr.findIndex((x) => x.url === f.url) === i);
+  out._ = grab(html);
+  for (let i = 1; i < parts.length; i += 2) out[parts[i]] = grab(parts[i + 1] ?? '');
+  return out;
+}
+
 async function productPage(u) {
   const { t, url } = await get(u); const d = parse(t);
   const info = d.querySelector('.sm-prod-info');
@@ -123,7 +136,7 @@ async function listing(u, re) {
     const txt = card.textContent.replace(/\s+/g, ' ').trim();
     seen.set(full, { href: full, thumb: prev.thumb || absu(img?.getAttribute('data-path') || img?.getAttribute('data-src') || img?.getAttribute('src')), text: prev.text && prev.text.length > txt.length ? prev.text : txt });
   }
-  return { url: dec(url), items: [...seen.values()], page: d };
+  return { url: dec(url), items: [...seen.values()], page: d, raw: t };
 }
 
 const data = { importedAt: new Date().toISOString(), solutions: {}, hardware: {}, software: [], support: {}, news: [], newsList: [], about: [], log: [] };
@@ -160,11 +173,20 @@ for (const [k, u] of [['devices', '/product/devices'], ['sensors', '/product/sen
 for (const [k, u] of [['app', '/service/tangram-app-related-document'], ['vendor-app', '/service/tangram-iiot-vendor-app-deocument'], ['cloud', '/service/tangram-cloud-doc'], ['installation', '/service/iot-device-installation-setup'], ['edm', '/service/tangram-iot-edm']]) {
   const L = await listing(u, /\/service\/[^/]+\/\d+\//);
   const name = L.page.querySelector('.vt-banner h2 .vt-value, .vt-banner h2 span')?.textContent.trim() || null;
-  data.support[k] = { name, files: files(L.page), items: [] };
+  const fb = filesByEntry(L.raw);
+  data.support[k] = { name, files: [], items: [] };
   let urls = L.items.map((i) => i.href);
   if (!urls.length && /\/\d+\//.test(L.url)) urls = [L.url];
-  log(`${k}: ${urls.length}`);
-  for (const x of urls) { try { data.support[k].items.push(await articlePage(x)); } catch (e) { log('ERR ' + x + ' ' + e); } }
+  log(`${k}: ${urls.length} (files: ${fb._.length})`);
+  for (const x of urls) {
+    try {
+      const a = await articlePage(x);
+      const id = dec(x).match(/\/(\d+)\//)?.[1];
+      const extra = [...(fb[id] ?? []), ...filesByEntry((await get(x)).t)._];
+      a.files = [...a.files, ...extra].filter((f, i, arr) => arr.findIndex((y) => y.url === f.url) === i);
+      data.support[k].items.push(a);
+    } catch (e) { log('ERR ' + x + ' ' + e); }
+  }
 }
 {
   const L = await listing('/info', /./);
