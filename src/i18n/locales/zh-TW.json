@@ -295,7 +295,11 @@
       "content": "詢問內容",
       "privacy": "我同意隱私權保護聲明",
       "captcha": "驗證碼",
-      "submit": "送出資料"
+      "submit": "送出資料",
+      "sending": "送出中…",
+      "success": "已收到您的詢問，我們會盡快與您聯繫。",
+      "error": "送出失敗，請稍後再試，或直接來信 service@tangram.tw。",
+      "invalid": "請填寫姓名、有效的電子信箱，並勾選同意隱私權聲明。"
     }
   },
   "footer": {

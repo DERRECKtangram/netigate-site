@@ -295,7 +295,11 @@
       "content": "Nội dung",
       "privacy": "Tôi đồng ý với Chính sách bảo mật",
       "captcha": "Mã xác minh",
-      "submit": "Gửi"
+      "submit": "Gửi",
+      "sending": "Đang gửi…",
+      "success": "Chúng tôi đã nhận được yêu cầu của bạn và sẽ liên hệ lại sớm nhất.",
+      "error": "Gửi thất bại. Vui lòng thử lại sau hoặc gửi email tới service@tangram.tw.",
+      "invalid": "Vui lòng nhập họ tên, email hợp lệ và đồng ý với chính sách bảo mật."
     }
   },
   "footer": {

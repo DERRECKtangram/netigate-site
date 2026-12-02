@@ -295,7 +295,11 @@
       "content": "Message",
       "privacy": "I agree to the Privacy Policy",
       "captcha": "Verification Code",
-      "submit": "Submit"
+      "submit": "Submit",
+      "sending": "Sending…",
+      "success": "Thank you — we have received your inquiry and will get back to you soon.",
+      "error": "Sending failed. Please try again later or email service@tangram.tw.",
+      "invalid": "Please enter your name, a valid email, and accept the privacy statement."
     }
   },
   "footer": {
