@@ -1,0 +1,148 @@
+[
+ {
+  "src": "/legacy/product-tab-html/19/FB41E1FDF7394CEE85702D5356C0A1E5.jpeg",
+  "boxes": [
+   {
+    "box": [
+     1020,
+     68,
+     1170,
+     106
+    ],
+    "color": "#333333",
+    "size": 28,
+    "text": {
+     "zh-CN": "互联网",
+     "en": "Internet",
+     "vi": "Internet",
+     "th": "อินเทอร์เน็ต",
+     "ja": "インターネット"
+    }
+   },
+   {
+    "box": [
+     930,
+     240,
+     1140,
+     280
+    ],
+    "color": "#333333",
+    "size": 28,
+    "text": {
+     "zh-CN": "服务器数据库",
+     "en": "Server database",
+     "vi": "Máy chủ dữ liệu",
+     "th": "ฐานข้อมูลเซิร์ฟเวอร์",
+     "ja": "サーバー DB"
+    }
+   },
+   {
+    "box": [
+     620,
+     350,
+     905,
+     394
+    ],
+    "color": "#333333",
+    "size": 28,
+    "text": {
+     "zh-CN": "智能手机 + APP",
+     "en": "Smartphone + APP",
+     "vi": "Điện thoại + APP",
+     "th": "สมาร์ตโฟน + APP",
+     "ja": "スマートフォン + APP"
+    }
+   },
+   {
+    "box": [
+     100,
+     506,
+     240,
+     546
+    ],
+    "color": "#333333",
+    "size": 28,
+    "text": {
+     "zh-CN": "工具机",
+     "en": "Machine tool",
+     "vi": "Máy công cụ",
+     "th": "เครื่องมือกล",
+     "ja": "工作機械"
+    }
+   }
+  ]
+ },
+ {
+  "src": "/legacy/product-tab-html/23/6B1381489ECC4604A96A53E6E3E61F24.jpeg",
+  "boxes": [
+   {
+    "box": [
+     1020,
+     68,
+     1170,
+     106
+    ],
+    "color": "#333333",
+    "size": 28,
+    "text": {
+     "zh-CN": "互联网",
+     "en": "Internet",
+     "vi": "Internet",
+     "th": "อินเทอร์เน็ต",
+     "ja": "インターネット"
+    }
+   },
+   {
+    "box": [
+     930,
+     240,
+     1140,
+     280
+    ],
+    "color": "#333333",
+    "size": 28,
+    "text": {
+     "zh-CN": "服务器数据库",
+     "en": "Server database",
+     "vi": "Máy chủ dữ liệu",
+     "th": "ฐานข้อมูลเซิร์ฟเวอร์",
+     "ja": "サーバー DB"
+    }
+   },
+   {
+    "box": [
+     620,
+     350,
+     905,
+     394
+    ],
+    "color": "#333333",
+    "size": 28,
+    "text": {
+     "zh-CN": "智能手机 + APP",
+     "en": "Smartphone + APP",
+     "vi": "Điện thoại + APP",
+     "th": "สมาร์ตโฟน + APP",
+     "ja": "スマートフォン + APP"
+    }
+   },
+   {
+    "box": [
+     100,
+     506,
+     240,
+     546
+    ],
+    "color": "#333333",
+    "size": 28,
+    "text": {
+     "zh-CN": "工具机",
+     "en": "Machine tool",
+     "vi": "Máy công cụ",
+     "th": "เครื่องมือกล",
+     "ja": "工作機械"
+    }
+   }
+  ]
+ }
+]

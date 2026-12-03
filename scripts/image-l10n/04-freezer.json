@@ -1,0 +1,594 @@
+[
+ {
+  "src": "/legacy/product-tab-html/128/BD8BD245FE7C4A79B7D31719DBEA9327.jpeg",
+  "boxes": [
+   {
+    "box": [
+     150,
+     654,
+     460,
+     712
+    ],
+    "color": "#1c9fe0",
+    "size": 20,
+    "align": "left",
+    "text": {
+     "zh-CN": "商家摆放货物不同，\n造成冷冻库各处温差",
+     "en": "Different stocking layouts cause\nuneven temperatures in the freezer",
+     "vi": "Cách xếp hàng khác nhau gây\nchênh lệch nhiệt độ trong kho",
+     "th": "การจัดวางสินค้าต่างกันทำให้\nอุณหภูมิในห้องเย็นไม่เท่ากัน",
+     "ja": "商品の置き方の違いで\n庫内に温度ムラが発生"
+    }
+   },
+   {
+    "box": [
+     728,
+     654,
+     1050,
+     712
+    ],
+    "color": "#1c9fe0",
+    "size": 20,
+    "align": "left",
+    "text": {
+     "zh-CN": "突发故障被发现时\n已造成极大损失",
+     "en": "By the time a sudden failure\nis noticed, losses are huge",
+     "vi": "Khi phát hiện sự cố đột ngột\nthì thiệt hại đã rất lớn",
+     "th": "กว่าจะพบความเสียหายฉับพลัน\nก็เกิดความสูญเสียมากแล้ว",
+     "ja": "突発故障に気付いた時には\nすでに大きな損失に"
+    }
+   }
+  ]
+ },
+ {
+  "src": "/legacy/product-tab-html/128/E56B33D8DE4B445C9EFE9B0657693FD9.jpeg",
+  "boxes": [
+   {
+    "box": [
+     106,
+     694,
+     390,
+     738
+    ],
+    "color": "#1c9fe0",
+    "size": 15,
+    "align": "left",
+    "text": {
+     "zh-CN": "在各地设备上安装 TANGRAM 装置，通过传感器获取异常信息。",
+     "en": "Install TANGRAM devices on equipment at each site; sensors detect anomalies.",
+     "vi": "Lắp thiết bị TANGRAM tại các điểm; cảm biến phát hiện bất thường.",
+     "th": "ติดตั้ง​ TANGRAM ​ที่​อุปกรณ์​แต่ละ​แห่ง​ เซ็นเซอร์​ตรวจจับ​ความ​ผิดปกติ",
+     "ja": "各地の設備に TANGRAM を設置し、センサーで異常を検知。"
+    },
+    "erase": [
+     [
+      88,
+      712,
+      108,
+      738
+     ]
+    ]
+   },
+   {
+    "box": [
+     431,
+     694,
+     720,
+     738
+    ],
+    "color": "#1c9fe0",
+    "size": 15,
+    "align": "left",
+    "text": {
+     "zh-CN": "在个人装置上监测各装置状态，异常时获得推播通知。",
+     "en": "Monitor every device from your phone and get push alerts on anomalies.",
+     "vi": "Theo dõi thiết bị trên điện thoại, nhận thông báo khi bất thường.",
+     "th": "ติดตาม​อุปกรณ์​ทุก​เครื่อง​จาก​มือถือ​ และ​รับ​การ​แจ้งเตือน​เมื่อ​ผิดปกติ",
+     "ja": "スマホで各装置を監視し、異常時はプッシュ通知。"
+    },
+    "erase": [
+     [
+      413,
+      712,
+      433,
+      738
+     ]
+    ]
+   },
+   {
+    "box": [
+     775,
+     694,
+     1060,
+     738
+    ],
+    "color": "#1c9fe0",
+    "size": 15,
+    "align": "left",
+    "text": {
+     "zh-CN": "信息上传至平台并通知维修人员，避免更严重的问题。",
+     "en": "Data goes to the platform and alerts technicians before problems grow.",
+     "vi": "Dữ liệu lên nền tảng và báo kỹ thuật viên trước khi sự cố lớn hơn.",
+     "th": "ส่ง​ข้อมูล​ขึ้น​แพลตฟอร์ม​และ​แจ้ง​ช่าง​ ก่อน​ปัญหา​จะ​ลุกลาม",
+     "ja": "データをプラットフォームへ送り、保守担当に通知して重大化を防止。"
+    },
+    "erase": [
+     [
+      757,
+      712,
+      777,
+      738
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "src": "/legacy/product-tab-html/128/40B6C884276D45D9BEFC5D8434157957.jpeg",
+  "boxes": [
+   {
+    "box": [
+     112,
+     358,
+     150,
+     414
+    ],
+    "eraseBox": [
+     112,
+     358,
+     150,
+     404
+    ],
+    "color": "#bebebe",
+    "size": 50,
+    "weight": "bold",
+    "text": {
+     "zh-CN": "1",
+     "en": "1",
+     "vi": "1",
+     "th": "1",
+     "ja": "1"
+    },
+    "font": "latin"
+   },
+   {
+    "box": [
+     372,
+     358,
+     420,
+     414
+    ],
+    "eraseBox": [
+     372,
+     358,
+     420,
+     404
+    ],
+    "color": "#bebebe",
+    "size": 50,
+    "weight": "bold",
+    "text": {
+     "zh-CN": "2",
+     "en": "2",
+     "vi": "2",
+     "th": "2",
+     "ja": "2"
+    },
+    "font": "latin"
+   },
+   {
+    "box": [
+     640,
+     358,
+     684,
+     414
+    ],
+    "eraseBox": [
+     640,
+     358,
+     684,
+     404
+    ],
+    "color": "#bebebe",
+    "size": 50,
+    "weight": "bold",
+    "text": {
+     "zh-CN": "3",
+     "en": "3",
+     "vi": "3",
+     "th": "3",
+     "ja": "3"
+    },
+    "font": "latin"
+   },
+   {
+    "box": [
+     892,
+     358,
+     942,
+     414
+    ],
+    "eraseBox": [
+     892,
+     358,
+     942,
+     404
+    ],
+    "color": "#bebebe",
+    "size": 50,
+    "weight": "bold",
+    "text": {
+     "zh-CN": "4",
+     "en": "4",
+     "vi": "4",
+     "th": "4",
+     "ja": "4"
+    },
+    "font": "latin"
+   },
+   {
+    "box": [
+     152,
+     366,
+     268,
+     398
+    ],
+    "color": "#ffffff",
+    "size": 22,
+    "weight": "bold",
+    "align": "left",
+    "text": {
+     "zh-CN": "提前预警",
+     "en": "Early warning",
+     "vi": "Cảnh báo sớm",
+     "th": "เตือนล่วงหน้า",
+     "ja": "早期警告"
+    }
+   },
+   {
+    "box": [
+     422,
+     366,
+     538,
+     398
+    ],
+    "color": "#ffffff",
+    "size": 22,
+    "weight": "bold",
+    "align": "left",
+    "text": {
+     "zh-CN": "减少损失",
+     "en": "Cut losses",
+     "vi": "Giảm thiệt hại",
+     "th": "ลดความสูญเสีย",
+     "ja": "損失の削減"
+    }
+   },
+   {
+    "box": [
+     686,
+     366,
+     792,
+     398
+    ],
+    "color": "#ffffff",
+    "size": 22,
+    "weight": "bold",
+    "align": "left",
+    "text": {
+     "zh-CN": "空间监测",
+     "en": "Zone monitoring",
+     "vi": "Giám sát không gian",
+     "th": "ตรวจวัดพื้นที่",
+     "ja": "空間モニタリング"
+    }
+   },
+   {
+    "box": [
+     944,
+     366,
+     1048,
+     398
+    ],
+    "color": "#ffffff",
+    "size": 22,
+    "weight": "bold",
+    "align": "left",
+    "text": {
+     "zh-CN": "记录追踪",
+     "en": "Records",
+     "vi": "Lưu vết",
+     "th": "บันทึกและติดตาม",
+     "ja": "記録と追跡"
+    }
+   },
+   {
+    "box": [
+     150,
+     408,
+     264,
+     518
+    ],
+    "eraseBox": [
+     116,
+     402,
+     270,
+     488
+    ],
+    "valign": "top",
+    "color": "#ffffff",
+    "size": 13,
+    "align": "left",
+    "text": {
+     "zh-CN": "冷冻设备若于假日故障，可发布告警通知管理者尽快修复，避免库内物品回温造成数百万元损失。",
+     "en": "If a freezer fails on a holiday, alerts let managers fix it fast and avoid losses worth millions from thawed goods.",
+     "vi": "Khi tủ đông hỏng vào ngày nghỉ, cảnh báo giúp sửa nhanh, tránh thiệt hại lớn do hàng rã đông.",
+     "th": "หากตู้แช่​เสีย​ในวันหยุด​ ระบบ​แจ้ง​ผู้ดูแล​ให้​ซ่อม​ได้​ทันที​ ป้องกัน​ความ​เสียหาย​มูลค่า​สูง",
+     "ja": "休日の故障も管理者へ即通知。迅速に修理し、解凍による数百万元の損失を防ぎます。"
+    }
+   },
+   {
+    "box": [
+     376,
+     424,
+     520,
+     534
+    ],
+    "eraseBox": [
+     370,
+     402,
+     526,
+     520
+    ],
+    "valign": "top",
+    "color": "#ffffff",
+    "size": 13,
+    "align": "left",
+    "text": {
+     "zh-CN": "冷冻库仍在运转但长时间未达设定温度时，故障不易被发现；智能设备可发布告警，避免产品长期温度不足造成损失。",
+     "en": "A freezer that runs but never reaches its set point is easy to miss. Smart alerts prevent losses from goods kept too warm.",
+     "vi": "Kho vẫn chạy nhưng không đạt nhiệt độ cài đặt thì khó phát hiện. Cảnh báo thông minh tránh hàng bị hỏng.",
+     "th": "ห้องเย็น​ที่​ทำงาน​แต่​ไม่​ถึง​อุณหภูมิ​ที่​ตั้ง​ไว้​ ตรวจ​พบ​ได้​ยาก​ ระบบ​แจ้งเตือน​ช่วย​ป้องกัน​สินค้า​เสียหาย",
+     "ja": "稼働中でも設定温度に届かない故障は見落としがち。アラートで品質低下による損失を防ぎます。"
+    },
+    "erase": [
+     [
+      370,
+      518,
+      500,
+      536
+     ]
+    ]
+   },
+   {
+    "box": [
+     640,
+     420,
+     786,
+     518
+    ],
+    "eraseBox": [
+     640,
+     402,
+     802,
+     488
+    ],
+    "valign": "top",
+    "color": "#ffffff",
+    "size": 13,
+    "align": "left",
+    "text": {
+     "zh-CN": "即使冷冻库正常运转，堆叠方式也可能使局部温度未达零下 18 度，长期存放造成产品瑕疵。",
+     "en": "Even in a working freezer, stacking can leave spots above −18 °C, causing defects over time.",
+     "vi": "Dù kho chạy bình thường, cách xếp hàng có thể khiến một số chỗ trên −18 °C, gây lỗi sản phẩm.",
+     "th": "แม้​ห้องเย็น​ทำงาน​ปกติ​ การ​วาง​ซ้อน​อาจ​ทำให้​บาง​จุด​สูง​กว่า​ -18 °C​ จน​สินค้า​เสียหาย",
+     "ja": "正常稼働でも積み方により −18 °C に届かない場所が生じ、長期保管で品質不良に。"
+    }
+   },
+   {
+    "box": [
+     898,
+     420,
+     1044,
+     518
+    ],
+    "eraseBox": [
+     898,
+     402,
+     1072,
+     468
+    ],
+    "valign": "top",
+    "color": "#ffffff",
+    "size": 13,
+    "align": "left",
+    "text": {
+     "zh-CN": "各点位温度历史记录可供追踪，并用于设备寿命预测与保养分析。",
+     "en": "Per-point temperature history supports tracking, equipment-life prediction and maintenance planning.",
+     "vi": "Lịch sử nhiệt độ từng điểm giúp truy vết, dự đoán tuổi thọ và bảo trì.",
+     "th": "ประวัติ​อุณหภูมิ​แต่ละ​จุด​ใช้​ติดตาม​ คาดการณ์​อายุ​ และ​วางแผน​บำรุง​รักษา",
+     "ja": "各ポイントの温度履歴で追跡・寿命予測・保守分析が可能。"
+    }
+   }
+  ]
+ },
+ {
+  "src": "/legacy/product-tab-html/128/9F0D87F736014894A1236FD414B2E77B.jpeg",
+  "boxes": [
+   {
+    "box": [
+     250,
+     240,
+     400,
+     266
+    ],
+    "color": "#999999",
+    "size": 15,
+    "text": {
+     "zh-CN": "冷冻保鲜柜设备",
+     "en": "Display freezers",
+     "vi": "Tủ đông trưng bày",
+     "th": "ตู้แช่แสดงสินค้า",
+     "ja": "冷凍ショーケース"
+    }
+   },
+   {
+    "box": [
+     482,
+     240,
+     632,
+     266
+    ],
+    "color": "#999999",
+    "size": 15,
+    "text": {
+     "zh-CN": "鲜花冷藏柜",
+     "en": "Flower coolers",
+     "vi": "Tủ mát hoa tươi",
+     "th": "ตู้แช่ดอกไม้",
+     "ja": "生花用冷蔵庫"
+    }
+   },
+   {
+    "box": [
+     700,
+     226,
+     852,
+     268
+    ],
+    "color": "#999999",
+    "size": 15,
+    "text": {
+     "zh-CN": "超市周边冷冻冷藏设备",
+     "en": "Supermarket\nrefrigeration",
+     "vi": "Thiết bị lạnh\nsiêu thị",
+     "th": "อุปกรณ์ทำความเย็น\nซูเปอร์มาร์เก็ต",
+     "ja": "スーパー向け\n冷凍冷蔵設備"
+    }
+   },
+   {
+    "box": [
+     248,
+     458,
+     402,
+     484
+    ],
+    "color": "#999999",
+    "size": 15,
+    "text": {
+     "zh-CN": "冷冻冷藏车辆",
+     "en": "Refrigerated trucks",
+     "vi": "Xe đông lạnh",
+     "th": "รถห้องเย็น",
+     "ja": "冷凍冷蔵車"
+    }
+   },
+   {
+    "box": [
+     470,
+     396,
+     646,
+     436
+    ],
+    "color": "#ffffff",
+    "size": 21,
+    "text": {
+     "zh-CN": "冷链设备应用",
+     "en": "Cold-chain applications",
+     "vi": "Ứng dụng chuỗi lạnh",
+     "th": "การใช้งานโซ่ความเย็น",
+     "ja": "コールドチェーン用途"
+    }
+   },
+   {
+    "box": [
+     702,
+     458,
+     852,
+     484
+    ],
+    "color": "#999999",
+    "size": 15,
+    "text": {
+     "zh-CN": "商用冷冻设备",
+     "en": "Commercial freezers",
+     "vi": "Tủ đông thương mại",
+     "th": "ตู้แช่เชิงพาณิชย์",
+     "ja": "業務用冷凍設備"
+    }
+   },
+   {
+    "box": [
+     250,
+     678,
+     400,
+     704
+    ],
+    "color": "#999999",
+    "size": 15,
+    "text": {
+     "zh-CN": "冷藏仓库",
+     "en": "Cold rooms",
+     "vi": "Kho lạnh",
+     "th": "ห้องเย็น",
+     "ja": "冷蔵倉庫"
+    }
+   },
+   {
+    "box": [
+     478,
+     678,
+     632,
+     704
+    ],
+    "color": "#999999",
+    "size": 15,
+    "text": {
+     "zh-CN": "低温箱、恒温箱",
+     "en": "Low-temp cabinets",
+     "vi": "Tủ nhiệt độ thấp",
+     "th": "ตู้อุณหภูมิต่ำ",
+     "ja": "低温・恒温庫"
+    }
+   },
+   {
+    "box": [
+     918,
+     150,
+     1100,
+     182
+    ],
+    "color": "#1c9fe0",
+    "size": 18,
+    "align": "left",
+    "text": {
+     "zh-CN": "相关衍生组件",
+     "en": "Related components",
+     "vi": "Linh kiện liên quan",
+     "th": "ส่วนประกอบที่เกี่ยวข้อง",
+     "ja": "関連コンポーネント"
+    }
+   },
+   {
+    "box": [
+     912,
+     206,
+     1100,
+     362
+    ],
+    "color": "#999999",
+    "size": 13,
+    "align": "left",
+    "valign": "top",
+    "grow": 1.0,
+    "text": {
+     "zh-CN": "- 冷冻设备控制器\n- 压缩机组\n- 蒸发式冷凝器\n- 制冰机\n- 风机\n- 保温库板",
+     "en": "- Freezer controllers\n- Compressor units\n- Evaporative condensers\n- Ice makers\n- Fans\n- Insulated panels",
+     "vi": "- Bộ điều khiển tủ đông\n- Cụm máy nén\n- Dàn ngưng bay hơi\n- Máy làm đá\n- Quạt\n- Tấm cách nhiệt",
+     "th": "- ตัวควบคุมตู้แช่\n- ชุดคอมเพรสเซอร์\n- คอนเดนเซอร์แบบระเหย\n- เครื่องทำน้ำแข็ง\n- พัดลม\n- แผงฉนวน",
+     "ja": "- 冷凍機コントローラー\n- コンプレッサーユニット\n- 蒸発式凝縮器\n- 製氷機\n- ファン\n- 断熱パネル"
+    }
+   }
+  ]
+ }
+]

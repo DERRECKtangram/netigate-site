@@ -30,7 +30,7 @@ FONTS = {
 }
 
 def font(lang, weight, size):
-    path, idx = FONTS[lang](weight)
+    path, idx = FONTS['en' if lang == 'latin' else lang](weight)
     return ImageFont.truetype(path, size, index=idx, layout_engine=ImageFont.Layout.RAQM)
 
 def hexrgb(h): h = h.lstrip('#'); return tuple(int(h[i:i+2], 16) for i in (0, 2, 4))
@@ -50,26 +50,51 @@ def ring_color(arr, x0, y0, x1, y1):
     sel = ring[(q == c).all(axis=1)]
     return tuple(int(v) for v in np.median(sel, axis=0))
 
+THAI_MARKS = set(chr(c) for c in list(range(0x0E31, 0x0E32)) + list(range(0x0E34, 0x0E3B)) + list(range(0x0E47, 0x0E4F)))
+
+def clusters(word):
+    out = []
+    for ch in word:
+        if out and ch in THAI_MARKS: out[-1] += ch
+        else: out.append(ch)
+    return out
+
+def split_long(draw, tk, f, maxw):
+    parts, cur = [], ''
+    for c in clusters(tk):
+        if cur and draw.textlength(cur + c, font=f) > maxw:
+            parts.append(cur); cur = c
+        else:
+            cur += c
+    return parts + [cur]
+
 def wrap(draw, text, f, maxw, lang):
     lines = []
     for para in text.split('\n'):
         if lang in ('zh-CN', 'ja'):
             tokens, sep = list(para), ''
         else:
-            tokens, sep = para.split(' '), ' '
+            # break opportunities: spaces, and U+200B (used between Thai words)
+            tokens, sep = [t for t in para.replace(' ', ' \u200b').split('\u200b') if t], ''
         cur = ''
+        if lang not in ('zh-CN', 'ja'):
+            tokens = [p for tk in tokens for p in (split_long(draw, tk, f, maxw) if draw.textlength(tk, font=f) > maxw else [tk])]
         for tk in tokens:
             cand = (cur + sep + tk) if cur else tk
             if draw.textlength(cand, font=f) <= maxw or not cur:
                 cur = cand
             else:
-                lines.append(cur); cur = tk
-        lines.append(cur)
+                lines.append(cur.strip()); cur = tk.lstrip()
+        lines.append(cur.strip())
     return lines
 
 def render(spec):
     src = ROOT / 'public' / spec['src'].lstrip('/')
-    base = Image.open(src).convert('RGB')
+    raw = Image.open(src)
+    if raw.mode in ('RGBA', 'LA', 'P'):
+        rgba = raw.convert('RGBA'); base = Image.new('RGB', raw.size, 'white'); base.paste(rgba, mask=rgba.split()[3])
+    else:
+        base = raw.convert('RGB')
     out = {}
     for lang in LANGS:
         im = base.copy(); arr = np.array(base)
@@ -87,14 +112,24 @@ def render(spec):
                 else:
                     col = ring_color(arr, a0, b0, a1, b1) if bg == 'auto' else hexrgb(bg)
                     d.rectangle([a0, b0, a1, b1], fill=col)
+            # put back pixels of a given colour (e.g. a decorative numeral the text overlapped)
+            for rb in b.get('restore', []):
+                rx0, ry0, rx1, ry1 = rb['box']; tc = np.array(hexrgb(rb['color'])); tol = rb.get('tol', 40)
+                cur = np.array(im)
+                reg = arr[ry0:ry1, rx0:rx1].astype(int)
+                m = (np.abs(reg - tc).sum(axis=2) <= tol)
+                cur[ry0:ry1, rx0:rx1][m] = arr[ry0:ry1, rx0:rx1][m]
+                im.paste(Image.fromarray(cur)); d = ImageDraw.Draw(im)
             if b.get('eraseOnly'): continue
             text = b['text'].get(lang) or b['text'].get('en')
+            if lang == 'th': text = text.replace('\u2212', '-')
+            flang = b.get('font', lang)
             size = b.get('size', 20); w = b.get('weight', 'regular')
             maxw, maxh = x1 - x0, y1 - y0
             while True:
-                f = font(lang, w, size)
-                lines = wrap(d, text, f, maxw, lang)
-                lh = int(size * (1.5 if lang == 'th' else 1.3))
+                f = font(flang, w, size)
+                lines = wrap(d, text, f, maxw, flang if flang != 'latin' else 'en')
+                lh = int(size * (1.5 if flang == 'th' else 1.3))
                 total = lh * len(lines)
                 widest = max(d.textlength(l, font=f) for l in lines)
                 if (total <= maxh * b.get('grow', 1.15) and widest <= maxw) or size <= b.get('min', max(10, int(b.get('size', 20) * 0.55))):
