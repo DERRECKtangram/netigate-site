@@ -599,6 +599,300 @@
      "人の言葉がわかるエアコンプレッサーへ",
      "既設機への後付けも、メーカーによる標準搭載も可能です。実機デモで AI が設備を操作する様子をご覧ください。"
     ]
+   },
+   "de": {
+    "metaTitle": "KI-Fernsteuerung für Druckluftkompressoren | Starten, Stoppen, Status per Sprache | NETIGATE",
+    "metaDesc": "NETIGATE KI-Fernsteuerung für Druckluftkompressoren: Sagen Sie dem KI-Assistenten auf dem Smartphone, den Kompressor zu starten oder zu stoppen, und erhalten Sie Druck, Temperatur, Strom und Betriebsstunden von Verschleißteilen live – auf Chinesisch oder Englisch.",
+    "eyebrow": "Neues Produkt · KI-Assistent für Druckluftkompressoren",
+    "title": "KI-Fernsteuerung für Druckluftkompressoren: einfach sagen",
+    "lead": "Sagen Sie dem KI-Assistenten auf Ihrem Smartphone „Kompressor einschalten“ – und die Maschine vor Ort startet. Fragen Sie „Wie hoch ist die Temperatur?“, und die KI meldet sofort Auslass-, Schwingungs- und Ansaugtemperatur. Sie versteht Chinesisch und Englisch – keine Knöpfe suchen, kein Weg zum Kompressorraum.",
+    "cta": "Live-Demo vereinbaren",
+    "cta2": "Zur Referenz Xuan Xin",
+    "videosTitle": "So funktioniert es",
+    "videos": [
+     "Ein Satz startet oder stoppt den Kompressor aus der Ferne – das HMI-Panel ändert sich mit",
+     "Auf Englisch nach der Temperatur des Xuan-Xin-Demokompressors gefragt: die KI meldet Auslass-, Schwingungs- und Ansaugtemperatur"
+    ],
+    "sections": [
+     {
+      "title": "Was der KI-Assistent kann",
+      "style": "grid",
+      "cards": [
+       [
+        "🗣",
+        "Start/Stopp per Sprache oder Text",
+        "„Start“ oder „Stopp“ sagen – der Befehl gelangt über das TANGRAM-Modul zur Kompressorsteuerung, ohne Weg zur Maschine."
+       ],
+       [
+        "📊",
+        "Status in Echtzeit",
+        "Druck, Frequenz, Strom, Spannung, Leistung, Drehzahl und alle Temperaturpunkte – einmal fragen, die KI fasst verständlich zusammen."
+       ],
+       [
+        "🧰",
+        "Betriebsstunden der Verschleißteile",
+        "Stunden von Luftfilter, Schmieröl, Fett, Ölabscheider und Ölfilter auf Abruf – Wartung ohne Gedächtnisstütze."
+       ],
+       [
+        "🌐",
+        "Mehrsprachig",
+        "Auf Chinesisch oder Englisch fragen; ausländische Mitarbeitende und Kunden bedienen in ihrer Sprache."
+       ],
+       [
+        "✅",
+        "Rückmeldung des Ergebnisses",
+        "Nach einem Befehl liest die KI den tatsächlichen Maschinenzustand zurück und erinnert ans erneute Prüfen, falls er sich noch nicht geändert hat."
+       ],
+       [
+        "🔗",
+        "Fernservice",
+        "Mit TANGRAM-Plattform und SAI-A 2.0 Smart Service helfen Kompressorhersteller ihren Kunden aus der Ferne."
+       ]
+      ]
+     },
+     {
+      "title": "So funktioniert es",
+      "style": "steps",
+      "cards": [
+       [
+        "1",
+        "Modul installieren",
+        "Ein TANGRAM-Modul neben der Kompressorsteuerung erfasst Betriebsdaten und empfängt Befehle."
+       ],
+       [
+        "2",
+        "Cloud-Plattform + KI-Agent",
+        "Die Daten fließen auf die TANGRAM-Plattform; der KI-Agent kennt Anlagenstatus und Berechtigungen."
+       ],
+       [
+        "3",
+        "Per Smartphone sprechen",
+        "Mit dem KI-Assistenten sprechen oder schreiben: Status abfragen, Befehle senden, Wartung klären."
+       ]
+      ]
+     },
+     {
+      "title": "Einsatzbeispiele",
+      "style": "grid",
+      "cards": [
+       [
+        "🌙",
+        "Nachts und am Wochenende",
+        "Ausschalten vergessen? Von zu Hause mit einem Satz stoppen und Leerlauf vermeiden."
+       ],
+       [
+        "🛠",
+        "Fernservice für Hersteller",
+        "Status und Betriebsstunden prüfen, bevor jemand ausrückt – weniger Reisen und Stillstand."
+       ],
+       [
+        "🏭",
+        "Mehrere Standorte",
+        "Führungskräfte sehen jeden Kompressor auf einem Smartphone statt Werk für Werk."
+       ]
+      ]
+     }
+    ],
+    "closing": [
+     "Kompressoren, die Menschen verstehen",
+     "Nachrüsten bestehender Kompressoren oder ab Werk durch den Hersteller integriert. Vereinbaren Sie eine Live-Demo und sehen Sie, wie KI Ihre Anlagen steuert."
+    ]
+   },
+   "ms": {
+    "metaTitle": "Kawalan Jauh AI Pemampat Udara | Hidup, Matikan dan Semak Status dengan Suara | NETIGATE",
+    "metaDesc": "Kawalan jauh AI pemampat udara NETIGATE: suruh pembantu AI di telefon anda menghidupkan atau mematikan pemampat, dan dapatkan tekanan, suhu, arus dan jam penggunaan bahan guna habis secara langsung — dalam bahasa Cina atau Inggeris.",
+    "eyebrow": "Produk baharu · Pembantu AI Pemampat Udara",
+    "title": "Kawalan Jauh AI Pemampat Udara: Cakap Sahaja",
+    "lead": "Sebut “hidupkan pemampat” kepada pembantu AI di telefon anda dan mesin di kilang terus berjalan. Tanya “berapa suhu sekarang?” dan AI segera melaporkan suhu ekzos, getaran dan udara masuk. Ia faham bahasa Cina dan Inggeris — tiada butang untuk dicari, tiada perlu ke bilik pemampat.",
+    "cta": "Tempah demo langsung",
+    "cta2": "Lihat kajian kes Xuan Xin",
+    "videosTitle": "Lihat ia beraksi",
+    "videos": [
+     "Satu ayat menghidupkan atau mematikan pemampat dari jauh — lihat panel HMI berubah",
+     "Bertanya dalam bahasa Inggeris suhu pemampat demo Xuan Xin: AI melaporkan suhu ekzos, getaran dan udara masuk"
+    ],
+    "sections": [
+     {
+      "title": "Apa yang boleh dilakukan pembantu AI",
+      "style": "grid",
+      "cards": [
+       [
+        "🗣",
+        "Hidup/matikan dengan suara atau teks",
+        "Sebut “hidupkan” atau “matikan”; arahan dihantar melalui modul TANGRAM ke pengawal pemampat — tak perlu berjalan ke mesin."
+       ],
+       [
+        "📊",
+        "Status masa nyata",
+        "Tekanan, frekuensi, arus, voltan, kuasa, kelajuan dan setiap titik suhu — tanya sekali, AI merumuskan dalam bahasa mudah."
+       ],
+       [
+        "🧰",
+        "Jam bahan guna habis",
+        "Jam penggunaan penapis udara, minyak pelincir, gris, pemisah minyak dan penapis minyak — dilaporkan bila diminta, penyelenggaraan tidak lagi bergantung pada ingatan."
+       ],
+       [
+        "🌐",
+        "Pelbagai bahasa",
+        "Tanya dalam bahasa Cina atau Inggeris; pekerja asing dan pelanggan luar negara boleh mengendali dan menyemak dalam bahasa sendiri."
+       ],
+       [
+        "✅",
+        "Hasil dibaca semula",
+        "Selepas menghantar arahan, AI membaca semula keadaan sebenar mesin sebelum membalas, dan mengingatkan anda menyemak semula jika belum dikemas kini."
+       ],
+       [
+        "🔗",
+        "Perkhidmatan selepas jualan jarak jauh",
+        "Dengan platform TANGRAM dan perkhidmatan pintar SAI-A 2.0, pengeluar pemampat boleh membantu pelanggan menyelesaikan masalah dari jauh."
+       ]
+      ]
+     },
+     {
+      "title": "Cara ia berfungsi",
+      "style": "steps",
+      "cards": [
+       [
+        "1",
+        "Pasang modul",
+        "Modul sambungan TANGRAM di sebelah pengawal pemampat mengumpul data operasi dan menerima arahan."
+       ],
+       [
+        "2",
+        "Platform awan + ejen AI",
+        "Data dihantar ke platform TANGRAM, di mana ejen AI memahami status peralatan dan kebenaran."
+       ],
+       [
+        "3",
+        "Bercakap di telefon",
+        "Bercakap atau taip kepada pembantu AI untuk menyemak status, menghantar arahan atau bertanya tentang penyelenggaraan."
+       ]
+      ]
+     },
+     {
+      "title": "Di mana ia membantu",
+      "style": "grid",
+      "cards": [
+       [
+        "🌙",
+        "Waktu malam dan hujung minggu",
+        "Terlupa matikan? Hentikan dari rumah dengan satu ayat dan elak operasi tanpa beban."
+       ],
+       [
+        "🛠",
+        "Perkhidmatan jarak jauh untuk pengeluar",
+        "Semak status dan jam bahan guna habis sebelum menghantar sesiapa, mengurangkan perjalanan dan masa henti."
+       ],
+       [
+        "🏭",
+        "Kilang pelbagai lokasi",
+        "Pengurus melihat setiap pemampat dari satu telefon tanpa perlu meronda setiap kilang."
+       ]
+      ]
+     }
+    ],
+    "closing": [
+     "Pemampat yang memahami manusia",
+     "Pasang pada pemampat sedia ada, atau biar pengeluar pemampat menjadikannya standard. Tempah demo langsung dan lihat AI mengawal peralatan anda."
+    ]
+   },
+   "id": {
+    "metaTitle": "Kendali Jarak Jauh AI Kompresor Udara | Nyalakan, Matikan, Cek Status dengan Suara | NETIGATE",
+    "metaDesc": "Kendali jarak jauh AI kompresor udara NETIGATE: minta asisten AI di ponsel untuk menyalakan atau mematikan kompresor, dan dapatkan tekanan, suhu, arus, serta jam pakai bahan habis pakai secara langsung — dalam bahasa Mandarin atau Inggris.",
+    "eyebrow": "Produk baru · Asisten AI Kompresor Udara",
+    "title": "Kendali Jarak Jauh AI Kompresor Udara: Cukup Ucapkan",
+    "lead": "Ucapkan “nyalakan kompresor” ke asisten AI di ponsel Anda dan mesin di lokasi langsung menyala. Tanyakan “berapa suhunya sekarang?” dan AI segera melaporkan suhu buang, getaran, dan udara masuk. Paham bahasa Mandarin dan Inggris — tak perlu mencari tombol, tak perlu ke ruang kompresor.",
+    "cta": "Jadwalkan demo langsung",
+    "cta2": "Lihat studi kasus Xuan Xin",
+    "videosTitle": "Lihat langsung",
+    "videos": [
+     "Satu kalimat menyalakan atau mematikan kompresor dari jauh — lihat panel HMI ikut berubah",
+     "Bertanya dalam bahasa Inggris suhu kompresor demo Xuan Xin: AI melaporkan suhu buang, getaran, dan udara masuk"
+    ],
+    "sections": [
+     {
+      "title": "Yang bisa dilakukan asisten AI",
+      "style": "grid",
+      "cards": [
+       [
+        "🗣",
+        "Nyala/mati lewat suara atau teks",
+        "Ucapkan “nyalakan” atau “matikan”; perintah dikirim lewat modul TANGRAM ke pengendali kompresor — tak perlu berjalan ke mesin."
+       ],
+       [
+        "📊",
+        "Status real time",
+        "Tekanan, frekuensi, arus, tegangan, daya, kecepatan, dan setiap titik suhu — tanya sekali, AI merangkum dengan bahasa sederhana."
+       ],
+       [
+        "🧰",
+        "Jam pakai bahan habis pakai",
+        "Jam pakai filter udara, oli pelumas, gemuk, separator oli, dan filter oli — dilaporkan saat diminta, pemeliharaan tak lagi mengandalkan ingatan."
+       ],
+       [
+        "🌐",
+        "Multibahasa",
+        "Bertanya dalam bahasa Mandarin atau Inggris; staf asing dan pelanggan luar negeri bisa mengoperasikan dan mengecek dengan bahasanya sendiri."
+       ],
+       [
+        "✅",
+        "Hasil dibaca ulang",
+        "Setelah perintah dikirim, AI membaca ulang kondisi aktual mesin sebelum menjawab, dan mengingatkan untuk mengecek lagi bila belum berubah."
+       ],
+       [
+        "🔗",
+        "Layanan purnajual jarak jauh",
+        "Dengan platform TANGRAM dan layanan cerdas SAI-A 2.0, produsen kompresor dapat membantu pelanggan dari jarak jauh."
+       ]
+      ]
+     },
+     {
+      "title": "Cara kerjanya",
+      "style": "steps",
+      "cards": [
+       [
+        "1",
+        "Pasang modul",
+        "Modul konektivitas TANGRAM di samping pengendali kompresor mengumpulkan data operasi dan menerima perintah."
+       ],
+       [
+        "2",
+        "Platform cloud + AI agent",
+        "Data mengalir ke platform TANGRAM, tempat AI agent memahami status peralatan dan izin."
+       ],
+       [
+        "3",
+        "Bicara di ponsel",
+        "Bicara atau ketik ke asisten AI untuk cek status, mengirim perintah, atau bertanya soal pemeliharaan."
+       ]
+      ]
+     },
+     {
+      "title": "Di mana manfaatnya",
+      "style": "grid",
+      "cards": [
+       [
+        "🌙",
+        "Malam dan akhir pekan",
+        "Lupa mematikan? Hentikan dari rumah dengan satu kalimat dan hindari mesin menyala tanpa beban."
+       ],
+       [
+        "🛠",
+        "Layanan jarak jauh untuk produsen",
+        "Cek status dan jam bahan habis pakai sebelum mengirim teknisi, mengurangi perjalanan dan downtime."
+       ],
+       [
+        "🏭",
+        "Pabrik multi-lokasi",
+        "Manajer melihat setiap kompresor dari satu ponsel tanpa harus berkeliling tiap pabrik."
+       ]
+      ]
+     }
+    ],
+    "closing": [
+     "Kompresor yang memahami bahasa manusia",
+     "Pasang pada kompresor yang ada, atau biarkan produsen kompresor menjadikannya standar. Jadwalkan demo langsung dan lihat AI mengendalikan peralatan Anda."
+    ]
    }
   }
  },
@@ -1550,6 +1844,477 @@
     "closing": [
      "面倒な仕事は AI に、人は一人ひとりのお客様に",
      "デモ環境と資料一式をご用意しています。業種とチャネルを教えていただければ、御社のデータで実際にお見せします。"
+    ]
+   },
+   "de": {
+    "metaTitle": "KI-Digital-Workforce-Service | Communication Cloud für KI-Service & Marketing | NETIGATE",
+    "metaDesc": "NETIGATE KI-Digital-Workforce: Die Communication Cloud vereint KI-Kundenservice, Einsatzplanung, Marketing-Automatisierung und Datenanalyse – Ende-zu-Ende von Diagnose und PoC bis zum Go-live.",
+    "eyebrow": "Neuer Service · KI-Digital-Workforce",
+    "title": "KI-Digital-Workforce: Stellen Sie ein KI-Team ein, das rund um die Uhr arbeitet",
+    "lead": "Wir verkaufen nicht nur Softwarelizenzen. Mit unserer Communication Cloud, einem KI-nativen Kommunikationszentrum, zieht NETIGATE in Ihre bestehenden LINE-Konten und Abläufe ein – von Diagnose und Angebot bis zu Aufbau und Go-live. Die KI übernimmt wiederkehrende Kommunikation und Koordination, Menschen konzentrieren sich auf Qualität und Entscheidungen.",
+    "cta": "Live-Demo vereinbaren",
+    "cta2": null,
+    "videosTitle": null,
+    "videos": [],
+    "sections": [
+     {
+      "title": "Communication Cloud: eine Plattform, drei Engines",
+      "intro": "Marketing, Service und Daten teilen sich ein Customer-360-Profil – keine zwei Systeme und zwei Listen mehr. Für LINE, Website, Facebook/Instagram, WhatsApp, SMS und Telefon.",
+      "style": "grid",
+      "cards": [
+       [
+        "📣",
+        "Marketing-Automatisierung",
+        "Lead-Formulare und QR-Codes mit Herkunftsverfolgung, Segmentierung in natürlicher Sprache, KI-Intent-Scoring, KI-gestaltete Rich Menus, automatisierte Journeys, A/B-Versand, Gutscheine und Empfehlungen."
+       ],
+       [
+        "💬",
+        "KI-Kundenservice",
+        "Omnichannel-Posteingang, KI versteht Fotos, Sprache und Videos, antwortet mit Handbuch-Abbildungen, nimmt Anrufe per Sprache an, erstellt Tickets und plant Techniker ein."
+       ],
+       [
+        "✨",
+        "KI-Dateneinblicke",
+        "Daten in Alltagssprache abfragen, Abwanderungs- und LTV-Prognose, kanalübergreifende Attribution – Besucher, Umsatz, Servicegebühren und Zufriedenheit in einer Ansicht."
+       ]
+      ]
+     },
+     {
+      "title": "Ihr KI-Team – ab Tag eins im Einsatz",
+      "style": "grid",
+      "cards": [
+       [
+        "💧",
+        "KI-Servicemitarbeiter",
+        "Empfang rund um die Uhr, liest Fotos, erstellt Tickets, übergibt bei Bedarf an Menschen."
+       ],
+       [
+        "🔧",
+        "Einsatzkoordinator",
+        "Schlägt den passenden Techniker vor, koordiniert Termine zu dritt, verfolgt den Abschluss."
+       ],
+       [
+        "📞",
+        "Anrufsekretär",
+        "Macht aus Gesprächsaufnahmen Transkripte, Zusammenfassungen und To-dos."
+       ],
+       [
+        "📈",
+        "Marketingplaner",
+        "Segmente, automatisierte Journeys, Texte, Gutscheine und Social-Wachstum."
+       ],
+       [
+        "📊",
+        "Datenanalyst",
+        "Beantwortet Datenfragen, prognostiziert Abwanderung, analysiert Kanäle."
+       ],
+       [
+        "🛡",
+        "Garantiebeauftragter",
+        "Seriennummern-Garantie, Ablauferinnerungen, E-Garantiekarten und Zufriedenheitsnachfrage."
+       ],
+       [
+        "🧠",
+        "KI-Chef-Marketingstratege",
+        "Entwirft aus einem Satz eine ganze Kampagne: Strategie, Segmente, Inhalte, Journey und Messung."
+       ],
+       [
+        "🎓",
+        "KI-Schulungsleiter",
+        "Mitarbeitende fragen „Wie geht das?“ und erhalten rollenspezifische Schritte."
+       ],
+       [
+        "🔐",
+        "KI-Sicherheitsprüfer",
+        "Prüft Audit-Logs auf Anomalien, verfolgt Aktionen und fasst Sicherheitsbefunde zusammen."
+       ]
+      ]
+     },
+     {
+      "title": "Sechs Phasen, durchgängig",
+      "style": "steps",
+      "cards": [
+       [
+        "0",
+        "Diagnose & Angebot",
+        "Wir analysieren Gewinnung und Betreuung Ihrer Kunden und finden, wo Personal in Routinekoordination gebunden ist."
+       ],
+       [
+        "1",
+        "PoC mit Ihren Daten",
+        "Eine funktionierende Demo aus Ihren eigenen Handbüchern und FAQs, die Entscheider selbst testen."
+       ],
+       [
+        "2",
+        "Vertrag & Umfang",
+        "Rahmenvertrag plus Funktionsspezifikation; stufenweise Lieferung und Abnahme."
+       ],
+       [
+        "3",
+        "Agiler Aufbau",
+        "Jedes fertige Modul geht sofort in eine Testumgebung – Fortschritt jede Woche sichtbar."
+       ],
+       [
+        "4",
+        "Go-live",
+        "Ihr bestehendes LINE-Konto wird außerhalb der Spitzenzeit umgestellt, mit Rückfall binnen 5 Minuten – Kunden merken nichts."
+       ],
+       [
+        "5",
+        "Betrieb & Verbesserung",
+        "Schulung, Betriebsreviews und Anpassungen in Tagen statt Quartalen."
+       ]
+      ]
+     },
+     {
+      "title": "Sicherheit und Zusammenarbeit",
+      "style": "grid",
+      "cards": [
+       [
+        "🔒",
+        "Sicherheit & Rechte",
+        "Fünf Rollenstufen mit getrennter Gesprächssichtbarkeit, API-Ratenbegrenzung und Anomaliewarnungen, vollständige Audit-Logs."
+       ],
+       [
+        "☁️",
+        "Daten & Ausfallsicherheit",
+        "Cloud-Betrieb, Point-in-Time-Recovery der Datenbank (PITR) und vollständige Umstellungsproben vor dem Go-live."
+       ],
+       [
+        "🗓",
+        "Zeitplan & Gewährleistung",
+        "Typisch 3–4 Monate in vier Phasen; 12 Monate Gewährleistung nach Abnahme, optional jährliche Wartung."
+       ],
+       [
+        "📁",
+        "Dateneigentum",
+        "Ihre Branchendaten und Wissensbasis gehören Ihnen; volles White-Labeling und Migrationsdokumente – kein Lock-in."
+       ],
+       [
+        "🏛",
+        "Fördermittel",
+        "Unterstützung bei Förderanträgen für KI und Digitalisierung sowie bei den Unterlagen während der Umsetzung."
+       ]
+      ]
+     }
+    ],
+    "closing": [
+     "Die KI erledigt das Mühsame – Menschen kümmern sich um jeden Kunden",
+     "Demo-Umgebung und vollständige Präsentationsreihe auf Anfrage. Nennen Sie uns Branche und Kanäle – wir zeigen es Ihnen mit Ihren eigenen Daten."
+    ]
+   },
+   "ms": {
+    "metaTitle": "Perkhidmatan Tenaga Kerja Digital AI | Communication Cloud untuk Perkhidmatan & Pemasaran AI | NETIGATE",
+    "metaDesc": "Perkhidmatan tenaga kerja digital AI NETIGATE: Communication Cloud menyatukan khidmat pelanggan AI, penghantaran juruteknik, automasi pemasaran dan wawasan data, dilaksanakan dari diagnosis dan PoC hingga operasi.",
+    "eyebrow": "Perkhidmatan baharu · Tenaga kerja digital AI",
+    "title": "Tenaga Kerja Digital AI: Ambil Pasukan Pekerja AI yang Bekerja 24/7",
+    "lead": "Kami bukan sekadar menjual lesen perisian. Dengan Communication Cloud, hab komunikasi asli AI, NETIGATE masuk ke akaun LINE dan aliran kerja sedia ada anda serta membawa anda dari diagnosis dan cadangan hingga pembinaan dan operasi — AI mengendalikan komunikasi dan penyelarasan berulang, manusia fokus pada kualiti dan keputusan.",
+    "cta": "Tempah demo langsung",
+    "cta2": null,
+    "videosTitle": null,
+    "videos": [],
+    "sections": [
+     {
+      "title": "Communication Cloud: satu platform, tiga enjin",
+      "intro": "Pemasaran, perkhidmatan dan data berkongsi satu rekod Customer 360 — tiada lagi dua sistem dan dua senarai. Menyokong LINE, laman web, Facebook/Instagram, WhatsApp, SMS dan panggilan telefon.",
+      "style": "grid",
+      "cards": [
+       [
+        "📣",
+        "Automasi pemasaran",
+        "Borang prospek dan kod QR boleh dijejak, segmentasi bahasa semula jadi, skor niat AI, menu kaya rekaan AI, perjalanan automatik, siaran A/B, kupon dan rujukan."
+       ],
+       [
+        "💬",
+        "Khidmat pelanggan AI",
+        "Peti masuk pelbagai saluran, AI memahami foto, suara dan video, menjawab dengan ilustrasi manual, menjawab panggilan dengan suara, membuka tiket dan menjadualkan juruteknik."
+       ],
+       [
+        "✨",
+        "Wawasan data AI",
+        "Tanya data dalam bahasa biasa, ramalan churn dan LTV, atribusi rentas saluran, serta trafik, hasil, yuran perkhidmatan dan kepuasan dalam satu paparan."
+       ]
+      ]
+     },
+     {
+      "title": "Senarai pekerja AI anda — bertugas dari hari pertama",
+      "style": "grid",
+      "cards": [
+       [
+        "💧",
+        "Ejen khidmat AI",
+        "Penyambut 24/7, membaca foto, membuka tiket, menyerahkan kepada manusia apabila perlu."
+       ],
+       [
+        "🔧",
+        "Penyelaras penghantaran",
+        "Mencadangkan juruteknik, menyelaras jadual tiga pihak, menjejak penyiapan."
+       ],
+       [
+        "📞",
+        "Setiausaha panggilan",
+        "Menukar rakaman panggilan kepada transkrip, ringkasan dan tugasan."
+       ],
+       [
+        "📈",
+        "Perancang pemasaran",
+        "Segmen, perjalanan automatik, salinan iklan, kupon dan pertumbuhan media sosial."
+       ],
+       [
+        "📊",
+        "Penganalisis data",
+        "Menjawab soalan data, meramal churn dan menganalisis prestasi saluran."
+       ],
+       [
+        "🛡",
+        "Pegawai waranti",
+        "Waranti nombor siri, peringatan tamat tempoh, kad waranti elektronik dan susulan kepuasan."
+       ],
+       [
+        "🧠",
+        "Ketua strategi pemasaran AI",
+        "Merangka seluruh kempen daripada satu ayat: strategi, segmen, bahan, perjalanan dan pengukuran."
+       ],
+       [
+        "🎓",
+        "Pegawai latihan AI",
+        "Kakitangan bertanya “bagaimana nak buat ini?” dan mendapat langkah mengikut peranan."
+       ],
+       [
+        "🔐",
+        "Juruaudit keselamatan AI",
+        "Menyemak log audit untuk anomali, mengesan tindakan dan merumuskan penemuan keselamatan."
+       ]
+      ]
+     },
+     {
+      "title": "Enam peringkat, hujung ke hujung",
+      "style": "steps",
+      "cards": [
+       [
+        "0",
+        "Diagnosis & cadangan",
+        "Kami mengkaji cara anda memperoleh dan melayan pelanggan serta mencari di mana tenaga kerja terikat dengan penyelarasan rutin."
+       ],
+       [
+        "1",
+        "PoC dengan data anda",
+        "Demo berfungsi dibina daripada manual dan FAQ anda sendiri yang boleh diuji pembuat keputusan."
+       ],
+       [
+        "2",
+        "Kontrak & skop",
+        "Kontrak induk serta spesifikasi fungsi; penghantaran dan penerimaan berperingkat."
+       ],
+       [
+        "3",
+        "Pembinaan tangkas",
+        "Setiap modul dilancarkan ke persekitaran ujian sebaik siap — kemajuan dapat dilihat setiap minggu."
+       ],
+       [
+        "4",
+        "Mula beroperasi",
+        "Akaun LINE sedia ada ditukar pada waktu luar puncak, dengan pemulihan dalam 5 minit — pelanggan tidak perasan."
+       ],
+       [
+        "5",
+        "Operasi & penambahbaikan",
+        "Latihan, semakan operasi dan pembaikan dalam beberapa hari, bukan suku tahun."
+       ]
+      ]
+     },
+     {
+      "title": "Perlindungan dan model kerjasama",
+      "style": "grid",
+      "cards": [
+       [
+        "🔒",
+        "Keselamatan & kebenaran",
+        "Lima tahap peranan dengan pengasingan keterlihatan perbualan, had kadar API dan amaran anomali, log audit penuh."
+       ],
+       [
+        "☁️",
+        "Data & ketahanan",
+        "Penempatan awan, pemulihan pangkalan data titik masa (PITR) dan raptai pertukaran penuh sebelum beroperasi."
+       ],
+       [
+        "🗓",
+        "Tempoh & waranti",
+        "Biasanya 3–4 bulan dalam empat peringkat; waranti 12 bulan selepas penerimaan, dengan penyelenggaraan tahunan pilihan."
+       ],
+       [
+        "📁",
+        "Pemilikan data",
+        "Data industri dan pangkalan pengetahuan kekal milik anda; label putih penuh dan dokumen migrasi — tanpa penguncian."
+       ],
+       [
+        "🏛",
+        "Sokongan geran",
+        "Membantu cadangan geran AI dan transformasi digital serta dokumentasi semasa pelaksanaan."
+       ]
+      ]
+     }
+    ],
+    "closing": [
+     "Biar AI urus kerja remeh, supaya manusia boleh menjaga setiap pelanggan dengan baik",
+     "Persekitaran demo dan siri pembentangan lengkap tersedia atas permintaan. Beritahu kami industri dan saluran anda, kami akan tunjukkan dengan data anda sendiri."
+    ]
+   },
+   "id": {
+    "metaTitle": "Layanan Tenaga Kerja Digital AI | Communication Cloud untuk Layanan & Pemasaran AI | NETIGATE",
+    "metaDesc": "Layanan tenaga kerja digital AI NETIGATE: Communication Cloud menyatukan layanan pelanggan AI, penjadwalan teknisi, otomatisasi pemasaran, dan wawasan data, dari diagnosis dan PoC hingga go-live.",
+    "eyebrow": "Layanan baru · Tenaga kerja digital AI",
+    "title": "Tenaga Kerja Digital AI: Rekrut Tim Karyawan AI yang Bekerja 24/7",
+    "lead": "Kami tidak sekadar menjual lisensi perangkat lunak. Dengan Communication Cloud, pusat komunikasi berbasis AI, NETIGATE masuk ke akun LINE dan alur kerja Anda yang sudah ada, dari diagnosis dan proposal hingga pembangunan dan go-live — AI menangani komunikasi dan koordinasi berulang, manusia fokus pada kualitas dan keputusan.",
+    "cta": "Jadwalkan demo langsung",
+    "cta2": null,
+    "videosTitle": null,
+    "videos": [],
+    "sections": [
+     {
+      "title": "Communication Cloud: satu platform, tiga mesin",
+      "intro": "Pemasaran, layanan, dan data berbagi satu catatan Customer 360 — tak ada lagi dua sistem dan dua daftar. Mendukung LINE, situs web, Facebook/Instagram, WhatsApp, SMS, dan panggilan telepon.",
+      "style": "grid",
+      "cards": [
+       [
+        "📣",
+        "Otomatisasi pemasaran",
+        "Formulir prospek dan kode QR terlacak, segmentasi bahasa alami, skor minat AI, rich menu rancangan AI, perjalanan otomatis, siaran A/B, kupon, dan referal."
+       ],
+       [
+        "💬",
+        "Layanan pelanggan AI",
+        "Kotak masuk omnichannel, AI memahami foto, suara, dan video, menjawab dengan ilustrasi manual, menerima telepon dengan suara, membuka tiket, dan menjadwalkan teknisi."
+       ],
+       [
+        "✨",
+        "Wawasan data AI",
+        "Tanya data dengan bahasa sehari-hari, prediksi churn dan LTV, atribusi lintas kanal, serta kunjungan, pendapatan, biaya layanan, dan kepuasan dalam satu tampilan."
+       ]
+      ]
+     },
+     {
+      "title": "Daftar karyawan AI Anda — bekerja sejak hari pertama",
+      "style": "grid",
+      "cards": [
+       [
+        "💧",
+        "Agen layanan AI",
+        "Resepsi 24/7, membaca foto, membuka tiket, menyerahkan ke manusia bila perlu."
+       ],
+       [
+        "🔧",
+        "Koordinator penjadwalan",
+        "Menyarankan teknisi, mengatur jadwal tiga pihak, memantau penyelesaian."
+       ],
+       [
+        "📞",
+        "Sekretaris panggilan",
+        "Mengubah rekaman panggilan menjadi transkrip, ringkasan, dan daftar tugas."
+       ],
+       [
+        "📈",
+        "Perencana pemasaran",
+        "Segmen, perjalanan otomatis, copy, kupon, dan pertumbuhan media sosial."
+       ],
+       [
+        "📊",
+        "Analis data",
+        "Menjawab pertanyaan data, memprediksi churn, dan menganalisis kinerja kanal."
+       ],
+       [
+        "🛡",
+        "Petugas garansi",
+        "Garansi berbasis nomor seri, pengingat kedaluwarsa, kartu garansi elektronik, dan tindak lanjut kepuasan."
+       ],
+       [
+        "🧠",
+        "Kepala strategi pemasaran AI",
+        "Merancang seluruh kampanye dari satu kalimat: strategi, segmen, materi, perjalanan, dan pengukuran."
+       ],
+       [
+        "🎓",
+        "Kepala pelatihan AI",
+        "Staf bertanya “bagaimana caranya?” dan mendapat langkah sesuai peran."
+       ],
+       [
+        "🔐",
+        "Auditor keamanan AI",
+        "Meninjau log audit untuk anomali, melacak tindakan, dan merangkum temuan keamanan."
+       ]
+      ]
+     },
+     {
+      "title": "Enam tahap, menyeluruh",
+      "style": "steps",
+      "cards": [
+       [
+        "0",
+        "Diagnosis & proposal",
+        "Kami mempelajari cara Anda mendapatkan dan melayani pelanggan serta menemukan di mana tenaga kerja tersita koordinasi rutin."
+       ],
+       [
+        "1",
+        "PoC dengan data Anda",
+        "Demo yang berfungsi dibangun dari manual dan FAQ Anda sendiri untuk diuji para pengambil keputusan."
+       ],
+       [
+        "2",
+        "Kontrak & cakupan",
+        "Kontrak induk plus spesifikasi fungsi; pengiriman dan penerimaan bertahap."
+       ],
+       [
+        "3",
+        "Pembangunan agile",
+        "Setiap modul langsung dirilis ke lingkungan uji begitu selesai — progres terlihat tiap minggu."
+       ],
+       [
+        "4",
+        "Go-live",
+        "Akun LINE yang ada dialihkan di luar jam sibuk, dengan rollback dalam 5 menit — pelanggan tidak merasakan perubahan."
+       ],
+       [
+        "5",
+        "Operasi & perbaikan",
+        "Pelatihan, tinjauan operasional, dan perbaikan dalam hitungan hari, bukan kuartal."
+       ]
+      ]
+     },
+     {
+      "title": "Pengaman dan model kerja sama",
+      "style": "grid",
+      "cards": [
+       [
+        "🔒",
+        "Keamanan & izin",
+        "Lima tingkat peran dengan isolasi visibilitas percakapan, pembatasan laju API dan peringatan anomali, log audit lengkap."
+       ],
+       [
+        "☁️",
+        "Data & ketahanan",
+        "Penerapan cloud, pemulihan database point-in-time (PITR), dan gladi peralihan penuh sebelum go-live."
+       ],
+       [
+        "🗓",
+        "Jadwal & garansi",
+        "Umumnya 3–4 bulan dalam empat tahap; garansi 12 bulan setelah penerimaan, dengan pemeliharaan tahunan opsional."
+       ],
+       [
+        "📁",
+        "Kepemilikan data",
+        "Data industri dan basis pengetahuan tetap milik Anda; white-label penuh dan dokumen migrasi — tanpa penguncian."
+       ],
+       [
+        "🏛",
+        "Dukungan hibah",
+        "Membantu proposal hibah AI dan transformasi digital serta dokumen selama pelaksanaan."
+       ]
+      ]
+     }
+    ],
+    "closing": [
+     "Biarkan AI menangani pekerjaan yang merepotkan, agar manusia bisa melayani setiap pelanggan dengan baik",
+     "Lingkungan demo dan seri presentasi lengkap tersedia atas permintaan. Ceritakan industri dan kanal Anda, kami akan tunjukkan dengan data Anda sendiri."
     ]
    }
   }

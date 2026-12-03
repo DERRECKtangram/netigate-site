@@ -19,6 +19,9 @@ import en from '../data/catalog-i18n/en.json';
 import vi from '../data/catalog-i18n/vi.json';
 import th from '../data/catalog-i18n/th.json';
 import ja from '../data/catalog-i18n/ja.json';
+import de from '../data/catalog-i18n/de.json';
+import ms from '../data/catalog-i18n/ms.json';
+import id_ from '../data/catalog-i18n/id.json';
 
 export type Tab = { name: string; html: string };
 export type FileLink = { name: string; url: string };
@@ -31,7 +34,7 @@ export type Item = {
 };
 export type Category = { key: string; name: string; items: string[]; files?: FileLink[] };
 
-const I18N: Record<string, Record<string, any>> = { 'zh-CN': zhCN, en, vi, th, ja };
+const I18N: Record<string, Record<string, any>> = { 'zh-CN': zhCN, en, vi, th, ja, de, ms, id: id_ };
 
 export const SECTIONS = ['solutions', 'hardware', 'software', 'support', 'news', 'about'] as const;
 
@@ -46,7 +49,7 @@ export function getItem(key: string, lang: string): Item | undefined {
   // Body precedence: hand-rebuilt localized content > legacy site's own /en,/cn page > zh-TW.
   // vi / th / ja have no legacy version: an English body reads better than Chinese.
   const covered = lang !== 'zh-TW' && fullyTranslated(base, lang);
-  const legacy = base.l10n?.[lang] ?? (['vi', 'th', 'ja'].includes(lang) && !covered ? base.l10n?.en : undefined);
+  const legacy = base.l10n?.[lang] ?? (['vi', 'th', 'ja', 'de', 'ms', 'id'].includes(lang) && !covered ? base.l10n?.en : undefined);
   const bodyLang = o.body ? lang : base.l10n?.[lang] ? lang : legacy ? 'en' : 'zh-TW';
   const loc: Partial<Item> = { ...(legacy ?? {}), ...(o.body ?? {}) };
   // If we've rendered localized images for this page, keep the base layout so they can be swapped in.
@@ -81,13 +84,16 @@ function fullyTranslated(it: Partial<Item>, lang: string) {
 
 /** Swap legacy images for their localized renders (scripts/localize-images.py). */
 const IMG = imageL10n as Record<string, Record<string, string>>;
+/** Locales without their own image renders use the English ones. */
+const IMG_FALLBACK: Record<string, string> = { de: 'en', ms: 'en', id: 'en' };
+const img = (src: string, lang: string) => IMG[src]?.[lang] ?? IMG[src]?.[IMG_FALLBACK[lang]] ?? src;
 function hasLocalizedImages(it: Item) {
   const blob = (it.tabs ?? []).map((t) => t.html).join('') + (it.html ?? '');
   return (blob.match(/\/legacy\/[^"'\s)]+/g) ?? []).some((src) => IMG[src]);
 }
 function swap(html: string | undefined, lang: string) {
   if (!html) return html;
-  return html.replace(/\/legacy\/[^"'\s)]+/g, (src) => IMG[src]?.[lang] ?? src);
+  return html.replace(/\/legacy\/[^"'\s)]+/g, (src) => img(src, lang));
 }
 /** Translate text nodes of imported HTML using the segment dictionary (src/data/text-l10n.json). */
 const TXT = textL10n as Record<string, Record<string, string>>;
@@ -111,8 +117,8 @@ function localizeImages(it: Item, lang: string): Item {
     summary: both(it.summary, lang),
     html: both(it.html, lang),
     tabs: it.tabs?.map((t) => ({ ...t, name: (tabNames as any)[lang]?.[t.name] ?? t.name, html: both(t.html, lang)! })),
-    images: it.images?.map((src) => IMG[src]?.[lang] ?? src),
-    thumb: it.thumb ? (IMG[it.thumb]?.[lang] ?? it.thumb) : it.thumb,
+    images: it.images?.map((src) => img(src, lang)),
+    thumb: it.thumb ? img(it.thumb, lang) : it.thumb,
   };
 }
 

@@ -1,0 +1,413 @@
+{
+  "site": {
+    "brand": "TANGRAM",
+    "companyName": "NETIGATE CO., Ltd.",
+    "companyShort": "NETIGATE",
+    "email": "service@tangram.tw"
+  },
+  "nav": {
+    "home": "Startseite",
+    "solutions": "Lösungen",
+    "hardware": "Hardware",
+    "software": "Software",
+    "saas": "SaaS",
+    "support": "Support",
+    "news": "News",
+    "about": "Über uns",
+    "contact": "Kontakt",
+    "dataQuery": "Datenabfrage",
+    "language": "Sprache",
+    "cases": "Referenzen"
+  },
+  "buttons": {
+    "more": "MEHR",
+    "learnMore": "MEHR ERFAHREN",
+    "readMore": "WEITERLESEN",
+    "moreNews": "Weitere News",
+    "submit": "Senden",
+    "agree": "Zustimmen",
+    "backHome": "Zur Startseite"
+  },
+  "home": {
+    "heroTitle": "TANGRAM IoT-Lösung",
+    "heroText": "Die Komplettlösung für das IoT lässt sich schnell und einfach in Ihre Anlagen integrieren. Mit der TANGRAM-App entstehen intelligente Funktionsprodukte mit hohem Mehrwert.",
+    "saasTitle": "SaaS-Dienste",
+    "saasText": "Mit unseren SaaS-Entwicklungsleistungen führen Hersteller von IoT-Hardware und -Firmware schnell IoT-Systeme ein und bieten ihren Kunden neue IoT-Produkte als Platform as a Service (PaaS) und Software as a Service (SaaS).",
+    "slogan": "Ihr Partner für die letzte Meile zum industriellen IoT",
+    "companyName": "NETIGATE CO., Ltd.",
+    "companyText": "Mit IT- und OT-Ingenieuren sowie Telekommunikationsexperten haben wir die Marke TANGRAM und eine Reihe von IoT-Produkten geschaffen, die die domänenübergreifende Integration bei Werkzeugmaschinen lösen.",
+    "bestSolutionTitle": "Die umfassendste Lösung",
+    "bestSolutionText": "Die TANGRAM-IoT-Lösung bietet eine universelle, modulare No-Code-/Low-Code-Architektur, mit der Sie TANGRAM mühelos in Ihre Anlagen integrieren.",
+    "digitalTitle": "Die Herausforderungen der digitalen Transformation wirksam meistern",
+    "digitalText1": "Neben klassischer Elektromechanik brauchen Anlagenhersteller Know-how in Elektronik, Softwareentwicklung, Datenerfassung und Cloud-Planung – jedes davon eine hohe Hürde.",
+    "digitalText2": "NETIGATE bietet eine durchgängige, modulare Integration für ein schnelles und kostengünstiges IoT-Ökosystem, das genau diese Schmerzpunkte löst.",
+    "archTitle": "Komplette Infrastruktur für IoT-Anwendungen",
+    "archText": "Ein vollständiges IoT-Modulframework aus Sensoren, Edge-Computing-Geräten, mobiler App und IoT-Cloud. So erhalten Anlagen schnell IoT-Dienste und werden zu wirklich intelligenten Maschinen.",
+    "arTitle": "TANGRAM x AR",
+    "arText": "Eine abonnementbasierte Plattform, die Hersteller und Kunden für Fernwartung und Ferndiagnose verbindet – für schnelleren Wissenstransfer und bessere Integration über alle Ebenen.",
+    "aiTitle": "TANGRAM x KI",
+    "aiText": "Datenanalyse zur Verbesserung von Qualitätskontrolle, Genauigkeit, vorausschauender Wartung, Lebensdauer und Leistung.",
+    "newsTitle": "Newsroom",
+    "newsText": "NETIGATE wurde gegründet, um Fertigern auf dem Weg zu Digitalisierung und IoT zu helfen. Wir liefern IoT-Anwendungslösungen und treiben neue IoT-Technologien über Veranstaltungen und Allianzen voran.",
+    "casesTitle": "Kundenreferenzen",
+    "casesText": "So senken Kunden aus verschiedenen Branchen mit TANGRAM Energieverbrauch und Stillstände und behalten ihre CO₂-Bilanz im Blick.",
+    "newTitle": "Neue Produkte & Services",
+    "newText": "Druckluftkompressoren per Sprache steuern – und KI-Mitarbeiter einstellen, die rund um die Uhr arbeiten.",
+    "newMore": "Mehr erfahren"
+  },
+  "news": {
+    "items": [
+      {
+        "date": "2026/10/05",
+        "title": "Aussteller auf der Taichung AI Application & Smart Manufacturing Show 2026"
+      },
+      {
+        "date": "2023/11/20",
+        "title": "NETIGATE startet die „Tangram SaaS-Lösung zur automatischen Erfassung und Überwachung von CO₂-Emissionen“"
+      },
+      {
+        "date": "2023/04/26",
+        "title": "NETIGATE und Microsoft beschleunigen die smarte Transformation des Schweizer Traditionsherstellers Tornos"
+      },
+      {
+        "date": "2022/02/16",
+        "title": "Wir sehen uns auf der TIMTOS x TMTS 2022"
+      },
+      {
+        "date": "2022/01/20",
+        "title": "Ein modulares AIoT-System bringt OT-Daten an der Linie zum Sprechen"
+      },
+      {
+        "date": "2021/08/04",
+        "title": "Smarte Maschinen + Smart Manufacturing: IT/OT-Fusion als Motor der digitalen Transformation"
+      }
+    ]
+  },
+  "solutions": {
+    "title": "Lösungen",
+    "intro": "Auf Basis einer modularen Architektur bietet TANGRAM komplette IoT-Überwachungslösungen für Werkzeugmaschinen, Fabriken und Handelsketten.",
+    "categories": [
+      {
+        "name": "IoT-Lösungen für Werkzeugmaschinen",
+        "items": [
+          "IoT-Überwachung der gesamten CNC-Maschine",
+          "IoT-Überwachung des Kugelgewindetriebs",
+          "Überwachung der Maschinenbetttemperatur",
+          "Überwachung der Kühlschmierstoffqualität",
+          "IoT-Überwachung des Werkzeugmagazins",
+          "IoT-Überwachung von Hydraulikpressen",
+          "IoT-Überwachung der Innenkühlung",
+          "IoT-Überwachung von Kühlaggregaten",
+          "IoT-Lösung für smarte Werkzeugschränke",
+          "IoT-Lösung für smarte Formenschränke"
+        ]
+      },
+      {
+        "name": "IoT-Lösungen für Industriebetriebe",
+        "items": [
+          "IoT-Überwachung des Leistungsbedarfs",
+          "Smarte Beleuchtung",
+          "Smarte Hallenlüfter",
+          "IoT-Überwachung von Hallenkranen",
+          "Luftqualitätsüberwachung",
+          "Wasserqualitätsüberwachung",
+          "IoT-Überwachung der Klimatechnik"
+        ]
+      },
+      {
+        "name": "Lösungen für Handel & Filialketten",
+        "items": [
+          "IoT-Überwachung des Leistungsbedarfs",
+          "Smarte Beleuchtung",
+          "Smarte Lüfter",
+          "Luftqualitätsüberwachung",
+          "Wasserqualitätsüberwachung",
+          "IoT-Überwachung der Klimatechnik"
+        ]
+      },
+      {
+        "name": "Tcloud Cloud-Lösung für die Industrie",
+        "items": []
+      }
+    ]
+  },
+  "hardware": {
+    "title": "Hardware",
+    "intro": "Von Sensoren bis zu Edge-Geräten: TANGRAM-Hardware macht Anlagen schnell IoT-fähig und erfasst ihre Daten.",
+    "cards": [
+      {
+        "name": "IoT-Geräte",
+        "desc": "TANGRAM Edge-Computing-Geräte und Gateways mit mehreren Funkprotokollen und Versorgungsoptionen für schnelle Konnektivität."
+      },
+      {
+        "name": "Sensoren",
+        "desc": "Sensoren für Schwingung, Temperatur, Strom und mehr erfassen Betriebsdaten präzise."
+      }
+    ]
+  },
+  "software": {
+    "title": "Software",
+    "intro": "Von individueller Software und KI-Agenten-Plattform bis zu CRM und Cloud – ein komplettes Softwareangebot für Unternehmen.",
+    "products": [
+      {
+        "name": "Demo-Center für Individualsoftware",
+        "desc": "Branchengerechte Individualsoftware mit Live-Demonstrationen."
+      },
+      {
+        "name": "SAI-A 2.0 KI-Agenten-Plattform",
+        "desc": "Die Komplettlösung für Unternehmens-KI: Wissen, Daten und Services werden sofort zum intelligenten Assistenten."
+      },
+      {
+        "name": "Pipedrive CRM",
+        "desc": "Vertriebspipeline verfolgen, Leads pflegen, Deals mit KI managen und den Vertrieb automatisieren."
+      },
+      {
+        "name": "SAI Text-KI EMS",
+        "desc": "Big-Data-Erfassung, lokale KI-Modelle und generativer Dialog liefern schnell die gewünschten Ergebnisse."
+      },
+      {
+        "name": "Cloud-Plattform",
+        "desc": "TANGRAM IoT Cloud – alle Geräte- und Sensordaten auf einer Plattform."
+      },
+      {
+        "name": "APP",
+        "desc": "Schneller Einstieg mit der TANGRAM-App; modulare WIDGET-Seiten zeigen den Anlagenstatus in Echtzeit."
+      }
+    ]
+  },
+  "saas": {
+    "title": "SaaS",
+    "intro": "Cloud-Dienste im Abonnement: IoT, Lager- und Energiemanagement ohne eigenen Aufbau.",
+    "products": [
+      {
+        "name": "Tangram AIOT Cloud",
+        "desc": "IoT-Cloud mit Zugriff auf alle Geräte- und Sensordaten auf einer Plattform."
+      },
+      {
+        "name": "Tangram WMS Cloud",
+        "desc": "Cloud-Lagerverwaltung zur Optimierung von Bestand, Wareneingang und -ausgang."
+      },
+      {
+        "name": "Tangram E3MS Cloud",
+        "desc": "Energie- und Umweltmonitoring für Stromverbrauch und CO₂-Emissionen."
+      }
+    ]
+  },
+  "support": {
+    "title": "Support",
+    "intro": "Anleitungen und Tutorials für TANGRAM-App, Plattform und Hardware – für einen schnellen Start.",
+    "category": "App-Dokumentation",
+    "docs": [
+      "Gerät hinzufügen",
+      "Maschine hinzufügen",
+      "Werk hinzufügen",
+      "Sensorhistorie abfragen",
+      "Firmware aktualisieren",
+      "Netzwerkverbindung einrichten",
+      "Hochgeschwindigkeits-Datenerfassung",
+      "Sensorsignale verarbeiten",
+      "FFT von Sensordaten",
+      "Schwingungsmessgerät verwenden"
+    ]
+  },
+  "about": {
+    "title": "Über uns",
+    "brandTitle": "NETIGATE",
+    "lead": "Ihr verlässlicher IoT-Partner",
+    "intro": "Die TANGRAM-IoT-Allianz für Werkzeugmaschinen wurde von Komponentenherstellern gegründet; NETIGATE entstand am 6. September 2018. Die offene, nicht exklusive Allianz vereint Experten aus Industrie, Verwaltung, Wissenschaft und Forschung, um die domänenübergreifende Integration bei Werkzeugmaschinen zu lösen. Für KMU auf dem Weg der Digitalisierung lässt sich TANGRAM schnell in Industrieprodukte integrieren und schafft neuen Mehrwert – mit standardisierten Protokollen und Systemarchitektur als gemeinsamer Basis für das IoT-Ökosystem.",
+    "valuesTitle": "Unsere Werte",
+    "values": [
+      {
+        "title": "Technologische Tiefe",
+        "desc": "Vertikale Integration von Software, Hardware, Firmware, Plattform und App sowie über zehn Jahre Branchenerfahrung der Gründer stärken Eigenentwicklung und Individualisierung – mit mehr Flexibilität und Mehrwert."
+      },
+      {
+        "title": "Nicht exklusiv",
+        "desc": "TANGRAM baut ein Ökosystem auf: vom Werkzeugmaschinenbau ausgehend auch für Gewerbegeräte, Kühlkettenlogistik und Smart Farming."
+      },
+      {
+        "title": "Innovatives Denken",
+        "desc": "TANGRAM hält mit der Technik Schritt, versteht die Schmerzpunkte der Branche und verbindet IT und OT zur besten Lösung."
+      },
+      {
+        "title": "Ende zu Ende",
+        "desc": "Kernkompetenz ist die Verzahnung von Hard- und Software – Sensoren, smarte Geräte, App und Cloud mit 27 Funktionsmodulen machen IoT einfacher."
+      }
+    ],
+    "milestonesTitle": "Meilensteine",
+    "milestones": [
+      {
+        "date": "2021/08",
+        "title": "Aufnahme in den 5G-Accelerator von Chunghwa Telecom",
+        "desc": "Nach der Integration von WiFi / BLE / NB-IoT / Cat.M1 integrieren wir 5G-Produkte und entwickeln 5G + AIoT-Anwendungen."
+      },
+      {
+        "date": "2021/03",
+        "title": "Aufnahme in den 3. Startup-Accelerator von PwC",
+        "desc": "Mit PwC haben wir unser Geschäft skalierbarer gemacht und Anfang 2021 eine Angel-Runde abgeschlossen."
+      },
+      {
+        "date": "2020/12",
+        "title": "Smart Factory OpenHouse",
+        "desc": "Gemeinsam mit Foxconn, Digiwin, Holdwell und weiteren Partnern IoT zur Lösung realer Probleme in der Zerspanung eingesetzt."
+      },
+      {
+        "date": "2020/10",
+        "title": "Aufnahme in Microsoft for Startups (Phase 2)",
+        "desc": "Mit dem globalen Accelerator von Microsoft, dem Microsoft IoT Innovation Center und Azure-Ressourcen das Team gestärkt."
+      },
+      {
+        "date": "2019/10",
+        "title": "Messe AMTS",
+        "desc": "22 Unternehmen zeigten TANGRAM-Anwendungen aus IT+OT und stellten eine AR-Wartungsplattform vor."
+      },
+      {
+        "date": "2019/03",
+        "title": "Messe TIMTOS",
+        "desc": "Neue Produkte mit 13 Unternehmen in 18 Komponentenanwendungen – der erste Meilenstein von NETIGATE."
+      }
+    ]
+  },
+  "contact": {
+    "title": "Kontakt",
+    "intro": "Sprechen Sie uns an – wir zeigen Ihnen, wie TANGRAM Ihren Anlagen Mehrwert verschafft.",
+    "email": "service@tangram.tw",
+    "offices": [
+      {
+        "city": "Taichung",
+        "address": "4F, No. 837, Sec. 4, Yatan Rd., Daya Dist., Taichung, Taiwan",
+        "phone": "(04) 2565-1872",
+        "fax": "(04) 2565-1889"
+      },
+      {
+        "city": "Shanghai",
+        "address": "5F, No. 2925, Zhongshan N. Rd., Putuo Dist., Shanghai, China",
+        "phone": "+86-21-5290-1470",
+        "phone2": "+86-186-1678-8437"
+      }
+    ],
+    "channels": {
+      "title": "Direkt mit uns sprechen",
+      "intro": "Wählen Sie Ihren bevorzugten Kanal – ein NETIGATE-Berater meldet sich schnellstmöglich.",
+      "whatsapp": "Per WhatsApp chatten",
+      "line": "Bei LINE hinzufügen",
+      "facebook": "Zur Facebook-Seite",
+      "email": "E-Mail senden"
+    }
+  },
+  "footer": {
+    "description": "NETIGATE betreibt eine offene, nicht exklusive IoT-Allianz, die OT- und IT-Experten vereint, um domänenübergreifende Integrationsprobleme zu lösen – Anlagenhersteller sind herzlich eingeladen.",
+    "copyright": "© {year} NETIGATE CO., Ltd. Alle Rechte vorbehalten.",
+    "rights": "Alle Rechte vorbehalten.",
+    "cookie": "Mit der weiteren Nutzung dieser Website stimmen Sie der Verwendung von Cookies zu."
+  },
+  "meta": {
+    "home": {
+      "title": "Industrielles IoT, KI-Energiemanagement & vorausschauende Wartung | NETIGATE TANGRAM",
+      "description": "NETIGATE TANGRAM ist die Komplettplattform für das industrielle IoT: Maschinenanbindung, KI-Energiemanagement (EMS), Lastspitzen- und CO₂-Erfassung, vorausschauende Wartung und Smart Manufacturing."
+    },
+    "solutions": {
+      "title": "IIoT-Lösungen: Werkzeugmaschinen, Fabrikenergie, CO₂ | NETIGATE",
+      "description": "IIoT-Lösungen für Werkzeugmaschinen (Kugelgewindetrieb, Kühlschmierstoff, Betttemperatur), Leistungsbedarf und CO₂-Bilanz in der Fabrik sowie Kühlketten-Überwachung."
+    },
+    "hardware": {
+      "title": "Industrielle IoT-Gateways & Sensoren | TANGRAM Hardware | NETIGATE",
+      "description": "TANGRAM IoT-Gateways (NB-IoT, LTE-M, BLE, WLAN), Multisensor-Geräte für Schwingung und Temperatur, Sensoren für Wasserqualität, Füllstand und Temperatur sowie smarte Teileboxen."
+    },
+    "software": {
+      "title": "KI-Agent, Energiemanagementsystem & IoT-Cloud | Software | NETIGATE",
+      "description": "SAI-A KI-Agenten-Plattform, Energiemanagement mit generativer KI (EMS), TANGRAM IoT Cloud, mobile App und Pipedrive CRM sowie individuelle Softwareentwicklung."
+    },
+    "saas": {
+      "title": "AIoT-SaaS im Abo: Energie- & Lagerverwaltung | NETIGATE",
+      "description": "AIoT-Cloud-Dienste im Abonnement für Energie- und Umweltmanagement, smarte Lagerhaltung und Anlagenüberwachung – ohne eigene Server, in wenigen Tagen live."
+    },
+    "support": {
+      "title": "TANGRAM Support & Dokumentation: App, Cloud, Hardware | NETIGATE",
+      "description": "Anleitungen für die TANGRAM-App, Hersteller-App, IoT-Cloud und Hardware: Geräte hinzufügen, MQTT einrichten, FFT-Analyse sowie Broschüren zum Download."
+    },
+    "about": {
+      "title": "Über NETIGATE | TANGRAM IoT-Allianz für Werkzeugmaschinen",
+      "description": "NETIGATE ist aus der TANGRAM-IoT-Allianz für Werkzeugmaschinen hervorgegangen und verbindet OT und IT mit offener Architektur, um Fertiger bei Digitalisierung und CO₂-Reduktion zu unterstützen."
+    },
+    "contact": {
+      "title": "Kontakt NETIGATE | Taichung (Taiwan) & Shanghai",
+      "description": "Sprechen Sie mit uns über industrielles IoT, KI-Energiemanagement und CO₂-Erfassung. Büros in Taichung (Taiwan) und Shanghai; erreichbar per WhatsApp, LINE und E-Mail."
+    },
+    "news": {
+      "title": "News, Messen & Presse | NETIGATE",
+      "description": "NETIGATE News: Taichung AI & Smart Manufacturing Expo, SaaS zur CO₂-Überwachung und Transformation im Werkzeugmaschinenbau mit Microsoft."
+    },
+    "privacy": {
+      "title": "Datenschutzerklärung | NETIGATE",
+      "description": "Wie NETIGATE CO., Ltd. die über diese Website bereitgestellten personenbezogenen Daten erhebt, nutzt und schützt."
+    },
+    "cases": {
+      "title": "Referenzen | AIoT für Kompressoren, Maschinen & Wärmebehandlung | NETIGATE",
+      "description": "Kundenreferenzen von NETIGATE TANGRAM: KI-Assistent für Xuan-Xin-Kompressoren, Tiangang GENTREX, 15 % weniger Energie und Emissionen bei Fengyuan, Kühlkettenüberwachung bei Shrimp World u. v. m."
+    }
+  },
+  "detail": {
+    "zhOnly": "Der ausführliche Inhalt dieser Seite ist derzeit nur auf Chinesisch (traditionell) verfügbar.",
+    "inquire": "Hierzu anfragen",
+    "files": "Downloads",
+    "back": "Zurück zur Liste",
+    "viewDetail": "Details ansehen",
+    "subpages": "Mehr erfahren",
+    "docs": "Dokumente",
+    "allNews": "Alle News",
+    "enOnly": "Der ausführliche Inhalt dieser Seite ist derzeit auf Englisch verfügbar."
+  },
+  "privacy": {
+    "title": "Datenschutzerklärung",
+    "updated": "Stand: Dezember 2026",
+    "link": "Datenschutzerklärung",
+    "sections": [
+      [
+        "Geltungsbereich",
+        "Diese Erklärung gilt für die Website neti-gate.com der NETIGATE CO., Ltd. („wir“). Wir verarbeiten personenbezogene Daten gemäß dem taiwanischen Personal Data Protection Act."
+      ],
+      [
+        "Welche Daten wir erheben und warum",
+        "Wenn Sie uns per E-Mail, Telefon, WhatsApp, LINE oder Facebook kontaktieren, erhalten wir Name, Firma, Kontaktdaten und Nachricht, die Sie uns mitteilen. Wir nutzen sie ausschließlich zur Beantwortung Ihrer Anfrage, für Produkt- und Serviceinformationen und zur Kundenbetreuung."
+      ],
+      [
+        "Verarbeitung",
+        "Nachrichten über WhatsApp, LINE oder Facebook unterliegen zusätzlich den Datenschutzrichtlinien der jeweiligen Plattform. Die Website wird von Cloudflare gehostet und geschützt; Cloudflare kann Verbindungsdaten wie Ihre IP-Adresse aus Sicherheitsgründen verarbeiten."
+      ],
+      [
+        "Cookies",
+        "Wir verwenden nur notwendigen Browserspeicher (z. B. um Ihre Zustimmung zum Cookie-Hinweis zu speichern). Werbe- oder Tracking-Cookies setzen wir nicht ein."
+      ],
+      [
+        "Speicherung und Sicherheit",
+        "Wir schützen Ihre Daten mit angemessenen technischen und organisatorischen Maßnahmen und speichern sie nur so lange wie für die genannten Zwecke nötig."
+      ],
+      [
+        "Ihre Rechte",
+        "Sie können Auskunft, Kopie, Ergänzung, Berichtigung, Einschränkung der Verarbeitung oder Löschung Ihrer Daten verlangen. Schreiben Sie an service@tangram.tw – wir antworten umgehend."
+      ],
+      [
+        "Änderungen",
+        "Wir können diese Erklärung jederzeit aktualisieren; Änderungen werden auf dieser Seite veröffentlicht."
+      ]
+    ]
+  },
+  "cases": {
+    "title": "Referenzen",
+    "intro": "Von Druckluftkompressoren und Präzisionsmaschinen bis zur Kühlkette für Meeresfrüchte – so bringt NETIGATE Konnektivität, Energiemanagement und KI in die Praxis.",
+    "customer": "Kunde",
+    "industry": "Branche",
+    "challenge": "Die Herausforderung",
+    "solution": "Die NETIGATE-Lösung",
+    "results": "Ergebnisse",
+    "related": "Passende Produkte & Lösungen",
+    "milestones": "Messen & Meilensteine",
+    "cta": "Wie könnte das in Ihrem Werk aussehen?",
+    "ctaText": "Erzählen Sie uns von Ihren Anlagen und Zielen – unsere Berater planen die passende Einführung.",
+    "ctaBtn": "Beratung vereinbaren",
+    "viewCase": "Zur Referenz",
+    "back": "← Alle Referenzen",
+    "more": "Weitere Referenzen"
+  }
+}

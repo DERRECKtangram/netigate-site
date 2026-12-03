@@ -26,6 +26,9 @@ TXT = {
  'en': ('Industrial IoT × AI Energy Management', 'TANGRAM one-stop IIoT: predictive maintenance, carbon tracking, smart manufacturing', (INTER_B, INTER_R, 0)),
  'vi': ('IoT công nghiệp × Quản lý năng lượng AI', 'TANGRAM: bảo trì dự đoán, kiểm kê carbon, sản xuất thông minh', (INTER_B, INTER_R, 0)),
  'th': ('IoT อุตสาหกรรม × การจัดการพลังงานด้วย AI', 'TANGRAM: บำรุงรักษาเชิงคาดการณ์ บัญชีคาร์บอน การผลิตอัจฉริยะ', (TH_B, TH_R, 0)),
+ 'de': ('Industrielles IoT × KI-Energiemanagement', 'TANGRAM IIoT aus einer Hand: vorausschauende Wartung, CO2-Bilanz, Smart Manufacturing', (INTER_B, INTER_R, 0)),
+ 'ms': ('IoT Industri × Pengurusan Tenaga AI', 'TANGRAM IIoT sehenti: penyelenggaraan ramalan, jejak karbon, pembuatan pintar', (INTER_B, INTER_R, 0)),
+ 'id': ('IoT Industri × Manajemen Energi AI', 'TANGRAM IIoT terpadu: pemeliharaan prediktif, jejak karbon, manufaktur cerdas', (INTER_B, INTER_R, 0)),
  'ja': ('産業用 IoT × AI エネルギー管理', 'TANGRAM ワンストップ IIoT｜予知保全・CO2 算定・スマート製造', (CJK_B, CJK_R, 0)),
 }
 os.makedirs(P('public/og'), exist_ok=True)

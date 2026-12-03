@@ -1,0 +1,413 @@
+{
+  "site": {
+    "brand": "TANGRAM",
+    "companyName": "NETIGATE CO., Ltd.",
+    "companyShort": "NETIGATE",
+    "email": "service@tangram.tw"
+  },
+  "nav": {
+    "home": "Beranda",
+    "solutions": "Solusi",
+    "hardware": "Perangkat Keras",
+    "software": "Perangkat Lunak",
+    "saas": "SaaS",
+    "support": "Dukungan",
+    "news": "Berita",
+    "about": "Tentang Kami",
+    "contact": "Kontak",
+    "dataQuery": "Kueri Data",
+    "language": "Bahasa",
+    "cases": "Studi Kasus"
+  },
+  "buttons": {
+    "more": "LAINNYA",
+    "learnMore": "PELAJARI LEBIH LANJUT",
+    "readMore": "BACA SELENGKAPNYA",
+    "moreNews": "Berita lainnya",
+    "submit": "Kirim",
+    "agree": "Setuju",
+    "backHome": "Kembali ke Beranda"
+  },
+  "home": {
+    "heroTitle": "Solusi IoT TANGRAM",
+    "heroText": "Solusi IoT terpadu yang mudah dan cepat dipasang pada peralatan Anda. Menghubungkan aplikasi seluler dengan TANGRAM menghasilkan produk cerdas bernilai tambah tinggi.",
+    "saasTitle": "Layanan SaaS",
+    "saasText": "Layanan pengembangan SaaS membantu vendor perangkat keras dan firmware IoT menghadirkan sistem IoT dengan cepat, menawarkan produk IoT baru sebagai Platform as a Service (PaaS) dan Software as a Service (SaaS).",
+    "slogan": "Mitra Anda untuk langkah terakhir membangun IoT perusahaan",
+    "companyName": "NETIGATE CO., Ltd.",
+    "companyText": "Memadukan insinyur IT dan OT serta ahli telekomunikasi, kami menciptakan merek TANGRAM dan rangkaian produk IoT untuk mengatasi masalah integrasi lintas bidang pada mesin perkakas.",
+    "bestSolutionTitle": "Solusi paling lengkap",
+    "bestSolutionText": "Solusi IoT TANGRAM menawarkan arsitektur modular No-Code / Low-Code yang universal sehingga integrasi TANGRAM ke peralatan Anda menjadi sangat mudah.",
+    "digitalTitle": "Menjawab tantangan transformasi digital secara efektif",
+    "digitalText1": "Selain integrasi elektromekanis, produsen peralatan juga membutuhkan keahlian elektronika, rekayasa perangkat lunak, akuisisi data, dan perencanaan cloud — masing-masing merupakan hambatan besar.",
+    "digitalText2": "NETIGATE menawarkan integrasi cerdas modular yang menyeluruh untuk ekosistem IoT yang cepat dan hemat biaya guna mengatasi masalah utama.",
+    "archTitle": "Infrastruktur lengkap untuk aplikasi IoT",
+    "archText": "Kerangka modul IoT lengkap mencakup sensor, perangkat edge computing, aplikasi seluler, dan cloud IoT. Peralatan dapat segera menambah layanan IoT dan menjadi mesin yang benar-benar cerdas.",
+    "arTitle": "TANGRAM x AR",
+    "arText": "Platform nilai tambah berbasis langganan yang menghubungkan produsen dan pelanggan untuk pemeliharaan dan diagnostik jarak jauh, mempercepat transfer keahlian.",
+    "aiTitle": "TANGRAM x AI",
+    "aiText": "Membantu analisis data untuk meningkatkan kontrol kualitas, akurasi, pemeliharaan prediktif, umur pakai, dan kinerja.",
+    "newsTitle": "Pusat Berita",
+    "newsText": "NETIGATE didirikan untuk membantu produsen dalam transformasi digital dan IoT. Kami menghadirkan solusi aplikasi IoT dan memajukan teknologi IoT baru melalui acara dan aliansi utama.",
+    "casesTitle": "Studi kasus pelanggan",
+    "casesText": "Lihat bagaimana pelanggan dari berbagai industri memakai TANGRAM untuk menekan energi, mengurangi downtime, dan melacak karbon.",
+    "newTitle": "Produk & layanan baru",
+    "newText": "Kendalikan kompresor udara cukup dengan berbicara, dan “rekrut” karyawan AI yang bekerja 24 jam.",
+    "newMore": "Pelajari lebih lanjut"
+  },
+  "news": {
+    "items": [
+      {
+        "date": "2026/10/05",
+        "title": "Pameran di Taichung AI Application & Smart Manufacturing Show 2026"
+      },
+      {
+        "date": "2023/11/20",
+        "title": "NETIGATE meluncurkan “Solusi SaaS Deteksi & Pemantauan Emisi Karbon Otomatis Tangram”"
+      },
+      {
+        "date": "2023/04/26",
+        "title": "NETIGATE bermitra dengan Microsoft mempercepat transformasi cerdas produsen Swiss berusia seabad, Tornos"
+      },
+      {
+        "date": "2022/02/16",
+        "title": "Sampai jumpa di TIMTOS x TMTS 2022"
+      },
+      {
+        "date": "2022/01/20",
+        "title": "Sistem AIoT “modular” membuat data OT di lini produksi berbicara"
+      },
+      {
+        "date": "2021/08/04",
+        "title": "Mesin cerdas + manufaktur cerdas: perpaduan IT+OT mendorong transformasi digital"
+      }
+    ]
+  },
+  "solutions": {
+    "title": "Solusi",
+    "intro": "Dibangun di atas arsitektur modular, TANGRAM menghadirkan solusi pemantauan IoT lengkap untuk mesin perkakas, pabrik industri, dan jaringan ritel.",
+    "categories": [
+      {
+        "name": "Solusi IoT Mesin Perkakas",
+        "items": [
+          "Pemantauan IoT seluruh mesin CNC",
+          "Pemantauan IoT ball screw",
+          "Pemantauan suhu bed mesin",
+          "Pemantauan kualitas cairan potong",
+          "Pemantauan IoT tool magazine",
+          "Pemantauan IoT mesin press hidrolik",
+          "Pemantauan IoT pendingin melalui spindel",
+          "Pemantauan IoT chiller",
+          "Solusi IoT lemari perkakas cerdas",
+          "Solusi IoT lemari cetakan cerdas"
+        ]
+      },
+      {
+        "name": "Solusi IoT Pabrik Industri",
+        "items": [
+          "Pemantauan IoT permintaan daya",
+          "Pencahayaan cerdas",
+          "Kipas ventilasi pabrik cerdas",
+          "Pemantauan IoT crane overhead",
+          "Pemantauan kualitas udara",
+          "Pemantauan kualitas air",
+          "Pemantauan IoT HVAC"
+        ]
+      },
+      {
+        "name": "Solusi Ritel & Jaringan Toko",
+        "items": [
+          "Pemantauan IoT permintaan daya",
+          "Pencahayaan cerdas",
+          "Kipas ventilasi cerdas",
+          "Pemantauan kualitas udara",
+          "Pemantauan kualitas air",
+          "Pemantauan IoT HVAC"
+        ]
+      },
+      {
+        "name": "Solusi Cloud Industri Tcloud",
+        "items": []
+      }
+    ]
+  },
+  "hardware": {
+    "title": "Perangkat Keras",
+    "intro": "Dari sensor hingga perangkat edge computing, perangkat keras TANGRAM membuat peralatan cepat terhubung IoT dan mampu mengakuisisi data.",
+    "cards": [
+      {
+        "name": "Perangkat IoT",
+        "desc": "Perangkat edge computing dan gateway TANGRAM dengan berbagai protokol nirkabel dan opsi daya."
+      },
+      {
+        "name": "Sensor",
+        "desc": "Beragam sensor getaran, suhu, arus, dan lainnya untuk menangkap data operasi secara presisi."
+      }
+    ]
+  },
+  "software": {
+    "title": "Perangkat Lunak",
+    "intro": "Dari perangkat lunak kustom dan platform AI Agent hingga CRM dan sistem cloud — rangkaian layanan perangkat lunak lengkap untuk perusahaan.",
+    "products": [
+      {
+        "name": "Pusat Demo Perangkat Lunak Kustom",
+        "desc": "Perangkat lunak kustom sesuai kebutuhan industri, dengan demonstrasi langsung."
+      },
+      {
+        "name": "Platform AI Agent SAI-A 2.0",
+        "desc": "Solusi AI perusahaan terpadu yang mengubah pengetahuan, data, dan layanan Anda menjadi asisten cerdas."
+      },
+      {
+        "name": "Pipedrive CRM",
+        "desc": "Pantau pipeline penjualan, kelola prospek dan transaksi dengan AI, serta otomatisasi proses penjualan."
+      },
+      {
+        "name": "Sistem EMS Teks-AI SAI",
+        "desc": "Memadukan pengumpulan big data, model AI lokal, dan dialog generatif untuk hasil yang cepat."
+      },
+      {
+        "name": "Platform Cloud",
+        "desc": "TANGRAM IoT Cloud — akses semua data perangkat dan sensor dari satu platform."
+      },
+      {
+        "name": "APP",
+        "desc": "Mulai cepat dengan aplikasi TANGRAM; halaman WIDGET modular menampilkan status peralatan secara real time."
+      }
+    ]
+  },
+  "saas": {
+    "title": "SaaS",
+    "intro": "Layanan cloud berlangganan untuk IoT, gudang, dan manajemen energi tanpa perlu membangun sendiri.",
+    "products": [
+      {
+        "name": "Tangram AIOT Cloud",
+        "desc": "Cloud IoT yang mengakses semua data perangkat dan sensor dari satu platform."
+      },
+      {
+        "name": "Tangram WMS Cloud",
+        "desc": "Sistem manajemen gudang berbasis cloud untuk mengoptimalkan inventaris serta arus keluar-masuk."
+      },
+      {
+        "name": "Tangram E3MS Cloud",
+        "desc": "Sistem pemantauan energi dan lingkungan untuk penggunaan listrik dan emisi karbon."
+      }
+    ]
+  },
+  "support": {
+    "title": "Dukungan",
+    "intro": "Panduan dan tutorial untuk aplikasi, platform, dan perangkat keras TANGRAM agar Anda cepat mulai.",
+    "category": "Dokumentasi APP",
+    "docs": [
+      "Cara menambahkan perangkat",
+      "Cara menambahkan mesin",
+      "Cara menambahkan pabrik",
+      "Cara melihat riwayat sensor",
+      "Cara memperbarui firmware",
+      "Cara mengatur koneksi jaringan",
+      "Cara menangkap data sensor berkecepatan tinggi",
+      "Cara memproses sinyal sensor",
+      "Cara menjalankan FFT pada data sensor",
+      "Menggunakan vibration meter"
+    ]
+  },
+  "about": {
+    "title": "Tentang Kami",
+    "brandTitle": "NETIGATE",
+    "lead": "Mitra IoT tepercaya Anda",
+    "intro": "Aliansi IoT Mesin Perkakas TANGRAM dibentuk oleh sekelompok produsen komponen mesin perkakas, dan NETIGATE didirikan pada 6 September 2018. Ini adalah aliansi IoT terbuka dan non-eksklusif yang menghimpun talenta dari industri, pemerintah, akademisi, dan riset untuk mengatasi masalah integrasi lintas bidang pada mesin perkakas. Bagi UKM yang bertransformasi digital, TANGRAM cepat terintegrasi ke produk industri untuk menciptakan nilai baru, sekaligus menetapkan protokol dan arsitektur standar sebagai aset bersama ekosistem IoT.",
+    "valuesTitle": "Nilai Inti",
+    "values": [
+      {
+        "title": "Teknologi Mendalam",
+        "desc": "Integrasi vertikal perangkat lunak, perangkat keras, firmware, platform, dan aplikasi, ditambah pengalaman industri pendiri lebih dari satu dekade, memperkuat R&D internal dan kustomisasi."
+      },
+      {
+        "title": "Non-Eksklusif",
+        "desc": "TANGRAM membangun ekosistem: berawal dari mesin perkakas, kini meluas ke peralatan komersial, logistik rantai dingin, dan pertanian cerdas."
+      },
+      {
+        "title": "Pemikiran Inovatif",
+        "desc": "TANGRAM mengikuti perkembangan teknologi, memahami masalah industri, dan memadukan IT+OT untuk solusi terbaik."
+      },
+      {
+        "title": "End to End",
+        "desc": "Integrasi perangkat keras-lunak adalah inti — sensor, perangkat cerdas, aplikasi, dan platform cloud dengan 27 modul fungsi membuat IoT lebih sederhana."
+      }
+    ],
+    "milestonesTitle": "Tonggak Sejarah",
+    "milestones": [
+      {
+        "date": "2021/08",
+        "title": "Terpilih dalam Akselerator 5G Chunghwa Telecom",
+        "desc": "Setelah mengintegrasikan WiFi / BLE / NB-IoT / Cat.M1, kami mengembangkan aplikasi 5G + AIoT."
+      },
+      {
+        "date": "2021/03",
+        "title": "Terpilih dalam Akselerator Startup PwC ke-3",
+        "desc": "Melalui sumber daya PwC, bisnis kami lebih terukur dan putaran pendanaan angel selesai awal 2021."
+      },
+      {
+        "date": "2020/12",
+        "title": "Smart Factory OpenHouse",
+        "desc": "Pameran bersama Foxconn, Digiwin, Holdwell, dan mitra lain, menerapkan IoT untuk masalah nyata di lapangan pemesinan."
+      },
+      {
+        "date": "2020/10",
+        "title": "Terpilih dalam Microsoft for Startups (Fase 2)",
+        "desc": "Bermitra dengan akselerator global Microsoft, Microsoft IoT Innovation Center, dan sumber daya Azure."
+      },
+      {
+        "date": "2019/10",
+        "title": "Pameran AMTS",
+        "desc": "22 perusahaan memadukan IT+OT memamerkan aplikasi TANGRAM dan mengusulkan platform pemeliharaan AR."
+      },
+      {
+        "date": "2019/03",
+        "title": "Pameran TIMTOS",
+        "desc": "Memamerkan produk baru bersama 13 perusahaan dalam 18 jenis aplikasi komponen — tonggak pertama NETIGATE."
+      }
+    ]
+  },
+  "contact": {
+    "title": "Hubungi Kami",
+    "intro": "Hubungi kami untuk mengetahui bagaimana TANGRAM menambah nilai pada peralatan Anda.",
+    "email": "service@tangram.tw",
+    "offices": [
+      {
+        "city": "Taichung",
+        "address": "4F, No. 837, Sec. 4, Yatan Rd., Daya Dist., Taichung, Taiwan",
+        "phone": "(04) 2565-1872",
+        "fax": "(04) 2565-1889"
+      },
+      {
+        "city": "Shanghai",
+        "address": "5F, No. 2925, Zhongshan N. Rd., Putuo Dist., Shanghai, Tiongkok",
+        "phone": "+86-21-5290-1470",
+        "phone2": "+86-186-1678-8437"
+      }
+    ],
+    "channels": {
+      "title": "Bicara langsung dengan kami",
+      "intro": "Pilih saluran yang Anda sukai untuk menghubungi konsultan NETIGATE — kami akan segera membalas.",
+      "whatsapp": "Chat via WhatsApp",
+      "line": "Tambahkan di LINE",
+      "facebook": "Kunjungi halaman kami",
+      "email": "Kirim email"
+    }
+  },
+  "footer": {
+    "description": "NETIGATE menjalankan aliansi IoT terbuka dan non-eksklusif yang memadukan talenta OT dan IT untuk mengatasi masalah integrasi lintas bidang — produsen peralatan dipersilakan bergabung.",
+    "copyright": "© {year} NETIGATE CO., Ltd. Hak cipta dilindungi.",
+    "rights": "Hak cipta dilindungi.",
+    "cookie": "Dengan terus menjelajahi situs ini, Anda menyetujui penggunaan cookie kami."
+  },
+  "meta": {
+    "home": {
+      "title": "IoT Industri, Manajemen Energi AI & Pemeliharaan Prediktif | NETIGATE TANGRAM",
+      "description": "NETIGATE TANGRAM adalah platform IoT industri (IIoT) terpadu: konektivitas mesin, manajemen energi AI (EMS), permintaan daya dan pelacakan karbon, pemeliharaan prediktif, dan manufaktur cerdas."
+    },
+    "solutions": {
+      "title": "Solusi IIoT: Mesin Perkakas, Energi Pabrik, Karbon | NETIGATE",
+      "description": "Solusi IIoT untuk mesin perkakas (ball screw, cairan potong, suhu bed), permintaan daya dan inventaris karbon pabrik, serta pemantauan freezer rantai dingin."
+    },
+    "hardware": {
+      "title": "Gateway & Sensor IoT Industri | Perangkat Keras TANGRAM | NETIGATE",
+      "description": "Gateway IoT TANGRAM (NB-IoT, LTE-M, BLE, Wi-Fi), perangkat multisensor getaran/suhu, sensor kualitas air, level, dan suhu, serta kotak suku cadang cerdas."
+    },
+    "software": {
+      "title": "AI Agent, Sistem Manajemen Energi & Cloud IoT | Perangkat Lunak | NETIGATE",
+      "description": "Platform AI agent perusahaan SAI-A, manajemen energi AI generatif (EMS), TANGRAM IoT Cloud, aplikasi seluler, dan Pipedrive CRM, serta pengembangan perangkat lunak kustom."
+    },
+    "saas": {
+      "title": "Langganan SaaS AIoT: Manajemen Energi & Gudang | NETIGATE",
+      "description": "Layanan cloud AIoT berlangganan untuk manajemen energi dan lingkungan, gudang cerdas, dan pemantauan peralatan — tanpa server sendiri, aktif dalam hitungan hari."
+    },
+    "support": {
+      "title": "Dukungan & Dokumentasi TANGRAM: Aplikasi, Cloud, Perangkat Keras | NETIGATE",
+      "description": "Panduan aplikasi IIoT TANGRAM, aplikasi vendor, cloud IoT, dan perangkat keras: menambahkan perangkat, pengaturan MQTT, analisis FFT, serta unduhan brosur."
+    },
+    "about": {
+      "title": "Tentang NETIGATE | Aliansi IoT Mesin Perkakas TANGRAM",
+      "description": "NETIGATE lahir dari aliansi IoT mesin perkakas TANGRAM, menjembatani OT dan IT dengan arsitektur terbuka untuk membantu produsen bertransformasi digital dan menekan karbon."
+    },
+    "contact": {
+      "title": "Hubungi NETIGATE | Taichung, Taiwan & Shanghai",
+      "description": "Diskusikan IoT industri, manajemen energi AI, dan pelacakan karbon dengan kami. Kantor di Taichung, Taiwan dan Shanghai; hubungi via WhatsApp, LINE, atau email."
+    },
+    "news": {
+      "title": "Berita, Pameran & Liputan Media | NETIGATE",
+      "description": "Berita NETIGATE: Taichung AI & Smart Manufacturing Expo, SaaS pemantauan emisi karbon, dan transformasi mesin perkakas bersama Microsoft."
+    },
+    "privacy": {
+      "title": "Kebijakan Privasi | NETIGATE",
+      "description": "Bagaimana NETIGATE CO., Ltd. mengumpulkan, menggunakan, dan melindungi data pribadi yang Anda berikan melalui situs web ini."
+    },
+    "cases": {
+      "title": "Studi Kasus | AIoT untuk Kompresor Udara, Mesin & Perlakuan Panas | NETIGATE",
+      "description": "Studi kasus pelanggan NETIGATE TANGRAM: asisten AI kompresor udara Xuan Xin, Tiangang GENTREX, penghematan energi dan emisi 15% di Fengyuan, pemantauan rantai dingin Shrimp World, dan lainnya."
+    }
+  },
+  "detail": {
+    "zhOnly": "Konten detail halaman ini saat ini hanya tersedia dalam bahasa Mandarin Tradisional.",
+    "inquire": "Tanyakan tentang ini",
+    "files": "Unduhan",
+    "back": "Kembali ke daftar",
+    "viewDetail": "Lihat detail",
+    "subpages": "Pelajari lebih lanjut",
+    "docs": "Dokumen",
+    "allNews": "Semua berita",
+    "enOnly": "Konten detail halaman ini saat ini tersedia dalam bahasa Inggris."
+  },
+  "privacy": {
+    "title": "Kebijakan Privasi",
+    "updated": "Terakhir diperbarui: Desember 2026",
+    "link": "kebijakan privasi",
+    "sections": [
+      [
+        "Cakupan",
+        "Kebijakan ini berlaku untuk situs web neti-gate.com yang dikelola oleh NETIGATE CO., Ltd. (“kami”). Kami mengumpulkan, memproses, dan menggunakan data pribadi sesuai Undang-Undang Perlindungan Data Pribadi Taiwan."
+      ],
+      [
+        "Data yang kami kumpulkan dan alasannya",
+        "Saat Anda menghubungi kami melalui email, telepon, WhatsApp, LINE, atau Facebook, kami menerima nama, perusahaan, detail kontak, dan pesan yang Anda bagikan. Kami menggunakannya hanya untuk menjawab pertanyaan, memberi informasi produk dan layanan, serta mendukung Anda sebagai pelanggan."
+      ],
+      [
+        "Cara data diproses",
+        "Pesan melalui WhatsApp, LINE, atau Facebook juga tunduk pada kebijakan privasi masing-masing platform. Situs ini di-hosting dan dilindungi oleh Cloudflare, yang dapat memproses data koneksi seperti alamat IP Anda demi keamanan."
+      ],
+      [
+        "Cookie",
+        "Kami hanya menggunakan penyimpanan browser yang diperlukan (misalnya untuk mengingat persetujuan pemberitahuan cookie). Kami tidak menggunakan cookie iklan atau pelacakan."
+      ],
+      [
+        "Penyimpanan dan keamanan",
+        "Kami melindungi data Anda dengan langkah teknis dan organisasi yang wajar dan menyimpannya hanya selama diperlukan untuk tujuan di atas."
+      ],
+      [
+        "Hak Anda",
+        "Anda dapat meminta akses, salinan, penambahan, koreksi, penghentian pemrosesan, atau penghapusan data pribadi Anda. Kirim email ke service@tangram.tw dan kami akan segera merespons."
+      ],
+      [
+        "Perubahan",
+        "Kami dapat memperbarui kebijakan ini sewaktu-waktu; perubahan akan dipublikasikan di halaman ini."
+      ]
+    ]
+  },
+  "cases": {
+    "title": "Studi Kasus",
+    "intro": "Dari kompresor udara dan mesin presisi hingga rantai dingin hasil laut — lihat bagaimana NETIGATE membantu pelanggan menerapkan konektivitas, manajemen energi, dan AI.",
+    "customer": "Pelanggan",
+    "industry": "Industri",
+    "challenge": "Tantangan",
+    "solution": "Solusi NETIGATE",
+    "results": "Hasil",
+    "related": "Produk & solusi terkait",
+    "milestones": "Pameran & tonggak sejarah",
+    "cta": "Penasaran bagaimana penerapannya di pabrik Anda?",
+    "ctaText": "Ceritakan peralatan dan target Anda, konsultan kami akan merencanakan penerapan yang tepat.",
+    "ctaBtn": "Jadwalkan konsultasi",
+    "viewCase": "Baca studi kasus",
+    "back": "← Semua studi kasus",
+    "more": "Studi kasus lainnya"
+  }
+}

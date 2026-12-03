@@ -1,0 +1,229 @@
+{
+ "cat:solutions/machine-tool": {
+  "name": "IoT-Lösungen für Werkzeugmaschinen"
+ },
+ "cat:solutions/industrial-factory": {
+  "name": "IoT-Lösungen für Industriebetriebe"
+ },
+ "cat:solutions/retail": {
+  "name": "Lösungen für Handel & Filialketten"
+ },
+ "cat:solutions/tcloud": {
+  "name": "Cloud-Marktplatz-Lösungen (Industrie)"
+ },
+ "cat:hardware/devices": {
+  "name": "IoT-Geräte"
+ },
+ "cat:hardware/sensors": {
+  "name": "Sensoren"
+ },
+ "cat:support/app": {
+  "name": "App-Dokumentation"
+ },
+ "cat:support/vendor-app": {
+  "name": "Dokumentation Hersteller-App"
+ },
+ "cat:support/cloud": {
+  "name": "Plattform-Dokumentation"
+ },
+ "cat:support/installation": {
+  "name": "Hardware-Installation & Bedienung"
+ },
+ "cat:support/edm": {
+  "name": "EDM & Kataloge zum Download"
+ },
+ "solutions/screw-iot-surveillance-solution": {
+  "title": "IoT-Überwachung für Kugelgewindetriebe"
+ },
+ "solutions/cutting-fluid-quality-surveillance-solution": {
+  "title": "Überwachung der Kühlschmierstoffqualität"
+ },
+ "solutions/printbed-temperature-control-surveillance-solution": {
+  "title": "Überwachung der Maschinenbetttemperatur"
+ },
+ "solutions/tgm-esg1": {
+  "title": "Lösung für Leistungsbedarf & CO₂-Bilanz",
+  "teaser": "Drahtlose NB-IoT-Überwachung des Leistungsbedarfs mit App (Chinesisch/Englisch), LED-Anzeige und Lastabwurf zur Senkung von Energiekosten und CO₂."
+ },
+ "solutions/freezer-iot-surveillance-solution": {
+  "title": "IoT-Überwachung für Tiefkühlgeräte"
+ },
+ "solutions/tangram-tcloud-solution": {
+  "title": "Energiemanagement & CO₂-Analyse – Leistungsbedarf und CO₂-Bilanz 2.0"
+ },
+ "hardware/tgm-cej0": {
+  "title": "Eingebettetes Multisensor-IoT-Gerät",
+  "teaser": "Bluetooth 5.1, integrierte Sensoren für Schwingung/Temperatur/Geräusch/Drehzahl, IP54, batteriebetrieben und kompakt (35,8×38,8×19,4 mm)."
+ },
+ "hardware/tgm-cme0": {
+  "title": "Mobiles intelligentes Industrie-IoT-Gateway",
+  "teaser": "BT-, WLAN- und NB-IoT/CAT-M-Konnektivität, RS-485 Modbus, integrierte Sensoren, IP54 und Pufferbatterie."
+ },
+ "hardware/tgm-wms-c0001": {
+  "title": "Smarte Teilebox, 25 Fächer (mit Wägung)",
+  "teaser": "i-Shuter Cloud-Teilebox: Zählung per Wägezelle für 25 Fächer, App-Überwachung, ERP-Anbindung und Mindestbestandswarnung."
+ },
+ "hardware/tgm-sen-phhv1401ma0": {
+  "teaser": "Wasserqualität – pH (A)"
+ },
+ "hardware/tgm-sen-phhq1401ma0": {
+  "teaser": "Wasserqualität – pH (B)"
+ },
+ "hardware/tgm-sen-orpn2000ma0": {
+  "teaser": "Wasserqualität – Redoxpotenzial (ORP)"
+ },
+ "hardware/tgm-sen-domglr20ma0": {
+  "teaser": "Wasserqualität – gelöster Sauerstoff"
+ },
+ "hardware/tgm-sen-llulstopva0": {
+  "teaser": "Füllstand – Ultraschall (A)"
+ },
+ "hardware/tgm-sen-llulsbotma0": {
+  "teaser": "Füllstand – Ultraschall (B)"
+ },
+ "hardware/tgm-sen-tmrtdpt1ma0": {
+  "teaser": "Temperatur – Pt100/Pt1000 (RTD)"
+ },
+ "hardware/tgm-sen-tmdig051ma0": {
+  "teaser": "Temperatur – 1-Wire digital"
+ },
+ "software/demo": {
+  "title": "Demo-Center für Individualsoftware",
+  "teaser": "Individualsoftware für Ihre Branche, mit Live-Demos."
+ },
+ "software/sai-a-ai-agent": {
+  "title": "SAI-A 2.0 KI-Agenten-Plattform",
+  "teaser": "KI-Einführung aus einer Hand: Wissen, Daten und Services werden zu smarten Assistenten."
+ },
+ "software/pipedrive-crm": {
+  "title": "Pipedrive CRM",
+  "teaser": "Vertriebspipeline verfolgen, Leads pflegen, Deals mit KI managen und den Vertrieb automatisieren."
+ },
+ "software/sai-ems": {
+  "title": "SAI Text-KI-EMS",
+  "teaser": "Big-Data-Erfassung plus lokale KI-Modelle – Antworten per generativem Dialog."
+ },
+ "software/cloud-platform": {
+  "title": "Cloud-Plattform",
+  "teaser": "TANGRAM IoT Cloud: alle Geräte- und Sensordaten auf einer Plattform."
+ },
+ "software/app": {
+  "title": "APP",
+  "teaser": "Schneller Start mit der TANGRAM-App – modulare, anpassbare Widgets für den Anlagenstatus in Echtzeit."
+ },
+ "support/11": {
+  "title": "Gerät hinzufügen"
+ },
+ "support/34": {
+  "title": "Maschine hinzufügen"
+ },
+ "support/35": {
+  "title": "Werksbereich hinzufügen"
+ },
+ "support/9": {
+  "title": "Sensorhistorie abfragen"
+ },
+ "support/14": {
+  "title": "Firmware aktualisieren"
+ },
+ "support/15": {
+  "title": "Netzwerkverbindung einrichten"
+ },
+ "support/23": {
+  "title": "Hochgeschwindigkeits-Sensordatenerfassung"
+ },
+ "support/24": {
+  "title": "Signalverarbeitung von Sensordaten"
+ },
+ "support/25": {
+  "title": "FFT-Analyse von Sensordaten"
+ },
+ "support/26": {
+  "title": "Schwingungsmessgerät verwenden"
+ },
+ "support/16": {
+  "title": "Projekt verknüpfen"
+ },
+ "support/17": {
+  "title": "Projekt neu verknüpfen"
+ },
+ "support/31": {
+  "title": "MQTT-Server des Geräts einstellen"
+ },
+ "support/39": {
+  "title": "Einstellungen des CME0-Gateways"
+ },
+ "support/18": {
+  "title": "Produktkategorie anlegen"
+ },
+ "support/19": {
+  "title": "Produkt hinzufügen"
+ },
+ "support/20": {
+  "title": "Sensordefinitionsdatei hinzufügen"
+ },
+ "support/21": {
+  "title": "Projekt anlegen"
+ },
+ "support/22": {
+  "title": "Alarmeinstellungen"
+ },
+ "support/27": {
+  "title": "Sensordaten abfragen"
+ },
+ "support/37": {
+  "title": "Sensordaten des Geräts herunterladen"
+ },
+ "support/28": {
+  "title": "Batteriewechsel beim CEJ0"
+ },
+ "support/29": {
+  "title": "CEJ0 aufwecken"
+ },
+ "support/40": {
+  "title": "TANGRAM EDM"
+ },
+ "news/38": {
+  "title": "NETIGATE auf der Taichung AI & Smart Manufacturing Expo 2026",
+  "teaser": "Xuan Xin und NETIGATE zeigten KI-fähige Druckluftkompressoren für grüne, smarte Fabriken."
+ },
+ "news/tangram-saas": {
+  "title": "NETIGATE startet die Tangram SaaS zur automatischen CO₂-Emissionsüberwachung"
+ },
+ "news/news": {
+  "title": "NETIGATE und Microsoft beschleunigen die smarte Maschinentransformation beim Schweizer Hersteller Tornos"
+ },
+ "news/22": {
+  "title": "Wir sehen uns auf der TIMTOS x TMTS 2022",
+  "teaser": "Besuchen Sie die Stände unserer Partner auf der TIMTOS 2022 und erleben Sie TANGRAM und SquareONE live."
+ },
+ "news/aiot-ot": {
+  "title": "Modulares AIoT bringt OT-Daten der Fertigungslinie zum Sprechen"
+ },
+ "news/2021": {
+  "title": "Microsoft DevDays Asia 2021: NETIGATE spricht über Herausforderungen nach der Pandemie"
+ },
+ "about/about-tangram": {
+  "title": "Über NETIGATE"
+ },
+ "about/agentbrand": {
+  "title": "Vertriebsmarken",
+  "teaser": "Internationale Marken und Produkte im Vertrieb von NETIGATE."
+ },
+ "about/tangramiot": {
+  "title": "Servicezentren der Vertriebspartner",
+  "teaser": "TANGRAM-Vertriebspartner und Servicestandorte."
+ },
+ "about/cooperation": {
+  "title": "Kooperationsmodelle",
+  "teaser": "So arbeiten wir mit Anlagenherstellern und Systemintegratoren zusammen."
+ },
+ "about/certification": {
+  "title": "Zertifizierungen",
+  "teaser": "Zertifizierungen für Produkte und Leistungen von NETIGATE."
+ },
+ "about/patent": {
+  "title": "Patente",
+  "teaser": "Patente rund um die TANGRAM-IoT-Technologie."
+ }
+}

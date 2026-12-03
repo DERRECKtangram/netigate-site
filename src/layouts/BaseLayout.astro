@@ -15,7 +15,7 @@ const basePath = unlocalizePath(Astro.url.pathname);
 const htmlLang = LOCALE_HTML_LANG[lang] ?? lang;
 const canonical = site + withSlash(localizePath(basePath, lang));
 const ogImage = abs(image ?? `/og/og-${lang}.jpg`);
-const OG_LOCALE = { 'zh-TW': 'zh_TW', 'zh-CN': 'zh_CN', en: 'en_US', vi: 'vi_VN', th: 'th_TH', ja: 'ja_JP' };
+const OG_LOCALE = { 'zh-TW': 'zh_TW', 'zh-CN': 'zh_CN', en: 'en_US', vi: 'vi_VN', th: 'th_TH', ja: 'ja_JP', de: 'de_DE', ms: 'ms_MY', id: 'id_ID' };
 
 // hreflang alternates for every locale + x-default
 const alternates = (alternateLocales ?? LOCALES).map((loc) => ({

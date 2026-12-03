@@ -163,6 +163,78 @@
             "潭雅神工業協会の低炭素転換見学会で、網聯 COO の黄士航がエアコンプレッサー AI アシスタントを発表。",
             "政府補助による「エアコンプレッサー AI 実践人材育成」講座を共催。協業は工商時報でも報じられました。"
           ]
+        },
+        "de": {
+          "title": "Xuan Xin × NETIGATE: Ein KI-Gehirn für klassische Druckluftkompressoren",
+          "customer": "Xuan Xin Enterprise (Kompressorhersteller)",
+          "industry": "Druckluftkompressoren · Fabrikversorgung",
+          "summary": "Das tangramIOT-Konnektivitätsmodul und ein KI-Assistent für Kompressoren ergänzen klassische Kompressoren um Datenerfassung, standortübergreifendes Monitoring, KI-Prognosen und Energiesparen – bis hin zum smarten Fernservice.",
+          "challenge": [
+            "Druckluft ist das „vierte Versorgungsmedium“ einer Fabrik und einer der größten Strom- und CO₂-Verursacher; bessere Mechanik allein reicht nicht mehr.",
+            "Leckagen außerhalb der Produktionszeit bleiben unbemerkt und verschwenden Strom.",
+            "Laufen mehrere Kompressoren gleichzeitig, wird die vertragliche Leistung leicht überschritten – mit Strafzahlungen.",
+            "Verschleiß von Filtern und Öl wird nur reaktiv behandelt und führt oft zu ungeplanten Stillständen."
+          ],
+          "solution": [
+            "Das tangramIOT-Modul erfasst Druck, Durchfluss, Schwingung, Temperatur und Energie in Echtzeit.",
+            "Edge Computing plus Cloud-Plattform: zentrales, standortübergreifendes Monitoring von Anlagenstatus und Energiekurven.",
+            "KI-Assistent für Kompressoren: smarte Leckagewarnung, Steuerung der Vertragsleistung durch bedarfsgerechte Druckanpassung und Maschinenrotation sowie vorausschauende Wartung von Filtern und Öl.",
+            "In Kombination mit dem SAI-A 2.0 × LINE Smart Service lassen sich Störungen im Dialog beheben."
+          ],
+          "results": [
+            "Gemeinsame Präsentation der OT/IT-Integration auf der Taichung AI Application & Smart Manufacturing Show 2026.",
+            "Launch-Event „KI-Druckluftkompressor“ am 26. Juni 2026 in Taichung mit über 150 angemeldeten Unternehmen.",
+            "NETIGATE-COO Derreck Huang stellte den KI-Assistenten beim Low-Carbon-Showcase des Industrieverbands Tanyashen vor.",
+            "Mitveranstalter des staatlich geförderten Praxistrainings „KI für Druckluftkompressoren“; auch die Commercial Times berichtete über die Partnerschaft."
+          ]
+        },
+        "ms": {
+          "title": "Xuan Xin × NETIGATE: Memberi “Otak AI” kepada Pemampat Udara Konvensional",
+          "customer": "Xuan Xin Enterprise (pengeluar pemampat udara)",
+          "industry": "Pemampat udara · Utiliti kilang",
+          "summary": "Modul sambungan tangramIOT dan Pembantu AI Pemampat Udara menambah pengumpulan data, pemantauan pelbagai lokasi, ramalan AI dan penjimatan tenaga kepada pemampat konvensional, serta berkembang menjadi perkhidmatan selepas jualan pintar jarak jauh.",
+          "challenge": [
+            "Udara termampat ialah “utiliti keempat” kilang dan antara penyumbang terbesar penggunaan kuasa dan pelepasan karbon; mekanikal yang lebih baik sahaja tidak lagi mencukupi.",
+            "Kebocoran paip di luar waktu pengeluaran tidak disedari dan membazir elektrik.",
+            "Menjalankan beberapa pemampat serentak boleh melebihi kapasiti kontrak dan dikenakan caj penalti.",
+            "Kehausan penapis dan minyak hanya ditangani secara reaktif, sering menyebabkan henti tidak dirancang."
+          ],
+          "solution": [
+            "Modul tangramIOT mengumpul data tekanan, aliran, getaran, suhu dan tenaga secara masa nyata.",
+            "Pengkomputeran pinggir dan platform awan memberi pemantauan berpusat pelbagai lokasi bagi status peralatan dan lengkung tenaga.",
+            "Pembantu AI Pemampat Udara: amaran kebocoran pintar, kawalan kapasiti kontrak melalui pelarasan tekanan ikut permintaan dan giliran unit, serta penyelenggaraan ramalan penapis dan minyak.",
+            "Digabung dengan perkhidmatan pintar SAI-A 2.0 × LINE, isu peralatan boleh diselesaikan melalui perbualan."
+          ],
+          "results": [
+            "Mempamerkan integrasi OT/IT bersama di Taichung AI Application & Smart Manufacturing Show 2026.",
+            "Menganjurkan pelancaran Pemampat Udara Pintar AI di Taichung pada 26 Jun 2026, dengan lebih 150 syarikat mendaftar.",
+            "COO NETIGATE Derreck Huang membentangkan Pembantu AI Pemampat Udara di pameran transformasi rendah karbon persatuan industri Tanyashen.",
+            "Menganjurkan bersama program “Latihan Amali AI Pemampat Udara” yang dibiayai kerajaan; kerjasama ini turut dilaporkan Commercial Times."
+          ]
+        },
+        "id": {
+          "title": "Xuan Xin × NETIGATE: Memberi “Otak AI” pada Kompresor Udara Konvensional",
+          "customer": "Xuan Xin Enterprise (produsen kompresor udara)",
+          "industry": "Kompresor udara · Utilitas pabrik",
+          "summary": "Modul konektivitas tangramIOT dan Asisten AI Kompresor Udara menambahkan pengumpulan data, pemantauan multi-lokasi, prediksi AI, dan penghematan energi pada kompresor konvensional, serta berkembang menjadi layanan purnajual cerdas jarak jauh.",
+          "challenge": [
+            "Udara bertekanan adalah “utilitas keempat” pabrik dan salah satu sumber terbesar konsumsi listrik dan emisi karbon; mekanika yang lebih baik saja tidak lagi cukup.",
+            "Kebocoran pipa di luar jam produksi tidak terdeteksi dan memboroskan listrik.",
+            "Menjalankan beberapa kompresor sekaligus bisa melampaui kapasitas kontrak dan memicu denda.",
+            "Keausan filter dan oli hanya ditangani secara reaktif, sering menyebabkan henti tak terencana."
+          ],
+          "solution": [
+            "Modul tangramIOT mengumpulkan data tekanan, aliran, getaran, suhu, dan energi secara real time.",
+            "Edge computing plus platform cloud memberi pemantauan terpusat multi-lokasi atas status peralatan dan kurva energi.",
+            "Asisten AI Kompresor Udara: peringatan kebocoran cerdas, kontrol kapasitas kontrak lewat penyesuaian tekanan sesuai kebutuhan dan rotasi unit, serta pemeliharaan prediktif filter dan oli.",
+            "Dipadukan dengan layanan cerdas SAI-A 2.0 × LINE, masalah peralatan dapat diselesaikan lewat percakapan."
+          ],
+          "results": [
+            "Memamerkan integrasi OT/IT bersama di Taichung AI Application & Smart Manufacturing Show 2026.",
+            "Menggelar peluncuran Kompresor Udara Cerdas AI di Taichung pada 26 Juni 2026, dengan lebih dari 150 perusahaan mendaftar.",
+            "COO NETIGATE Derreck Huang mempresentasikan Asisten AI Kompresor Udara di showcase transformasi rendah karbon asosiasi industri Tanyashen.",
+            "Ikut menyelenggarakan program “Pelatihan Praktik AI Kompresor Udara” yang didanai pemerintah; kemitraan ini juga diliput Commercial Times."
+          ]
         }
       }
     },
@@ -329,6 +401,81 @@
             "一度きりの設備販売から長期サービスとデータ価値へ、新たなサービス収益モデルを構築。",
             "経済部「産業高度化イノベーションプラットフォーム」のデモ見学会で成果を発表。"
           ]
+        },
+        "de": {
+          "title": "Tiangang Precision × NETIGATE: Globale KI-Serviceplattform für einen führenden Schuhmaschinenhersteller",
+          "customer": "Tiangang Precision (TIENKANG), führender taiwanischer Hersteller von Schuhmaschinen",
+          "industry": "Schuhmaschinen · Schaumspritzguss",
+          "summary": "„Vernetzte Anlagen × Parameter-KI × CO₂-Tracking“ erweitert Tiangang vom Maschinenverkauf zu CO₂-Management, Parameter-KI und globalem After-Sales-Service – die GENTREX-Spritzgießmaschine für physikalisches Schäumen wird zu Equipment-as-a-Service.",
+          "challenge": [
+            "Exportierte Maschinen erforderten häufige Auslandseinsätze der Techniker – teurer Auslandsservice.",
+            "Zeitzonen und Sprachbarrieren verlangsamten die Ferndiagnose.",
+            "Ohne Echtzeitdaten und Parameteranalyse dauerte die Fehlerbehebung lange.",
+            "Kunden brauchen CO₂-Daten des Prozesses, doch Strom- und Materialverbrauch wurden von Hand erfasst."
+          ],
+          "solution": [
+            "Vernetztes Monitoring: IoT bindet jede Maschine für Echtzeit-Fernzugriff an.",
+            "KI-Parameteroptimierung: ein Parametermodell liefert Optimierungsvorschläge und Fehlerdiagnosen.",
+            "CO₂-Tracking: Energiedaten werden automatisch erfasst, Emissionen berechnet und Berichte erstellt.",
+            "Generativer KI-Assistent: ein industrielles Multi-Agenten-System dient als virtueller Berater rund um die Uhr für jede Maschine."
+          ],
+          "results": [
+            "Kundenrückfragen von 5–7 auf 1–2 reduziert (rund 70 % weniger).",
+            "Bearbeitungszeit von 7–10 Tagen auf 1–2 Tage verkürzt (rund 80 % schneller).",
+            "Weniger Reisen und Stillstand – geringere Auslandsservicekosten und höhere Kundenzufriedenheit.",
+            "Neues Service-Erlösmodell: vom einmaligen Maschinenverkauf zu langfristigem Service und Datenwert.",
+            "Vorgestellt bei der Demonstrationsveranstaltung der MOEA-Innovationsplattform für industrielle Modernisierung."
+          ]
+        },
+        "ms": {
+          "title": "Tiangang × NETIGATE: Platform Selepas Jualan AI Global untuk Pengeluar Mesin Kasut Terkemuka",
+          "customer": "Tiangang Precision (TIENKANG), pengeluar mesin kasut terkemuka Taiwan",
+          "industry": "Mesin kasut · Pengacuan suntikan buih",
+          "summary": "“Peralatan bersambung × AI parameter × penjejakan karbon” mengembangkan Tiangang daripada menjual mesin kepada pengurusan karbon, AI parameter dan perkhidmatan selepas jualan global, menjadikan mesin suntikan buih fizikal GENTREX sebagai Peralatan-sebagai-Perkhidmatan.",
+          "challenge": [
+            "Mesin yang dieksport memerlukan jurutera kerap ke luar negara, menjadikan perkhidmatan luar negara mahal.",
+            "Perbezaan zon masa dan bahasa melambatkan penyelesaian masalah jarak jauh.",
+            "Tanpa data masa nyata dan analisis parameter, masalah mengambil masa lama untuk diselesaikan.",
+            "Pelanggan memerlukan data jejak karbon proses, tetapi penggunaan kuasa dan bahan dikira secara manual."
+          ],
+          "solution": [
+            "Pemantauan bersambung: IoT menghubungkan setiap mesin untuk status jarak jauh masa nyata.",
+            "Penalaan parameter AI: model parameter peralatan memberi cadangan pengoptimuman dan diagnosis kerosakan.",
+            "Penjejakan karbon: data tenaga dikumpul automatik, pelepasan dikira dan laporan dijana.",
+            "Pembantu AI generatif: sistem pelbagai ejen industri menjadi perunding maya 24/7 untuk setiap mesin."
+          ],
+          "results": [
+            "Ulang-alik dengan pelanggan berkurang daripada 5–7 kali kepada 1–2 kali (kira-kira 70% kurang).",
+            "Masa penyelesaian isu dipendekkan daripada 7–10 hari kepada 1–2 hari (kira-kira 80% lebih pantas).",
+            "Kurang perjalanan jurutera dan masa henti, menurunkan kos perkhidmatan luar negara dan meningkatkan kepuasan pelanggan.",
+            "Model hasil perkhidmatan baharu: daripada jualan mesin sekali kepada perkhidmatan dan nilai data jangka panjang.",
+            "Hasil dibentangkan di acara demonstrasi Platform Inovasi Peningkatan Industri MOEA."
+          ]
+        },
+        "id": {
+          "title": "Tiangang × NETIGATE: Platform Purnajual AI Global untuk Produsen Mesin Sepatu Terkemuka",
+          "customer": "Tiangang Precision (TIENKANG), produsen mesin sepatu terkemuka Taiwan",
+          "industry": "Mesin sepatu · Cetak injeksi busa",
+          "summary": "“Peralatan terhubung × AI parameter × pelacakan karbon” memperluas Tiangang dari menjual mesin ke manajemen karbon, AI parameter, dan layanan purnajual global, menjadikan mesin injeksi busa fisik GENTREX sebagai Equipment-as-a-Service.",
+          "challenge": [
+            "Mesin yang diekspor membuat teknisi sering ke luar negeri, sehingga layanan luar negeri mahal.",
+            "Perbedaan zona waktu dan bahasa memperlambat penanganan masalah jarak jauh.",
+            "Tanpa data real time dan analisis parameter, masalah butuh waktu lama untuk diselesaikan.",
+            "Pelanggan membutuhkan data jejak karbon proses, tetapi penggunaan listrik dan material dihitung manual."
+          ],
+          "solution": [
+            "Pemantauan terhubung: IoT menghubungkan setiap mesin untuk status jarak jauh real time.",
+            "Penyetelan parameter AI: model parameter peralatan memberi saran optimasi dan diagnosis kerusakan.",
+            "Pelacakan karbon: data energi dikumpulkan otomatis, emisi dihitung, dan laporan dibuat.",
+            "Asisten AI generatif: sistem multi-agent industri menjadi konsultan virtual 24/7 bagi setiap mesin."
+          ],
+          "results": [
+            "Bolak-balik dengan pelanggan berkurang dari 5–7 kali menjadi 1–2 kali (sekitar 70% lebih sedikit).",
+            "Waktu penanganan masalah dipangkas dari 7–10 hari menjadi 1–2 hari (sekitar 80% lebih cepat).",
+            "Lebih sedikit perjalanan teknisi dan downtime, menekan biaya layanan luar negeri dan meningkatkan kepuasan pelanggan.",
+            "Model pendapatan layanan baru: dari penjualan mesin sekali jalan ke layanan dan nilai data jangka panjang.",
+            "Hasil dipresentasikan di acara demonstrasi Platform Inovasi Peningkatan Industri MOEA."
+          ]
         }
       }
     },
@@ -480,6 +627,75 @@
             "保全コスト 20～30% 削減、設備稼働率 10～20% 向上を見込む。",
             "製品販売からスマート診断サービスへ。「ハード＋ソフト＋サービス」のサブスクリプション型収益モデル。"
           ]
+        },
+        "de": {
+          "title": "TPI Bearings × NETIGATE: Vorausschauende Wartung für rotierende Anlagen",
+          "customer": "TPI Bearings",
+          "industry": "Wälzlager · Rotierende Anlagen",
+          "summary": "Vom Lagerverkauf zum KI-Wartungsservice: Hochfrequenz-Schwingungssensorik, Edge Computing und KI-Prognose der Restlebensdauer (RUL) schaffen Wert über den gesamten Lebenszyklus.",
+          "challenge": [
+            "Frühe Lagerschäden sind mit klassischen Methoden kaum erkennbar – Ausfälle kommen ohne Vorwarnung.",
+            "Ungeplante Stillstände stören die Produktion und verursachen Verluste.",
+            "Wartung hängt von individueller Erfahrung ab – Diagnosen sind uneinheitlich.",
+            "Falscher Austausch oder Überwartung erhöht Reparatur- und Ersatzteilkosten."
+          ],
+          "solution": [
+            "Integrierte Hochfrequenz-Sensoren erfassen Lagerschwingungen präzise.",
+            "Das Edge-Gerät TGM-CME analysiert Daten und extrahiert Merkmale in Echtzeit.",
+            "Eigene probabilistische Ausfallbewertung prognostiziert die Restlebensdauer (RUL) der Lager.",
+            "Ein visuelles Zustands-Dashboard ermöglicht lückenloses Fernmonitoring."
+          ],
+          "results": [
+            "Erwarteter Nutzen: über 50 % weniger Stillstände und über 70 % schnellere Fehlerdiagnose.",
+            "Erwartet 20–30 % geringere Wartungskosten und 10–20 % höhere Anlagenverfügbarkeit.",
+            "Vom Produktverkauf zu smarten Diagnosediensten – ein Abomodell aus Hardware + Software + Service."
+          ]
+        },
+        "ms": {
+          "title": "TPI Bearings × NETIGATE: Penyelenggaraan Ramalan untuk Peralatan Berputar",
+          "customer": "TPI Bearings",
+          "industry": "Galas · Peralatan berputar",
+          "summary": "Mengembangkan jualan galas kepada perkhidmatan penyelenggaraan AI: penderiaan getaran frekuensi tinggi, pengkomputeran pinggir dan ramalan hayat berguna baki (RUL) oleh AI mencipta nilai sepanjang kitaran hayat peralatan.",
+          "challenge": [
+            "Kerosakan awal galas sukar dikesan dengan kaedah tradisional, maka kegagalan berlaku tanpa amaran.",
+            "Henti tidak dirancang mengganggu talian pengeluaran dan menyebabkan kerugian.",
+            "Penyelenggaraan bergantung pada pengalaman individu, menyebabkan diagnosis tidak konsisten.",
+            "Penggantian salah atau penyelenggaraan berlebihan menambah kos pembaikan dan alat ganti."
+          ],
+          "solution": [
+            "Sensor dinamik frekuensi tinggi bersepadu menangkap getaran galas dengan tepat.",
+            "Peranti pinggir TGM-CME menganalisis data dan mengekstrak ciri secara masa nyata.",
+            "Penilaian kegagalan kebarangkalian proprietari meramal hayat berguna baki (RUL) galas.",
+            "Papan pemuka kesihatan visual memberi pemantauan jarak jauh berterusan."
+          ],
+          "results": [
+            "Faedah dijangka: lebih 50% kurang kejadian henti dan diagnosis kerosakan lebih 70% lebih pantas.",
+            "Dijangka kos penyelenggaraan 20–30% lebih rendah dan penggunaan peralatan 10–20% lebih tinggi.",
+            "Daripada jualan produk kepada perkhidmatan diagnostik pintar — model langganan perkakasan + perisian + perkhidmatan."
+          ]
+        },
+        "id": {
+          "title": "TPI Bearings × NETIGATE: Pemeliharaan Prediktif untuk Peralatan Berputar",
+          "customer": "TPI Bearings",
+          "industry": "Bantalan · Peralatan berputar",
+          "summary": "Memperluas penjualan bantalan ke layanan pemeliharaan AI: penginderaan getaran frekuensi tinggi, edge computing, dan prediksi sisa umur pakai (RUL) oleh AI menciptakan nilai sepanjang siklus hidup peralatan.",
+          "challenge": [
+            "Kerusakan awal bantalan sulit dilihat dengan metode tradisional, sehingga kegagalan datang tanpa peringatan.",
+            "Henti tak terencana mengganggu lini produksi dan menimbulkan kerugian.",
+            "Pemeliharaan bergantung pada pengalaman individu, sehingga diagnosis tidak konsisten.",
+            "Penggantian keliru atau pemeliharaan berlebihan menambah biaya perbaikan dan suku cadang."
+          ],
+          "solution": [
+            "Sensor dinamis frekuensi tinggi terintegrasi menangkap getaran bantalan secara presisi.",
+            "Perangkat edge TGM-CME menganalisis data dan mengekstraksi fitur secara real time.",
+            "Penilaian kegagalan probabilistik eksklusif memprediksi sisa umur pakai (RUL) bantalan.",
+            "Dasbor kesehatan visual memberi pemantauan jarak jauh tanpa henti."
+          ],
+          "results": [
+            "Manfaat yang diharapkan: lebih dari 50% lebih sedikit kejadian henti dan diagnosis kerusakan lebih dari 70% lebih cepat.",
+            "Diharapkan biaya pemeliharaan 20–30% lebih rendah dan utilisasi peralatan 10–20% lebih tinggi.",
+            "Dari penjualan produk ke layanan diagnostik cerdas — model langganan perangkat keras + lunak + layanan."
+          ]
         }
       }
     },
@@ -624,6 +840,72 @@
             "5 台の設備を監視：CT、MRI 空調、CT、MRI、AI MRI とその空調。",
             "医学棟 2 棟をカバーし、EMS データループ（現場計測 → 通信 → ダッシュボード・レポート）を 1 系統構築。",
             "設備電力の見える化、異常の早期発見、追跡可能なレポートにより、省エネと ISO 50001 管理の確かな基盤に。"
+          ]
+        },
+        "de": {
+          "title": "Shuang Ho Hospital EMS: Energieintensive Medizintechnik als steuerbarer Energiedatenstrom",
+          "customer": "Shuang Ho Hospital",
+          "industry": "Gesundheitswesen · Medizintechnik",
+          "summary": "Von CT und MRT bis zu Klimaschaltschränken: Wir installierten Klappwandler, Energie-Steuerboxen, 4G-Datenübertragung sowie EMS-Dashboards und -Berichte – so sieht das Krankenhaus den Stromverbrauch der Geräte, vergleicht Trends und steuert auf Basis belastbarer Daten.",
+          "challenge": [
+            "Medizingeräte wie MRT sind stromintensiv; ein MRT verursacht rund 50–104 t CO₂e pro Jahr (geschätzt nach US-Studien und Netzemissionsfaktoren).",
+            "Tatsächlicher Verbrauch und Emissionen waren kaum sichtbar, Anomalien blieben unbemerkt.",
+            "Dem CO₂-Management fehlte eine Datengrundlage."
+          ],
+          "solution": [
+            "Bestandsaufnahme der Schaltschränke vor Ort (AEX1 / AEAC1 / ACPP).",
+            "Dreiphasige Spannungs- und Strommessung per Klappwandler, ergänzt durch berührungslose ITRI-Zähler.",
+            "Energie-Steuerboxen plus 4G-Router (TGM + 4G-zu-WLAN) für die Datenübertragung.",
+            "EMS-Dashboards, Analysen und Berichte."
+          ],
+          "results": [
+            "5 Geräte überwacht: CT, MRT-Klimatechnik, CT, MRT sowie ein KI-MRT mit Klimatechnik.",
+            "2 medizinische Gebäude mit einem geschlossenen EMS-Datenkreislauf (Messung → Übertragung → Dashboards und Berichte).",
+            "Transparenter Stromverbrauch, frühere Erkennung von Anomalien und nachvollziehbare Berichte – eine verlässliche Basis für Energiesparen und ISO 50001."
+          ]
+        },
+        "ms": {
+          "title": "EMS Hospital Shuang Ho: Menjadikan Peralatan Perubatan Intensif Tenaga sebagai Data Tenaga yang Boleh Diurus",
+          "customer": "Hospital Shuang Ho",
+          "industry": "Penjagaan kesihatan · Peralatan perubatan",
+          "summary": "Daripada CT dan MRI hingga panel HVAC, kami memasang sensor pengapit, kotak kawalan tenaga, penghantaran data 4G serta papan pemuka dan laporan EMS, supaya hospital dapat melihat penggunaan kuasa peralatan, membandingkan trend dan mengurus berdasarkan data yang kukuh.",
+          "challenge": [
+            "Peralatan perubatan seperti MRI menggunakan banyak kuasa; setiap MRI mengeluarkan kira-kira 50–104 t CO₂e setahun (dianggar daripada kajian AS dan faktor pelepasan grid).",
+            "Penggunaan tenaga dan pelepasan sebenar sukar dilihat, dan anomali tidak disedari.",
+            "Pengurusan karbon tiada asas data."
+          ],
+          "solution": [
+            "Tinjauan panel di tapak (panel AEX1 / AEAC1 / ACPP).",
+            "Penderiaan voltan tiga fasa dan arus pengapit, dengan meter tanpa sentuh ITRI.",
+            "Kotak kawalan tenaga serta penghala 4G (TGM + 4G-ke-Wi-Fi) untuk penghantaran data.",
+            "Papan pemuka, analisis dan laporan EMS."
+          ],
+          "results": [
+            "5 mesin dipantau: CT, HVAC MRI, CT, MRI, dan AI MRI dengan HVACnya.",
+            "2 bangunan perubatan diliputi dengan satu gelung data EMS tertutup (pengukuran → penghantaran → papan pemuka dan laporan).",
+            "Penggunaan kuasa peralatan yang telus, pengesanan anomali lebih awal dan laporan boleh dikesan — asas yang boleh dipercayai untuk penjimatan tenaga dan ISO 50001."
+          ]
+        },
+        "id": {
+          "title": "EMS Rumah Sakit Shuang Ho: Mengubah Peralatan Medis Boros Energi Menjadi Data Energi yang Terkelola",
+          "customer": "Rumah Sakit Shuang Ho",
+          "industry": "Layanan kesehatan · Peralatan medis",
+          "summary": "Dari CT dan MRI hingga panel HVAC, kami memasang sensor jepit, kotak kontrol energi, transmisi data 4G, serta dasbor dan laporan EMS, sehingga rumah sakit dapat melihat konsumsi listrik peralatan, membandingkan tren, dan mengelola berdasarkan data yang kuat.",
+          "challenge": [
+            "Peralatan medis seperti MRI boros listrik; setiap MRI menghasilkan sekitar 50–104 t CO₂e per tahun (diperkirakan dari riset AS dan faktor emisi jaringan listrik).",
+            "Konsumsi energi dan emisi aktual sulit dilihat, dan anomali tidak terdeteksi.",
+            "Manajemen karbon tidak punya fondasi data."
+          ],
+          "solution": [
+            "Survei panel di lokasi (panel AEX1 / AEAC1 / ACPP).",
+            "Penginderaan tegangan tiga fasa dan arus jepit, dengan meter nirsentuh ITRI.",
+            "Kotak kontrol energi plus router 4G (TGM + 4G-ke-Wi-Fi) untuk transmisi data.",
+            "Dasbor, analisis, dan laporan EMS."
+          ],
+          "results": [
+            "5 mesin dipantau: CT, HVAC MRI, CT, MRI, serta AI MRI beserta HVAC-nya.",
+            "2 gedung medis tercakup dengan satu siklus data EMS tertutup (pengukuran → transmisi → dasbor dan laporan).",
+            "Konsumsi listrik peralatan yang transparan, deteksi anomali lebih dini, dan laporan yang dapat ditelusuri — fondasi andal untuk penghematan energi dan ISO 50001."
           ]
         }
       }
@@ -779,6 +1061,75 @@
             "サプライチェーンの CO₂ 自動算出に関するコンプライアンス要件を達成。",
             "潭雅神地区で見学可能なモデル工場に。"
           ]
+        },
+        "de": {
+          "title": "Fengyuan Heat Treatment: Vom Strommonitoring zum CO₂-Management – 15 % weniger Energie und Emissionen",
+          "customer": "Fengyuan Heat Treatment",
+          "industry": "Wärmebehandlung von Metallen",
+          "summary": "Ein Wärmebehandlungsbetrieb im Raum Tanyashen (Taichung) führte NETIGATEs Strom- und CO₂-Monitoring ein und ist heute eine besuchbare Demonstrationsanlage für grüne Fabriken.",
+          "challenge": [
+            "Wärmebehandlungsöfen sind energieintensiv; Strom macht einen großen Teil der Betriebskosten aus.",
+            "Kunden in der Lieferkette verlangen CO₂-Daten, deren manuelle Berechnung langsam und schwer prüfbar war."
+          ],
+          "solution": [
+            "Einführung der NETIGATE-Lösung für Leistungsbedarf und CO₂-Bilanz zur automatischen Erfassung des Verbrauchs jeder Anlage.",
+            "Automatische Berechnung der CO₂-Emissionen aus den Stromdaten für die Offenlegungspflichten der Lieferkette.",
+            "Staatliche Förderung über das Cloud-Marktplatz-Programm des MOEA senkte die Einführungskosten.",
+            "KI prognostiziert die Lebensdauer von Verschleißteilen wie Graphitheizern und reduziert ungeplante Stillstände."
+          ],
+          "results": [
+            "Stromverbrauch und CO₂-Emissionen um rund 15 % gesenkt.",
+            "Einsparung von rund 510.000 NT$ und etwa 83 t CO₂ pro Jahr.",
+            "KI prognostiziert den Verschleiß der Graphitheizer und schlägt Wartung vor; der EMS-KI-Energieberater beantwortet Fragen wie „Welche Maschinen haben heute am meisten Strom verbraucht?“.",
+            "Erfüllt die Compliance-Anforderungen der Lieferkette an die automatische CO₂-Berechnung.",
+            "Heute eine besuchbare Demonstrationsanlage im Raum Tanyashen."
+          ]
+        },
+        "ms": {
+          "title": "Fengyuan Heat Treatment: Daripada Pemantauan Kuasa ke Pengurusan Karbon, Tenaga dan Pelepasan 15% Lebih Rendah",
+          "customer": "Fengyuan Heat Treatment",
+          "industry": "Rawatan haba logam",
+          "summary": "Sebuah kilang rawatan haba di kawasan Tanyashen, Taichung menggunakan penyelesaian pemantauan kuasa dan karbon NETIGATE dan menjadi tapak demonstrasi kilang hijau yang dibuka kepada pelawat.",
+          "challenge": [
+            "Relau rawatan haba intensif tenaga, dan elektrik merupakan bahagian besar kos operasi.",
+            "Pelanggan rantaian bekalan memerlukan data pelepasan karbon, yang lambat dan sukar disahkan apabila dikira secara manual."
+          ],
+          "solution": [
+            "Melaksanakan penyelesaian permintaan kuasa dan inventori karbon NETIGATE untuk mengumpul penggunaan kuasa setiap mesin secara automatik.",
+            "Pelepasan karbon dikira automatik daripada data kuasa untuk memenuhi keperluan pendedahan rantaian bekalan.",
+            "Subsidi kerajaan melalui program pasaran awan MOEA mengurangkan kos pelaksanaan.",
+            "AI meramal hayat bahan guna habis seperti pemanas grafit untuk mengurangkan henti tidak dirancang."
+          ],
+          "results": [
+            "Penggunaan kuasa dan pelepasan karbon berkurang kira-kira 15%.",
+            "Menjimatkan kira-kira NT$510,000 setahun dan mengurangkan kira-kira 83 tan CO₂ setahun.",
+            "AI meramal kehausan pemanas grafit dan mencadangkan penyelenggaraan; penasihat tenaga AI EMS menjawab soalan seperti mesin mana yang paling banyak menggunakan kuasa hari ini.",
+            "Memenuhi keperluan pematuhan rantaian bekalan untuk pengiraan karbon automatik.",
+            "Kini tapak demonstrasi di kawasan Tanyashen yang dibuka kepada pelawat."
+          ]
+        },
+        "id": {
+          "title": "Fengyuan Heat Treatment: Dari Pemantauan Listrik ke Manajemen Karbon, Energi dan Emisi 15% Lebih Rendah",
+          "customer": "Fengyuan Heat Treatment",
+          "industry": "Perlakuan panas logam",
+          "summary": "Pabrik perlakuan panas di kawasan Tanyashen, Taichung menerapkan solusi pemantauan listrik dan karbon NETIGATE dan menjadi lokasi percontohan pabrik hijau yang terbuka untuk dikunjungi.",
+          "challenge": [
+            "Tungku perlakuan panas boros energi, dan listrik merupakan porsi besar biaya operasional.",
+            "Pelanggan rantai pasok meminta data emisi karbon, yang lambat dan sulit diverifikasi bila dihitung manual."
+          ],
+          "solution": [
+            "Menerapkan solusi permintaan daya dan inventaris karbon NETIGATE untuk mengumpulkan konsumsi listrik setiap mesin secara otomatis.",
+            "Emisi karbon dihitung otomatis dari data listrik untuk memenuhi kebutuhan pengungkapan rantai pasok.",
+            "Subsidi pemerintah melalui program cloud marketplace MOEA menekan biaya penerapan.",
+            "AI memprediksi umur bahan habis pakai seperti pemanas grafit untuk mengurangi henti tak terencana."
+          ],
+          "results": [
+            "Konsumsi listrik dan emisi karbon turun sekitar 15%.",
+            "Menghemat sekitar NT$510.000 per tahun dan memangkas sekitar 83 ton CO₂ per tahun.",
+            "AI memprediksi keausan pemanas grafit dan menyarankan pemeliharaan; penasihat energi AI EMS menjawab pertanyaan seperti mesin mana yang paling banyak memakai listrik hari ini.",
+            "Memenuhi persyaratan kepatuhan rantai pasok untuk perhitungan karbon otomatis.",
+            "Kini menjadi lokasi percontohan di kawasan Tanyashen yang terbuka untuk dikunjungi."
+          ]
         }
       }
     },
@@ -920,6 +1271,69 @@
             "エネルギー消費をより効果的に管理し、カーボンフットプリントを削減。",
             "網聯科技に招かれ、デジタル転換の歩みを共有。"
           ]
+        },
+        "de": {
+          "title": "Shrimp World: Energie-Monitoring für Tiefkühler – Frische sichern, CO₂ senken",
+          "customer": "Shrimp World",
+          "industry": "Aquakultur · Lebensmittelverarbeitung",
+          "summary": "Eine 1973 gegründete Marke für Zucht und Verarbeitung von Weißgarnelen überwacht ihre Tiefkühler mit NETIGATE-Energiemonitoring und optimiert den Kälteenergieverbrauch.",
+          "challenge": [
+            "Als Marke mit Direktvertrieb müssen Tiefkühl- und Kühlwaren jederzeit frisch bleiben.",
+            "Tiefkühler und Kühlräume laufen rund um die Uhr und sind der größte Energiekostenblock.",
+            "Das Unternehmen wollte wachsen und zugleich seinen CO₂-Fußabdruck senken."
+          ],
+          "solution": [
+            "NETIGATE-Energiemonitoring überwacht den Betrieb der Tiefkühler in Echtzeit.",
+            "Stromdaten der Kälteanlagen werden analysiert, um Einsparpotenziale zu finden.",
+            "Eine Baukastenarchitektur erlaubt den schrittweisen Ausbau der Messpunkte."
+          ],
+          "results": [
+            "Die Frische der Produkte ist gesichert – Verbraucher kaufen mit gutem Gefühl.",
+            "Effizienteres Energiemanagement senkt den CO₂-Fußabdruck.",
+            "Zu NETIGATE eingeladen, um die eigene Digitalisierungsgeschichte zu teilen."
+          ]
+        },
+        "ms": {
+          "title": "Shrimp World: Pemantauan Tenaga Penyejuk Beku untuk Kesegaran dan Jejak Karbon Lebih Rendah",
+          "customer": "Shrimp World",
+          "industry": "Akuakultur · Pemprosesan makanan",
+          "summary": "Jenama penternakan dan pemprosesan udang putih yang diasaskan pada 1973 menggunakan peranti pemantauan tenaga NETIGATE untuk memantau penyejuk beku dan mengoptimumkan penggunaan tenaga penyejukan.",
+          "challenge": [
+            "Sebagai jenama makanan laut dari ladang ke pengguna, produk beku dan sejuk mesti sentiasa segar.",
+            "Penyejuk beku dan bilik sejuk beroperasi 24/7 dan merupakan perbelanjaan tenaga utama.",
+            "Syarikat ingin menambah pengeluaran sambil mengurangkan jejak karbon."
+          ],
+          "solution": [
+            "Peranti pemantauan tenaga NETIGATE menjejak operasi penyejuk beku secara masa nyata.",
+            "Data kuasa penyejukan dianalisis untuk mencari tenaga yang boleh dijimatkan.",
+            "Seni bina blok binaan membolehkan titik pemantauan ditambah secara berperingkat."
+          ],
+          "results": [
+            "Kesegaran produk terjamin, pengguna boleh membeli dengan yakin.",
+            "Penggunaan tenaga diurus dengan lebih berkesan, mengurangkan jejak karbon.",
+            "Dijemput ke NETIGATE untuk berkongsi kisah transformasi digitalnya."
+          ]
+        },
+        "id": {
+          "title": "Shrimp World: Pemantauan Energi Freezer untuk Kesegaran dan Jejak Karbon Lebih Rendah",
+          "customer": "Shrimp World",
+          "industry": "Akuakultur · Pengolahan pangan",
+          "summary": "Merek budidaya dan pengolahan udang vaname yang berdiri sejak 1973 memakai perangkat pemantauan energi NETIGATE untuk memantau freezer dan mengoptimalkan energi pendinginan.",
+          "challenge": [
+            "Sebagai merek hasil laut dari tambak ke konsumen, produk beku dan dingin harus selalu segar.",
+            "Freezer dan ruang pendingin beroperasi 24/7 dan menjadi pengeluaran energi utama.",
+            "Perusahaan ingin menambah produksi sambil menekan jejak karbon."
+          ],
+          "solution": [
+            "Perangkat pemantauan energi NETIGATE memantau operasi freezer secara real time.",
+            "Data listrik pendinginan dianalisis untuk menemukan energi yang bisa dihemat.",
+            "Arsitektur blok memungkinkan titik pemantauan ditambah bertahap."
+          ],
+          "results": [
+            "Kesegaran produk terjamin sehingga konsumen membeli dengan yakin.",
+            "Konsumsi energi dikelola lebih efektif, menekan jejak karbon.",
+            "Diundang ke NETIGATE untuk berbagi kisah transformasi digitalnya."
+          ]
         }
       }
     },
@@ -1047,6 +1461,63 @@
             "機械がよりスマートになり、工程効率と環境性能が同時に向上。",
             "製品の国際競争力を強化。協業は台湾スマート自動化・ロボット協会でも紹介されました。"
           ]
+        },
+        "de": {
+          "title": "Ruige Precision: IoT-fähige Gewindewalzmaschinen erfassen Energie, CO₂ und Ausbeute",
+          "customer": "Ruige Precision (Hersteller von Gewindewalzmaschinen)",
+          "industry": "Werkzeugmaschinen · Gewindewalzen",
+          "summary": "Ruige Precision, bekannt als „Ferrari unter den Gewindewalzmaschinen“, integrierte NETIGATEs IoT-Technologie in seine Maschinen – mit Energiemonitoring, CO₂-Tracking und Ausbeutebewertung.",
+          "challenge": [
+            "Internationale Kunden erwarten zunehmend smarte Anlagen mit CO₂-Daten.",
+            "Das Unternehmen wollte seine globale Wettbewerbsfähigkeit mit taiwanischer Technologie stärken."
+          ],
+          "solution": [
+            "NETIGATE-IoT-Technologie direkt in Ruiges Gewindewalzmaschinen integriert.",
+            "Integriertes Energiemonitoring und CO₂-Emissionstracking.",
+            "Ausbeutebewertung auf Basis der Bearbeitungsdaten."
+          ],
+          "results": [
+            "Intelligentere Maschinen mit höherer Prozesseffizienz und besserer Umweltleistung.",
+            "Mehr internationale Wettbewerbsfähigkeit; die Partnerschaft wurde vom taiwanischen Verband für intelligente Automatisierung und Robotik vorgestellt."
+          ]
+        },
+        "ms": {
+          "title": "Ruige Precision: Mesin Gelek Bebenang Berdaya IoT Menjejak Tenaga, Karbon dan Hasil",
+          "customer": "Ruige Precision (pengeluar mesin gelek bebenang)",
+          "industry": "Mesin alat · Gelek bebenang",
+          "summary": "Dikenali sebagai “Ferrari mesin gelek bebenang”, Ruige Precision mengintegrasikan teknologi IoT NETIGATE ke dalam mesinnya, menambah pemantauan tenaga, penjejakan karbon dan penilaian hasil.",
+          "challenge": [
+            "Pelanggan antarabangsa semakin mengharapkan peralatan pintar dengan data karbon.",
+            "Syarikat ingin mengukuhkan daya saing global dengan teknologi Taiwan."
+          ],
+          "solution": [
+            "Teknologi IoT NETIGATE dibina terus ke dalam mesin gelek bebenang Ruige.",
+            "Pemantauan tenaga dan penjejakan pelepasan karbon terbina dalam.",
+            "Penilaian hasil berdasarkan data pemesinan."
+          ],
+          "results": [
+            "Mesin lebih pintar dengan kecekapan proses lebih tinggi dan prestasi alam sekitar lebih baik.",
+            "Daya saing antarabangsa lebih kukuh; kerjasama ini dipaparkan oleh Persatuan Automasi Pintar dan Robotik Taiwan."
+          ]
+        },
+        "id": {
+          "title": "Ruige Precision: Mesin Rolling Ulir Berbasis IoT Memantau Energi, Karbon, dan Yield",
+          "customer": "Ruige Precision (produsen mesin rolling ulir)",
+          "industry": "Mesin perkakas · Rolling ulir",
+          "summary": "Dikenal sebagai “Ferrari-nya mesin rolling ulir”, Ruige Precision mengintegrasikan teknologi IoT NETIGATE ke mesinnya, menambahkan pemantauan energi, pelacakan karbon, dan penilaian yield.",
+          "challenge": [
+            "Pelanggan internasional makin mengharapkan peralatan cerdas dengan data karbon.",
+            "Perusahaan ingin memperkuat daya saing global dengan teknologi Taiwan."
+          ],
+          "solution": [
+            "Teknologi IoT NETIGATE ditanam langsung di mesin rolling ulir Ruige.",
+            "Pemantauan energi dan pelacakan emisi karbon bawaan.",
+            "Penilaian yield berdasarkan data permesinan."
+          ],
+          "results": [
+            "Mesin lebih cerdas dengan efisiensi proses lebih tinggi dan kinerja lingkungan lebih baik.",
+            "Daya saing internasional lebih kuat; kemitraan ini ditampilkan oleh Asosiasi Otomasi Cerdas dan Robotika Taiwan."
+          ]
         }
       }
     },
@@ -1171,6 +1642,63 @@
           "results": [
             "設備状態をひと目で把握し、加工精度と効率を向上。",
             "TIMTOS 2025（台北国際工作機械見本市）で AI × IoT × Data の成果を展示。"
+          ]
+        },
+        "de": {
+          "title": "HOLD WELL × TANGRAM: KI-Überwachung für fluidgetriebene Werkzeughalter und Getriebe",
+          "customer": "Hold Well Industrial",
+          "industry": "Werkzeugmaschinenzubehör · Werkzeughalter & Getriebe",
+          "summary": "Der fluidgetriebene Werkzeughalter SPEED WELL trägt ein KI-Modell – kombiniert mit modularen App-Funktionen, mobilem Prüfsystem und Cloud-Modellzugriff; gemeinsam ausgestellt auf der TIMTOS 2025.",
+          "challenge": [
+            "Der Zustand von Werkzeughaltern und Getrieben beeinflusst die Genauigkeit, ist für Anwender aber nicht in Echtzeit sichtbar.",
+            "Der Zubehörhersteller wollte seinen Produkten smarten, diagnosefähigen Mehrwert geben."
+          ],
+          "solution": [
+            "Fluidgetriebener Werkzeughalter SPEED WELL mit eingebettetem KI-Modell, modularen App-Funktionen und mobilem Prüfsystem.",
+            "Sensordatenerfassung plus Cloud-KI-Diagnose für smarte Getriebeüberwachung.",
+            "Cloud-Modellzugriff hält die Diagnosefähigkeit aktuell."
+          ],
+          "results": [
+            "Anlagenzustand auf einen Blick – höhere Bearbeitungsgenauigkeit und Effizienz.",
+            "Maschinenintelligenz aus KI × IoT × Daten auf der TIMTOS 2025 in Taipeh präsentiert."
+          ]
+        },
+        "ms": {
+          "title": "HOLD WELL × TANGRAM: Pemantauan AI untuk Pemegang Alat Dipacu Bendalir dan Kotak Gear",
+          "customer": "Hold Well Industrial",
+          "industry": "Aksesori mesin alat · Pemegang alat & kotak gear",
+          "summary": "Pemegang alat dipacu bendalir SPEED WELL membawa model AI, digabung dengan fungsi aplikasi bermodul, sistem pemeriksaan mudah alih dan akses model awan — dipamerkan bersama di TIMTOS 2025.",
+          "challenge": [
+            "Keadaan pemegang alat dan kotak gear menjejaskan ketepatan pemesinan, tetapi pengguna tidak dapat melihatnya secara masa nyata.",
+            "Pengeluar aksesori ingin menambah nilai pintar dan boleh didiagnos pada produknya."
+          ],
+          "solution": [
+            "Pemegang alat SPEED WELL dengan model AI terbenam, fungsi aplikasi bermodul dan sistem pemeriksaan mudah alih.",
+            "Pengumpulan data sensor serta diagnosis AI awan untuk pemantauan kotak gear pintar.",
+            "Akses model awan memastikan keupayaan diagnostik sentiasa terkini."
+          ],
+          "results": [
+            "Keadaan peralatan sekilas pandang, meningkatkan ketepatan dan kecekapan pemesinan.",
+            "Kecerdasan mesin AI × IoT × Data dipamerkan di TIMTOS 2025 di Taipei."
+          ]
+        },
+        "id": {
+          "title": "HOLD WELL × TANGRAM: Pemantauan AI untuk Tool Holder Berpenggerak Fluida dan Gearbox",
+          "customer": "Hold Well Industrial",
+          "industry": "Aksesori mesin perkakas · Tool holder & gearbox",
+          "summary": "Tool holder berpenggerak fluida SPEED WELL dibekali model AI, dipadukan dengan fungsi aplikasi modular, sistem inspeksi portabel, dan akses model cloud — dipamerkan bersama di TIMTOS 2025.",
+          "challenge": [
+            "Kondisi tool holder dan gearbox memengaruhi akurasi permesinan, tetapi pengguna tidak bisa melihatnya secara real time.",
+            "Produsen aksesori ingin menambahkan nilai cerdas dan dapat didiagnosis pada produknya."
+          ],
+          "solution": [
+            "Tool holder SPEED WELL dengan model AI tertanam, fungsi aplikasi modular, dan sistem inspeksi portabel.",
+            "Pengumpulan data sensor plus diagnosis AI cloud untuk pemantauan gearbox cerdas.",
+            "Akses model cloud menjaga kemampuan diagnostik tetap mutakhir."
+          ],
+          "results": [
+            "Kondisi peralatan terlihat sekilas, meningkatkan akurasi dan efisiensi permesinan.",
+            "Kecerdasan mesin AI × IoT × Data dipamerkan di TIMTOS 2025 di Taipei."
           ]
         }
       }
@@ -1306,6 +1834,66 @@
             "半年で金属・プラスチック・医療・熱処理の約 20 社が導入し、デジタルとグリーンの両輪で転換。",
             "経済日報で報道されました。"
           ]
+        },
+        "de": {
+          "title": "SaaS für automatisches CO₂-Tracking: Referenz in der Kunststoffbranche und fast 20 Kunden",
+          "customer": "Plastics Industry Development Center sowie Hersteller aus Metall, Kunststoff, Medizintechnik und Wärmebehandlung",
+          "industry": "Kunststoff · Metall · Medizin · Wärmebehandlung",
+          "summary": "Als Antwort auf den EU-CBAM und Taiwans Netto-Null-Ziel 2050 nutzt die Tangram-SaaS zur automatischen CO₂-Emissionsüberwachung AIoT zur Erfassung und Verfolgung zentraler CO₂-Kennzahlen – fast 20 Kunden binnen sechs Monaten.",
+          "challenge": [
+            "EU-CBAM-Zölle und Lieferkettenanforderungen verlangen von KMU, die Emissionen ihrer Produkte und Prozesse zu kennen.",
+            "CO₂-Bilanzdaten waren verstreut und manuell – laufendes Tracking war schwierig."
+          ],
+          "solution": [
+            "Patentierte Tangram-Edge-Geräte erfassen Strom und weitere CO₂-Kennzahlen und übertragen zuverlässig, auch ohne WLAN oder bei instabilem Netz.",
+            "Cloud- und App-Software berechnen und verfolgen Emissionen automatisch.",
+            "Umgesetzt mit Technologie und Services von Microsoft und Synnex, in Partnerschaft mit dem Plastics Industry Development Center."
+          ],
+          "results": [
+            "Referenzfall für automatisches CO₂-Tracking in der Kunststoffbranche.",
+            "Fast 20 Unternehmen aus Metall, Kunststoff, Medizin und Wärmebehandlung führten es binnen sechs Monaten ein – für digitale und grüne Transformation.",
+            "Bericht in der Economic Daily News."
+          ]
+        },
+        "ms": {
+          "title": "SaaS Penjejakan Karbon Automatik: Penanda Aras Industri Plastik dan Hampir 20 Pelanggan",
+          "customer": "Plastics Industry Development Center serta pengeluar logam, plastik, perubatan dan rawatan haba",
+          "industry": "Plastik · Logam · Perubatan · Rawatan haba",
+          "summary": "Sebagai respons kepada CBAM EU dan matlamat sifar bersih 2050 Taiwan, SaaS pemantauan pelepasan karbon automatik Tangram menggunakan AIoT untuk mengumpul dan menjejak penunjuk karbon utama — diguna pakai hampir 20 pelanggan dalam enam bulan.",
+          "challenge": [
+            "Tarif karbon CBAM EU dan tuntutan rantaian bekalan memerlukan pengeluar kecil dan sederhana mengetahui pelepasan produk dan proses mereka.",
+            "Data inventori karbon bertaburan dan manual, menyukarkan penjejakan berterusan."
+          ],
+          "solution": [
+            "Peranti pinggir Tangram berpaten mengumpul kuasa dan penunjuk karbon utama lain, menghantar dengan andal walaupun tanpa Wi-Fi atau rangkaian tidak stabil.",
+            "Perisian awan dan aplikasi mengira dan menjejak pelepasan secara automatik.",
+            "Disampaikan dengan teknologi dan perkhidmatan Microsoft dan Synnex, dengan kerjasama Plastics Industry Development Center."
+          ],
+          "results": [
+            "Menjadi kes penanda aras untuk penjejakan karbon automatik dalam industri plastik.",
+            "Hampir 20 syarikat logam, plastik, perubatan dan rawatan haba menggunakannya dalam enam bulan, memajukan transformasi digital dan hijau.",
+            "Dilaporkan oleh Economic Daily News."
+          ]
+        },
+        "id": {
+          "title": "SaaS Pelacakan Karbon Otomatis: Tolok Ukur Industri Plastik dan Hampir 20 Pelanggan",
+          "customer": "Plastics Industry Development Center serta produsen logam, plastik, medis, dan perlakuan panas",
+          "industry": "Plastik · Logam · Medis · Perlakuan panas",
+          "summary": "Menjawab CBAM Uni Eropa dan target net-zero 2050 Taiwan, SaaS pemantauan emisi karbon otomatis Tangram memakai AIoT untuk mengumpulkan dan melacak indikator karbon utama — diadopsi hampir 20 pelanggan dalam enam bulan.",
+          "challenge": [
+            "Tarif karbon CBAM Uni Eropa dan tuntutan rantai pasok mengharuskan produsen kecil dan menengah mengetahui emisi produk dan prosesnya.",
+            "Data inventaris karbon tersebar dan manual, sehingga pelacakan berkelanjutan sulit."
+          ],
+          "solution": [
+            "Perangkat edge Tangram berpaten mengumpulkan listrik dan indikator karbon utama lainnya, mengirim data dengan andal bahkan tanpa Wi-Fi atau saat jaringan tidak stabil.",
+            "Perangkat lunak cloud dan aplikasi menghitung dan melacak emisi secara otomatis.",
+            "Dihadirkan dengan teknologi dan layanan Microsoft dan Synnex, bermitra dengan Plastics Industry Development Center."
+          ],
+          "results": [
+            "Menjadi kasus tolok ukur pelacakan karbon otomatis di industri plastik.",
+            "Hampir 20 perusahaan logam, plastik, medis, dan perlakuan panas mengadopsinya dalam enam bulan, memajukan transformasi digital dan hijau.",
+            "Diliput Economic Daily News."
+          ]
         }
       }
     },
@@ -1439,6 +2027,66 @@
             "リアルタイムで正確な在庫記録と在庫削減を実現。",
             "棚卸の人手を減らし、現場が生産に集中できる。"
           ]
+        },
+        "de": {
+          "title": "Smarte Teilebox: IoT-Bestand im Werkstattlager – Schluss mit manueller Entnahme und Inventur",
+          "customer": "Werkstattlager in der Fertigung (Anwendungsszenario)",
+          "industry": "Lager · Materialwirtschaft",
+          "summary": "Smarte Teileboxen bringen Bestand und Anlagen ins IoT – mit Echtzeit-Transparenz über das Material vor Ort und Anbindung an ERP und Auftragsentnahme.",
+          "challenge": [
+            "Teile suchen und ausgeben ist umständlich und erfordert regelmäßige Inventuren.",
+            "Inventuren sind personalintensiv, die Daten müssen erneut ins ERP eingegeben werden.",
+            "Die Bestandsgenauigkeit nimmt mit der Zeit ab."
+          ],
+          "solution": [
+            "Smarte Teileboxen verwalten Material vor Ort in Echtzeit – für schnelles Entnehmen und Nachfüllen.",
+            "Digitale Integration reduziert Eingabefehler und Inventuraufwand.",
+            "Anbindung an ERP-Bestand, Auftragsentnahme und Inventursysteme; unterstützt TPS-Linien."
+          ],
+          "results": [
+            "Genaue Bestände in Echtzeit bei geringeren Lagermengen.",
+            "Weniger Inventuraufwand – die Werkstatt konzentriert sich auf die Produktion."
+          ]
+        },
+        "ms": {
+          "title": "Kotak Alat Ganti Pintar: Inventori IoT untuk Stor Lantai Kilang — Tiada Lagi Pengambilan dan Kiraan Stok Manual",
+          "customer": "Stor lantai kilang pembuatan (senario aplikasi)",
+          "industry": "Pergudangan · Pengurusan bahan",
+          "summary": "Kotak alat ganti pintar membawa inventori dan aset ke IoT, memberi keterlihatan masa nyata bahan di lantai kilang dan berintegrasi dengan ERP serta sistem pengambilan arahan kerja.",
+          "challenge": [
+            "Mencari dan mengeluarkan alat ganti menyusahkan dan memerlukan kiraan stok berjadual.",
+            "Kiraan stok memerlukan banyak tenaga, dan data mesti dimasukkan semula ke ERP.",
+            "Ketepatan inventori merosot dari masa ke masa."
+          ],
+          "solution": [
+            "Kotak alat ganti pintar mengurus bahan lantai kilang secara masa nyata untuk pengambilan dan pengisian semula yang pantas.",
+            "Integrasi digital mengurangkan kesilapan input manual dan tenaga kiraan stok.",
+            "Berintegrasi dengan inventori ERP, pengambilan arahan kerja dan sistem kiraan stok, serta menyokong talian TPS."
+          ],
+          "results": [
+            "Rekod inventori tepat masa nyata dengan paras stok lebih rendah.",
+            "Tenaga kiraan stok dibebaskan supaya lantai kilang boleh fokus pada pengeluaran."
+          ]
+        },
+        "id": {
+          "title": "Kotak Suku Cadang Cerdas: Inventaris IoT untuk Gudang Lantai Produksi — Tanpa Picking dan Stock Opname Manual",
+          "customer": "Gudang lantai produksi manufaktur (skenario penerapan)",
+          "industry": "Pergudangan · Manajemen material",
+          "summary": "Kotak suku cadang cerdas membawa inventaris dan aset ke IoT, memberi visibilitas real time atas material di lantai produksi dan terintegrasi dengan ERP serta sistem pengambilan perintah kerja.",
+          "challenge": [
+            "Mencari dan mengeluarkan suku cadang merepotkan dan butuh stock opname terjadwal.",
+            "Stock opname padat karya, dan datanya harus diinput ulang ke ERP.",
+            "Akurasi inventaris menurun seiring waktu."
+          ],
+          "solution": [
+            "Kotak suku cadang cerdas mengelola material lantai produksi secara real time untuk picking dan pengisian ulang yang cepat.",
+            "Integrasi digital mengurangi kesalahan input manual dan tenaga stock opname.",
+            "Terintegrasi dengan inventaris ERP, pengambilan perintah kerja, dan sistem stock opname, serta mendukung lini TPS."
+          ],
+          "results": [
+            "Catatan inventaris akurat secara real time dengan level stok lebih rendah.",
+            "Tenaga stock opname dibebaskan sehingga lantai produksi fokus pada produksi."
+          ]
         }
       }
     }
@@ -1471,6 +2119,18 @@
         "ja": {
           "title": "2026/06/26｜AI スマートエアコンプレッサー成果発表会（台中）",
           "text": "宣鑫企業と共に「エアコンプレッサーに AI の魂を」の成果を発表。業界交流と AI 応用デモに 150 社以上が参加登録しました。"
+        },
+        "de": {
+          "title": "26.06.2026 | Launch „KI-Druckluftkompressor“ (Taichung)",
+          "text": "Gemeinsam mit Xuan Xin „Druckluftkompressoren mit KI-Seele“ vorgestellt – mit Branchenaustausch und Live-Demos; über 150 Unternehmen angemeldet."
+        },
+        "ms": {
+          "title": "26 Jun 2026 | Pelancaran Pemampat Udara Pintar AI (Taichung)",
+          "text": "Membentangkan “Memberi Jiwa AI kepada Pemampat Udara” bersama Xuan Xin, dengan pertukaran industri dan demo langsung — lebih 150 syarikat mendaftar."
+        },
+        "id": {
+          "title": "26 Jun 2026 | Peluncuran Kompresor Udara Cerdas AI (Taichung)",
+          "text": "Mempresentasikan “Memberi Jiwa AI pada Kompresor Udara” bersama Xuan Xin, dengan forum industri dan demo langsung — lebih dari 150 perusahaan mendaftar."
         }
       }
     },
@@ -1501,6 +2161,18 @@
         "ja": {
           "title": "COMPUTEX 2026｜スマートモビリティ・アクセラレーター Demo Day",
           "text": "台塑汽車貨運 × 明志科技大学のアクセラレーター Demo Day に登壇し「産業設備に AI の魂を」を発表。TGM-CME0 エッジデバイス、EMS AI エネルギーブレイン、AI 予知保全を紹介しました。"
+        },
+        "de": {
+          "title": "COMPUTEX 2026 | Demo Day des Smart-Mobility-Accelerators",
+          "text": "Pitch „Industrieanlagen eine KI-Seele geben“ beim Demo Day von Formosa Plastics Transport × Ming Chi University – mit Edge-Gerät TGM-CME0, EMS-KI-Energiegehirn und KI-gestützter vorausschauender Wartung."
+        },
+        "ms": {
+          "title": "COMPUTEX 2026 | Demo Day Pemecut Mobiliti Pintar",
+          "text": "Membentangkan “Memberi Jiwa AI kepada Peralatan Industri” di Demo Day pemecut Formosa Plastics Transport × Universiti Ming Chi, mempamerkan peranti pinggir TGM-CME0, otak tenaga AI EMS dan penyelenggaraan ramalan AI."
+        },
+        "id": {
+          "title": "COMPUTEX 2026 | Demo Day Akselerator Mobilitas Cerdas",
+          "text": "Mempresentasikan “Memberi Jiwa AI pada Peralatan Industri” di Demo Day akselerator Formosa Plastics Transport × Universitas Ming Chi, menampilkan perangkat edge TGM-CME0, otak energi AI EMS, dan pemeliharaan prediktif AI."
         }
       }
     },
@@ -1531,6 +2203,18 @@
         "ja": {
           "title": "COMPUTEX / InnoVEX 2024｜NVIDIA が来訪",
           "text": "会長の Angus と COO の Derreck が NVIDIA アジア太平洋マーケティング責任者と意見交換。NVIDIA アーキテクチャで構築した台湾初の製造業向け AI PC「SAI-A」（100% オンプレミス）を紹介しました。"
+        },
+        "de": {
+          "title": "COMPUTEX / InnoVEX 2024 | Besuch von NVIDIA",
+          "text": "Chairman Angus und COO Derreck stellten dem APAC-Marketingleiter von NVIDIA SAI-A vor – Taiwans ersten KI-PC für die industrielle Fertigung auf NVIDIA-Architektur, zu 100 % lokal betrieben."
+        },
+        "ms": {
+          "title": "COMPUTEX / InnoVEX 2024 | Lawatan NVIDIA",
+          "text": "Pengerusi Angus dan COO Derreck bertemu ketua pemasaran APAC NVIDIA untuk membentangkan SAI-A, PC AI pertama Taiwan untuk pembuatan industri berasaskan seni bina NVIDIA, beroperasi 100% di premis."
+        },
+        "id": {
+          "title": "COMPUTEX / InnoVEX 2024 | Kunjungan NVIDIA",
+          "text": "Chairman Angus dan COO Derreck bertemu kepala pemasaran APAC NVIDIA untuk memperkenalkan SAI-A, PC AI pertama Taiwan untuk manufaktur industri berbasis arsitektur NVIDIA, berjalan 100% on-premise."
         }
       }
     },
@@ -1561,6 +2245,18 @@
         "ja": {
           "title": "InnoVEX 2024 イノベーションコンテスト トップ 15",
           "text": "世界 70 以上のチームから、TANGRAM AIoT プラットフォームと完全オンプレミスの AI PC「SAI-A」で決勝トップ 15 に選出。"
+        },
+        "de": {
+          "title": "InnoVEX 2024 Pitch-Wettbewerb – Top 15",
+          "text": "Aus über 70 Teams weltweit mit der TANGRAM-AIoT-Plattform und dem vollständig lokalen KI-PC SAI-A unter die Top 15 gewählt."
+        },
+        "ms": {
+          "title": "Pertandingan Pitch InnoVEX 2024 — 15 Teratas",
+          "text": "Dipilih daripada lebih 70 pasukan di seluruh dunia sebagai finalis 15 teratas dengan platform AIoT TANGRAM dan PC AI SAI-A sepenuhnya di premis."
+        },
+        "id": {
+          "title": "Kompetisi Pitch InnoVEX 2024 — 15 Besar",
+          "text": "Terpilih dari lebih dari 70 tim di seluruh dunia sebagai finalis 15 besar dengan platform AIoT TANGRAM dan PC AI SAI-A yang sepenuhnya on-premise."
         }
       }
     },
@@ -1591,6 +2287,18 @@
         "ja": {
           "title": "CES 2024｜ラスベガス Eureka Park",
           "text": "Venetian Expo Hall G の Eureka Park で TANGRAM プラットフォームを出展。省エネ、CO₂ 追跡から設備状態を推定する AI モデルまでを紹介しました。"
+        },
+        "de": {
+          "title": "CES 2024 | Eureka Park, Las Vegas",
+          "text": "Präsentation der TANGRAM-Plattform im Eureka Park, Venetian Expo Hall G – von Energiesparen und CO₂-Tracking bis zu KI-Modellen zur Zustandsbewertung von Anlagen."
+        },
+        "ms": {
+          "title": "CES 2024 | Eureka Park, Las Vegas",
+          "text": "Mempamerkan platform TANGRAM di Eureka Park, Venetian Expo Hall G — daripada penjimatan tenaga dan penjejakan karbon hingga model AI yang menganggar keadaan peralatan."
+        },
+        "id": {
+          "title": "CES 2024 | Eureka Park, Las Vegas",
+          "text": "Memamerkan platform TANGRAM di Eureka Park, Venetian Expo Hall G — dari penghematan energi dan pelacakan karbon hingga model AI yang memperkirakan kondisi peralatan."
         }
       }
     },
@@ -1621,6 +2329,18 @@
         "ja": {
           "title": "マイクロソフト・スタートアップ第 2 期に選出",
           "text": "マイクロソフトのスタートアップ支援プログラムに選ばれ、台湾産業のデジタル転換を共に推進。"
+        },
+        "de": {
+          "title": "Aufnahme in das Startup-Programm von Microsoft (2. Jahrgang)",
+          "text": "Teilnahme am Startup-Programm von Microsoft, um gemeinsam die digitale Transformation der taiwanischen Industrie voranzutreiben."
+        },
+        "ms": {
+          "title": "Terpilih untuk Program Startup Microsoft (Kohort 2)",
+          "text": "Menyertai program startup Microsoft untuk bersama-sama memacu transformasi digital industri Taiwan."
+        },
+        "id": {
+          "title": "Terpilih dalam Program Startup Microsoft (Angkatan 2)",
+          "text": "Bergabung dengan program startup Microsoft untuk bersama mendorong transformasi digital industri Taiwan."
         }
       }
     }

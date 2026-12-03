@@ -9,7 +9,7 @@
 export const DEFAULT_LOCALE = 'zh-TW';
 
 /** All supported locales, in the order they appear in the switcher. */
-export const LOCALES = ['zh-TW', 'zh-CN', 'en', 'vi', 'th', 'ja'];
+export const LOCALES = ['zh-TW', 'zh-CN', 'en', 'de', 'vi', 'th', 'ms', 'id', 'ja'];
 
 /** How each locale is labelled in the language switcher (endonym). */
 export const LOCALE_LABELS = {
@@ -19,6 +19,9 @@ export const LOCALE_LABELS = {
   vi: 'Tiếng Việt',
   th: 'ภาษาไทย',
   ja: '日本語',
+  de: 'Deutsch',
+  ms: 'Bahasa Melayu',
+  id: 'Bahasa Indonesia',
 };
 
 /** BCP-47 / html lang + hreflang value for each locale. */
@@ -29,6 +32,9 @@ export const LOCALE_HTML_LANG = {
   vi: 'vi',
   th: 'th',
   ja: 'ja',
+  de: 'de',
+  ms: 'ms',
+  id: 'id',
 };
 
 /** hreflang value used in <link rel="alternate">. */
@@ -39,6 +45,9 @@ export const HREFLANG = {
   vi: 'vi',
   th: 'th',
   ja: 'ja',
+  de: 'de',
+  ms: 'ms',
+  id: 'id',
 };
 
 export const NON_DEFAULT_LOCALES = LOCALES.filter((l) => l !== DEFAULT_LOCALE);

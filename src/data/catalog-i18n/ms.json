@@ -1,0 +1,229 @@
+{
+ "cat:solutions/machine-tool": {
+  "name": "Penyelesaian IoT Mesin Alat"
+ },
+ "cat:solutions/industrial-factory": {
+  "name": "Penyelesaian IoT Kilang Perindustrian"
+ },
+ "cat:solutions/retail": {
+  "name": "Penyelesaian Runcit & Rangkaian Kedai"
+ },
+ "cat:solutions/tcloud": {
+  "name": "Penyelesaian Pasaran Awan (Industri)"
+ },
+ "cat:hardware/devices": {
+  "name": "Peranti IoT"
+ },
+ "cat:hardware/sensors": {
+  "name": "Sensor"
+ },
+ "cat:support/app": {
+  "name": "Dokumen APP"
+ },
+ "cat:support/vendor-app": {
+  "name": "Dokumen APP Vendor"
+ },
+ "cat:support/cloud": {
+  "name": "Dokumen Platform"
+ },
+ "cat:support/installation": {
+  "name": "Pemasangan & Operasi Perkakasan"
+ },
+ "cat:support/edm": {
+  "name": "Muat Turun EDM & Katalog"
+ },
+ "solutions/screw-iot-surveillance-solution": {
+  "title": "Penyelesaian Pemantauan IoT Skru Bebola"
+ },
+ "solutions/cutting-fluid-quality-surveillance-solution": {
+  "title": "Penyelesaian Pemantauan Kualiti Cecair Pemotongan"
+ },
+ "solutions/printbed-temperature-control-surveillance-solution": {
+  "title": "Penyelesaian Pemantauan Suhu Landasan Mesin"
+ },
+ "solutions/tgm-esg1": {
+  "title": "Penyelesaian Permintaan Kuasa & Inventori Karbon",
+  "teaser": "Pemantauan permintaan kuasa NB-IoT tanpa wayar dengan aplikasi Cina/Inggeris, paparan LED dan kawalan pelepasan beban untuk mengurangkan kos tenaga dan karbon."
+ },
+ "solutions/freezer-iot-surveillance-solution": {
+  "title": "Penyelesaian Pemantauan IoT Penyejuk Beku"
+ },
+ "solutions/tangram-tcloud-solution": {
+  "title": "Pengurusan Tenaga & Analitik Karbon – Permintaan Kuasa dan Inventori Karbon 2.0"
+ },
+ "hardware/tgm-cej0": {
+  "title": "Peranti IoT Pintar Pelbagai Penderiaan Terbenam",
+  "teaser": "Bluetooth 5.1, sensor getaran/suhu/bunyi/kelajuan terbina dalam, IP54, berkuasa bateri dan padat (35.8×38.8×19.4 mm)."
+ },
+ "hardware/tgm-cme0": {
+  "title": "Get Laluan IoT Industri Pintar Mudah Alih",
+  "teaser": "Sambungan BT, Wi-Fi dan NB-IoT/CAT-M, RS-485 Modbus, sensor terbina dalam, IP54 dan bateri sandaran."
+ },
+ "hardware/tgm-wms-c0001": {
+  "title": "Kotak Alat Ganti Pintar, 25 Petak (dengan Penimbang)",
+  "teaser": "Penyelesaian kotak alat ganti awan i-Shuter: kiraan sel beban untuk 25 petak, pemantauan aplikasi, integrasi ERP dan amaran stok rendah."
+ },
+ "hardware/tgm-sen-phhv1401ma0": {
+  "teaser": "Kualiti air – pH (A)"
+ },
+ "hardware/tgm-sen-phhq1401ma0": {
+  "teaser": "Kualiti air – pH (B)"
+ },
+ "hardware/tgm-sen-orpn2000ma0": {
+  "teaser": "Kualiti air – ORP"
+ },
+ "hardware/tgm-sen-domglr20ma0": {
+  "teaser": "Kualiti air – oksigen terlarut"
+ },
+ "hardware/tgm-sen-llulstopva0": {
+  "teaser": "Aras cecair – ultrasonik (A)"
+ },
+ "hardware/tgm-sen-llulsbotma0": {
+  "teaser": "Aras cecair – ultrasonik (B)"
+ },
+ "hardware/tgm-sen-tmrtdpt1ma0": {
+  "teaser": "Suhu – RTD Pt100/Pt1000"
+ },
+ "hardware/tgm-sen-tmdig051ma0": {
+  "teaser": "Suhu – digital 1-Wire"
+ },
+ "software/demo": {
+  "title": "Pusat Demo Perisian Tersuai",
+  "teaser": "Perisian tersuai untuk industri anda, dengan demo langsung."
+ },
+ "software/sai-a-ai-agent": {
+  "title": "Platform Ejen AI SAI-A 2.0",
+  "teaser": "Pelaksanaan AI perusahaan sehenti yang menukar pengetahuan, data dan perkhidmatan menjadi pembantu pintar."
+ },
+ "software/pipedrive-crm": {
+  "title": "Pipedrive CRM",
+  "teaser": "Jejak saluran jualan, pupuk prospek, urus urus niaga dengan AI dan automasikan proses jualan."
+ },
+ "software/sai-ems": {
+  "title": "EMS Berasaskan Teks AI SAI",
+  "teaser": "Menggabungkan pengumpulan data besar dengan model AI setempat untuk jawapan melalui perbualan generatif."
+ },
+ "software/cloud-platform": {
+  "title": "Platform Awan",
+  "teaser": "TANGRAM IoT Cloud: akses semua data peranti dan sensor dari satu platform."
+ },
+ "software/app": {
+  "title": "APP",
+  "teaser": "Mula pantas dengan aplikasi TANGRAM — widget bermodul untuk status peralatan masa nyata."
+ },
+ "support/11": {
+  "title": "Cara menambah peranti"
+ },
+ "support/34": {
+  "title": "Cara menambah mesin"
+ },
+ "support/35": {
+  "title": "Cara menambah kawasan kilang"
+ },
+ "support/9": {
+  "title": "Cara menyemak sejarah sensor"
+ },
+ "support/14": {
+  "title": "Cara mengemas kini perisian tegar"
+ },
+ "support/15": {
+  "title": "Tetapan sambungan rangkaian"
+ },
+ "support/23": {
+  "title": "Pemerolehan data sensor berkelajuan tinggi"
+ },
+ "support/24": {
+  "title": "Pemprosesan isyarat data sensor"
+ },
+ "support/25": {
+  "title": "Analisis FFT data sensor"
+ },
+ "support/26": {
+  "title": "Menggunakan meter getaran"
+ },
+ "support/16": {
+  "title": "Cara mengikat projek"
+ },
+ "support/17": {
+  "title": "Cara mengikat semula projek"
+ },
+ "support/31": {
+  "title": "Menetapkan pelayan MQTT peranti"
+ },
+ "support/39": {
+  "title": "Tetapan get laluan CME0"
+ },
+ "support/18": {
+  "title": "Cipta kategori produk"
+ },
+ "support/19": {
+  "title": "Tambah produk"
+ },
+ "support/20": {
+  "title": "Tambah fail definisi sensor"
+ },
+ "support/21": {
+  "title": "Cipta projek"
+ },
+ "support/22": {
+  "title": "Tetapan penggera"
+ },
+ "support/27": {
+  "title": "Semak data sensor"
+ },
+ "support/37": {
+  "title": "Muat turun data sensor peranti"
+ },
+ "support/28": {
+  "title": "Penggantian bateri CEJ0"
+ },
+ "support/29": {
+  "title": "Membangunkan CEJ0"
+ },
+ "support/40": {
+  "title": "TANGRAM EDM"
+ },
+ "news/38": {
+  "title": "NETIGATE di Taichung AI & Smart Manufacturing Expo 2026",
+  "teaser": "Xuan Xin dan NETIGATE mempamerkan pemampat udara berkeupayaan AI untuk kilang pintar hijau."
+ },
+ "news/tangram-saas": {
+  "title": "NETIGATE melancarkan SaaS pemantauan pelepasan karbon automatik Tangram"
+ },
+ "news/news": {
+  "title": "NETIGATE dan Microsoft mempercepat transformasi mesin pintar pengeluar Switzerland Tornos"
+ },
+ "news/22": {
+  "title": "Jumpa anda di TIMTOS x TMTS 2022",
+  "teaser": "Lawati gerai rakan kami di pameran mesin alat TIMTOS 2022 untuk melihat TANGRAM dan SquareONE beraksi."
+ },
+ "news/aiot-ot": {
+  "title": "AIoT bermodul memberi suara kepada data OT talian pengeluaran"
+ },
+ "news/2021": {
+  "title": "Microsoft DevDays Asia 2021 menjemput NETIGATE berkongsi cabaran pasca pandemik"
+ },
+ "about/about-tangram": {
+  "title": "Tentang NETIGATE"
+ },
+ "about/agentbrand": {
+  "title": "Jenama Edaran",
+  "teaser": "Jenama dan produk antarabangsa yang diedarkan oleh NETIGATE."
+ },
+ "about/tangramiot": {
+  "title": "Pusat Perkhidmatan Pengedar",
+  "teaser": "Rakan pengedaran dan lokasi perkhidmatan TANGRAM."
+ },
+ "about/cooperation": {
+  "title": "Model Kerjasama",
+  "teaser": "Cara kami bekerjasama dengan pengeluar peralatan dan penyepadu sistem."
+ },
+ "about/certification": {
+  "title": "Pensijilan",
+  "teaser": "Pensijilan yang diperoleh untuk produk dan perkhidmatan NETIGATE."
+ },
+ "about/patent": {
+  "title": "Paten",
+  "teaser": "Paten berkaitan teknologi IoT TANGRAM."
+ }
+}
