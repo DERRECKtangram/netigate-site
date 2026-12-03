@@ -1,0 +1,984 @@
+[
+ {
+  "src": "/legacy/product-tab-html/40/31FC9D9A26F3489FBCE58FE0817F7A8C.jpeg",
+  "boxes": [
+   {
+    "box": [
+     124,
+     256,
+     246,
+     304
+    ],
+    "eraseBox": [
+     128,
+     258,
+     240,
+     300
+    ],
+    "color": "#1c9fe0",
+    "size": 17,
+    "text": {
+     "zh-CN": "添加剂浓度调整不当",
+     "en": "Additive dosage set incorrectly",
+     "vi": "Pha phụ gia sai tỷ lệ",
+     "th": "ปรับความเข้มข้นสารเติมแต่งผิด",
+     "ja": "添加剤濃度の調整ミス"
+    }
+   },
+   {
+    "box": [
+     266,
+     252,
+     394,
+     300
+    ],
+    "eraseBox": [
+     288,
+     256,
+     386,
+     282
+    ],
+    "color": "#1c9fe0",
+    "size": 17,
+    "text": {
+     "zh-CN": "pH 值降低",
+     "en": "pH drops",
+     "vi": "pH giảm",
+     "th": "ค่า pH ลดลง",
+     "ja": "pH 値の低下"
+    }
+   },
+   {
+    "box": [
+     198,
+     350,
+     312,
+     388
+    ],
+    "color": "#1c9fe0",
+    "size": 19,
+    "text": {
+     "zh-CN": "变质现象",
+     "en": "Degradation",
+     "vi": "Biến chất",
+     "th": "การเสื่อมสภาพ",
+     "ja": "劣化現象"
+    }
+   },
+   {
+    "box": [
+     128,
+     424,
+     248,
+     492
+    ],
+    "eraseBox": [
+     134,
+     428,
+     230,
+     470
+    ],
+    "erase": [
+     [
+      155,
+      470,
+      205,
+      494
+     ]
+    ],
+    "color": "#1c9fe0",
+    "size": 17,
+    "text": {
+     "zh-CN": "切削液稀释浓度调整不当",
+     "en": "Improper coolant dilution",
+     "vi": "Pha loãng dung dịch sai",
+     "th": "ผสมน้ำยาหล่อเย็นไม่ถูกต้อง",
+     "ja": "切削液の希釈ミス"
+    }
+   },
+   {
+    "box": [
+     270,
+     422,
+     392,
+     474
+    ],
+    "eraseBox": [
+     288,
+     426,
+     388,
+     470
+    ],
+    "color": "#1c9fe0",
+    "size": 17,
+    "text": {
+     "zh-CN": "切削液分解成淤渣状",
+     "en": "Coolant breaks down into sludge",
+     "vi": "Dung dịch phân hủy thành cặn",
+     "th": "น้ำยาสลายตัวเป็นตะกอน",
+     "ja": "切削液が分解しスラッジ化"
+    }
+   },
+   {
+    "box": [
+     482,
+     340,
+     636,
+     396
+    ],
+    "color": "#ffffff",
+    "size": 20,
+    "text": {
+     "zh-CN": "切削液变质",
+     "en": "Coolant deteriorates",
+     "vi": "Dung dịch cắt biến chất",
+     "th": "น้ำยาหล่อเย็นเสื่อมสภาพ",
+     "ja": "切削液の劣化"
+    }
+   },
+   {
+    "box": [
+     672,
+     200,
+     772,
+     248
+    ],
+    "color": "#1c9fe0",
+    "size": 15,
+    "align": "left",
+    "text": {
+     "zh-CN": "对加工件\n的影响",
+     "en": "Effect on\nworkpieces",
+     "vi": "Ảnh hưởng\nđến phôi",
+     "th": "ผลต่อ\nชิ้นงาน",
+     "ja": "加工物への\n影響"
+    }
+   },
+   {
+    "box": [
+     798,
+     212,
+     940,
+     298
+    ],
+    "color": "#ffffff",
+    "size": 19,
+    "text": {
+     "zh-CN": "1. 皮肤过敏\n2. 刺激性气味",
+     "en": "1. Skin allergies\n2. Pungent odour",
+     "vi": "1. Dị ứng da\n2. Mùi khó chịu",
+     "th": "1. ผิวหนังแพ้\n2. กลิ่นฉุน",
+     "ja": "1. 皮膚のアレルギー\n2. 刺激臭"
+    }
+   },
+   {
+    "box": [
+     672,
+     488,
+     772,
+     536
+    ],
+    "color": "#1c9fe0",
+    "size": 15,
+    "align": "left",
+    "text": {
+     "zh-CN": "对人体\n的影响",
+     "en": "Effect on\npeople",
+     "vi": "Ảnh hưởng\nđến người",
+     "th": "ผลต่อ\nร่างกาย",
+     "ja": "人体への\n影響"
+    }
+   },
+   {
+    "box": [
+     798,
+     440,
+     940,
+     526
+    ],
+    "color": "#ffffff",
+    "size": 19,
+    "text": {
+     "zh-CN": "1. 皮肤过敏\n2. 刺激性气味",
+     "en": "1. Skin allergies\n2. Pungent odour",
+     "vi": "1. Dị ứng da\n2. Mùi khó chịu",
+     "th": "1. ผิวหนังแพ้\n2. กลิ่นฉุน",
+     "ja": "1. 皮膚のアレルギー\n2. 刺激臭"
+    }
+   },
+   {
+    "box": [
+     190,
+     606,
+     870,
+     666
+    ],
+    "color": "#1c9fe0",
+    "size": 20,
+    "text": {
+     "zh-CN": "在各类加工制造过程中，水性切削油提供润滑、冷却与清洗功能，但容易受浓度、pH 值、水质等因素影响而变质。",
+     "en": "Water-based coolant lubricates, cools and cleans during machining, but concentration, pH and water quality can easily make it deteriorate.",
+     "vi": "Dầu cắt gốc nước giúp bôi trơn, làm mát và làm sạch, nhưng dễ biến chất do nồng độ, pH và chất lượng nước.",
+     "th": "น้ำมันตัดกลึงสูตรน้ำช่วยหล่อลื่น ระบายความร้อน และทำความสะอาด แต่เสื่อมสภาพได้ง่ายจากความเข้มข้น ค่า pH และคุณภาพน้ำ",
+     "ja": "水溶性切削油は潤滑・冷却・洗浄に役立ちますが、濃度・pH・水質の影響で劣化しやすくなります。"
+    }
+   }
+  ]
+ },
+ {
+  "src": "/legacy/product-tab-html/40/977511EE53974CAE81275D380332B4FE.jpeg",
+  "boxes": [
+   {
+    "box": [
+     86,
+     408,
+     184,
+     448
+    ],
+    "eraseBox": [
+     88,
+     414,
+     184,
+     442
+    ],
+    "color": "#ffffff",
+    "size": 18,
+    "text": {
+     "zh-CN": "管控切削油",
+     "en": "Coolant control",
+     "vi": "Kiểm soát dầu cắt",
+     "th": "ควบคุมน้ำมันตัด",
+     "ja": "切削油の管理"
+    }
+   },
+   {
+    "box": [
+     548,
+     438,
+     678,
+     462
+    ],
+    "color": "#1c9fe0",
+    "size": 15,
+    "text": {
+     "zh-CN": "机台检验人员",
+     "en": "Machine inspector",
+     "vi": "Nhân viên kiểm tra máy",
+     "th": "ผู้ตรวจสอบเครื่อง",
+     "ja": "機械検査担当者"
+    }
+   },
+   {
+    "box": [
+     540,
+     470,
+     690,
+     502
+    ],
+    "color": "#a8a8a8",
+    "size": 12,
+    "text": {
+     "zh-CN": "输入切削油性质表格",
+     "en": "Enters the coolant property table",
+     "vi": "Nhập bảng đặc tính dầu cắt",
+     "th": "ป้อนตารางคุณสมบัติน้ำมันตัด",
+     "ja": "切削油の特性表を入力"
+    }
+   },
+   {
+    "box": [
+     722,
+     438,
+     844,
+     462
+    ],
+    "color": "#1c9fe0",
+    "size": 15,
+    "text": {
+     "zh-CN": "CNC 控制单元",
+     "en": "CNC controller",
+     "vi": "Bộ điều khiển CNC",
+     "th": "ชุดควบคุม CNC",
+     "ja": "CNC 制御ユニット"
+    }
+   },
+   {
+    "box": [
+     712,
+     470,
+     856,
+     502
+    ],
+    "color": "#a8a8a8",
+    "size": 12,
+    "text": {
+     "zh-CN": "输入温度趋势对应表",
+     "en": "Loads the temperature trend table",
+     "vi": "Nạp bảng xu hướng nhiệt độ",
+     "th": "ป้อนตารางแนวโน้มอุณหภูมิ",
+     "ja": "温度傾向の対応表を入力"
+    }
+   },
+   {
+    "box": [
+     928,
+     256,
+     1022,
+     308
+    ],
+    "eraseBox": [
+     934,
+     262,
+     1016,
+     302
+    ],
+    "color": "#ffffff",
+    "size": 17,
+    "text": {
+     "zh-CN": "依使用情况更换",
+     "en": "Replace based\non actual usage",
+     "vi": "Thay theo\ntình trạng sử dụng",
+     "th": "เปลี่ยนตาม\nการใช้งานจริง",
+     "ja": "使用状況に\n応じて交換"
+    }
+   },
+   {
+    "box": [
+     918,
+     572,
+     1032,
+     606
+    ],
+    "eraseBox": [
+     916,
+     576,
+     1034,
+     602
+    ],
+    "color": "#ffffff",
+    "size": 17,
+    "text": {
+     "zh-CN": "机台对应程序",
+     "en": "Machine response",
+     "vi": "Quy trình máy",
+     "th": "ขั้นตอนของเครื่อง",
+     "ja": "機械側の対応処理"
+    }
+   },
+   {
+    "box": [
+     900,
+     642,
+     1050,
+     674
+    ],
+    "color": "#a8a8a8",
+    "size": 12,
+    "text": {
+     "zh-CN": "依日后使用习惯设计",
+     "en": "Tailored to future usage patterns",
+     "vi": "Thiết kế theo thói quen sử dụng",
+     "th": "ออกแบบตามพฤติกรรมการใช้งาน",
+     "ja": "今後の使用傾向に合わせて設計"
+    }
+   },
+   {
+    "box": [
+     82,
+     512,
+     200,
+     538
+    ],
+    "color": "#1c9fe0",
+    "size": 17,
+    "align": "left",
+    "text": {
+     "zh-CN": "现象特征",
+     "en": "Symptoms",
+     "vi": "Dấu hiệu",
+     "th": "อาการ",
+     "ja": "現象の特徴"
+    }
+   },
+   {
+    "box": [
+     82,
+     542,
+     260,
+     584
+    ],
+    "color": "#a8a8a8",
+    "size": 13,
+    "align": "left",
+    "valign": "top",
+    "text": {
+     "zh-CN": "1. 温度变动\n2. 浓度、pH 值变动",
+     "en": "1. Temperature change\n2. Concentration / pH change",
+     "vi": "1. Thay đổi nhiệt độ\n2. Thay đổi nồng độ / pH",
+     "th": "1. อุณหภูมิเปลี่ยน\n2. ความเข้มข้น / pH เปลี่ยน",
+     "ja": "1. 温度変動\n2. 濃度・pH の変動"
+    }
+   }
+  ]
+ },
+ {
+  "src": "/legacy/product-tab-html/40/20EA1E730F314CA38A3DCB88631B95DD.jpeg",
+  "boxes": [
+   {
+    "box": [
+     136,
+     258,
+     330,
+     322
+    ],
+    "color": "#ffffff",
+    "size": 19,
+    "align": "left",
+    "text": {
+     "zh-CN": "云端平台分析\n合理信息",
+     "en": "Cloud platform\nanalyses the data",
+     "vi": "Nền tảng đám mây\nphân tích dữ liệu",
+     "th": "แพลตฟอร์มคลาวด์\nวิเคราะห์ข้อมูล",
+     "ja": "クラウドで\nデータを分析"
+    }
+   },
+   {
+    "box": [
+     425,
+     393,
+     660,
+     428
+    ],
+    "color": "#ffffff",
+    "size": 19,
+    "text": {
+     "zh-CN": "TANGRAM 整合系统",
+     "en": "TANGRAM integrated system",
+     "vi": "Hệ thống tích hợp TANGRAM",
+     "th": "ระบบรวม TANGRAM",
+     "ja": "TANGRAM 統合システム"
+    }
+   },
+   {
+    "box": [
+     820,
+     262,
+     1060,
+     372
+    ],
+    "color": "#ffffff",
+    "size": 19,
+    "align": "left",
+    "text": {
+     "zh-CN": "厂商可高效分析模组信息，了解机台运行状态、稼动率与报警记录",
+     "en": "Makers analyse module data to track machine status, utilisation and alarms",
+     "vi": "Nhà sản xuất phân tích dữ liệu để nắm trạng thái máy, hiệu suất và cảnh báo",
+     "th": "ผู้ผลิตวิเคราะห์ข้อมูลเพื่อติดตามสถานะเครื่อง อัตราการใช้งาน และการแจ้งเตือน",
+     "ja": "メーカーは稼働状況・稼働率・アラーム履歴を効率的に分析"
+    }
+   },
+   {
+    "box": [
+     136,
+     500,
+     330,
+     566
+    ],
+    "color": "#ffffff",
+    "size": 19,
+    "align": "left",
+    "text": {
+     "zh-CN": "物联网载具\n收集数据",
+     "en": "IoT devices\ncollect the data",
+     "vi": "Thiết bị IoT\nthu thập dữ liệu",
+     "th": "อุปกรณ์ IoT\nเก็บข้อมูล",
+     "ja": "IoT デバイスが\nデータを収集"
+    }
+   },
+   {
+    "box": [
+     820,
+     488,
+     1060,
+     546
+    ],
+    "color": "#ffffff",
+    "size": 19,
+    "align": "left",
+    "text": {
+     "zh-CN": "满足终端用户的\n即时监控需求",
+     "en": "Real-time monitoring\nfor end users",
+     "vi": "Giám sát thời gian thực\ncho người dùng",
+     "th": "ตรวจสอบแบบเรียลไทม์\nสำหรับผู้ใช้ปลายทาง",
+     "ja": "エンドユーザーに\nリアルタイム監視を"
+    }
+   }
+  ]
+ },
+ {
+  "src": "/legacy/product-tab-html/38/E8738E9095F2401A9B675B1D5A908B4E.jpeg",
+  "boxes": [
+   {
+    "box": [
+     120,
+     320,
+     250,
+     354
+    ],
+    "eraseBox": [
+     138,
+     324,
+     224,
+     348
+    ],
+    "color": "#1c9fe0",
+    "size": 17,
+    "text": {
+     "zh-CN": "主轴温升",
+     "en": "Spindle heat",
+     "vi": "Trục chính nóng lên",
+     "th": "แกนหมุนร้อนขึ้น",
+     "ja": "主軸の温度上昇"
+    }
+   },
+   {
+    "box": [
+     264,
+     320,
+     392,
+     356
+    ],
+    "eraseBox": [
+     288,
+     324,
+     388,
+     348
+    ],
+    "color": "#1c9fe0",
+    "size": 17,
+    "text": {
+     "zh-CN": "进给轴温升",
+     "en": "Feed-axis heat",
+     "vi": "Trục chạy dao nóng lên",
+     "th": "แกนป้อนร้อนขึ้น",
+     "ja": "送り軸の温度上昇"
+    }
+   },
+   {
+    "box": [
+     196,
+     406,
+     314,
+     444
+    ],
+    "color": "#1c9fe0",
+    "size": 19,
+    "text": {
+     "zh-CN": "热传导现象",
+     "en": "Heat conduction",
+     "vi": "Truyền nhiệt",
+     "th": "การนำความร้อน",
+     "ja": "熱伝導"
+    }
+   },
+   {
+    "box": [
+     128,
+     488,
+     250,
+     538
+    ],
+    "eraseBox": [
+     146,
+     490,
+     218,
+     540
+    ],
+    "color": "#1c9fe0",
+    "size": 17,
+    "text": {
+     "zh-CN": "切削油/水温升",
+     "en": "Coolant heat",
+     "vi": "Dầu/nước cắt nóng lên",
+     "th": "น้ำมัน/น้ำหล่อเย็นร้อนขึ้น",
+     "ja": "切削油・水の温度上昇"
+    }
+   },
+   {
+    "box": [
+     264,
+     490,
+     390,
+     538
+    ],
+    "eraseBox": [
+     298,
+     494,
+     378,
+     542
+    ],
+    "color": "#1c9fe0",
+    "size": 17,
+    "text": {
+     "zh-CN": "放置环境温升",
+     "en": "Ambient heat",
+     "vi": "Môi trường nóng lên",
+     "th": "อุณหภูมิแวดล้อมสูงขึ้น",
+     "ja": "設置環境の温度上昇"
+    }
+   },
+   {
+    "box": [
+     482,
+     400,
+     634,
+     450
+    ],
+    "color": "#ffffff",
+    "size": 20,
+    "text": {
+     "zh-CN": "机台热偏移",
+     "en": "Machine thermal drift",
+     "vi": "Máy bị lệch nhiệt",
+     "th": "เครื่องเกิดการเคลื่อนตัวจากความร้อน",
+     "ja": "機械の熱変位"
+    }
+   },
+   {
+    "box": [
+     800,
+     368,
+     938,
+     480
+    ],
+    "color": "#ffffff",
+    "size": 18,
+    "text": {
+     "zh-CN": "1. 工作台变形\n2. 螺杆伸长\n3. 机台精度不足",
+     "en": "1. Table deformation\n2. Screw elongation\n3. Loss of accuracy",
+     "vi": "1. Bàn máy biến dạng\n2. Trục vít giãn\n3. Giảm độ chính xác",
+     "th": "1. โต๊ะงานเสียรูป\n2. บอลสกรูยืดตัว\n3. ความแม่นยำลดลง",
+     "ja": "1. テーブルの変形\n2. ねじの伸び\n3. 精度の低下"
+    }
+   },
+   {
+    "box": [
+     190,
+     664,
+     866,
+     736
+    ],
+    "color": "#1c9fe0",
+    "size": 18,
+    "text": {
+     "zh-CN": "CNC 工具机一旦进入连续工作，便极易产生热偏移，进而产出劣质品。由于产业对成品精度要求极高，如何有效预测并补偿热变位，成为稳定高精度的一大课题。",
+     "en": "Once a CNC machine runs continuously, thermal drift sets in easily and causes defects. With today's demand for precision, predicting and compensating thermal displacement is key to stable accuracy.",
+     "vi": "Máy CNC chạy liên tục rất dễ bị lệch nhiệt, gây ra sản phẩm lỗi. Dự đoán và bù biến dạng nhiệt là chìa khóa để duy trì độ chính xác cao.",
+     "th": "เครื่อง CNC ที่ทำงานต่อเนื่องเกิดการเคลื่อนตัวจากความร้อนได้ง่าย ทำให้เกิดของเสีย การคาดการณ์และชดเชยจึงเป็นกุญแจสู่ความแม่นยำที่คงที่",
+     "ja": "CNC 工作機械は連続稼働で熱変位が起きやすく、不良の原因になります。熱変位を予測・補正することが高精度を保つ鍵です。"
+    }
+   }
+  ]
+ },
+ {
+  "src": "/legacy/product-tab-html/38/9591B5A7C10C4C0E8322B6739C632ABB.jpeg",
+  "boxes": [
+   {
+    "box": [
+     90,
+     410,
+     182,
+     466
+    ],
+    "eraseBox": [
+     90,
+     414,
+     182,
+     458
+    ],
+    "color": "#ffffff",
+    "size": 17,
+    "text": {
+     "zh-CN": "机台热偏移发生",
+     "en": "Thermal drift\noccurs",
+     "vi": "Xảy ra lệch nhiệt",
+     "th": "เกิดการเคลื่อนตัว\nจากความร้อน",
+     "ja": "熱変位の発生"
+    }
+   },
+   {
+    "box": [
+     580,
+     290,
+     710,
+     312
+    ],
+    "color": "#1c9fe0",
+    "size": 15,
+    "text": {
+     "zh-CN": "CNC 控制单元",
+     "en": "CNC controller",
+     "vi": "Bộ điều khiển CNC",
+     "th": "ชุดควบคุม CNC",
+     "ja": "CNC 制御ユニット"
+    }
+   },
+   {
+    "box": [
+     568,
+     320,
+     722,
+     354
+    ],
+    "color": "#a8a8a8",
+    "size": 12,
+    "text": {
+     "zh-CN": "将温度数据持续输入 CNC 控制器",
+     "en": "Streams temperature data to the CNC",
+     "vi": "Truyền dữ liệu nhiệt vào CNC",
+     "th": "ส่งข้อมูลอุณหภูมิเข้าสู่ CNC",
+     "ja": "温度データを CNC に継続入力"
+    }
+   },
+   {
+    "box": [
+     920,
+     414,
+     1030,
+     462
+    ],
+    "eraseBox": [
+     926,
+     420,
+     1024,
+     456
+    ],
+    "color": "#ffffff",
+    "size": 17,
+    "text": {
+     "zh-CN": "热偏移补偿",
+     "en": "Drift\ncompensation",
+     "vi": "Bù lệch nhiệt",
+     "th": "ชดเชยการ\nเคลื่อนตัว",
+     "ja": "熱変位補正"
+    }
+   },
+   {
+    "box": [
+     392,
+     628,
+     560,
+     680
+    ],
+    "color": "#a8a8a8",
+    "size": 12,
+    "text": {
+     "zh-CN": "温度历史数据持续上传至云端数据库",
+     "en": "Uploads temperature history to the cloud database",
+     "vi": "Đưa lịch sử nhiệt độ lên cơ sở dữ liệu đám mây",
+     "th": "บันทึกประวัติอุณหภูมิขึ้นฐานข้อมูลคลาวด์",
+     "ja": "温度履歴をクラウドの DB に蓄積"
+    }
+   },
+   {
+    "box": [
+     580,
+     602,
+     712,
+     624
+    ],
+    "color": "#1c9fe0",
+    "size": 15,
+    "text": {
+     "zh-CN": "CNC 制造厂商",
+     "en": "CNC manufacturer",
+     "vi": "Nhà sản xuất CNC",
+     "th": "ผู้ผลิต CNC",
+     "ja": "CNC メーカー"
+    }
+   },
+   {
+    "box": [
+     575,
+     630,
+     720,
+     668
+    ],
+    "color": "#a8a8a8",
+    "size": 12,
+    "text": {
+     "zh-CN": "分析历史数据后将问题回复使用者",
+     "en": "Analyses history and reports back to users",
+     "vi": "Phân tích dữ liệu và phản hồi người dùng",
+     "th": "วิเคราะห์ข้อมูลแล้วแจ้งผู้ใช้",
+     "ja": "履歴を分析し、ユーザーへ回答"
+    }
+   },
+   {
+    "box": [
+     740,
+     602,
+     872,
+     624
+    ],
+    "color": "#1c9fe0",
+    "size": 15,
+    "text": {
+     "zh-CN": "机台使用人员",
+     "en": "Machine operator",
+     "vi": "Người vận hành máy",
+     "th": "ผู้ใช้เครื่อง",
+     "ja": "機械オペレーター"
+    }
+   },
+   {
+    "box": [
+     735,
+     630,
+     880,
+     668
+    ],
+    "color": "#a8a8a8",
+    "size": 12,
+    "text": {
+     "zh-CN": "对机台元件使用有疑虑时",
+     "en": "When unsure about machine components",
+     "vi": "Khi có thắc mắc về linh kiện máy",
+     "th": "เมื่อสงสัยเกี่ยวกับชิ้นส่วนเครื่อง",
+     "ja": "部品の状態に疑問があるとき"
+    }
+   },
+   {
+    "box": [
+     82,
+     512,
+     200,
+     538
+    ],
+    "color": "#1c9fe0",
+    "size": 17,
+    "align": "left",
+    "text": {
+     "zh-CN": "现象特征",
+     "en": "Symptoms",
+     "vi": "Dấu hiệu",
+     "th": "อาการ",
+     "ja": "現象の特徴"
+    }
+   },
+   {
+    "box": [
+     82,
+     542,
+     240,
+     584
+    ],
+    "color": "#a8a8a8",
+    "size": 13,
+    "align": "left",
+    "valign": "top",
+    "text": {
+     "zh-CN": "1. 温度变动\n2. 铸件位移",
+     "en": "1. Temperature change\n2. Casting displacement",
+     "vi": "1. Thay đổi nhiệt độ\n2. Vật đúc dịch chuyển",
+     "th": "1. อุณหภูมิเปลี่ยน\n2. งานหล่อเคลื่อนตัว",
+     "ja": "1. 温度変動\n2. 鋳物の変位"
+    }
+   }
+  ]
+ },
+ {
+  "src": "/legacy/product-tab-html/38/EAB6F16B134A4D14944C716C1CE5BB7C.jpeg",
+  "boxes": [
+   {
+    "box": [
+     136,
+     258,
+     330,
+     322
+    ],
+    "color": "#ffffff",
+    "size": 19,
+    "align": "left",
+    "text": {
+     "zh-CN": "云端平台分析\n合理信息",
+     "en": "Cloud platform\nanalyses the data",
+     "vi": "Nền tảng đám mây\nphân tích dữ liệu",
+     "th": "แพลตฟอร์มคลาวด์\nวิเคราะห์ข้อมูล",
+     "ja": "クラウドで\nデータを分析"
+    }
+   },
+   {
+    "box": [
+     425,
+     393,
+     660,
+     428
+    ],
+    "color": "#ffffff",
+    "size": 19,
+    "text": {
+     "zh-CN": "TANGRAM 整合系统",
+     "en": "TANGRAM integrated system",
+     "vi": "Hệ thống tích hợp TANGRAM",
+     "th": "ระบบรวม TANGRAM",
+     "ja": "TANGRAM 統合システム"
+    }
+   },
+   {
+    "box": [
+     820,
+     262,
+     1060,
+     372
+    ],
+    "color": "#ffffff",
+    "size": 19,
+    "align": "left",
+    "text": {
+     "zh-CN": "厂商可高效分析模组信息，了解机台运行状态、稼动率与报警记录",
+     "en": "Makers analyse module data to track machine status, utilisation and alarms",
+     "vi": "Nhà sản xuất phân tích dữ liệu để nắm trạng thái máy, hiệu suất và cảnh báo",
+     "th": "ผู้ผลิตวิเคราะห์ข้อมูลเพื่อติดตามสถานะเครื่อง อัตราการใช้งาน และการแจ้งเตือน",
+     "ja": "メーカーは稼働状況・稼働率・アラーム履歴を効率的に分析"
+    }
+   },
+   {
+    "box": [
+     136,
+     500,
+     330,
+     566
+    ],
+    "color": "#ffffff",
+    "size": 19,
+    "align": "left",
+    "text": {
+     "zh-CN": "物联网载具\n收集数据",
+     "en": "IoT devices\ncollect the data",
+     "vi": "Thiết bị IoT\nthu thập dữ liệu",
+     "th": "อุปกรณ์ IoT\nเก็บข้อมูล",
+     "ja": "IoT デバイスが\nデータを収集"
+    }
+   },
+   {
+    "box": [
+     820,
+     488,
+     1060,
+     546
+    ],
+    "color": "#ffffff",
+    "size": 19,
+    "align": "left",
+    "text": {
+     "zh-CN": "满足终端用户的\n即时监控需求",
+     "en": "Real-time monitoring\nfor end users",
+     "vi": "Giám sát thời gian thực\ncho người dùng",
+     "th": "ตรวจสอบแบบเรียลไทม์\nสำหรับผู้ใช้ปลายทาง",
+     "ja": "エンドユーザーに\nリアルタイム監視を"
+    }
+   }
+  ]
+ }
+]

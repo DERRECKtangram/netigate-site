@@ -1,0 +1,420 @@
+[
+ {
+  "src": "/legacy/product-tab-html/5/F018A4EF434241AE994E75210D189422.jpeg",
+  "boxes": [
+   {
+    "box": [
+     162,
+     376,
+     310,
+     466
+    ],
+    "color": "#1c9fe0",
+    "size": 19,
+    "text": {
+     "zh-CN": "螺杆固定处及螺帽支撑架产生热能",
+     "en": "Heat builds up at the screw mounts and nut support",
+     "vi": "Nhiệt sinh ra tại gối đỡ trục vít và đai ốc",
+     "th": "เกิดความร้อนที่จุดยึดบอลสกรูและฐานรองนัต",
+     "ja": "ねじ固定部とナット支持部で発熱"
+    }
+   },
+   {
+    "box": [
+     412,
+     384,
+     628,
+     462
+    ],
+    "color": "#ffffff",
+    "size": 20,
+    "text": {
+     "zh-CN": "螺杆总长度伸长\n（背隙产生变化）",
+     "en": "Total screw length increases\n(backlash changes)",
+     "vi": "Trục vít giãn dài\n(khe hở thay đổi)",
+     "th": "บอลสกรูยืดตัว\n(ระยะคลอนเปลี่ยนไป)",
+     "ja": "ねじ全長が伸びる\n（バックラッシが変化）"
+    }
+   },
+   {
+    "box": [
+     748,
+     376,
+     888,
+     466
+    ],
+    "color": "#ffffff",
+    "size": 18,
+    "text": {
+     "zh-CN": "1. 螺杆伸长\n2. 机台精度不足",
+     "en": "1. Screw elongation\n2. Loss of machine accuracy",
+     "vi": "1. Trục vít giãn\n2. Giảm độ chính xác máy",
+     "th": "1. บอลสกรูยืดตัว\n2. ความแม่นยำเครื่องลดลง",
+     "ja": "1. ねじの伸び\n2. 機械精度の低下"
+    }
+   },
+   {
+    "box": [
+     200,
+     604,
+     860,
+     664
+    ],
+    "color": "#1c9fe0",
+    "size": 20,
+    "text": {
+     "zh-CN": "机台运转时，螺杆轴会因温度上升而膨胀伸长，导致定位精度下降。",
+     "en": "During operation, rising temperature makes the ball screw expand, reducing positioning accuracy.",
+     "vi": "Khi máy vận hành, nhiệt độ tăng khiến trục vít giãn nở, làm giảm độ chính xác định vị.",
+     "th": "ขณะเครื่องทำงาน อุณหภูมิที่สูงขึ้นทำให้บอลสกรูขยายตัว ความแม่นยำในการกำหนดตำแหน่งจึงลดลง",
+     "ja": "稼働中に温度が上がるとボールねじが熱膨張し、位置決め精度が低下します。"
+    }
+   }
+  ]
+ },
+ {
+  "src": "/legacy/product-tab-html/5/B772B14D074E4FBC8E3EBE46260246F3.jpeg",
+  "boxes": [
+   {
+    "box": [
+     497,
+     146,
+     778,
+     186
+    ],
+    "color": "#1c9fe0",
+    "size": 13,
+    "align": "left",
+    "text": {
+     "zh-CN": "TANGRAM 主机安装位置：\n尽量靠近螺杆（内建振动仪）",
+     "en": "TANGRAM unit position: as close to\nthe screw as possible (built-in vibration sensor)",
+     "vi": "Vị trí lắp TANGRAM: càng gần\ntrục vít càng tốt (có cảm biến rung)",
+     "th": "ตำแหน่งติดตั้ง TANGRAM: ใกล้บอลสกรู\nให้มากที่สุด (มีเซ็นเซอร์การสั่นในตัว)",
+     "ja": "TANGRAM 本体の取付位置：\nできるだけねじの近くに（振動計内蔵）"
+    }
+   },
+   {
+    "box": [
+     460,
+     205,
+     720,
+     248
+    ],
+    "color": "#1c9fe0",
+    "size": 13,
+    "align": "left",
+    "text": {
+     "zh-CN": "联轴器兼螺杆固定座：\n安装固定座温度 sensor",
+     "en": "Coupling / screw fixed block:\nfixed-block temperature sensor",
+     "vi": "Khớp nối / gối cố định:\ncảm biến nhiệt gối cố định",
+     "th": "คัปปลิ้ง / ฐานยึดบอลสกรู:\nเซ็นเซอร์อุณหภูมิฐานยึด",
+     "ja": "カップリング兼固定側サポート：\n固定側温度センサー"
+    }
+   },
+   {
+    "box": [
+     424,
+     617,
+     600,
+     658
+    ],
+    "color": "#1c9fe0",
+    "size": 13,
+    "align": "left",
+    "text": {
+     "zh-CN": "螺帽座：\n安装螺帽座温度 sensor",
+     "en": "Nut seat:\nnut temperature sensor",
+     "vi": "Đế đai ốc:\ncảm biến nhiệt đai ốc",
+     "th": "ฐานนัต:\nเซ็นเซอร์อุณหภูมินัต",
+     "ja": "ナット座：\nナット温度センサー"
+    }
+   },
+   {
+    "box": [
+     424,
+     665,
+     620,
+     724
+    ],
+    "color": "#1c9fe0",
+    "size": 13,
+    "align": "left",
+    "text": {
+     "zh-CN": "螺杆支撑座：\n安装支撑座温度 sensor",
+     "en": "Screw support block:\nsupport-block temperature sensor",
+     "vi": "Gối đỡ trục vít:\ncảm biến nhiệt gối đỡ",
+     "th": "ฐานรองบอลสกรู:\nเซ็นเซอร์อุณหภูมิฐานรอง",
+     "ja": "サポート側：\nサポート温度センサー"
+    }
+   },
+   {
+    "box": [
+     884,
+     664,
+     1100,
+     724
+    ],
+    "color": "#1c9fe0",
+    "size": 13,
+    "align": "left",
+    "text": {
+     "zh-CN": "在不接触元件及铸件的情况下\n安装温度感应 sensor",
+     "en": "Temperature sensor mounted without\ntouching components or castings",
+     "vi": "Cảm biến nhiệt lắp không tiếp xúc\nlinh kiện và vật đúc",
+     "th": "ติดตั้งเซ็นเซอร์อุณหภูมิโดยไม่สัมผัส\nชิ้นส่วนหรืองานหล่อ",
+     "ja": "部品・鋳物に接触せずに\n温度センサーを設置"
+    }
+   }
+  ]
+ },
+ {
+  "src": "/legacy/product-tab-html/5/42B0CDE1AB004713A6FB9CADBE4E8FC6.jpeg",
+  "boxes": [
+   {
+    "box": [
+     90,
+     410,
+     182,
+     466
+    ],
+    "color": "#ffffff",
+    "size": 18,
+    "text": {
+     "zh-CN": "螺杆热伸长发生",
+     "en": "Screw thermal\nelongation occurs",
+     "vi": "Trục vít giãn nở nhiệt",
+     "th": "บอลสกรูยืดตัว\nจากความร้อน",
+     "ja": "ねじの熱伸び発生"
+    },
+    "eraseBox": [
+     90,
+     414,
+     182,
+     458
+    ]
+   },
+   {
+    "box": [
+     548,
+     438,
+     678,
+     462
+    ],
+    "color": "#1c9fe0",
+    "size": 15,
+    "text": {
+     "zh-CN": "机台检验人员",
+     "en": "Machine inspector",
+     "vi": "Nhân viên kiểm tra máy",
+     "th": "ผู้ตรวจสอบเครื่อง",
+     "ja": "機械検査担当者"
+    }
+   },
+   {
+    "box": [
+     540,
+     470,
+     690,
+     502
+    ],
+    "color": "#a8a8a8",
+    "size": 12,
+    "text": {
+     "zh-CN": "整理螺杆对应热伸长的补偿权重",
+     "en": "Builds compensation weights for screw thermal growth",
+     "vi": "Lập trọng số bù giãn nở nhiệt",
+     "th": "จัดทำค่าน้ำหนักชดเชยการยืดตัว",
+     "ja": "熱伸びの補正ウェイトを作成"
+    }
+   },
+   {
+    "box": [
+     722,
+     438,
+     844,
+     462
+    ],
+    "color": "#1c9fe0",
+    "size": 15,
+    "text": {
+     "zh-CN": "CNC 控制单元",
+     "en": "CNC controller",
+     "vi": "Bộ điều khiển CNC",
+     "th": "ชุดควบคุม CNC",
+     "ja": "CNC 制御ユニット"
+    }
+   },
+   {
+    "box": [
+     712,
+     470,
+     856,
+     502
+    ],
+    "color": "#a8a8a8",
+    "size": 12,
+    "text": {
+     "zh-CN": "输入螺杆温度趋势与热伸长对应表",
+     "en": "Loads the temperature-to-elongation table",
+     "vi": "Nạp bảng nhiệt độ – độ giãn",
+     "th": "ป้อนตารางอุณหภูมิกับการยืดตัว",
+     "ja": "温度傾向と熱伸びの対応表を入力"
+    }
+   },
+   {
+    "box": [
+     920,
+     414,
+     1030,
+     462
+    ],
+    "color": "#ffffff",
+    "size": 18,
+    "text": {
+     "zh-CN": "热伸长补偿",
+     "en": "Thermal\ncompensation",
+     "vi": "Bù giãn nở nhiệt",
+     "th": "ชดเชย\nการยืดตัว",
+     "ja": "熱伸び補正"
+    },
+    "eraseBox": [
+     926,
+     420,
+     1024,
+     456
+    ]
+   },
+   {
+    "box": [
+     82,
+     512,
+     200,
+     538
+    ],
+    "color": "#1c9fe0",
+    "size": 17,
+    "align": "left",
+    "text": {
+     "zh-CN": "现象特征",
+     "en": "Symptoms",
+     "vi": "Dấu hiệu",
+     "th": "อาการ",
+     "ja": "現象の特徴"
+    }
+   },
+   {
+    "box": [
+     82,
+     542,
+     230,
+     600
+    ],
+    "color": "#a8a8a8",
+    "size": 13,
+    "align": "left",
+    "valign": "top",
+    "text": {
+     "zh-CN": "1. 温度变动\n2. 螺杆振动\n3. 螺杆间距改变",
+     "en": "1. Temperature change\n2. Screw vibration\n3. Pitch change",
+     "vi": "1. Thay đổi nhiệt độ\n2. Rung trục vít\n3. Thay đổi bước ren",
+     "th": "1. อุณหภูมิเปลี่ยน\n2. บอลสกรูสั่น\n3. ระยะพิตช์เปลี่ยน",
+     "ja": "1. 温度変動\n2. ねじの振動\n3. ピッチの変化"
+    }
+   }
+  ]
+ },
+ {
+  "src": "/legacy/product-tab-html/5/917FE70EAA2349BCA4AFB7EA111D19A8.jpeg",
+  "boxes": [
+   {
+    "box": [
+     136,
+     258,
+     330,
+     322
+    ],
+    "color": "#ffffff",
+    "size": 19,
+    "align": "left",
+    "text": {
+     "zh-CN": "云端平台分析\n合理信息",
+     "en": "Cloud platform\nanalyses the data",
+     "vi": "Nền tảng đám mây\nphân tích dữ liệu",
+     "th": "แพลตฟอร์มคลาวด์\nวิเคราะห์ข้อมูล",
+     "ja": "クラウドで\nデータを分析"
+    }
+   },
+   {
+    "box": [
+     425,
+     393,
+     660,
+     428
+    ],
+    "color": "#ffffff",
+    "size": 19,
+    "text": {
+     "zh-CN": "TANGRAM 整合系统",
+     "en": "TANGRAM integrated system",
+     "vi": "Hệ thống tích hợp TANGRAM",
+     "th": "ระบบรวม TANGRAM",
+     "ja": "TANGRAM 統合システム"
+    }
+   },
+   {
+    "box": [
+     820,
+     262,
+     1060,
+     372
+    ],
+    "color": "#ffffff",
+    "size": 19,
+    "align": "left",
+    "text": {
+     "zh-CN": "厂商可高效分析模组信息，了解机台运行状态、稼动率与报警记录",
+     "en": "Makers analyse module data to track machine status, utilisation and alarms",
+     "vi": "Nhà sản xuất phân tích dữ liệu để nắm trạng thái máy, hiệu suất và cảnh báo",
+     "th": "ผู้ผลิตวิเคราะห์ข้อมูลเพื่อติดตามสถานะเครื่อง อัตราการใช้งาน และการแจ้งเตือน",
+     "ja": "メーカーは稼働状況・稼働率・アラーム履歴を効率的に分析"
+    }
+   },
+   {
+    "box": [
+     136,
+     500,
+     330,
+     566
+    ],
+    "color": "#ffffff",
+    "size": 19,
+    "align": "left",
+    "text": {
+     "zh-CN": "物联网载具\n收集数据",
+     "en": "IoT devices\ncollect the data",
+     "vi": "Thiết bị IoT\nthu thập dữ liệu",
+     "th": "อุปกรณ์ IoT\nเก็บข้อมูล",
+     "ja": "IoT デバイスが\nデータを収集"
+    }
+   },
+   {
+    "box": [
+     820,
+     488,
+     1060,
+     546
+    ],
+    "color": "#ffffff",
+    "size": 19,
+    "align": "left",
+    "text": {
+     "zh-CN": "满足终端用户的\n即时监控需求",
+     "en": "Real-time monitoring\nfor end users",
+     "vi": "Giám sát thời gian thực\ncho người dùng",
+     "th": "ตรวจสอบแบบเรียลไทม์\nสำหรับผู้ใช้ปลายทาง",
+     "ja": "エンドユーザーに\nリアルタイム監視を"
+    }
+   }
+  ]
+ }
+]

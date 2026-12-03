@@ -11,6 +11,7 @@
 // Missing translations fall back to zh-TW, like the rest of the site.
 // ---------------------------------------------------------------------------
 import catalog from '../data/catalog.json';
+import imageL10n from '../data/image-l10n.json';
 import zhCN from '../data/catalog-i18n/zh-CN.json';
 import en from '../data/catalog-i18n/en.json';
 import vi from '../data/catalog-i18n/vi.json';
@@ -44,10 +45,34 @@ export function getItem(key: string, lang: string): Item | undefined {
   // vi / th / ja have no legacy version: an English body reads better than Chinese.
   const legacy = base.l10n?.[lang] ?? (['vi', 'th', 'ja'].includes(lang) ? base.l10n?.en : undefined);
   const bodyLang = o.body ? lang : base.l10n?.[lang] ? lang : legacy ? 'en' : 'zh-TW';
-  const loc = { ...(legacy ?? {}), ...(o.body ?? {}) };
+  const loc: Partial<Item> = { ...(legacy ?? {}), ...(o.body ?? {}) };
+  // If we've rendered localized images for this page, keep the base layout so they can be swapped in.
+  if (lang !== 'zh-TW' && hasLocalizedImages(base)) { delete loc.tabs; delete loc.html; delete loc.images; }
   // Chinese teasers are fine on zh-CN; other locales show a teaser only when translated.
   const teaser = o.teaser ?? (lang === 'zh-TW' || lang === 'zh-CN' ? base.teaser : undefined);
-  return { ...base, ...loc, title: o.title || loc.title || base.title, teaser, bodyLang };
+  const merged = { ...base, ...loc, title: o.title || loc.title || base.title, teaser, bodyLang };
+  return lang === 'zh-TW' ? merged : localizeImages(merged, lang);
+}
+
+/** Swap legacy images for their localized renders (scripts/localize-images.py). */
+const IMG = imageL10n as Record<string, Record<string, string>>;
+function hasLocalizedImages(it: Item) {
+  const blob = (it.tabs ?? []).map((t) => t.html).join('') + (it.html ?? '');
+  return (blob.match(/\/legacy\/[^"'\s)]+/g) ?? []).some((src) => IMG[src]);
+}
+function swap(html: string | undefined, lang: string) {
+  if (!html) return html;
+  return html.replace(/\/legacy\/[^"'\s)]+/g, (src) => IMG[src]?.[lang] ?? src);
+}
+function localizeImages(it: Item, lang: string): Item {
+  return {
+    ...it,
+    summary: swap(it.summary, lang),
+    html: swap(it.html, lang),
+    tabs: it.tabs?.map((t) => ({ ...t, html: swap(t.html, lang)! })),
+    images: it.images?.map((src) => IMG[src]?.[lang] ?? src),
+    thumb: it.thumb ? (IMG[it.thumb]?.[lang] ?? it.thumb) : it.thumb,
+  };
 }
 
 export function isTranslated(key: string, lang: string): boolean {
