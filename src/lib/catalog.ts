@@ -45,7 +45,8 @@ export function getItem(key: string, lang: string): Item | undefined {
   const o = overlay(lang, key);
   // Body precedence: hand-rebuilt localized content > legacy site's own /en,/cn page > zh-TW.
   // vi / th / ja have no legacy version: an English body reads better than Chinese.
-  const legacy = base.l10n?.[lang] ?? (['vi', 'th', 'ja'].includes(lang) ? base.l10n?.en : undefined);
+  const covered = lang !== 'zh-TW' && fullyTranslated(base, lang);
+  const legacy = base.l10n?.[lang] ?? (['vi', 'th', 'ja'].includes(lang) && !covered ? base.l10n?.en : undefined);
   const bodyLang = o.body ? lang : base.l10n?.[lang] ? lang : legacy ? 'en' : 'zh-TW';
   const loc: Partial<Item> = { ...(legacy ?? {}), ...(o.body ?? {}) };
   // If we've rendered localized images for this page, keep the base layout so they can be swapped in.
@@ -55,14 +56,15 @@ export function getItem(key: string, lang: string): Item | undefined {
   const merged = { ...base, ...loc, title: o.title || loc.title || base.title, teaser, bodyLang };
   if (lang === 'zh-TW') return merged;
   const out = localizeImages(merged, lang);
-  // Body counts as localized when every Chinese text node of the page has a translation.
-  if (out.bodyLang !== lang) {
-    const blob = [merged.summary, merged.html, ...(merged.tabs ?? []).map((t) => t.html)].join('');
-    const missing = [...blob.matchAll(/>([^<]+)</g)].map((m) => decode(m[1]).trim())
-      .filter((t) => /[\u4e00-\u9fff]/.test(t) && !TXT[t]?.[lang]);
-    if (missing.length === 0) out.bodyLang = lang;
-  }
+  if (out.bodyLang !== lang && fullyTranslated(merged, lang)) out.bodyLang = lang;
   return out;
+}
+
+/** True when every Chinese text node of the item's body has a translation for `lang`. */
+function fullyTranslated(it: Partial<Item>, lang: string) {
+  const blob = [it.summary, it.html, ...(it.tabs ?? []).map((t) => t.html)].join('');
+  return [...blob.matchAll(/>([^<]+)</g)].map((m) => decode(m[1]).trim())
+    .every((t) => !/[\u4e00-\u9fff]/.test(t) || Boolean(TXT[t]?.[lang]));
 }
 
 /** Swap legacy images for their localized renders (scripts/localize-images.py). */
@@ -77,7 +79,7 @@ function swap(html: string | undefined, lang: string) {
 }
 /** Translate text nodes of imported HTML using the segment dictionary (src/data/text-l10n.json). */
 const TXT = textL10n as Record<string, Record<string, string>>;
-const decode = (s: string) => s.replace(/&nbsp;/g, '\u00a0').replace(/&amp;/g, '&').replace(/&lt;/g, '<').replace(/&gt;/g, '>').replace(/&quot;/g, '"').replace(/&#39;/g, "'");
+const decode = (s: string) => s.replace(/&#(\d+);/g, (_, n) => String.fromCharCode(+n)).replace(/&#x([0-9a-f]+);/gi, (_, h) => String.fromCharCode(parseInt(h, 16))).replace(/&nbsp;/g, '\u00a0').replace(/&amp;/g, '&').replace(/&lt;/g, '<').replace(/&gt;/g, '>').replace(/&quot;/g, '"').replace(/&#39;/g, "'");
 const encode = (s: string) => s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
 function translateHtml(html: string | undefined, lang: string) {
   if (!html) return html;

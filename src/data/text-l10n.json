@@ -1314,5 +1314,2910 @@
 "vi": "1.1. Dạng que đầu tròn",
 "th": "1.1. แบบแท่งหัวกลม",
 "ja": "1.1. 丸頭棒型"
+},
+"一站式企業 AI 部署解決方案": {
+"zh-CN": "一站式企业 AI 部署解决方案",
+"en": "One-stop enterprise AI deployment",
+"vi": "Giải pháp triển khai AI doanh nghiệp trọn gói",
+"th": "โซลูชันติดตั้ง AI สำหรับองค์กรแบบครบวงจร",
+"ja": "ワンストップの企業向け AI 導入ソリューション"
+},
+"讓您的知識、資料與服務，即刻化身智慧助手": {
+"zh-CN": "让您的知识、资料与服务，即刻化身智能助手",
+"en": "Turn your knowledge, data and services into smart assistants — instantly",
+"vi": "Biến tri thức, dữ liệu và dịch vụ thành trợ lý thông minh ngay lập tức",
+"th": "เปลี่ยนความรู้ ข้อมูล และบริการของคุณให้เป็นผู้ช่วยอัจฉริยะได้ทันที",
+"ja": "ナレッジ・データ・サービスを、すぐにスマートアシスタントへ"
+},
+"不只是聊天機器人，更是您的專屬企業大腦與超級數位員工！面對缺工時代，將企業內部知識轉化為最具價值的數位資產，全面釋放團隊生產力。": {
+"zh-CN": "不只是聊天机器人，更是您的专属企业大脑与超级数字员工！面对缺工时代，将企业内部知识转化为最具价值的数字资产，全面释放团队生产力。",
+"en": "More than a chatbot — your company's own brain and super digital employee. In an era of labour shortages, turn internal knowledge into your most valuable digital asset and unlock your team's productivity.",
+"vi": "Không chỉ là chatbot — đó là bộ não doanh nghiệp và nhân viên số của bạn. Trong thời thiếu nhân lực, biến tri thức nội bộ thành tài sản số giá trị nhất và giải phóng năng suất đội ngũ.",
+"th": "ไม่ใช่แค่แชตบอต แต่เป็นสมองขององค์กรและพนักงานดิจิทัลชั้นยอด ในยุคขาดแคลนแรงงาน เปลี่ยนความรู้ภายในให้เป็นสินทรัพย์ดิจิทัลที่มีค่าที่สุด และปลดล็อกผลิตภาพของทีม",
+"ja": "単なるチャットボットではなく、企業専用の頭脳であり超デジタル社員。人手不足の時代に、社内ナレッジを最も価値あるデジタル資産へ変え、チームの生産性を最大化します。"
+},
+"立即咨詢": {
+"zh-CN": "立即咨询",
+"en": "Contact us",
+"vi": "Liên hệ ngay",
+"th": "ติดต่อเรา",
+"ja": "今すぐ相談"
+},
+"企業數位轉型，您是否也面臨以下挑戰？": {
+"zh-CN": "企业数字转型，您是否也面临以下挑战？",
+"en": "Facing these digital-transformation challenges?",
+"vi": "Bạn có gặp những thách thức chuyển đổi số này?",
+"th": "คุณกำลังเจอความท้าทายด้านดิจิทัลเหล่านี้หรือไม่?",
+"ja": "DX でこんな課題はありませんか？"
+},
+"知識難以傳承": {
+"zh-CN": "知识难以传承",
+"en": "Knowledge is hard to pass on",
+"vi": "Khó truyền đạt tri thức",
+"th": "ความรู้ส่งต่อได้ยาก",
+"ja": "ナレッジが継承できない"
+},
+"新人培訓成本高昂，內部規章與技術手冊": {
+"zh-CN": "新人培训成本高昂，内部规章与技术手册",
+"en": "Onboarding is costly; policies and manuals are",
+"vi": "Đào tạo người mới tốn kém; quy định và tài liệu kỹ thuật",
+"th": "การอบรมพนักงานใหม่มีต้นทุนสูง กฎระเบียบและคู่มือ",
+"ja": "新人教育のコストが高く、社内規程や技術マニュアルは"
+},
+"散落各處，傳統檢索耗時且不精準。": {
+"zh-CN": "散落各处，传统检索耗时且不精准。",
+"en": "scattered everywhere, and searching is slow and inaccurate.",
+"vi": "nằm rải rác, tìm kiếm chậm và thiếu chính xác.",
+"th": "กระจัดกระจาย การค้นหาช้าและไม่แม่นยำ",
+"ja": "散在し、検索に時間がかかり不正確。"
+},
+"系統孤島無法連動": {
+"zh-CN": "系统孤岛无法连动",
+"en": "Siloed systems",
+"vi": "Hệ thống rời rạc",
+"th": "ระบบแยกส่วน",
+"ja": "システムが連携できない"
+},
+"AI 只能「聊天」，無法實際執行如查詢資料庫、寄送email等跨系統任務。": {
+"zh-CN": "AI 只能“聊天”，无法实际执行如查询数据库、发送 email 等跨系统任务。",
+"en": "AI can only chat — it can't query databases, send email or act across systems.",
+"vi": "AI chỉ biết “trò chuyện”, không thể truy vấn cơ sở dữ liệu hay gửi email.",
+"th": "AI ทำได้แค่คุย ไม่สามารถค้นฐานข้อมูลหรือส่งอีเมลข้ามระบบได้",
+"ja": "AI は会話だけで、DB 検索やメール送信などシステム横断の作業ができない。"
+},
+"資安與幻覺疑慮": {
+"zh-CN": "资安与幻觉疑虑",
+"en": "Security and hallucination concerns",
+"vi": "Lo ngại bảo mật và ảo giác AI",
+"th": "กังวลเรื่องความปลอดภัยและ AI หลอน",
+"ja": "セキュリティとハルシネーションの懸念"
+},
+"擔心機密外洩不敢上雲，": {
+"zh-CN": "担心机密外泄不敢上云，",
+"en": "Fear of leaks keeps data off the cloud,",
+"vi": "Sợ lộ dữ liệu nên ngại lên đám mây,",
+"th": "กลัวข้อมูลรั่วจึงไม่กล้าใช้คลาวด์",
+"ja": "機密漏えいが怖くてクラウド化できず、"
+},
+"且 AI 回答若不精準將嚴重影響服務品質。": {
+"zh-CN": "且 AI 回答若不精准将严重影响服务质量。",
+"en": "and inaccurate AI answers hurt service quality.",
+"vi": "và câu trả lời sai của AI ảnh hưởng chất lượng dịch vụ.",
+"th": "และคำตอบที่ไม่แม่นยำทำให้คุณภาพบริการเสีย",
+"ja": "AI の不正確な回答はサービス品質を損なう。"
+},
+"核心功能&解決方案": {
+"zh-CN": "核心功能与解决方案",
+"en": "Core features & solutions",
+"vi": "Tính năng cốt lõi & giải pháp",
+"th": "ฟีเจอร์หลักและโซลูชัน",
+"ja": "主要機能とソリューション"
+},
+"六大核心優勢，全面提升企業 AI 管理效率": {
+"zh-CN": "六大核心优势，全面提升企业 AI 管理效率",
+"en": "Six core strengths to make enterprise AI management more efficient",
+"vi": "Sáu ưu điểm cốt lõi nâng cao hiệu quả quản lý AI",
+"th": "จุดแข็งหลัก 6 ประการ ยกระดับการจัดการ AI ขององค์กร",
+"ja": "6 つの強みで企業 AI の管理効率を向上"
+},
+"AI agent 聊天機器人": {
+"zh-CN": "AI agent 聊天机器人",
+"en": "AI agent chatbot",
+"vi": "Chatbot AI agent",
+"th": "แชตบอต AI agent",
+"ja": "AI エージェント チャットボット"
+},
+"零工程師也能快速部署！自訂角色、語氣、記憶長度，一鍵部署至 LINE、API 或企業網頁。": {
+"zh-CN": "零工程师也能快速部署！自定义角色、语气、记忆长度，一键部署至 LINE、API 或企业网页。",
+"en": "Deploy fast with no engineers: set role, tone and memory length, then publish to LINE, API or your website in one click.",
+"vi": "Triển khai nhanh không cần kỹ sư: chọn vai trò, giọng điệu, độ dài bộ nhớ, xuất bản lên LINE, API hoặc web bằng một cú nhấp.",
+"th": "ติดตั้งได้เร็วโดยไม่ต้องมีวิศวกร กำหนดบทบาท น้ำเสียง และความยาวหน่วยความจำ แล้วเผยแพร่ไปยัง LINE, API หรือเว็บไซต์ได้ในคลิกเดียว",
+"ja": "エンジニア不要で素早く導入。役割・口調・記憶長を設定し、LINE・API・Web へワンクリックで公開。"
+},
+"設定專屬歡迎訊息與預設「快速對話按鈕」，引導使用者進入對話流程": {
+"zh-CN": "设定专属欢迎信息与预设“快速对话按钮”，引导用户进入对话流程",
+"en": "Custom welcome messages and quick-reply buttons guide users into the conversation",
+"vi": "Tin nhắn chào và nút trả lời nhanh dẫn người dùng vào hội thoại",
+"th": "ข้อความต้อนรับและปุ่มตอบด่วนพาผู้ใช้เข้าสู่บทสนทนา",
+"ja": "ウェルカムメッセージとクイック返信ボタンで会話へ誘導"
+},
+"精確控制模型行為與上下文記憶長度，確保回答品質一致": {
+"zh-CN": "精确控制模型行为与上下文记忆长度，确保回答质量一致",
+"en": "Fine control of model behaviour and context length for consistent answers",
+"vi": "Kiểm soát hành vi mô hình và ngữ cảnh để trả lời nhất quán",
+"th": "ควบคุมพฤติกรรมโมเดลและความยาวบริบทเพื่อคำตอบที่สม่ำเสมอ",
+"ja": "モデルの挙動と文脈長を制御し、回答品質を一定に"
+},
+"將 Agent 綁定指定知識庫與 MCP 外部工具，實現專屬任務分工": {
+"zh-CN": "将 Agent 绑定指定知识库与 MCP 外部工具，实现专属任务分工",
+"en": "Bind each agent to specific knowledge bases and MCP tools for dedicated tasks",
+"vi": "Gắn agent với kho tri thức và công cụ MCP riêng cho từng nhiệm vụ",
+"th": "ผูก agent กับฐานความรู้และเครื่องมือ MCP เฉพาะงาน",
+"ja": "エージェントごとにナレッジベースと MCP ツールを割当て"
+},
+"支援對話記錄匯出及外部通道紀錄檢視，便於後續品質追蹤": {
+"zh-CN": "支持对话记录导出及外部渠道记录查看，便于后续质量追踪",
+"en": "Export conversations and view external-channel logs for quality tracking",
+"vi": "Xuất lịch sử hội thoại, xem nhật ký kênh ngoài để theo dõi chất lượng",
+"th": "ส่งออกบทสนทนาและดูบันทึกช่องทางภายนอกเพื่อติดตามคุณภาพ",
+"ja": "会話履歴のエクスポートと外部チャネルのログ確認で品質を追跡"
+},
+"MCP管理": {
+"zh-CN": "MCP 管理",
+"en": "MCP management",
+"vi": "Quản lý MCP",
+"th": "การจัดการ MCP",
+"ja": "MCP 管理"
+},
+"支援最新 MCP 協議，無縫串接 PostgreSQL、Google Drive 與 Email，讓 AI 具備跨系統「執行力」": {
+"zh-CN": "支持最新 MCP 协议，无缝串接 PostgreSQL、Google Drive 与 Email，让 AI 具备跨系统“执行力”",
+"en": "Supports the latest MCP protocol to connect PostgreSQL, Google Drive and email — giving AI the power to act across systems",
+"vi": "Hỗ trợ giao thức MCP mới nhất, kết nối PostgreSQL, Google Drive, Email để AI hành động xuyên hệ thống",
+"th": "รองรับ MCP ล่าสุด เชื่อม PostgreSQL, Google Drive และอีเมล ให้ AI ทำงานข้ามระบบได้",
+"ja": "最新の MCP に対応し PostgreSQL・Google Drive・メールと連携、AI にシステム横断の実行力を"
+},
+"支援 STDIO 或 SSE 通訊協議，靈活連接各類外部伺服器": {
+"zh-CN": "支持 STDIO 或 SSE 通讯协议，灵活连接各类外部服务器",
+"en": "STDIO or SSE transport for flexible connections to external servers",
+"vi": "Hỗ trợ STDIO hoặc SSE, kết nối linh hoạt máy chủ ngoài",
+"th": "รองรับ STDIO หรือ SSE เชื่อมเซิร์ฟเวอร์ภายนอกได้ยืดหยุ่น",
+"ja": "STDIO／SSE で外部サーバーと柔軟に接続"
+},
+"系統自動探測伺服器提供的工具清單，免去手動逐一設定": {
+"zh-CN": "系统自动探测服务器提供的工具清单，免去手动逐一设定",
+"en": "Automatically discovers each server's tools — no manual setup",
+"vi": "Tự động phát hiện công cụ của máy chủ, không cần cài thủ công",
+"th": "ค้นหารายการเครื่องมือของเซิร์ฟเวอร์อัตโนมัติ ไม่ต้องตั้งค่าเอง",
+"ja": "サーバーのツール一覧を自動検出し、手動設定不要"
+},
+"提供測試介面驗證工具參數與執行結果，確認無誤後再開放指定 Agent 使用": {
+"zh-CN": "提供测试界面验证工具参数与执行结果，确认无误后再开放指定 Agent 使用",
+"en": "Test parameters and results before enabling a tool for specific agents",
+"vi": "Giao diện thử nghiệm kiểm tra tham số và kết quả trước khi mở cho agent",
+"th": "ทดสอบพารามิเตอร์และผลลัพธ์ก่อนเปิดให้ agent ใช้งาน",
+"ja": "テスト画面でパラメータと結果を確認してからエージェントに公開"
+},
+"戰情儀表板": {
+"zh-CN": "战情仪表板",
+"en": "Command dashboard",
+"vi": "Bảng điều khiển",
+"th": "แดชบอร์ดผู้บริหาร",
+"ja": "ダッシュボード"
+},
+"即時追蹤總對話量、活躍機器人數、熱門問題與用戶滿意度，協助高階主管一眼洞悉市場痛點，持續迭代優化": {
+"zh-CN": "实时追踪总对话量、活跃机器人数、热门问题与用户满意度，协助高阶主管一眼洞悉市场痛点，持续迭代优化",
+"en": "Track conversations, active bots, top questions and satisfaction in real time so leaders spot pain points at a glance and keep improving",
+"vi": "Theo dõi hội thoại, bot hoạt động, câu hỏi phổ biến và mức hài lòng theo thời gian thực để lãnh đạo nắm vấn đề",
+"th": "ติดตามจำนวนบทสนทนา บอตที่ใช้งาน คำถามยอดนิยม และความพึงพอใจแบบเรียลไทม์ ให้ผู้บริหารเห็นปัญหาได้ทันที",
+"ja": "会話数・稼働ボット数・人気の質問・満足度をリアルタイムで把握し、経営層が課題を一目で確認"
+},
+"核心指標監控 追蹤總對話數、活躍機器人數、知識庫處理檔案數及整體使用者滿意度 活動與趨勢 即時展示最新對話、上傳事件、Agent 更新紀錄，並統整本週「熱門問題」排行榜 對話反饋管理 集中收集好評／差評，可依 Agent 名稱與時間範圍（今天／本週／本月）篩選檢視": {
+"zh-CN": "核心指标监控：追踪总对话数、活跃机器人数、知识库处理文件数及整体用户满意度。活动与趋势：实时展示最新对话、上传事件、Agent 更新记录，并统整本周“热门问题”排行榜。对话反馈管理：集中收集好评／差评，可依 Agent 名称与时间范围（今天／本周／本月）筛选查看。",
+"en": "Key metrics: total conversations, active bots, processed files and overall satisfaction. Activity & trends: latest conversations, uploads and agent updates, plus this week's top questions. Feedback: collect thumbs-up/down and filter by agent and period (today / this week / this month).",
+"vi": "Chỉ số chính: tổng hội thoại, bot hoạt động, số tệp xử lý, mức hài lòng. Hoạt động: hội thoại mới, tải lên, cập nhật agent, câu hỏi nổi bật tuần. Phản hồi: thu thập đánh giá tốt/xấu, lọc theo agent và thời gian.",
+"th": "ตัวชี้วัดหลัก: บทสนทนาทั้งหมด บอตที่ใช้งาน ไฟล์ที่ประมวลผล และความพึงพอใจ กิจกรรม: บทสนทนาล่าสุด การอัปโหลด การอัปเดต agent และคำถามยอดนิยมประจำสัปดาห์ ฟีดแบ็ก: รวบรวมรีวิวดี/ไม่ดี กรองตาม agent และช่วงเวลา",
+"ja": "主要指標：総会話数・稼働ボット数・処理ファイル数・満足度。活動と傾向：最新の会話・アップロード・エージェント更新と今週の人気質問。フィードバック：高評価／低評価をエージェントと期間で絞込み。"
+},
+"智慧知識庫": {
+"zh-CN": "智能知识库",
+"en": "Smart knowledge base",
+"vi": "Kho tri thức thông minh",
+"th": "ฐานความรู้อัจฉริยะ",
+"ja": "スマートナレッジベース"
+},
+"支援 PDF、Word、Excel 及圖片上傳。提供「原子 (Atomic)」與「標準 (Standard)」雙檢索策略，動態驗證精準度，大幅降低 AI 幻覺。": {
+"zh-CN": "支持 PDF、Word、Excel 及图片上传。提供“原子 (Atomic)”与“标准 (Standard)”双检索策略，动态验证精准度，大幅降低 AI 幻觉。",
+"en": "Upload PDF, Word, Excel and images. Atomic and Standard retrieval strategies with live accuracy testing greatly reduce hallucinations.",
+"vi": "Tải lên PDF, Word, Excel, hình ảnh. Hai chiến lược truy xuất Atomic và Standard, kiểm tra độ chính xác, giảm mạnh ảo giác AI.",
+"th": "อัปโหลด PDF, Word, Excel และรูปภาพ กลยุทธ์ค้นคืน Atomic และ Standard พร้อมทดสอบความแม่นยำ ลด AI หลอนได้มาก",
+"ja": "PDF・Word・Excel・画像に対応。Atomic／Standard の 2 つの検索方式と精度検証でハルシネーションを大幅に低減。"
+},
+"支援文件上傳並排程處理，大量資料自動消化入庫": {
+"zh-CN": "支持文件上传并排程处理，大量资料自动消化入库",
+"en": "Scheduled processing of uploads ingests large volumes automatically",
+"vi": "Xử lý theo lịch, tự động nạp lượng lớn dữ liệu",
+"th": "ประมวลผลไฟล์ตามตารางเวลา นำเข้าข้อมูลจำนวนมากอัตโนมัติ",
+"ja": "アップロードをスケジュール処理し大量データを自動取込み"
+},
+"提供「原子（Atomic）」與「標準（Standard）」兩種檢索策略，適應不同長度文本": {
+"zh-CN": "提供“原子（Atomic）”与“标准（Standard）”两种检索策略，适应不同长度文本",
+"en": "Atomic and Standard strategies for texts of different lengths",
+"vi": "Hai chiến lược Atomic và Standard cho văn bản dài ngắn khác nhau",
+"th": "กลยุทธ์ Atomic และ Standard สำหรับข้อความความยาวต่างกัน",
+"ja": "文章の長さに合わせた Atomic／Standard 検索"
+},
+"內建「測試檢索」工具：可設定最大結果數與最小相似度閾值，動態驗證檢索精準度": {
+"zh-CN": "内建“测试检索”工具：可设定最大结果数与最小相似度阈值，动态验证检索精准度",
+"en": "Built-in retrieval test: set max results and similarity threshold to verify accuracy",
+"vi": "Công cụ kiểm thử truy xuất: đặt số kết quả và ngưỡng tương đồng",
+"th": "เครื่องมือทดสอบการค้นคืน: กำหนดจำนวนผลลัพธ์และเกณฑ์ความคล้าย",
+"ja": "検索テスト機能：最大件数と類似度しきい値で精度を検証"
+},
+"系統可利用 LLM 自動解析結構化資料欄位並產生描述，進一步提升檢索準確度": {
+"zh-CN": "系统可利用 LLM 自动解析结构化数据字段并生成描述，进一步提升检索准确度",
+"en": "LLM-generated descriptions for structured fields further improve retrieval accuracy",
+"vi": "LLM tự tạo mô tả cho trường dữ liệu có cấu trúc, tăng độ chính xác",
+"th": "LLM สร้างคำอธิบายให้ฟิลด์ข้อมูลโครงสร้าง เพิ่มความแม่นยำ",
+"ja": "LLM が構造化データの説明を自動生成し、検索精度をさらに向上"
+},
+"使用者與權限管理": {
+"zh-CN": "用户与权限管理",
+"en": "Users & permissions",
+"vi": "Người dùng & phân quyền",
+"th": "ผู้ใช้และสิทธิ์",
+"ja": "ユーザーと権限管理"
+},
+"銀行級資安控管，打造值得信賴的專屬大腦。": {
+"zh-CN": "银行级资安控管，打造值得信赖的专属大脑。",
+"en": "Bank-grade security for a brain you can trust.",
+"vi": "Bảo mật cấp ngân hàng cho bộ não đáng tin cậy.",
+"th": "ความปลอดภัยระดับธนาคาร เพื่อสมององค์กรที่ไว้วางใจได้",
+"ja": "銀行レベルのセキュリティで信頼できる頭脳を。"
+},
+"三層式身分與存取管理 (IAM)：": {
+"zh-CN": "三层式身份与存取管理 (IAM)：",
+"en": "Three-tier identity & access management (IAM):",
+"vi": "Quản lý danh tính & truy cập 3 cấp (IAM):",
+"th": "การจัดการตัวตนและสิทธิ์ 3 ระดับ (IAM):",
+"ja": "3 層の ID・アクセス管理（IAM）："
+},
+"具備「網域管理員 ➔ 群組管理員 ➔ 一般使用者」嚴謹架構，權責層級分明": {
+"zh-CN": "具备“域管理员 ➔ 群组管理员 ➔ 一般用户”严谨架构，权责层级分明",
+"en": "Domain admin ➔ group admin ➔ user, with clear responsibilities",
+"vi": "Quản trị miền ➔ quản trị nhóm ➔ người dùng, phân cấp rõ ràng",
+"th": "ผู้ดูแลโดเมน ➔ ผู้ดูแลกลุ่ม ➔ ผู้ใช้ทั่วไป แบ่งหน้าที่ชัดเจน",
+"ja": "ドメイン管理者 ➔ グループ管理者 ➔ 一般ユーザーの明確な階層"
+},
+"實體資料隔離：": {
+"zh-CN": "实体数据隔离：",
+"en": "Physical data isolation:",
+"vi": "Cách ly dữ liệu vật lý:",
+"th": "แยกข้อมูลทางกายภาพ:",
+"ja": "物理的なデータ分離："
+},
+"研發、財務等各部門知識資產完全隔離，杜絕跨部門資訊洩漏": {
+"zh-CN": "研发、财务等各部门知识资产完全隔离，杜绝跨部门信息泄漏",
+"en": "R&D, finance and other departments are fully separated — no cross-department leaks",
+"vi": "Tách biệt hoàn toàn tri thức của R&D, tài chính… tránh rò rỉ chéo",
+"th": "แยกความรู้ของแผนก R&D การเงิน ฯลฯ อย่างสมบูรณ์ ป้องกันข้อมูลรั่วข้ามแผนก",
+"ja": "研究開発・財務など部門ごとのナレッジを完全分離し漏えいを防止"
+},
+"細粒度資源管控：": {
+"zh-CN": "细粒度资源管控：",
+"en": "Fine-grained resource control:",
+"vi": "Kiểm soát tài nguyên chi tiết:",
+"th": "ควบคุมทรัพยากรละเอียด:",
+"ja": "きめ細かなリソース制御："
+},
+"同一使用者可對不同 Agent 設定專屬的檢視、設定或管理權限，確保系統攻擊面最小化": {
+"zh-CN": "同一用户可对不同 Agent 设定专属的查看、设定或管理权限，确保系统攻击面最小化",
+"en": "Give one user different view, configure or admin rights per agent to minimise attack surface",
+"vi": "Một người dùng có thể có quyền xem, cấu hình, quản trị khác nhau theo từng agent",
+"th": "ผู้ใช้คนเดียวมีสิทธิ์ดู ตั้งค่า หรือดูแลต่างกันในแต่ละ agent ลดช่องโหว่",
+"ja": "エージェントごとに閲覧・設定・管理権限を付与し攻撃面を最小化"
+},
+"嚴格密碼安全規範：": {
+"zh-CN": "严格密码安全规范：",
+"en": "Strict password policy:",
+"vi": "Chính sách mật khẩu nghiêm ngặt:",
+"th": "นโยบายรหัสผ่านเข้มงวด:",
+"ja": "厳格なパスワードポリシー："
+},
+"需含大小寫英文字母、數字及特殊字元": {
+"zh-CN": "需含大小写英文字母、数字及特殊字符",
+"en": "Upper- and lower-case letters, numbers and symbols required",
+"vi": "Bắt buộc chữ hoa, chữ thường, số và ký tự đặc biệt",
+"th": "ต้องมีตัวพิมพ์ใหญ่ เล็ก ตัวเลข และอักขระพิเศษ",
+"ja": "英大文字・小文字・数字・記号が必須"
+},
+"對話反饋管理": {
+"zh-CN": "对话反馈管理",
+"en": "Feedback management",
+"vi": "Quản lý phản hồi",
+"th": "การจัดการฟีดแบ็ก",
+"ja": "フィードバック管理"
+},
+"數據驅動持續迭代，精準掌握每一句對話的服務品質。": {
+"zh-CN": "数据驱动持续迭代，精准掌握每一句对话的服务质量。",
+"en": "Data-driven improvement — know the service quality of every conversation.",
+"vi": "Cải tiến dựa trên dữ liệu, nắm chất lượng từng hội thoại.",
+"th": "ปรับปรุงด้วยข้อมูล รู้คุณภาพบริการของทุกบทสนทนา",
+"ja": "データに基づき改善し、会話ごとの品質を把握。"
+},
+"Agent 篩選 依據特定的 Agent 名稱進行篩選，以查看該 Agent 處理的對話反饋紀錄。 回饋類型篩選 選擇篩選「好評」或「差評」的對話紀錄。 時間範圍篩選 可選擇預設的時間區間來過濾紀錄，包括：今天／這週／這個月。": {
+"zh-CN": "Agent 筛选：依据特定 Agent 名称筛选，查看该 Agent 处理的对话反馈记录。反馈类型筛选：选择筛选“好评”或“差评”的对话记录。时间范围筛选：可选择预设时间区间过滤记录，包括今天／本周／本月。",
+"en": "Filter by agent to see its feedback; by type (positive or negative); and by period — today, this week or this month.",
+"vi": "Lọc theo agent, theo loại đánh giá (tốt/xấu) và theo thời gian (hôm nay/tuần này/tháng này).",
+"th": "กรองตาม agent ตามประเภทรีวิว (ดี/ไม่ดี) และตามช่วงเวลา (วันนี้/สัปดาห์นี้/เดือนนี้)",
+"ja": "エージェント別、評価種別（高評価／低評価）、期間（今日／今週／今月）で絞込み。"
+},
+"數位轉型的 ROI 關鍵": {
+"zh-CN": "数字转型的 ROI 关键",
+"en": "The ROI key to digital transformation",
+"vi": "Chìa khóa ROI của chuyển đổi số",
+"th": "กุญแจ ROI ของการเปลี่ยนผ่านดิจิทัล",
+"ja": "DX の ROI を高める鍵"
+},
+"SAI-A 2.0 不是一筆軟體花費，而是投資報酬率極高的數位轉型關鍵！": {
+"zh-CN": "SAI-A 2.0 不是一笔软件花费，而是投资报酬率极高的数字转型关键！",
+"en": "SAI-A 2.0 isn't a software cost — it's a high-ROI investment in digital transformation.",
+"vi": "SAI-A 2.0 không phải chi phí phần mềm mà là khoản đầu tư ROI cao cho chuyển đổi số.",
+"th": "SAI-A 2.0 ไม่ใช่ค่าใช้จ่ายซอฟต์แวร์ แต่เป็นการลงทุนที่ให้ผลตอบแทนสูงในการเปลี่ยนผ่านดิจิทัล",
+"ja": "SAI-A 2.0 はコストではなく、高い ROI をもたらす DX 投資です。"
+},
+"釋放人力": {
+"zh-CN": "释放人力",
+"en": "Free up people",
+"vi": "Giải phóng nhân lực",
+"th": "ปลดปล่อยกำลังคน",
+"ja": "人手の解放"
+},
+"AI 接管基礎客服與資料檢索工作，": {
+"zh-CN": "AI 接管基础客服与资料检索工作，",
+"en": "AI handles routine support and look-ups,",
+"vi": "AI đảm nhận chăm sóc khách hàng cơ bản và tra cứu,",
+"th": "AI ดูแลงานบริการพื้นฐานและการค้นข้อมูล",
+"ja": "AI が基本的な問い合わせ対応と検索を担い、"
+},
+"讓專業人才聚焦高價值決策與創新。": {
+"zh-CN": "让专业人才聚焦高价值决策与创新。",
+"en": "so experts focus on high-value decisions and innovation.",
+"vi": "để chuyên gia tập trung vào quyết định giá trị cao và đổi mới.",
+"th": "ให้ผู้เชี่ยวชาญโฟกัสการตัดสินใจและนวัตกรรม",
+"ja": "専門人材は高付加価値の判断と革新に集中。"
+},
+"持續優化": {
+"zh-CN": "持续优化",
+"en": "Keep improving",
+"vi": "Liên tục tối ưu",
+"th": "ปรับปรุงต่อเนื่อง",
+"ja": "継続的な改善"
+},
+"透過差評篩選快速定位問題，進而優化知識庫或調整 Agent 提示詞。": {
+"zh-CN": "通过差评筛选快速定位问题，进而优化知识库或调整 Agent 提示词。",
+"en": "Filter negative feedback to pinpoint issues, then refine the knowledge base or agent prompts.",
+"vi": "Lọc đánh giá xấu để tìm vấn đề, rồi tối ưu kho tri thức hoặc prompt.",
+"th": "กรองรีวิวไม่ดีเพื่อหาปัญหา แล้วปรับฐานความรู้หรือพรอมต์",
+"ja": "低評価から課題を特定し、ナレッジやプロンプトを改善。"
+},
+"資料安全": {
+"zh-CN": "数据安全",
+"en": "Data security",
+"vi": "An toàn dữ liệu",
+"th": "ความปลอดภัยของข้อมูล",
+"ja": "データセキュリティ"
+},
+"三層權限架構確保群組資料隔離，": {
+"zh-CN": "三层权限架构确保群组数据隔离，",
+"en": "Three-tier permissions keep group data separate,",
+"vi": "Phân quyền 3 cấp cách ly dữ liệu nhóm,",
+"th": "สิทธิ์ 3 ระดับแยกข้อมูลแต่ละกลุ่ม",
+"ja": "3 層の権限でグループのデータを分離し、"
+},
+"搭配嚴格密碼安全策略。": {
+"zh-CN": "搭配严格密码安全策略。",
+"en": "backed by a strict password policy.",
+"vi": "kèm chính sách mật khẩu nghiêm ngặt.",
+"th": "พร้อมนโยบายรหัสผ่านเข้มงวด",
+"ja": "厳格なパスワードポリシーを併用。"
+},
+"常見問題 FAQ": {
+"zh-CN": "常见问题 FAQ",
+"en": "FAQ",
+"vi": "Câu hỏi thường gặp",
+"th": "คำถามที่พบบ่อย",
+"ja": "よくある質問"
+},
+"Q1：SAI-A 2.0 與一般的 ChatGPT 或其他聊天機器人有什麼不同？ ⌄ SAI-A 2.0 不僅是能對話的機器人，更具備「執行力」。它能透過高精準 RAG 技術化身企業內部知識大腦，更支援最新 MCP (Model Context Protocol) 協議，能直接串接外部工具執行任務（如讀取 PostgreSQL 資料庫、撈取 Google Drive 檔案或觸發發送 Email）。同時具備完善的企業級三層權限管理與戰情儀表板，是專為企業營運打造的超級數位員工。 Q2：企業將內部機密資料（如研發圖紙、財報）上傳，安全嗎？各部門資料會不會混雜？ ⌄ 非常安全。SAI-A 2.0 採用銀行級資安控管與「三層式身分與存取管理（網域 ➔ 群組 ➔ 一般使用者）」架構。系統提供嚴格的「實體資料隔離」，研發、人資、財務等各部門的知識資產完全獨立，員工僅能查詢所屬群組的內容，徹底杜絕跨部門資訊洩漏風險。 Q3：系統如何避免 AI 亂編答案（AI 幻覺），確保回覆品質？ ⌄ SAI-A 2.0 針對資料檢索進行深度優化，提供「原子（Atomic）」與「標準（Standard）」雙檢索策略來適應不同長度文本，並能自動為結構化欄位生成 Metadata 描述以提升語意對齊精度。系統也內建「測試檢索」工具，讓管理者設定最小相似度閾值動態驗證精準度，大幅降低 AI 幻覺的發生率。 Q4：我們現有的企業系統（如資料庫）可以跟 SAI-A 2.0 串接嗎？ ⌄ 可以的。SAI-A 2.0 支援 STDIO 或 SSE 通訊協議，可靈活連接各類外部伺服器。同時具備「自動化探測機制」，系統可直接獲取外部伺服器提供的工具清單，免去手動逐一設定的麻煩，大幅縮短開發與串接週期。 Q5：導入後，主管如何評估 AI 的真實成效與投資報酬率（ROI）？ ⌄ 系統內建視覺化「戰情儀表板」，管理者可即時追蹤總對話數、活躍機器人數及整體使用者滿意度。獨特的「對話反饋管理」會統整每週熱門問題排行榜，並集中收集用戶的好評與差評，幫助高階主管一眼洞悉市場痛點與知識庫缺口，讓優化軌跡完全可量化。 Q6：如果我們公司沒有工程師，可以自行設定與部署嗎？ ⌄ 完全沒問題！SAI-A 2.0 是一站式解決方案，不需要工程師即可快速部署。您可以透過直覺的介面自訂 Agent 的角色提示詞（Prompt）、語氣及記憶長度，並能一鍵部署至 LINE 官方帳號、RESTful API 或企業網頁嵌入（Web UI Embed），無縫上線多渠道智慧客服。 Q7：知識庫支援上傳哪些格式的文件？ ⌄ 系統支援多種常見的企業文件格式，包含非結構化的 PDF、Word（DOCX）；結構化的 Excel、CSV；甚至支援圖片上傳（PNG、JPG），單個檔案最大可達 50MB，圖片最大可達 10MB。系統會自動解析並優化檢索，將大量資料自動消化入庫。": {
+"zh-CN": "Q1：SAI-A 2.0 与一般的 ChatGPT 或其他聊天机器人有什么不同？ ⌄ SAI-A 2.0 不仅能对话，更具备“执行力”。它通过高精准 RAG 技术化身企业内部知识大脑，并支持最新 MCP（Model Context Protocol）协议，可直接串接外部工具执行任务（如读取 PostgreSQL 数据库、获取 Google Drive 文件或发送 Email）。同时具备完善的企业级三层权限管理与战情仪表板，是专为企业营运打造的超级数字员工。 Q2：企业将内部机密资料（如研发图纸、财报）上传，安全吗？各部门资料会不会混杂？ ⌄ 非常安全。SAI-A 2.0 采用银行级资安控管与“三层式身份与存取管理（域 ➔ 群组 ➔ 一般用户）”架构，提供严格的实体数据隔离，研发、人资、财务等部门知识资产完全独立，员工仅能查询所属群组内容，杜绝跨部门信息泄漏。 Q3：系统如何避免 AI 乱编答案（AI 幻觉），确保回复质量？ ⌄ SAI-A 2.0 针对数据检索深度优化，提供“原子（Atomic）”与“标准（Standard）”双检索策略适应不同长度文本，并能自动为结构化字段生成 Metadata 描述以提升语义对齐精度。系统内建“测试检索”工具，管理者可设定最小相似度阈值动态验证精准度，大幅降低 AI 幻觉。 Q4：现有企业系统（如数据库）可以与 SAI-A 2.0 串接吗？ ⌄ 可以。SAI-A 2.0 支持 STDIO 或 SSE 通讯协议，可灵活连接各类外部服务器，并具备自动探测机制，直接获取外部服务器的工具清单，免去手动设定，大幅缩短开发与串接周期。 Q5：导入后，主管如何评估 AI 的真实成效与投资报酬率（ROI）？ ⌄ 系统内建可视化战情仪表板，可实时追踪总对话数、活跃机器人数及整体用户满意度。对话反馈管理会统整每周热门问题排行榜并集中收集好评与差评，帮助主管洞悉市场痛点与知识库缺口，让优化轨迹完全可量化。 Q6：如果公司没有工程师，可以自行设定与部署吗？ ⌄ 完全没问题！SAI-A 2.0 是一站式解决方案，无需工程师即可快速部署。您可通过直观界面自定义 Agent 的角色提示词（Prompt）、语气及记忆长度，并一键部署至 LINE 官方账号、RESTful API 或网页嵌入（Web UI Embed），无缝上线多渠道智能客服。 Q7：知识库支持上传哪些格式的文件？ ⌄ 支持多种常见企业文件格式，包括非结构化的 PDF、Word（DOCX），结构化的 Excel、CSV，以及图片（PNG、JPG）。单个文件最大 50MB，图片最大 10MB。系统会自动解析并优化检索，将大量资料自动消化入库。",
+"en": "Q1: How is SAI-A 2.0 different from ChatGPT or other chatbots? ⌄ SAI-A 2.0 doesn't just talk — it acts. High-precision RAG turns it into your company's knowledge brain, and support for the latest MCP (Model Context Protocol) lets it use external tools directly, such as reading a PostgreSQL database, fetching Google Drive files or sending email. With enterprise-grade three-tier permissions and a command dashboard, it's a super digital employee built for business. Q2: Is it safe to upload confidential data such as R&D drawings or financials? Will departments' data mix? ⌄ Yes, it's safe. SAI-A 2.0 uses bank-grade security and three-tier identity and access management (domain ➔ group ➔ user). Strict physical isolation keeps R&D, HR and finance knowledge completely separate; employees can only query their own group's content. Q3: How does it avoid made-up answers (hallucinations)? ⌄ Retrieval is deeply optimised: Atomic and Standard strategies fit texts of different lengths, and metadata is generated automatically for structured fields to improve semantic matching. A built-in retrieval test lets admins set a minimum similarity threshold to verify accuracy, greatly reducing hallucinations. Q4: Can our existing systems (e.g. databases) connect to SAI-A 2.0? ⌄ Yes. It supports STDIO and SSE to connect to external servers, and automatically discovers their tool lists — no manual setup, much shorter integration time. Q5: How can managers measure real results and ROI? ⌄ The built-in dashboard tracks conversations, active bots and user satisfaction in real time. Feedback management ranks the week's top questions and collects positive and negative ratings, revealing customer pain points and knowledge gaps so improvements are fully measurable. Q6: We have no engineers — can we set it up ourselves? ⌄ Absolutely. SAI-A 2.0 is a one-stop solution that deploys without engineers. Use the intuitive interface to set each agent's role prompt, tone and memory length, then publish to a LINE Official Account, RESTful API or a web embed in one click. Q7: Which file formats can the knowledge base take? ⌄ Common business formats: unstructured PDF and Word (DOCX), structured Excel and CSV, and images (PNG, JPG). Files up to 50 MB, images up to 10 MB. The system parses and optimises everything for retrieval automatically.",
+"vi": "Q1: SAI-A 2.0 khác ChatGPT hay chatbot thông thường thế nào? ⌄ SAI-A 2.0 không chỉ trò chuyện mà còn hành động. Công nghệ RAG chính xác cao biến nó thành bộ não tri thức doanh nghiệp, hỗ trợ giao thức MCP mới nhất để dùng công cụ bên ngoài như đọc cơ sở dữ liệu PostgreSQL, lấy tệp Google Drive hoặc gửi email. Cùng phân quyền 3 cấp và bảng điều khiển, đây là nhân viên số dành cho doanh nghiệp. Q2: Tải dữ liệu mật như bản vẽ R&D, báo cáo tài chính có an toàn? Dữ liệu các phòng ban có lẫn nhau? ⌄ Rất an toàn. SAI-A 2.0 dùng bảo mật cấp ngân hàng và quản lý danh tính 3 cấp (miền ➔ nhóm ➔ người dùng), cách ly dữ liệu hoàn toàn giữa các phòng ban; nhân viên chỉ truy vấn được nội dung nhóm mình. Q3: Làm sao tránh AI bịa câu trả lời? ⌄ Truy xuất được tối ưu sâu với hai chiến lược Atomic và Standard, tự tạo metadata cho trường có cấu trúc. Công cụ kiểm thử cho phép đặt ngưỡng tương đồng tối thiểu, giảm mạnh ảo giác. Q4: Hệ thống hiện có (như cơ sở dữ liệu) có kết nối được không? ⌄ Có. Hỗ trợ STDIO và SSE, tự động phát hiện danh sách công cụ của máy chủ, rút ngắn thời gian tích hợp. Q5: Quản lý đánh giá hiệu quả và ROI thế nào? ⌄ Bảng điều khiển theo dõi số hội thoại, bot hoạt động và mức hài lòng theo thời gian thực; quản lý phản hồi tổng hợp câu hỏi nổi bật và đánh giá tốt/xấu, giúp đo lường cải tiến. Q6: Không có kỹ sư có tự triển khai được không? ⌄ Hoàn toàn được. Giao diện trực quan cho phép đặt prompt vai trò, giọng điệu, độ dài bộ nhớ và xuất bản lên LINE, RESTful API hoặc nhúng web bằng một cú nhấp. Q7: Kho tri thức hỗ trợ định dạng nào? ⌄ PDF, Word (DOCX), Excel, CSV và hình ảnh (PNG, JPG); tệp tối đa 50 MB, ảnh tối đa 10 MB, hệ thống tự phân tích và nạp dữ liệu.",
+"th": "Q1: SAI-A 2.0 ต่างจาก ChatGPT หรือแชตบอตทั่วไปอย่างไร? ⌄ SAI-A 2.0 ไม่ได้แค่คุย แต่ลงมือทำได้ ด้วย RAG ความแม่นยำสูงจึงเป็นสมองความรู้ขององค์กร และรองรับ MCP ล่าสุดเพื่อใช้เครื่องมือภายนอก เช่น อ่านฐานข้อมูล PostgreSQL ดึงไฟล์ Google Drive หรือส่งอีเมล พร้อมสิทธิ์ 3 ระดับและแดชบอร์ดผู้บริหาร Q2: อัปโหลดข้อมูลลับ เช่น แบบ R&D หรือรายงานการเงิน ปลอดภัยไหม ข้อมูลแต่ละแผนกจะปนกันหรือไม่? ⌄ ปลอดภัยมาก ใช้ความปลอดภัยระดับธนาคารและการจัดการตัวตน 3 ระดับ (โดเมน ➔ กลุ่ม ➔ ผู้ใช้) แยกข้อมูลแต่ละแผนกอย่างสมบูรณ์ พนักงานค้นได้เฉพาะข้อมูลกลุ่มตนเอง Q3: ระบบป้องกัน AI แต่งคำตอบอย่างไร? ⌄ ปรับการค้นคืนอย่างลึกด้วยกลยุทธ์ Atomic และ Standard สร้าง metadata ให้ฟิลด์โครงสร้างอัตโนมัติ และมีเครื่องมือทดสอบให้กำหนดเกณฑ์ความคล้ายขั้นต่ำ ลด AI หลอนได้มาก Q4: ระบบเดิม เช่น ฐานข้อมูล เชื่อมต่อได้หรือไม่? ⌄ ได้ รองรับ STDIO และ SSE และค้นหารายการเครื่องมือของเซิร์ฟเวอร์อัตโนมัติ ลดเวลาเชื่อมต่อ Q5: ผู้บริหารวัดผลและ ROI อย่างไร? ⌄ แดชบอร์ดติดตามบทสนทนา บอตที่ใช้งาน และความพึงพอใจแบบเรียลไทม์ พร้อมสรุปคำถามยอดนิยมและรีวิวดี/ไม่ดี ทำให้วัดผลการปรับปรุงได้ Q6: ไม่มีวิศวกร ตั้งค่าเองได้ไหม? ⌄ ได้แน่นอน ปรับพรอมต์บทบาท น้ำเสียง และหน่วยความจำผ่านหน้าจอที่ใช้ง่าย แล้วเผยแพร่ไปยัง LINE, RESTful API หรือฝังเว็บในคลิกเดียว Q7: รองรับไฟล์อะไรบ้าง? ⌄ PDF, Word (DOCX), Excel, CSV และรูปภาพ (PNG, JPG) ไฟล์สูงสุด 50 MB รูปสูงสุด 10 MB ระบบวิเคราะห์และนำเข้าให้อัตโนมัติ",
+"ja": "Q1：SAI-A 2.0 は ChatGPT や一般的なチャットボットと何が違いますか？ ⌄ 会話だけでなく「実行力」を備えています。高精度 RAG で社内ナレッジの頭脳となり、最新の MCP に対応して外部ツール（PostgreSQL の読取り、Google Drive のファイル取得、メール送信など）を直接利用できます。3 層の権限管理とダッシュボードを備えた、企業運営のためのデジタル社員です。 Q2：研究開発図面や財務資料などの機密データをアップロードしても安全ですか？部門間でデータが混ざりませんか？ ⌄ 安全です。銀行レベルのセキュリティと 3 層の ID・アクセス管理（ドメイン ➔ グループ ➔ ユーザー）で、部門ごとのナレッジを物理的に分離。社員は所属グループの内容しか検索できません。 Q3：AI の作り話（ハルシネーション）をどう防ぎますか？ ⌄ Atomic／Standard の 2 つの検索方式と構造化データのメタデータ自動生成で精度を高め、検索テスト機能で類似度しきい値を設定して検証できます。 Q4：既存システム（DB など）と連携できますか？ ⌄ できます。STDIO／SSE に対応し、外部サーバーのツール一覧を自動検出するため、連携期間を大幅に短縮できます。 Q5：導入効果や ROI をどう評価しますか？ ⌄ ダッシュボードで会話数・稼働ボット数・満足度をリアルタイムに把握し、人気の質問ランキングと評価を集約。改善効果を定量化できます。 Q6：エンジニアがいなくても設定・導入できますか？ ⌄ もちろんです。直感的な画面で役割プロンプト・口調・記憶長を設定し、LINE 公式アカウント、RESTful API、Web 埋め込みへワンクリックで公開できます。 Q7：対応ファイル形式は？ ⌄ PDF、Word（DOCX）、Excel、CSV、画像（PNG、JPG）に対応。ファイルは最大 50MB、画像は最大 10MB。自動で解析・取込みします。"
+},
+"點擊試用": {
+"zh-CN": "点击试用",
+"en": "Try it free",
+"vi": "Dùng thử",
+"th": "ทดลองใช้",
+"ja": "無料で試す"
+},
+"簡單有效、能幫助成交的 CRM 工具": {
+"zh-CN": "简单有效、能帮助成交的 CRM 工具",
+"en": "A simple, effective CRM that helps you close deals",
+"vi": "CRM đơn giản, hiệu quả, giúp chốt đơn",
+"th": "CRM ที่ง่ายและได้ผล ช่วยปิดการขาย",
+"ja": "シンプルで成約につながる CRM"
+},
+"Pipedrive 讓你能追蹤銷售流程、優化潛在客戶、用 AI 管理交易並將整個銷售過程自動化，以便將專注力放在銷售上。": {
+"zh-CN": "Pipedrive 让你能追踪销售流程、优化潜在客户、用 AI 管理交易并将整个销售过程自动化，以便将专注力放在销售上。",
+"en": "Pipedrive lets you track your pipeline, nurture leads, manage deals with AI and automate the whole sales process — so you can focus on selling.",
+"vi": "Pipedrive giúp theo dõi quy trình bán hàng, nuôi dưỡng khách tiềm năng, quản lý giao dịch bằng AI và tự động hóa bán hàng.",
+"th": "Pipedrive ช่วยติดตามไปป์ไลน์ ดูแลลูกค้าเป้าหมาย จัดการดีลด้วย AI และทำให้งานขายเป็นอัตโนมัติ",
+"ja": "Pipedrive は営業パイプラインの追跡、見込み客の育成、AI による商談管理、営業プロセスの自動化を実現します。"
+},
+"用自動化潛在客戶關係培養節省許多時間": {
+"zh-CN": "用自动化潜在客户关系培养节省许多时间",
+"en": "Save time with automated lead nurturing",
+"vi": "Tiết kiệm thời gian nhờ tự động nuôi dưỡng khách hàng",
+"th": "ประหยัดเวลาด้วยการดูแลลูกค้าอัตโนมัติ",
+"ja": "見込み客育成の自動化で時間を節約"
+},
+"有了自動化銷售對話及幫助你專心服務對的潛在客戶的 AI 提示，就再也不會錯失後續追蹤。": {
+"zh-CN": "有了自动化销售对话及帮助你专心服务对的潜在客户的 AI 提示，就再也不会错失后续追踪。",
+"en": "Automated sales conversations and AI tips that point you to the right leads mean you never miss a follow-up.",
+"vi": "Hội thoại bán hàng tự động và gợi ý AI giúp không bỏ lỡ việc theo dõi.",
+"th": "บทสนทนาการขายอัตโนมัติและคำแนะนำ AI ทำให้ไม่พลาดการติดตาม",
+"ja": "営業会話の自動化と AI のヒントで、フォローアップを逃しません。"
+},
+"Pipedrive 是我找到最棒的工具！從電子郵件追蹤到工作流程自動化、以及令人耳目一新的整合，Pipedrive 提供豐富的功能，幫助我們超越銷售目標。": {
+"zh-CN": "Pipedrive 是我找到最棒的工具！从电子邮件追踪到工作流程自动化以及令人耳目一新的整合，Pipedrive 提供丰富的功能，帮助我们超越销售目标。",
+"en": "Pipedrive is the best tool I've found! From email tracking to workflow automation and refreshing integrations, it helps us beat our sales targets.",
+"vi": "Pipedrive là công cụ tốt nhất tôi từng dùng! Từ theo dõi email đến tự động hóa quy trình, nó giúp chúng tôi vượt chỉ tiêu.",
+"th": "Pipedrive คือเครื่องมือที่ดีที่สุดที่ฉันเคยพบ! ตั้งแต่ติดตามอีเมลจนถึงเวิร์กโฟลว์อัตโนมัติ ช่วยให้เราทำยอดเกินเป้า",
+"ja": "Pipedrive は最高のツールです！メール追跡からワークフロー自動化まで、売上目標の達成を後押ししてくれます。"
+},
+"Nirmal Web Studio 總經理": {
+"zh-CN": "Nirmal Web Studio 总经理",
+"en": "General Manager, Nirmal Web Studio",
+"vi": "Tổng giám đốc, Nirmal Web Studio",
+"th": "ผู้จัดการทั่วไป Nirmal Web Studio",
+"ja": "Nirmal Web Studio 社長"
+},
+"利用銷售洞察分析推動策略": {
+"zh-CN": "利用销售洞察分析推动策略",
+"en": "Drive strategy with sales insights",
+"vi": "Thúc đẩy chiến lược bằng phân tích bán hàng",
+"th": "ขับเคลื่อนกลยุทธ์ด้วยข้อมูลเชิงลึกการขาย",
+"ja": "営業インサイトで戦略を推進"
+},
+"藉由 AI 的建議，深入即時銷售報告，徹底了解銷售漏斗的細節。Pipedrive 的預測、目標設定、團隊監控及進階銷售指標工具能幫助你快速做出明智的決定。": {
+"zh-CN": "借由 AI 的建议深入实时销售报告，彻底了解销售漏斗细节。Pipedrive 的预测、目标设定、团队监控及进阶销售指标工具能帮助你快速做出明智决定。",
+"en": "Dig into real-time reports with AI suggestions and understand every stage of your funnel. Forecasting, goals, team monitoring and advanced metrics help you decide fast.",
+"vi": "Báo cáo thời gian thực với gợi ý AI giúp hiểu rõ phễu bán hàng; dự báo, mục tiêu và chỉ số nâng cao giúp ra quyết định nhanh.",
+"th": "เจาะลึกรายงานเรียลไทม์พร้อมคำแนะนำ AI เข้าใจทุกขั้นของกรวยการขาย และตัดสินใจได้เร็ว",
+"ja": "AI の提案付きリアルタイムレポートでファネルを把握。予測・目標・チーム管理で迅速に判断。"
+},
+"Pipedrive 讓我們能立即存取資料，所以不只是收入提高到四倍，我們還能準確預測收入。": {
+"zh-CN": "Pipedrive 让我们能立即访问资料，所以不只是收入提高到四倍，我们还能准确预测收入。",
+"en": "Instant access to data with Pipedrive helped us quadruple revenue — and forecast it accurately.",
+"vi": "Truy cập dữ liệu tức thì giúp doanh thu tăng gấp bốn và dự báo chính xác.",
+"th": "เข้าถึงข้อมูลได้ทันที ทำให้รายได้เพิ่มสี่เท่าและคาดการณ์ได้แม่นยำ",
+"ja": "即座にデータにアクセスでき、売上は 4 倍に。予測も正確になりました。"
+},
+"Interesting Content 的創辦人暨總經理": {
+"zh-CN": "Interesting Content 创办人暨总经理",
+"en": "Founder & GM, Interesting Content",
+"vi": "Nhà sáng lập & TGĐ, Interesting Content",
+"th": "ผู้ก่อตั้งและผู้จัดการทั่วไป Interesting Content",
+"ja": "Interesting Content 創業者兼社長"
+},
+"為你的事業量身打造 CRM 工具": {
+"zh-CN": "为你的事业量身打造 CRM 工具",
+"en": "A CRM tailored to your business",
+"vi": "CRM may đo cho doanh nghiệp bạn",
+"th": "CRM ที่ออกแบบมาเพื่อธุรกิจของคุณ",
+"ja": "ビジネスに合わせた CRM"
+},
+"無縫切換到能配合你買家旅程每個階段的銷售工具。Pipedrive 提供的遠不只銷售流程而已。": {
+"zh-CN": "无缝切换到能配合买家旅程每个阶段的销售工具。Pipedrive 提供的远不只销售流程而已。",
+"en": "Switch seamlessly to sales tools that fit every stage of the buyer journey. Pipedrive is much more than a pipeline.",
+"vi": "Chuyển đổi liền mạch sang công cụ phù hợp mọi giai đoạn hành trình khách hàng.",
+"th": "เปลี่ยนมาใช้เครื่องมือที่เข้ากับทุกขั้นของเส้นทางผู้ซื้อ Pipedrive มีมากกว่าไปป์ไลน์",
+"ja": "購買プロセスの各段階に合う営業ツールへスムーズに移行。パイプライン以上の価値を提供。"
+},
+"Pipedrive 能貼合我們的需求，這點讓我很滿意。Pipedrive 和其他 CRM 解決方案不同，它能符合我們的需要，而不是逼我們遷就用它有的功能。": {
+"zh-CN": "Pipedrive 能贴合我们的需求，这点让我很满意。它和其他 CRM 不同，能符合我们的需要，而不是逼我们迁就它的功能。",
+"en": "I love that Pipedrive adapts to our needs — unlike other CRMs, it doesn't force us to work around its features.",
+"vi": "Pipedrive thích ứng với nhu cầu của chúng tôi, không bắt chúng tôi chiều theo tính năng như CRM khác.",
+"th": "Pipedrive ปรับตามความต้องการของเรา ไม่บังคับให้เราต้องปรับตามฟีเจอร์เหมือน CRM อื่น",
+"ja": "Pipedrive は私たちの要件に合わせられるのが魅力。他の CRM のように機能に合わせる必要がありません。"
+},
+"Key Search執行長暨創始人": {
+"zh-CN": "Key Search 执行长暨创始人",
+"en": "CEO & Founder, Key Search",
+"vi": "CEO & nhà sáng lập, Key Search",
+"th": "ซีอีโอและผู้ก่อตั้ง Key Search",
+"ja": "Key Search CEO 兼創業者"
+},
+"EMS 賽亞AI平台": {
+"zh-CN": "EMS 赛亚 AI 平台",
+"en": "EMS · SAI AI platform",
+"vi": "EMS · Nền tảng AI SAI",
+"th": "EMS · แพลตฟอร์ม AI SAI",
+"ja": "EMS・SAI AI プラットフォーム"
+},
+"利用 IoT 大數據結合機械學習與 AI 模型，主要優勢包括：": {
+"zh-CN": "利用 IoT 大数据结合机器学习与 AI 模型，主要优势包括：",
+"en": "Combining IoT big data with machine learning and AI models, the key benefits are:",
+"vi": "Kết hợp dữ liệu lớn IoT với học máy và mô hình AI, ưu điểm chính gồm:",
+"th": "ผสานข้อมูลขนาดใหญ่จาก IoT กับแมชชีนเลิร์นนิงและโมเดล AI ข้อดีหลักคือ:",
+"ja": "IoT ビッグデータと機械学習・AI モデルを組み合わせた主なメリット："
+},
+"實時數據：即時監控與分析，加快決策速度。": {
+"zh-CN": "实时数据：即时监控与分析，加快决策速度。",
+"en": "Real-time data: live monitoring and analysis for faster decisions.",
+"vi": "Dữ liệu thời gian thực: giám sát và phân tích tức thì, quyết định nhanh hơn.",
+"th": "ข้อมูลเรียลไทม์: ตรวจสอบและวิเคราะห์ทันที ตัดสินใจเร็วขึ้น",
+"ja": "リアルタイムデータ：即時の監視と分析で意思決定を迅速化。"
+},
+"預測性維護：提前預測設備故障，減少停機時間。": {
+"zh-CN": "预测性维护：提前预测设备故障，减少停机时间。",
+"en": "Predictive maintenance: foresee failures and cut downtime.",
+"vi": "Bảo trì dự đoán: dự báo hỏng hóc, giảm thời gian dừng máy.",
+"th": "บำรุงรักษาเชิงคาดการณ์: คาดการณ์ความเสียหาย ลดเวลาหยุดเครื่อง",
+"ja": "予知保全：故障を事前に予測し停止時間を削減。"
+},
+"成本節省：優化資源分配，降低能耗與運營成本。": {
+"zh-CN": "成本节省：优化资源分配，降低能耗与运营成本。",
+"en": "Cost savings: optimise resources and cut energy and operating costs.",
+"vi": "Tiết kiệm chi phí: tối ưu tài nguyên, giảm năng lượng và chi phí vận hành.",
+"th": "ประหยัดต้นทุน: จัดสรรทรัพยากรดีขึ้น ลดพลังงานและค่าดำเนินงาน",
+"ja": "コスト削減：資源配分を最適化し、エネルギーと運用コストを削減。"
+},
+"提高效率：自動檢測流程問題，提升生產效率。": {
+"zh-CN": "提高效率：自动检测流程问题，提升生产效率。",
+"en": "Higher efficiency: detect process issues automatically.",
+"vi": "Hiệu quả cao hơn: tự phát hiện vấn đề quy trình.",
+"th": "ประสิทธิภาพสูงขึ้น: ตรวจพบปัญหากระบวนการอัตโนมัติ",
+"ja": "効率向上：工程の問題を自動検出し生産性を向上。"
+},
+"產品質量提升：早期發現製造缺陷，降低次品率。": {
+"zh-CN": "产品质量提升：早期发现制造缺陷，降低次品率。",
+"en": "Better quality: catch defects early and lower scrap rates.",
+"vi": "Nâng chất lượng: phát hiện lỗi sớm, giảm hàng hỏng.",
+"th": "คุณภาพดีขึ้น: พบข้อบกพร่องเร็ว ลดของเสีย",
+"ja": "品質向上：不良を早期発見し不良率を低減。"
+},
+"環保管理：優化能源使用，減少碳排放，支持 ESG 目標。": {
+"zh-CN": "环保管理：优化能源使用，减少碳排放，支持 ESG 目标。",
+"en": "Sustainability: optimise energy use, cut emissions and support ESG goals.",
+"vi": "Quản lý môi trường: tối ưu năng lượng, giảm phát thải, hỗ trợ ESG.",
+"th": "การจัดการสิ่งแวดล้อม: ใช้พลังงานอย่างเหมาะสม ลดคาร์บอน สนับสนุน ESG",
+"ja": "環境管理：エネルギーを最適化し CO2 を削減、ESG 目標を支援。"
+},
+"文本 賽亞AI平台": {
+"zh-CN": "文本 赛亚 AI 平台",
+"en": "Text · SAI AI platform",
+"vi": "Văn bản · Nền tảng AI SAI",
+"th": "ข้อความ · แพลตฟอร์ม AI SAI",
+"ja": "テキスト・SAI AI プラットフォーム"
+},
+"先進 AI 模型：使用自然語言模型 ，並針對中文用語，讓 AI 模式做最適化的調配，再深入分析和綜合複雜的製造數據。": {
+"zh-CN": "先进 AI 模型：使用自然语言模型，并针对中文用语最优化调整，深入分析与综合复杂的制造数据。",
+"en": "Advanced AI models: natural-language models tuned for Chinese analyse and synthesise complex manufacturing data.",
+"vi": "Mô hình AI tiên tiến: mô hình ngôn ngữ tối ưu cho tiếng Trung, phân tích dữ liệu sản xuất phức tạp.",
+"th": "โมเดล AI ขั้นสูง: โมเดลภาษาที่ปรับสำหรับภาษาจีน วิเคราะห์ข้อมูลการผลิตที่ซับซ้อน",
+"ja": "先進 AI モデル：中国語向けに最適化した自然言語モデルで複雑な製造データを分析。"
+},
+"使用您的文件自訂訓練：讓客戶可以直接以現在公司內部的手冊、生產報告和操作規範（PDF 和 Word 格式）來做訓練。": {
+"zh-CN": "使用您的文件自定义训练：可直接以公司内部手册、生产报告和操作规范（PDF 和 Word）进行训练。",
+"en": "Train on your documents: use internal manuals, production reports and procedures (PDF and Word).",
+"vi": "Huấn luyện bằng tài liệu của bạn: sổ tay, báo cáo sản xuất, quy trình (PDF, Word).",
+"th": "ฝึกด้วยเอกสารของคุณ: คู่มือ รายงานการผลิต และขั้นตอนการทำงาน (PDF และ Word)",
+"ja": "自社文書で学習：社内マニュアル・生産報告・作業標準（PDF・Word）を活用。"
+},
+"自然語言介面：用日常語言與 AI 互動，並且能夠結合查詢 TANGRAM IOT上的能源與環控資訊，或您公司的私有資料。": {
+"zh-CN": "自然语言界面：用日常语言与 AI 互动，并可结合查询 TANGRAM IOT 上的能源与环控信息或公司私有资料。",
+"en": "Natural-language interface: ask in everyday language, including energy and environment data from TANGRAM IoT or your private data.",
+"vi": "Giao diện ngôn ngữ tự nhiên: hỏi bằng ngôn ngữ thường ngày, kể cả dữ liệu năng lượng từ TANGRAM IoT.",
+"th": "อินเทอร์เฟซภาษาธรรมชาติ: ถามด้วยภาษาพูด รวมถึงข้อมูลพลังงานจาก TANGRAM IoT หรือข้อมูลภายใน",
+"ja": "自然言語インターフェース：日常の言葉で質問し、TANGRAM IoT のエネルギー・環境データや社内データも照会。"
+},
+"完全本地端運算處理：所有數據均在現場處理，確保最大的安全性和符合行業合規標準。": {
+"zh-CN": "完全本地端运算处理：所有数据均在现场处理，确保最大安全性并符合行业合规标准。",
+"en": "Fully on-premise: all data is processed on site for maximum security and compliance.",
+"vi": "Xử lý hoàn toàn tại chỗ: dữ liệu xử lý tại nhà máy, bảo mật và tuân thủ tối đa.",
+"th": "ประมวลผลภายในองค์กรทั้งหมด: ข้อมูลอยู่ในพื้นที่ ปลอดภัยและเป็นไปตามข้อกำหนด",
+"ja": "完全オンプレミス：すべてのデータを現場で処理し、最高のセキュリティとコンプライアンスを確保。"
+},
+"賽亞AI平台 權限管理": {
+"zh-CN": "赛亚 AI 平台 权限管理",
+"en": "SAI AI platform · Permissions",
+"vi": "Nền tảng AI SAI · Phân quyền",
+"th": "แพลตฟอร์ม AI SAI · สิทธิ์การใช้งาน",
+"ja": "SAI AI プラットフォーム・権限管理"
+},
+"個性化資訊推送：根據角色自動顯示相關內容，提升工作效率。": {
+"zh-CN": "个性化信息推送：根据角色自动显示相关内容，提升工作效率。",
+"en": "Personalised content: shows what each role needs.",
+"vi": "Thông tin cá nhân hóa theo vai trò, tăng hiệu suất.",
+"th": "เนื้อหาเฉพาะบุคคล: แสดงตามบทบาท เพิ่มประสิทธิภาพ",
+"ja": "役割に応じた情報を自動表示し業務効率を向上。"
+},
+"動態回應：即時提供精準建議，幫助快速決策。": {
+"zh-CN": "动态回应：即时提供精准建议，帮助快速决策。",
+"en": "Dynamic answers: precise suggestions in real time.",
+"vi": "Phản hồi động: gợi ý chính xác tức thì.",
+"th": "ตอบสนองแบบไดนามิก: คำแนะนำแม่นยำทันที",
+"ja": "動的な応答：的確な提案を即時に提示。"
+},
+"靈活權限管理：不同角色查看不同內容，保障安全性。": {
+"zh-CN": "灵活权限管理：不同角色查看不同内容，保障安全性。",
+"en": "Flexible permissions: different roles see different content.",
+"vi": "Phân quyền linh hoạt: mỗi vai trò xem nội dung khác nhau.",
+"th": "สิทธิ์ยืดหยุ่น: แต่ละบทบาทเห็นเนื้อหาต่างกัน",
+"ja": "柔軟な権限管理：役割ごとに表示内容を制御。"
+},
+"設定簡單，操作容易：直觀設計，無需專業技術即可快速上手。": {
+"zh-CN": "设定简单，操作容易：直观设计，无需专业技术即可快速上手。",
+"en": "Easy setup: intuitive design, no expertise needed.",
+"vi": "Cài đặt đơn giản, dễ dùng, không cần chuyên môn.",
+"th": "ตั้งค่าง่าย ใช้ง่าย ไม่ต้องมีความรู้เฉพาะทาง",
+"ja": "簡単設定：直感的で専門知識不要。"
+},
+"提升決策效率：自動分析洞察，支持高效決策。": {
+"zh-CN": "提升决策效率：自动分析洞察，支持高效决策。",
+"en": "Faster decisions: automated insights.",
+"vi": "Ra quyết định nhanh nhờ phân tích tự động.",
+"th": "ตัดสินใจเร็วขึ้นด้วยข้อมูลเชิงลึกอัตโนมัติ",
+"ja": "意思決定の効率化：分析と洞察を自動化。"
+},
+"降低溝通成本：精準資訊傳遞，促進團隊高效協作": {
+"zh-CN": "降低沟通成本：精准信息传递，促进团队高效协作",
+"en": "Lower communication costs: accurate information helps teams collaborate",
+"vi": "Giảm chi phí giao tiếp, tăng phối hợp nhóm",
+"th": "ลดต้นทุนการสื่อสาร ทีมทำงานร่วมกันดีขึ้น",
+"ja": "コミュニケーションコストを削減し、チーム連携を促進"
+},
+"賽亞AI平台 輕鬆打造企業內部AI系統": {
+"zh-CN": "赛亚 AI 平台 轻松打造企业内部 AI 系统",
+"en": "SAI AI platform · Build in-house AI easily",
+"vi": "Nền tảng AI SAI · Dễ dàng xây AI nội bộ",
+"th": "แพลตฟอร์ม AI SAI · สร้างระบบ AI ภายในได้ง่าย",
+"ja": "SAI AI プラットフォーム・社内 AI を簡単構築"
+},
+"自定義AI流程：使用者可自由設計並拉出AI操作流程，滿足個性化需求。": {
+"zh-CN": "自定义 AI 流程：用户可自由设计并拉出 AI 操作流程，满足个性化需求。",
+"en": "Custom AI flows: design your own drag-and-drop AI workflows.",
+"vi": "Quy trình AI tùy chỉnh: kéo thả thiết kế quy trình riêng.",
+"th": "เวิร์กโฟลว์ AI แบบกำหนดเอง: ลากวางออกแบบได้อิสระ",
+"ja": "カスタム AI フロー：ドラッグで自由にワークフローを設計。"
+},
+"參數微調：支持用戶對AI模型進行參數微調，確保結果更加精準且符合公司內部需求。": {
+"zh-CN": "参数微调：支持对 AI 模型进行参数微调，确保结果更精准且符合内部需求。",
+"en": "Fine-tuning: adjust model parameters for accurate, company-specific results.",
+"vi": "Tinh chỉnh tham số để kết quả chính xác, phù hợp nội bộ.",
+"th": "ปรับพารามิเตอร์โมเดลให้ได้ผลแม่นยำตรงความต้องการ",
+"ja": "パラメータ調整で社内要件に合った高精度な結果に。"
+},
+"靈活應用：平台適應性強，能根據具體場景靈活部署AI助手，提升內部運營效率。": {
+"zh-CN": "灵活应用：平台适应性强，可依场景灵活部署 AI 助手，提升内部运营效率。",
+"en": "Flexible use: deploy AI assistants for any scenario.",
+"vi": "Ứng dụng linh hoạt: triển khai trợ lý AI cho mọi tình huống.",
+"th": "ใช้งานยืดหยุ่น: ติดตั้งผู้ช่วย AI ได้ทุกสถานการณ์",
+"ja": "柔軟な活用：用途に応じて AI アシスタントを展開。"
+},
+"易於操作：直觀界面讓使用者能輕鬆上手，即使非技術人員也能順利配置流程。": {
+"zh-CN": "易于操作：直观界面让非技术人员也能顺利配置流程。",
+"en": "Easy to use: non-technical staff can configure flows.",
+"vi": "Dễ thao tác: người không chuyên cũng cấu hình được.",
+"th": "ใช้งานง่าย: ผู้ที่ไม่ใช่สายเทคนิคก็ตั้งค่าได้",
+"ja": "操作が簡単：非技術者でもフローを設定可能。"
+},
+"內部AI助理：適合企業內部使用，增強員工自主性，助力數位轉型。": {
+"zh-CN": "内部 AI 助理：适合企业内部使用，增强员工自主性，助力数字转型。",
+"en": "In-house assistant: empowers employees and supports digital transformation.",
+"vi": "Trợ lý AI nội bộ: tăng tính chủ động, hỗ trợ chuyển đổi số.",
+"th": "ผู้ช่วย AI ภายใน: เสริมพลังพนักงาน สนับสนุนการเปลี่ยนผ่านดิจิทัล",
+"ja": "社内 AI アシスタント：社員の自律性を高め DX を後押し。"
+},
+"賽亞AI平台 解鎖無限可能": {
+"zh-CN": "赛亚 AI 平台 解锁无限可能",
+"en": "SAI AI platform · Unlock new possibilities",
+"vi": "Nền tảng AI SAI · Mở khóa tiềm năng",
+"th": "แพลตฟอร์ม AI SAI · ปลดล็อกความเป็นไปได้",
+"ja": "SAI AI プラットフォーム・無限の可能性"
+},
+"自動化運營：提升效率，減少人力投入。": {
+"zh-CN": "自动化运营：提升效率，减少人力投入。",
+"en": "Automated operations: more efficiency, less manual work.",
+"vi": "Vận hành tự động: tăng hiệu suất, giảm nhân lực.",
+"th": "การดำเนินงานอัตโนมัติ: เพิ่มประสิทธิภาพ ลดแรงงาน",
+"ja": "業務の自動化：効率向上と省人化。"
+},
+"數據驅動決策：提供精準洞察，快速決策。": {
+"zh-CN": "数据驱动决策：提供精准洞察，快速决策。",
+"en": "Data-driven decisions: precise insights, fast.",
+"vi": "Quyết định dựa trên dữ liệu: nhanh và chính xác.",
+"th": "ตัดสินใจด้วยข้อมูล: แม่นยำและรวดเร็ว",
+"ja": "データドリブンな意思決定。"
+},
+"靈活調整：可自定義流程，適應業務需求。": {
+"zh-CN": "灵活调整：可自定义流程，适应业务需求。",
+"en": "Flexible: customise flows to your business.",
+"vi": "Linh hoạt: tùy chỉnh quy trình theo nhu cầu.",
+"th": "ยืดหยุ่น: ปรับเวิร์กโฟลว์ตามธุรกิจ",
+"ja": "柔軟な調整：業務に合わせてフローを変更。"
+},
+"提升協作：減少溝通成本，促進部門協作。": {
+"zh-CN": "提升协作：减少沟通成本，促进部门协作。",
+"en": "Better collaboration across departments.",
+"vi": "Phối hợp tốt hơn giữa các phòng ban.",
+"th": "ทำงานร่วมกันข้ามแผนกได้ดีขึ้น",
+"ja": "部門間の連携を強化。"
+},
+"持續優化：AI自我學習，不斷提升效能。 成本控制：優化資源分配，降低運營成本。": {
+"zh-CN": "持续优化：AI 自我学习，不断提升效能。成本控制：优化资源分配，降低运营成本。",
+"en": "Continuous improvement: AI keeps learning. Cost control: optimised resources, lower operating costs.",
+"vi": "Tối ưu liên tục: AI tự học. Kiểm soát chi phí: tối ưu tài nguyên.",
+"th": "ปรับปรุงต่อเนื่อง: AI เรียนรู้ตลอด ควบคุมต้นทุน: จัดสรรทรัพยากรดีขึ้น",
+"ja": "継続的な最適化：AI が自己学習。コスト管理：資源配分を最適化。"
+},
+"從單一平臺存取 所有不同裝置與感測資料": {
+"zh-CN": "从单一平台访问所有不同装置与感测资料",
+"en": "Access all your devices and sensor data from one platform",
+"vi": "Truy cập mọi thiết bị và dữ liệu cảm biến trên một nền tảng",
+"th": "เข้าถึงอุปกรณ์และข้อมูลเซ็นเซอร์ทั้งหมดจากแพลตฟอร์มเดียว",
+"ja": "すべてのデバイスとセンサーデータを 1 つのプラットフォームで"
+},
+"提供符合物聯網國際ＯＧＣ標準之API，讓使用者可透過簡單的API，將資料上傳至平臺，安全且有效率。平臺使用RESTful、MQTT、WebSocket、CoAP與Kafka 做為協定，並使用JSON當作資料交換格式，提供使用者最簡便且快速的方法與平臺介接。": {
+"zh-CN": "提供符合物联网国际 OGC 标准之 API，让用户通过简单 API 将资料安全且有效率地上传至平台。平台使用 RESTful、MQTT、WebSocket、CoAP 与 Kafka 协议，并以 JSON 作为数据交换格式，提供最简便快速的介接方式。",
+"en": "APIs follow the OGC IoT standard so you can upload data simply, securely and efficiently. The platform speaks RESTful, MQTT, WebSocket, CoAP and Kafka with JSON payloads for the fastest integration.",
+"vi": "API theo chuẩn IoT quốc tế OGC giúp tải dữ liệu đơn giản, an toàn. Nền tảng hỗ trợ RESTful, MQTT, WebSocket, CoAP, Kafka với định dạng JSON.",
+"th": "API ตามมาตรฐาน IoT สากล OGC อัปโหลดข้อมูลได้ง่ายและปลอดภัย รองรับ RESTful, MQTT, WebSocket, CoAP และ Kafka ด้วย JSON",
+"ja": "国際 IoT 標準 OGC 準拠の API で簡単・安全にデータを送信。RESTful・MQTT・WebSocket・CoAP・Kafka と JSON に対応。"
+},
+"- 設備狀況資訊管理可視化": {
+"zh-CN": "- 设备状况信息管理可视化",
+"en": "- Visual equipment status management",
+"vi": "- Trực quan hóa trạng thái thiết bị",
+"th": "- แสดงสถานะอุปกรณ์แบบภาพ",
+"ja": "- 設備状態の可視化"
+},
+"透過設備控制器資訊或佈建感測器收集到的數據，記錄於雲端伺服器。": {
+"zh-CN": "通过设备控制器信息或布建传感器收集的数据，记录于云端服务器。",
+"en": "Data from machine controllers or installed sensors is stored on cloud servers.",
+"vi": "Dữ liệu từ bộ điều khiển hoặc cảm biến được lưu trên máy chủ đám mây.",
+"th": "ข้อมูลจากตัวควบคุมหรือเซ็นเซอร์ถูกบันทึกบนเซิร์ฟเวอร์คลาวด์",
+"ja": "制御装置やセンサーのデータをクラウドに記録。"
+},
+"簡單、快速、安全的服務與環境，多樣化的應用元件與協定，降低裝物聯網維運成本，提高建置效率": {
+"zh-CN": "简单、快速、安全的服务与环境，多样化的应用组件与协议，降低物联网维运成本，提高建置效率",
+"en": "Simple, fast, secure services with diverse components and protocols cut IoT running costs and speed up deployment",
+"vi": "Dịch vụ đơn giản, nhanh, an toàn; nhiều thành phần và giao thức giúp giảm chi phí vận hành IoT",
+"th": "บริการที่ง่าย รวดเร็ว ปลอดภัย ลดต้นทุนดูแล IoT และติดตั้งได้เร็วขึ้น",
+"ja": "シンプル・高速・安全な環境と多様なコンポーネントで IoT 運用コストを削減"
+},
+"24小時即時監控系統，伺服器一狀況與排除，服務零時差": {
+"zh-CN": "24 小时实时监控系统，服务器状况即时排除，服务零时差",
+"en": "24/7 monitoring with immediate server issue resolution",
+"vi": "Giám sát 24/7, xử lý sự cố máy chủ tức thì",
+"th": "ตรวจสอบ 24 ชั่วโมง แก้ไขปัญหาเซิร์ฟเวอร์ทันที",
+"ja": "24 時間監視でサーバー障害に即対応"
+},
+"- 增加洞察力和分析疊加": {
+"zh-CN": "- 增加洞察力和分析叠加",
+"en": "- Deeper insight and layered analysis",
+"vi": "- Thêm hiểu biết và phân tích",
+"th": "- เพิ่มข้อมูลเชิงลึกและการวิเคราะห์",
+"ja": "- 洞察と分析の強化"
+},
+"可以提供下載(CSV)供未來感測": {
+"zh-CN": "可提供下载（CSV）供未来感测",
+"en": "CSV downloads for future",
+"vi": "Tải CSV phục vụ",
+"th": "ดาวน์โหลด CSV สำหรับ",
+"ja": "将来のセンサー"
+},
+"巨量資料分析": {
+"zh-CN": "巨量资料分析",
+"en": "big-data analysis",
+"vi": "phân tích dữ liệu lớn",
+"th": "การวิเคราะห์ข้อมูลขนาดใหญ่",
+"ja": "ビッグデータ分析"
+},
+"的重要資訊": {
+"zh-CN": "的重要资讯",
+"en": "of sensor data",
+"vi": "dữ liệu cảm biến",
+"th": "ของข้อมูลเซ็นเซอร์",
+"ja": "向けに CSV でダウンロード可能"
+},
+"具備通訊、雲端化、雙向金鑰及通訊編碼解碼": {
+"zh-CN": "具备通讯、云端化、双向金钥及通讯编码解码",
+"en": "Communication, cloud, two-way keys and encoding",
+"vi": "Truyền thông, đám mây, khóa hai chiều, mã hóa",
+"th": "การสื่อสาร คลาวด์ คีย์สองทาง และการเข้ารหัส",
+"ja": "通信・クラウド・双方向鍵・符号化による"
+},
+"資訊安全防護": {
+"zh-CN": "资讯安全防护",
+"en": "security",
+"vi": "bảo mật thông tin",
+"th": "การป้องกันความปลอดภัย",
+"ja": "情報セキュリティ"
+},
+"機制": {
+"zh-CN": "机制",
+"en": "mechanisms",
+"vi": "cơ chế",
+"th": "กลไก",
+"ja": "機構"
+},
+"傳輸應用協定：RESTful/MQTT資料格式，採用Open Source架構，可供未來開發人員串接系統資訊應用": {
+"zh-CN": "传输应用协议：RESTful/MQTT 数据格式，采用 Open Source 架构，可供开发人员串接系统应用",
+"en": "Protocols: RESTful/MQTT on an open-source architecture developers can integrate with",
+"vi": "Giao thức: RESTful/MQTT, kiến trúc mã nguồn mở để tích hợp",
+"th": "โปรโตคอล RESTful/MQTT บนสถาปัตยกรรมโอเพนซอร์ส นักพัฒนาเชื่อมต่อได้",
+"ja": "プロトコル：RESTful／MQTT、オープンソース構成で開発者が連携可能"
+},
+"服務特色": {
+"zh-CN": "服务特色",
+"en": "Highlights",
+"vi": "Điểm nổi bật",
+"th": "จุดเด่นของบริการ",
+"ja": "サービスの特長"
+},
+"裝置連網": {
+"zh-CN": "装置联网",
+"en": "Device connectivity",
+"vi": "Kết nối thiết bị",
+"th": "การเชื่อมต่ออุปกรณ์",
+"ja": "デバイス接続"
+},
+"應用發展": {
+"zh-CN": "应用发展",
+"en": "Application development",
+"vi": "Phát triển ứng dụng",
+"th": "การพัฒนาแอปพลิเคชัน",
+"ja": "アプリ開発"
+},
+"PaaS環境": {
+"zh-CN": "PaaS 环境",
+"en": "PaaS",
+"vi": "Môi trường PaaS",
+"th": "สภาพแวดล้อม PaaS",
+"ja": "PaaS 環境"
+},
+"資訊安全": {
+"zh-CN": "资讯安全",
+"en": "Security",
+"vi": "Bảo mật",
+"th": "ความปลอดภัย",
+"ja": "情報セキュリティ"
+},
+"數據分析": {
+"zh-CN": "数据分析",
+"en": "Analytics",
+"vi": "Phân tích dữ liệu",
+"th": "การวิเคราะห์ข้อมูล",
+"ja": "データ分析"
+},
+"快速上手模組化自訂WIDGET頁面": {
+"zh-CN": "快速上手的模块化自定义 WIDGET 页面",
+"en": "Get started fast with modular, customisable widget pages",
+"vi": "Trang widget mô-đun tùy chỉnh, dễ bắt đầu",
+"th": "หน้าวิดเจ็ตแบบโมดูลปรับแต่งได้ เริ่มใช้ได้เร็ว",
+"ja": "すぐ使えるモジュール式カスタムウィジェット"
+},
+"隨時掌握設備狀態": {
+"zh-CN": "随时掌握设备状态",
+"en": "Know your equipment status anytime",
+"vi": "Nắm trạng thái thiết bị mọi lúc",
+"th": "รู้สถานะอุปกรณ์ได้ตลอดเวลา",
+"ja": "設備の状態をいつでも把握"
+},
+"White-Label 客製化，打造專屬APP，並透過手機、平板來提供設備的智慧化功能，取得設備使用參數，創造新產值": {
+"zh-CN": "White-Label 客制化，打造专属 APP，通过手机、平板提供设备智能化功能，取得设备使用参数，创造新产值",
+"en": "White-label customisation: build your own app that adds smart features via phone and tablet, captures usage data and creates new value",
+"vi": "White-label: tạo ứng dụng riêng, thêm tính năng thông minh qua điện thoại, máy tính bảng, thu dữ liệu sử dụng",
+"th": "White-label: สร้างแอปของคุณเอง เพิ่มฟีเจอร์อัจฉริยะผ่านมือถือและแท็บเล็ต เก็บข้อมูลการใช้งาน สร้างมูลค่าใหม่",
+"ja": "ホワイトラベルで独自アプリを構築。スマホ・タブレットで設備をスマート化し、利用データから新たな価値を創出"
+},
+"提供加工現場慣用殺手級應用功能模組": {
+"zh-CN": "提供加工现场惯用的杀手级应用功能模块",
+"en": "Killer function modules machinists already rely on",
+"vi": "Mô-đun chức năng chủ lực cho xưởng gia công",
+"th": "โมดูลฟังก์ชันหลักที่โรงงานแปรรูปใช้กันประจำ",
+"ja": "加工現場で定番のキラー機能モジュール"
+},
+"使用者可自訂頁面，針對設備特定功能與UI進行客製化": {
+"zh-CN": "用户可自定义页面，针对设备特定功能与 UI 进行客制化",
+"en": "Customise pages, functions and UI for each machine",
+"vi": "Tùy chỉnh trang, chức năng và giao diện theo thiết bị",
+"th": "ปรับหน้า ฟังก์ชัน และ UI ให้เหมาะกับเครื่องแต่ละรุ่น",
+"ja": "設備ごとにページ・機能・UI をカスタマイズ"
+},
+"透過應用燈號資訊及板端系統狀態，可隨時掌握設備及裝置狀態": {
+"zh-CN": "通过应用灯号信息及板端系统状态，可随时掌握设备及装置状态",
+"en": "Status lights and board status show equipment and device health at a glance",
+"vi": "Đèn trạng thái và thông tin bo mạch giúp nắm tình trạng thiết bị",
+"th": "ไฟสถานะและข้อมูลบอร์ดบอกสถานะอุปกรณ์ได้ทันที",
+"ja": "ランプ表示と基板状態で設備・デバイスの状態を常に把握"
+},
+"可檢視設備裝置發生異常即恢復正常紀錄Log": {
+"zh-CN": "可检视设备装置发生异常及恢复正常的记录 Log",
+"en": "View logs of every fault and recovery",
+"vi": "Xem nhật ký lỗi và phục hồi",
+"th": "ดูบันทึกเหตุผิดปกติและการกลับสู่ปกติ",
+"ja": "異常発生と復旧のログを確認"
+},
+"提供專屬應用程式，例如高頻感測資訊收錄": {
+"zh-CN": "提供专属应用程序，例如高频感测信息收录",
+"en": "Dedicated apps, such as high-frequency sensor capture",
+"vi": "Ứng dụng chuyên dụng, ví dụ thu dữ liệu cảm biến tần số cao",
+"th": "แอปเฉพาะทาง เช่น เก็บข้อมูลเซ็นเซอร์ความถี่สูง",
+"ja": "高周波センサーデータ収録など専用アプリを提供"
+},
+"除了單一產品領域外，在各領域產業也可透過採用TANGRAM SDK 架構整合物聯網生態系，及跨領域不同階層資料串連，發揮最有價值鏈部分。": {
+"zh-CN": "除单一产品领域外，各领域产业也可通过 TANGRAM SDK 架构整合物联网生态系，串联跨领域不同阶层资料，发挥最有价值的链接。",
+"en": "Beyond single products, any industry can use the TANGRAM SDK to join the IoT ecosystem and link data across domains and layers for maximum value.",
+"vi": "Ngoài sản phẩm đơn lẻ, mọi ngành có thể dùng TANGRAM SDK để tích hợp hệ sinh thái IoT, liên kết dữ liệu đa tầng.",
+"th": "นอกจากผลิตภัณฑ์เดี่ยว ทุกอุตสาหกรรมใช้ TANGRAM SDK เชื่อมระบบนิเวศ IoT และข้อมูลข้ามโดเมนได้",
+"ja": "単一製品にとどまらず、TANGRAM SDK で各業界が IoT エコシステムに参加し、領域・階層を越えてデータを連携できます。"
+},
+"如何新增裝置": {
+"zh-CN": "如何新增装置",
+"en": "How to add a device",
+"vi": "Cách thêm thiết bị",
+"th": "วิธีเพิ่มอุปกรณ์",
+"ja": "デバイスの追加方法"
+},
+"Tangram系統安裝完成後需下載 Tangram IIoT APP始可使用。(點擊下方連結可下載Tangram IIoT APP)": {
+"zh-CN": "Tangram 系统安装完成后需下载 Tangram IIoT APP 才能使用。（点击下方链接下载 Tangram IIoT APP）",
+"en": "After installing the Tangram system, download the Tangram IIoT app to use it (links below).",
+"vi": "Sau khi lắp hệ thống Tangram, tải ứng dụng Tangram IIoT để sử dụng (liên kết bên dưới).",
+"th": "หลังติดตั้งระบบ Tangram ให้ดาวน์โหลดแอป Tangram IIoT เพื่อใช้งาน (ลิงก์ด้านล่าง)",
+"ja": "Tangram システム設置後、Tangram IIoT アプリをダウンロードしてご利用ください（下のリンク）。"
+},
+"進入APP後需先選取資訊並登入帳號。": {
+"zh-CN": "进入 APP 后需先选取信息并登录账号。",
+"en": "Open the app, choose your info and sign in.",
+"vi": "Mở ứng dụng, chọn thông tin và đăng nhập.",
+"th": "เปิดแอป เลือกข้อมูลแล้วเข้าสู่ระบบ",
+"ja": "アプリを開き、情報を選んでログイン。"
+},
+"點選下方TANGRAM圖示。": {
+"zh-CN": "点选下方 TANGRAM 图标。",
+"en": "Tap the TANGRAM icon at the bottom.",
+"vi": "Nhấn biểu tượng TANGRAM ở dưới.",
+"th": "แตะไอคอน TANGRAM ด้านล่าง",
+"ja": "下部の TANGRAM アイコンをタップ。"
+},
+"選取DEVICE並點選右上方+號。": {
+"zh-CN": "选取 DEVICE 并点选右上方 + 号。",
+"en": "Select DEVICE and tap + at the top right.",
+"vi": "Chọn DEVICE và nhấn + ở góc trên phải.",
+"th": "เลือก DEVICE แล้วแตะ + มุมขวาบน",
+"ja": "DEVICE を選び、右上の＋をタップ。"
+},
+"加入方式有三:": {
+"zh-CN": "加入方式有三：",
+"en": "Three ways to add:",
+"vi": "Có ba cách thêm:",
+"th": "เพิ่มได้ 3 วิธี:",
+"ja": "追加方法は 3 通り："
+},
+"1.檢測:使用藍芽掃描附近裝置點選加入": {
+"zh-CN": "1. 检测：使用蓝牙扫描附近装置点选加入",
+"en": "1. Scan: find nearby devices via Bluetooth and tap to add",
+"vi": "1. Quét: tìm thiết bị gần qua Bluetooth rồi thêm",
+"th": "1. สแกน: ค้นหาอุปกรณ์ใกล้เคียงผ่านบลูทูธแล้วแตะเพิ่ม",
+"ja": "1. 検出：Bluetooth で近くのデバイスを検索して追加"
+},
+"2.輸入:裝置tangram_id加入": {
+"zh-CN": "2. 输入：输入装置 tangram_id 加入",
+"en": "2. Enter: type the device's tangram_id",
+"vi": "2. Nhập: nhập tangram_id của thiết bị",
+"th": "2. ป้อน: พิมพ์ tangram_id ของอุปกรณ์",
+"ja": "2. 入力：デバイスの tangram_id を入力"
+},
+"3.二維碼:掃描設備QR code加入": {
+"zh-CN": "3. 二维码：扫描设备 QR code 加入",
+"en": "3. QR code: scan the device's QR code",
+"vi": "3. Mã QR: quét mã QR của thiết bị",
+"th": "3. QR code: สแกน QR ของอุปกรณ์",
+"ja": "3. QR コード：デバイスの QR コードを読取り"
+},
+"IOS版": {
+"zh-CN": "iOS 版",
+"en": "iOS",
+"vi": "iOS",
+"th": "iOS",
+"ja": "iOS 版"
+},
+"Android 版": {
+"zh-CN": "Android 版",
+"en": "Android",
+"vi": "Android",
+"th": "Android",
+"ja": "Android 版"
+},
+"如何新增機台": {
+"zh-CN": "如何新增机台",
+"en": "How to add a machine",
+"vi": "Cách thêm máy",
+"th": "วิธีเพิ่มเครื่องจักร",
+"ja": "機械の追加方法"
+},
+"選取MACHINE並點選右上方+號。": {
+"zh-CN": "选取 MACHINE 并点选右上方 + 号。",
+"en": "Select MACHINE and tap + at the top right.",
+"vi": "Chọn MACHINE và nhấn + ở góc trên phải.",
+"th": "เลือก MACHINE แล้วแตะ + มุมขวาบน",
+"ja": "MACHINE を選び、右上の＋をタップ。"
+},
+"(此功能為同一機台內有複數裝置，可依機台分類，方便查看)": {
+"zh-CN": "（此功能用于同一机台内有多个装置时，可依机台分类，方便查看）",
+"en": "(Group several devices on one machine for easier viewing.)",
+"vi": "(Gom nhiều thiết bị trên cùng một máy để dễ xem.)",
+"th": "(จัดกลุ่มอุปกรณ์หลายตัวในเครื่องเดียวกันเพื่อดูง่าย)",
+"ja": "（同じ機械の複数デバイスをまとめて表示できます）"
+},
+"程序:": {
+"zh-CN": "程序：",
+"en": "Steps:",
+"vi": "Các bước:",
+"th": "ขั้นตอน:",
+"ja": "手順："
+},
+"1.挑選照片、輸入名稱": {
+"zh-CN": "1. 挑选照片、输入名称",
+"en": "1. Choose a photo and enter a name",
+"vi": "1. Chọn ảnh, nhập tên",
+"th": "1. เลือกรูปและตั้งชื่อ",
+"ja": "1. 写真を選び名前を入力"
+},
+"2.將已加入裝置拖拉到已配置區": {
+"zh-CN": "2. 将已加入装置拖拉到已配置区",
+"en": "2. Drag added devices into the assigned area",
+"vi": "2. Kéo thiết bị đã thêm vào vùng cấu hình",
+"th": "2. ลากอุปกรณ์ที่เพิ่มแล้วไปยังพื้นที่กำหนด",
+"ja": "2. 追加済みデバイスを配置エリアへドラッグ"
+},
+"3.確認": {
+"zh-CN": "3. 确认",
+"en": "3. Confirm",
+"vi": "3. Xác nhận",
+"th": "3. ยืนยัน",
+"ja": "3. 確認"
+},
+"IOS 版": {
+"zh-CN": "iOS 版",
+"en": "iOS",
+"vi": "iOS",
+"th": "iOS",
+"ja": "iOS 版"
+},
+"如何新增廠區": {
+"zh-CN": "如何新增厂区",
+"en": "How to add a plant area",
+"vi": "Cách thêm khu nhà máy",
+"th": "วิธีเพิ่มพื้นที่โรงงาน",
+"ja": "工場エリアの追加方法"
+},
+"選取FACTORY並點選右上方+號。": {
+"zh-CN": "选取 FACTORY 并点选右上方 + 号。",
+"en": "Select FACTORY and tap + at the top right.",
+"vi": "Chọn FACTORY và nhấn + ở góc trên phải.",
+"th": "เลือก FACTORY แล้วแตะ + มุมขวาบน",
+"ja": "FACTORY を選び、右上の＋をタップ。"
+},
+"(此功能為同一廠區內有複數機台，可建置分類多個廠區方便查看)": {
+"zh-CN": "（此功能用于同一厂区内有多个机台时，可建立多个厂区分类方便查看）",
+"en": "(Group machines by plant area; create as many areas as you need.)",
+"vi": "(Gom máy theo khu nhà máy; tạo nhiều khu tùy nhu cầu.)",
+"th": "(จัดกลุ่มเครื่องจักรตามพื้นที่โรงงาน สร้างได้หลายพื้นที่)",
+"ja": "（同じ工場の複数機械をエリアごとに分類できます）"
+},
+"2.將已加入機台拖拉到已配置區": {
+"zh-CN": "2. 将已加入机台拖拉到已配置区",
+"en": "2. Drag added machines into the assigned area",
+"vi": "2. Kéo máy đã thêm vào vùng cấu hình",
+"th": "2. ลากเครื่องที่เพิ่มแล้วไปยังพื้นที่กำหนด",
+"ja": "2. 追加済み機械を配置エリアへドラッグ"
+},
+"如何查詢感測器歷史資料": {
+"zh-CN": "如何查询传感器历史数据",
+"en": "How to view sensor history",
+"vi": "Cách xem lịch sử cảm biến",
+"th": "วิธีดูประวัติเซ็นเซอร์",
+"ja": "センサー履歴の照会方法"
+},
+"欲從手機APP查看感測器歷史資料可參考。": {
+"zh-CN": "欲通过手机 APP 查看传感器历史数据可参考本文。",
+"en": "How to view sensor history in the mobile app.",
+"vi": "Hướng dẫn xem lịch sử cảm biến trên ứng dụng.",
+"th": "วิธีดูประวัติเซ็นเซอร์ในแอปมือถือ",
+"ja": "スマホアプリでセンサー履歴を見る方法です。"
+},
+"主畫面": {
+"zh-CN": "主画面",
+"en": "Home screen",
+"vi": "Màn hình chính",
+"th": "หน้าหลัก",
+"ja": "メイン画面"
+},
+"APP端進入主畫面之後可選擇雲端歷史或是設備歷史。": {
+"zh-CN": "APP 进入主画面后可选择云端历史或设备历史。",
+"en": "From the home screen, choose Cloud history or Device history.",
+"vi": "Từ màn hình chính, chọn Lịch sử đám mây hoặc Lịch sử thiết bị.",
+"th": "จากหน้าหลัก เลือกประวัติบนคลาวด์หรือประวัติอุปกรณ์",
+"ja": "メイン画面でクラウド履歴かデバイス履歴を選択。"
+},
+"設備歷史": {
+"zh-CN": "设备历史",
+"en": "Device history",
+"vi": "Lịch sử thiết bị",
+"th": "ประวัติอุปกรณ์",
+"ja": "デバイス履歴"
+},
+"選用設備歷史需在近端連接裝置(使用藍芽連線)，選取感測器後選擇紀錄(最近的資料筆數)始可查看(同一感測器近端資料僅能查看一次)。": {
+"zh-CN": "选用设备历史需在近端以蓝牙连接装置，选取传感器后选择记录（最近的数据笔数）即可查看（同一传感器近端数据仅能查看一次）。",
+"en": "Device history needs a nearby Bluetooth connection: pick a sensor, then the number of recent records (local data can be viewed once per sensor).",
+"vi": "Lịch sử thiết bị cần kết nối Bluetooth gần: chọn cảm biến rồi số bản ghi gần nhất (dữ liệu cục bộ chỉ xem được một lần).",
+"th": "ประวัติอุปกรณ์ต้องเชื่อมบลูทูธใกล้ ๆ เลือกเซ็นเซอร์และจำนวนข้อมูลล่าสุด (ดูข้อมูลในเครื่องได้ครั้งเดียว)",
+"ja": "デバイス履歴は近距離の Bluetooth 接続が必要。センサーと最新件数を選んで表示（ローカルデータは各センサー 1 回のみ）。"
+},
+"雲端歷史": {
+"zh-CN": "云端历史",
+"en": "Cloud history",
+"vi": "Lịch sử đám mây",
+"th": "ประวัติบนคลาวด์",
+"ja": "クラウド履歴"
+},
+"選擇感測器、起訖時間及數據間隔時間即可以折線圖表示。(顯示數據為設定開始時間算起共10000筆資料)": {
+"zh-CN": "选择传感器、起讫时间及数据间隔即可以折线图显示（显示设定开始时间起共 10000 笔数据）。",
+"en": "Choose a sensor, time range and interval to see a line chart (10,000 points from the start time).",
+"vi": "Chọn cảm biến, khoảng thời gian và bước dữ liệu để xem biểu đồ (10.000 điểm từ thời điểm bắt đầu).",
+"th": "เลือกเซ็นเซอร์ ช่วงเวลา และระยะห่างข้อมูล เพื่อดูกราฟเส้น (10,000 จุดนับจากเวลาเริ่ม)",
+"ja": "センサー・期間・間隔を選ぶと折れ線グラフで表示（開始時刻から 10,000 件）。"
+},
+"如何更新韌體": {
+"zh-CN": "如何更新固件",
+"en": "How to update firmware",
+"vi": "Cách cập nhật firmware",
+"th": "วิธีอัปเดตเฟิร์มแวร์",
+"ja": "ファームウェアの更新方法"
+},
+"快速方便進行韌體或演算法更新裝置": {
+"zh-CN": "快速方便地进行固件或算法更新",
+"en": "Update firmware or algorithms quickly and easily",
+"vi": "Cập nhật firmware hoặc thuật toán nhanh chóng",
+"th": "อัปเดตเฟิร์มแวร์หรืออัลกอริทึมได้รวดเร็ว",
+"ja": "ファームウェアやアルゴリズムを手軽に更新"
+},
+"1.平台設定更新資訊。": {
+"zh-CN": "1. 平台设定更新信息。",
+"en": "1. Set the update on the platform.",
+"vi": "1. Thiết lập bản cập nhật trên nền tảng.",
+"th": "1. ตั้งค่าการอัปเดตบนแพลตฟอร์ม",
+"ja": "1. プラットフォームで更新を設定。"
+},
+"2.OTA 技術方式無線更新升級裝置 。": {
+"zh-CN": "2. 以 OTA 技术无线更新升级装置。",
+"en": "2. Update the device wirelessly via OTA.",
+"vi": "2. Cập nhật không dây qua OTA.",
+"th": "2. อัปเดตอุปกรณ์แบบไร้สายผ่าน OTA",
+"ja": "2. OTA で無線アップデート。"
+},
+"韌體更新": {
+"zh-CN": "固件更新",
+"en": "Firmware update",
+"vi": "Cập nhật firmware",
+"th": "อัปเดตเฟิร์มแวร์",
+"ja": "ファームウェア更新"
+},
+"進入裝置後選取韌體更新。": {
+"zh-CN": "进入装置后选取固件更新。",
+"en": "Open the device and select Firmware update.",
+"vi": "Vào thiết bị và chọn Cập nhật firmware.",
+"th": "เข้าอุปกรณ์แล้วเลือกอัปเดตเฟิร์มแวร์",
+"ja": "デバイスを開き「ファームウェア更新」を選択。"
+},
+"實施更新": {
+"zh-CN": "实施更新",
+"en": "Run the update",
+"vi": "Thực hiện cập nhật",
+"th": "ดำเนินการอัปเดต",
+"ja": "更新の実行"
+},
+"更新時須至裝置旁以藍芽連線，連線後須先檢查韌體版本，並開啟Wi-Fi，如需認證點擊通過即可。": {
+"zh-CN": "更新时须在装置旁以蓝牙连接，连接后先检查固件版本，并开启 Wi-Fi，如需认证点击通过即可。",
+"en": "Stay near the device and connect via Bluetooth, check the firmware version, turn on Wi-Fi and approve any prompt.",
+"vi": "Ở gần thiết bị, kết nối Bluetooth, kiểm tra phiên bản firmware, bật Wi-Fi và xác nhận nếu được hỏi.",
+"th": "อยู่ใกล้อุปกรณ์และเชื่อมบลูทูธ ตรวจเวอร์ชันเฟิร์มแวร์ เปิด Wi-Fi และยืนยันหากมีการขอ",
+"ja": "デバイスのそばで Bluetooth 接続し、バージョンを確認して Wi-Fi をオン。認証を求められたら許可。"
+},
+"設定網路連線方式": {
+"zh-CN": "设定网络连接方式",
+"en": "Network connection settings",
+"vi": "Cài đặt kết nối mạng",
+"th": "การตั้งค่าเครือข่าย",
+"ja": "ネットワーク接続の設定"
+},
+"欲使感測器資料上傳雲端平台需先設定網路連線方式並確實連線始可上傳。": {
+"zh-CN": "欲使传感器数据上传云端平台，需先设定网络连接方式并确实连线。",
+"en": "To upload sensor data to the cloud, set up and connect a network first.",
+"vi": "Để tải dữ liệu lên đám mây, cần thiết lập và kết nối mạng trước.",
+"th": "ต้องตั้งค่าและเชื่อมเครือข่ายก่อนจึงจะส่งข้อมูลขึ้นคลาวด์ได้",
+"ja": "センサーデータをクラウドへ送るには、先にネットワークを設定・接続します。"
+},
+"選取Wi-Fi/NB-IoT功能進入設定。": {
+"zh-CN": "选取 Wi-Fi/NB-IoT 功能进入设定。",
+"en": "Select Wi-Fi/NB-IoT to open settings.",
+"vi": "Chọn Wi-Fi/NB-IoT để vào cài đặt.",
+"th": "เลือก Wi-Fi/NB-IoT เพื่อเข้าการตั้งค่า",
+"ja": "Wi-Fi/NB-IoT を選んで設定へ。"
+},
+"選擇連線方式": {
+"zh-CN": "选择连接方式",
+"en": "Choose a connection",
+"vi": "Chọn kiểu kết nối",
+"th": "เลือกวิธีเชื่อมต่อ",
+"ja": "接続方式を選択"
+},
+"可選用Wi-Fi模式(須確實輸入Wi-Fi名稱及密碼)或NB-IoT模式(需插入SIM卡)，設定完成後須待數秒即可連線。": {
+"zh-CN": "可选用 Wi-Fi 模式（须正确输入 Wi-Fi 名称及密码）或 NB-IoT 模式（需插入 SIM 卡），设定完成后稍候数秒即可连线。",
+"en": "Use Wi-Fi (enter the network name and password) or NB-IoT (insert a SIM card); it connects within seconds.",
+"vi": "Dùng Wi-Fi (nhập tên mạng và mật khẩu) hoặc NB-IoT (lắp SIM); kết nối trong vài giây.",
+"th": "ใช้ Wi-Fi (ใส่ชื่อและรหัสผ่าน) หรือ NB-IoT (ใส่ซิม) เชื่อมต่อภายในไม่กี่วินาที",
+"ja": "Wi-Fi（SSID とパスワードを入力）または NB-IoT（SIM を挿入）を選び、数秒で接続。"
+},
+"設定完成": {
+"zh-CN": "设定完成",
+"en": "Done",
+"vi": "Hoàn tất",
+"th": "เสร็จสิ้น",
+"ja": "設定完了"
+},
+"設定完成後可至自定義葉面確認是否成功連線。": {
+"zh-CN": "设定完成后可至自定义页面确认是否成功连线。",
+"en": "Check the connection on your custom page.",
+"vi": "Kiểm tra kết nối trên trang tùy chỉnh.",
+"th": "ตรวจการเชื่อมต่อในหน้าที่กำหนดเอง",
+"ja": "カスタムページで接続を確認できます。"
+},
+"如何進行感測器高速資料擷取": {
+"zh-CN": "如何进行传感器高速数据采集",
+"en": "High-speed sensor data capture",
+"vi": "Thu dữ liệu cảm biến tốc độ cao",
+"th": "การเก็บข้อมูลเซ็นเซอร์ความเร็วสูง",
+"ja": "センサー高速データ収集の方法"
+},
+"可於設定條件內實施高速資料擷取。": {
+"zh-CN": "可在设定条件内实施高速数据采集。",
+"en": "Capture high-speed data under set conditions.",
+"vi": "Thu dữ liệu tốc độ cao theo điều kiện đặt sẵn.",
+"th": "เก็บข้อมูลความเร็วสูงตามเงื่อนไขที่ตั้งไว้",
+"ja": "設定条件で高速データを収集できます。"
+},
+"選取紀錄數據並進入專家模式。": {
+"zh-CN": "选取记录数据并进入专家模式。",
+"en": "Select Record data and enter Expert mode.",
+"vi": "Chọn Ghi dữ liệu và vào Chế độ chuyên gia.",
+"th": "เลือกบันทึกข้อมูลแล้วเข้าโหมดผู้เชี่ยวชาญ",
+"ja": "「データ記録」を選びエキスパートモードへ。"
+},
+"選擇感測器及設定測試秒數、採樣率，紀錄完成需下載該檔案方能使用。": {
+"zh-CN": "选择传感器并设定测试秒数、采样率，记录完成后需下载文件方能使用。",
+"en": "Pick a sensor, set duration and sampling rate; download the file when recording finishes.",
+"vi": "Chọn cảm biến, đặt thời gian và tần số lấy mẫu; tải tệp khi ghi xong.",
+"th": "เลือกเซ็นเซอร์ ตั้งเวลาและอัตราสุ่ม เมื่อบันทึกเสร็จให้ดาวน์โหลดไฟล์",
+"ja": "センサー・秒数・サンプリングレートを設定し、記録後にファイルをダウンロード。"
+},
+"下載後的檔案儲存在TANGRAM文件中。": {
+"zh-CN": "下载后的文件储存在 TANGRAM 文件中。",
+"en": "Downloaded files are saved in TANGRAM Files.",
+"vi": "Tệp tải về lưu trong TANGRAM Files.",
+"th": "ไฟล์ที่ดาวน์โหลดเก็บไว้ใน TANGRAM Files",
+"ja": "ダウンロードしたファイルは TANGRAM ファイルに保存。"
+},
+"點擊檔案即可進入操作。": {
+"zh-CN": "点击文件即可进入操作。",
+"en": "Tap a file to open it.",
+"vi": "Nhấn vào tệp để mở.",
+"th": "แตะไฟล์เพื่อเปิด",
+"ja": "ファイルをタップして操作。"
+},
+"如何進行感測器資料的訊號處理": {
+"zh-CN": "如何进行传感器数据的信号处理",
+"en": "Signal processing of sensor data",
+"vi": "Xử lý tín hiệu dữ liệu cảm biến",
+"th": "การประมวลผลสัญญาณข้อมูลเซ็นเซอร์",
+"ja": "センサーデータの信号処理"
+},
+"下載感測器資料須做特殊處理時可參考。": {
+"zh-CN": "下载的传感器数据需特殊处理时可参考本文。",
+"en": "For downloaded data that needs special processing.",
+"vi": "Dành cho dữ liệu tải về cần xử lý đặc biệt.",
+"th": "สำหรับข้อมูลที่ดาวน์โหลดซึ่งต้องประมวลผลพิเศษ",
+"ja": "ダウンロードデータに特殊処理が必要な場合の手順です。"
+},
+"下載資料後點擊TANGRAM文件功能。": {
+"zh-CN": "下载数据后点击 TANGRAM 文件功能。",
+"en": "After downloading, open TANGRAM Files.",
+"vi": "Sau khi tải, mở TANGRAM Files.",
+"th": "หลังดาวน์โหลด เปิด TANGRAM Files",
+"ja": "ダウンロード後、TANGRAM ファイルを開く。"
+},
+"點擊文件選取訊號工具箱。": {
+"zh-CN": "点击文件并选取信号工具箱。",
+"en": "Tap the file and choose Signal toolbox.",
+"vi": "Nhấn tệp và chọn Hộp công cụ tín hiệu.",
+"th": "แตะไฟล์แล้วเลือกกล่องเครื่องมือสัญญาณ",
+"ja": "ファイルを選び「信号ツールボックス」へ。"
+},
+"點擊右上方+號即會出現可處理訊號方式。": {
+"zh-CN": "点击右上方 + 号即会出现可处理信号的方式。",
+"en": "Tap + at the top right to see processing options.",
+"vi": "Nhấn + ở góc trên phải để xem cách xử lý.",
+"th": "แตะ + มุมขวาบนเพื่อดูวิธีประมวลผล",
+"ja": "右上の＋で処理方法が表示されます。"
+},
+"設定完成後點擊下方執行鍵即可。": {
+"zh-CN": "设定完成后点击下方执行键即可。",
+"en": "When set, tap Run at the bottom.",
+"vi": "Thiết lập xong, nhấn Chạy ở dưới.",
+"th": "ตั้งค่าเสร็จแล้วแตะเรียกใช้ด้านล่าง",
+"ja": "設定後、下の実行ボタンをタップ。"
+},
+"如何進行感測器資料的FFT運算": {
+"zh-CN": "如何进行传感器数据的 FFT 运算",
+"en": "FFT analysis of sensor data",
+"vi": "Phân tích FFT dữ liệu cảm biến",
+"th": "การคำนวณ FFT ของข้อมูลเซ็นเซอร์",
+"ja": "センサーデータの FFT 演算"
+},
+"可將感測器資料以APP進行FFT運算。": {
+"zh-CN": "可通过 APP 对传感器数据进行 FFT 运算。",
+"en": "Run FFT on sensor data in the app.",
+"vi": "Chạy FFT dữ liệu cảm biến trong ứng dụng.",
+"th": "คำนวณ FFT ข้อมูลเซ็นเซอร์ในแอป",
+"ja": "アプリでセンサーデータの FFT を実行。"
+},
+"點擊結果。": {
+"zh-CN": "点击结果。",
+"en": "Tap Results.",
+"vi": "Nhấn Kết quả.",
+"th": "แตะผลลัพธ์",
+"ja": "「結果」をタップ。"
+},
+"點擊分析。": {
+"zh-CN": "点击分析。",
+"en": "Tap Analyse.",
+"vi": "Nhấn Phân tích.",
+"th": "แตะวิเคราะห์",
+"ja": "「分析」をタップ。"
+},
+"可依需求自行選取需轉換方式，最後點擊執行即可。": {
+"zh-CN": "可依需求自行选取转换方式，最后点击执行即可。",
+"en": "Choose the transform you need, then tap Run.",
+"vi": "Chọn phép biến đổi cần dùng rồi nhấn Chạy.",
+"th": "เลือกวิธีแปลงที่ต้องการแล้วแตะเรียกใช้",
+"ja": "必要な変換方式を選び、実行をタップ。"
+},
+"執行後顯示如圖。": {
+"zh-CN": "执行后显示如图。",
+"en": "The result looks like this.",
+"vi": "Kết quả hiển thị như hình.",
+"th": "ผลลัพธ์แสดงดังภาพ",
+"ja": "実行結果は図のとおりです。"
+},
+"振動計的功能使用": {
+"zh-CN": "振动计的功能使用",
+"en": "Using the vibration meter",
+"vi": "Sử dụng máy đo rung",
+"th": "การใช้งานเครื่องวัดการสั่นสะเทือน",
+"ja": "振動計の使い方"
+},
+"可將振動數據化。": {
+"zh-CN": "可将振动数据化。",
+"en": "Turn vibration into data.",
+"vi": "Số hóa dữ liệu rung.",
+"th": "แปลงการสั่นเป็นข้อมูล",
+"ja": "振動をデータ化します。"
+},
+"開啟APP選取裝置後點擊振動計功能。(需Tangram主機有振動計感測器才可使用)": {
+"zh-CN": "开启 APP 选取装置后点击振动计功能。（需 Tangram 主机有振动传感器才可使用）",
+"en": "Open the app, select a device and tap Vibration meter (requires a Tangram unit with a vibration sensor).",
+"vi": "Mở ứng dụng, chọn thiết bị và nhấn Máy đo rung (cần thiết bị Tangram có cảm biến rung).",
+"th": "เปิดแอป เลือกอุปกรณ์ แล้วแตะเครื่องวัดการสั่น (ต้องมีเซ็นเซอร์การสั่นในเครื่อง Tangram)",
+"ja": "アプリでデバイスを選び振動計をタップ（振動センサー搭載の Tangram 本体が必要）。"
+},
+"可依據使用者需求自行設定顯示方式。": {
+"zh-CN": "可依使用者需求自行设定显示方式。",
+"en": "Choose how data is displayed.",
+"vi": "Tùy chỉnh cách hiển thị.",
+"th": "ตั้งค่าการแสดงผลตามต้องการ",
+"ja": "表示方法は自由に設定できます。"
+},
+"開始後畫面如圖。": {
+"zh-CN": "开始后画面如图。",
+"en": "Once started, the screen looks like this.",
+"vi": "Màn hình khi bắt đầu như hình.",
+"th": "เมื่อเริ่มแล้วหน้าจอเป็นดังภาพ",
+"ja": "開始後の画面は図のとおりです。"
+},
+"如何綁定專案": {
+"zh-CN": "如何绑定项目",
+"en": "How to bind a project",
+"vi": "Cách liên kết dự án",
+"th": "วิธีผูกโปรเจกต์",
+"ja": "プロジェクトのバインド方法"
+},
+"裝置安裝完成後，需綁定專案始可使用。": {
+"zh-CN": "装置安装完成后，需绑定项目才能使用。",
+"en": "After installing a device, bind it to a project before use.",
+"vi": "Sau khi lắp thiết bị, cần liên kết dự án để sử dụng.",
+"th": "หลังติดตั้งอุปกรณ์ ต้องผูกโปรเจกต์ก่อนใช้งาน",
+"ja": "設置後、プロジェクトにバインドすると使用できます。"
+},
+"開啟APP Vendor版並登入帳號，選取Binding Settings功能。(目前僅Android系統能下載此版本)": {
+"zh-CN": "开启 APP Vendor 版并登录账号，选取 Binding Settings 功能。（目前仅 Android 系统可下载此版本）",
+"en": "Open the Vendor app, sign in and choose Binding Settings (Android only for now).",
+"vi": "Mở ứng dụng Vendor, đăng nhập và chọn Binding Settings (hiện chỉ có trên Android).",
+"th": "เปิดแอป Vendor เข้าสู่ระบบ แล้วเลือก Binding Settings (ตอนนี้มีเฉพาะ Android)",
+"ja": "Vendor 版アプリでログインし Binding Settings を選択（現在 Android のみ）。"
+},
+"選取Get Tangram ID功能。": {
+"zh-CN": "选取 Get Tangram ID 功能。",
+"en": "Select Get Tangram ID.",
+"vi": "Chọn Get Tangram ID.",
+"th": "เลือก Get Tangram ID",
+"ja": "Get Tangram ID を選択。"
+},
+"選取產品。": {
+"zh-CN": "选取产品。",
+"en": "Select the product.",
+"vi": "Chọn sản phẩm.",
+"th": "เลือกสินค้า",
+"ja": "製品を選択。"
+},
+"選取欲綁定專案。": {
+"zh-CN": "选取欲绑定的项目。",
+"en": "Select the project to bind.",
+"vi": "Chọn dự án cần liên kết.",
+"th": "เลือกโปรเจกต์ที่ต้องการผูก",
+"ja": "バインドするプロジェクトを選択。"
+},
+"選取欲綁定Tangram 主機MAC ID。(需開啟藍芽才能連線綁定)": {
+"zh-CN": "选取欲绑定的 Tangram 主机 MAC ID。（需开启蓝牙才能连线绑定）",
+"en": "Select the Tangram unit's MAC ID (Bluetooth must be on).",
+"vi": "Chọn MAC ID của thiết bị Tangram (cần bật Bluetooth).",
+"th": "เลือก MAC ID ของเครื่อง Tangram (ต้องเปิดบลูทูธ)",
+"ja": "バインドする Tangram 本体の MAC ID を選択（Bluetooth をオン）。"
+},
+"輸入貴司欲安裝我司感測器並販售的產品-序號 (若無則輸入我司感測器序號)並綁定。": {
+"zh-CN": "输入贵司欲安装我司传感器并贩售的产品序号（若无则输入我司传感器序号）并绑定。",
+"en": "Enter the serial number of your product fitted with our sensor (or our sensor's serial) and bind.",
+"vi": "Nhập số sê-ri sản phẩm của bạn có gắn cảm biến (hoặc số sê-ri cảm biến) và liên kết.",
+"th": "ใส่หมายเลขซีเรียลของสินค้าที่ติดเซ็นเซอร์ของเรา (หรือของเซ็นเซอร์) แล้วผูก",
+"ja": "当社センサーを搭載する貴社製品のシリアル番号（なければセンサーの番号）を入力してバインド。"
+},
+"完成綁定後即可使用裝置。": {
+"zh-CN": "完成绑定后即可使用装置。",
+"en": "Once bound, the device is ready.",
+"vi": "Liên kết xong là dùng được.",
+"th": "ผูกเสร็จแล้วใช้งานได้ทันที",
+"ja": "バインド完了後、デバイスを使用できます。"
+},
+"如何重新綁定專案": {
+"zh-CN": "如何重新绑定项目",
+"en": "How to re-bind a project",
+"vi": "Cách liên kết lại dự án",
+"th": "วิธีผูกโปรเจกต์ใหม่",
+"ja": "プロジェクトの再バインド方法"
+},
+"當感測器增加或減少以及需要更換專案綁定時使用。(需在近端以藍芽方式連線)": {
+"zh-CN": "当传感器增减或需更换项目绑定时使用。（需在近端以蓝牙连接）",
+"en": "Use when sensors are added or removed, or the project changes (nearby Bluetooth required).",
+"vi": "Dùng khi thêm/bớt cảm biến hoặc đổi dự án (cần Bluetooth gần).",
+"th": "ใช้เมื่อเพิ่มหรือลดเซ็นเซอร์ หรือเปลี่ยนโปรเจกต์ (ต้องเชื่อมบลูทูธใกล้ ๆ)",
+"ja": "センサーの増減やプロジェクト変更時に使用（近距離 Bluetooth 必要）。"
+},
+"開啟APP Vendor版並登入帳號，選取Scan Device功能。(目前僅Android系統能下載此版本)": {
+"zh-CN": "开启 APP Vendor 版并登录账号，选取 Scan Device 功能。（目前仅 Android 系统可下载此版本）",
+"en": "Open the Vendor app, sign in and choose Scan Device (Android only for now).",
+"vi": "Mở ứng dụng Vendor, đăng nhập và chọn Scan Device (hiện chỉ có trên Android).",
+"th": "เปิดแอป Vendor เข้าสู่ระบบ แล้วเลือก Scan Device (ตอนนี้มีเฉพาะ Android)",
+"ja": "Vendor 版アプリでログインし Scan Device を選択（現在 Android のみ）。"
+},
+"點選需要重新綁定之Tangram主機。": {
+"zh-CN": "点选需要重新绑定的 Tangram 主机。",
+"en": "Tap the Tangram unit to re-bind.",
+"vi": "Chọn thiết bị Tangram cần liên kết lại.",
+"th": "แตะเครื่อง Tangram ที่ต้องการผูกใหม่",
+"ja": "再バインドする Tangram 本体をタップ。"
+},
+"點選Rebind功能。": {
+"zh-CN": "点选 Rebind 功能。",
+"en": "Tap Rebind.",
+"vi": "Nhấn Rebind.",
+"th": "แตะ Rebind",
+"ja": "Rebind をタップ。"
+},
+"點擊Rebind按鈕。": {
+"zh-CN": "点击 Rebind 按钮。",
+"en": "Press the Rebind button.",
+"vi": "Nhấn nút Rebind.",
+"th": "กดปุ่ม Rebind",
+"ja": "Rebind ボタンを押す。"
+},
+"解除綁定成功後會自動跳至此畫面，可直接選取產品對同一台Tangram主機進行綁定。": {
+"zh-CN": "解除绑定成功后会自动跳至此画面，可直接选取产品对同一台 Tangram 主机进行绑定。",
+"en": "After unbinding, this screen opens automatically; select a product to bind the same unit again.",
+"vi": "Sau khi hủy liên kết, màn hình này tự mở; chọn sản phẩm để liên kết lại.",
+"th": "หลังยกเลิกการผูก หน้าจอนี้จะเปิดเอง เลือกสินค้าเพื่อผูกเครื่องเดิมอีกครั้ง",
+"ja": "解除後この画面に移動し、同じ本体に製品を選んで再バインドできます。"
+},
+"選取欲綁定Tangram 主機MAC ID。": {
+"zh-CN": "选取欲绑定的 Tangram 主机 MAC ID。",
+"en": "Select the Tangram unit's MAC ID.",
+"vi": "Chọn MAC ID của thiết bị Tangram.",
+"th": "เลือก MAC ID ของเครื่อง Tangram",
+"ja": "Tangram 本体の MAC ID を選択。"
+},
+"輸入產品序號並綁定。": {
+"zh-CN": "输入产品序号并绑定。",
+"en": "Enter the product serial number and bind.",
+"vi": "Nhập số sê-ri sản phẩm và liên kết.",
+"th": "ใส่หมายเลขซีเรียลสินค้าแล้วผูก",
+"ja": "製品シリアル番号を入力してバインド。"
+},
+"設定裝置的MQTT 伺服器": {
+"zh-CN": "设定装置的 MQTT 服务器",
+"en": "Setting the device MQTT server",
+"vi": "Cài máy chủ MQTT cho thiết bị",
+"th": "ตั้งค่าเซิร์ฟเวอร์ MQTT ของอุปกรณ์",
+"ja": "デバイスの MQTT サーバー設定"
+},
+"可透過MQTT將收集資訊上傳至私有雲。": {
+"zh-CN": "可通过 MQTT 将收集的信息上传至私有云。",
+"en": "Send collected data to a private cloud via MQTT.",
+"vi": "Gửi dữ liệu lên đám mây riêng qua MQTT.",
+"th": "ส่งข้อมูลไปยังคลาวด์ส่วนตัวผ่าน MQTT",
+"ja": "MQTT で収集データをプライベートクラウドへ送信。"
+},
+"首先確定裝置紅框三資訊。": {
+"zh-CN": "首先确认装置红框中的三项信息。",
+"en": "First check the three items in the red box.",
+"vi": "Trước tiên kiểm tra ba thông tin trong khung đỏ.",
+"th": "ตรวจข้อมูลสามรายการในกรอบสีแดงก่อน",
+"ja": "まず赤枠の 3 項目を確認。"
+},
+"點選Mqtt Settinds圖示進入設定。": {
+"zh-CN": "点选 MQTT Settings 图标进入设定。",
+"en": "Tap the MQTT Settings icon.",
+"vi": "Nhấn biểu tượng MQTT Settings.",
+"th": "แตะไอคอน MQTT Settings",
+"ja": "MQTT Settings アイコンをタップ。"
+},
+"依據MQTT Server端資料進行設定，設定完成後始運作。": {
+"zh-CN": "依据 MQTT Server 端资料进行设定，设定完成后即开始运作。",
+"en": "Enter your MQTT server details; it starts working once saved.",
+"vi": "Nhập thông tin máy chủ MQTT; lưu xong là hoạt động.",
+"th": "กรอกข้อมูลเซิร์ฟเวอร์ MQTT บันทึกแล้วเริ่มทำงาน",
+"ja": "MQTT サーバーの情報を設定すると動作を開始。"
+},
+"建立產品類別": {
+"zh-CN": "建立产品类别",
+"en": "Create a product category",
+"vi": "Tạo danh mục sản phẩm",
+"th": "สร้างหมวดหมู่สินค้า",
+"ja": "製品カテゴリの作成"
+},
+"建立產品類別用以區分產品，方便建立產品。": {
+"zh-CN": "建立产品类别以区分产品，方便建立产品。",
+"en": "Categories organise products and make them easier to create.",
+"vi": "Danh mục giúp phân loại và tạo sản phẩm dễ hơn.",
+"th": "หมวดหมู่ช่วยจัดระเบียบและสร้างสินค้าได้ง่ายขึ้น",
+"ja": "カテゴリで製品を分類し、作成を容易に。"
+},
+"進入平台": {
+"zh-CN": "进入平台",
+"en": "Open the platform",
+"vi": "Vào nền tảng",
+"th": "เข้าแพลตฟอร์ม",
+"ja": "プラットフォームへ"
+},
+"輸入帳號密碼並登入。": {
+"zh-CN": "输入账号密码并登录。",
+"en": "Enter your username and password.",
+"vi": "Nhập tài khoản và mật khẩu.",
+"th": "ใส่ชื่อผู้ใช้และรหัสผ่าน",
+"ja": "ID とパスワードでログイン。"
+},
+"進入頁面": {
+"zh-CN": "进入页面",
+"en": "Open the page",
+"vi": "Vào trang",
+"th": "เข้าหน้า",
+"ja": "ページへ"
+},
+"點選左圖紅框區均可進入新增頁面。": {
+"zh-CN": "点选左图红框区均可进入新增页面。",
+"en": "Click any red-boxed area (left) to open the add page.",
+"vi": "Nhấn vùng khung đỏ (bên trái) để mở trang thêm.",
+"th": "คลิกพื้นที่กรอบแดง (ซ้าย) เพื่อเปิดหน้าเพิ่ม",
+"ja": "左図の赤枠から追加ページへ。"
+},
+"新增產品類別": {
+"zh-CN": "新增产品类别",
+"en": "Add a product category",
+"vi": "Thêm danh mục sản phẩm",
+"th": "เพิ่มหมวดหมู่สินค้า",
+"ja": "製品カテゴリの追加"
+},
+"輸入產品類別資訊並建立。": {
+"zh-CN": "输入产品类别信息并建立。",
+"en": "Enter the category details and create it.",
+"vi": "Nhập thông tin danh mục và tạo.",
+"th": "กรอกข้อมูลหมวดหมู่แล้วสร้าง",
+"ja": "カテゴリ情報を入力して作成。"
+},
+"建立產品": {
+"zh-CN": "建立产品",
+"en": "Create a product",
+"vi": "Tạo sản phẩm",
+"th": "สร้างสินค้า",
+"ja": "製品の作成"
+},
+"建立詳細產品資訊供用戶參考。": {
+"zh-CN": "建立详细产品信息供用户参考。",
+"en": "Add detailed product information for users.",
+"vi": "Thêm thông tin sản phẩm chi tiết.",
+"th": "เพิ่มรายละเอียดสินค้าให้ผู้ใช้",
+"ja": "ユーザー向けに詳細な製品情報を登録。"
+},
+"輸入產品相關資訊並建立。": {
+"zh-CN": "输入产品相关信息并建立。",
+"en": "Enter the product details and create it.",
+"vi": "Nhập thông tin sản phẩm và tạo.",
+"th": "กรอกข้อมูลสินค้าแล้วสร้าง",
+"ja": "製品情報を入力して作成。"
+},
+"新增感測器定義檔": {
+"zh-CN": "新增传感器定义档",
+"en": "Add a sensor definition file",
+"vi": "Thêm tệp định nghĩa cảm biến",
+"th": "เพิ่มไฟล์นิยามเซ็นเซอร์",
+"ja": "センサー定義ファイルの追加"
+},
+"根據Tangram主機所安裝之感測器建立定義檔。": {
+"zh-CN": "根据 Tangram 主机所安装的传感器建立定义档。",
+"en": "Create a definition file for the sensors on the Tangram unit.",
+"vi": "Tạo tệp định nghĩa theo cảm biến lắp trên thiết bị Tangram.",
+"th": "สร้างไฟล์นิยามตามเซ็นเซอร์ที่ติดตั้งในเครื่อง Tangram",
+"ja": "Tangram 本体のセンサーに合わせて定義ファイルを作成。"
+},
+"設定定義檔": {
+"zh-CN": "设定定义档",
+"en": "Configure the file",
+"vi": "Thiết lập tệp",
+"th": "ตั้งค่าไฟล์นิยาม",
+"ja": "定義ファイルの設定"
+},
+"先選取Tangram版號，輸入定義檔名稱並選取外接感測器通訊介面，最後加入感測器資料。": {
+"zh-CN": "先选取 Tangram 版号，输入定义档名称并选取外接传感器通讯接口，最后加入传感器资料。",
+"en": "Choose the Tangram version, name the file, select the external sensor interface, then add the sensor data.",
+"vi": "Chọn phiên bản Tangram, đặt tên tệp, chọn giao tiếp cảm biến ngoài và thêm dữ liệu cảm biến.",
+"th": "เลือกเวอร์ชัน Tangram ตั้งชื่อไฟล์ เลือกอินเทอร์เฟซเซ็นเซอร์ภายนอก แล้วเพิ่มข้อมูลเซ็นเซอร์",
+"ja": "Tangram のバージョンを選び、名前と外部センサーの通信方式を設定し、センサー情報を追加。"
+},
+"編輯資料": {
+"zh-CN": "编辑资料",
+"en": "Edit details",
+"vi": "Chỉnh sửa",
+"th": "แก้ไขข้อมูล",
+"ja": "データの編集"
+},
+"依需求編輯感測器附屬資料並儲存。": {
+"zh-CN": "依需求编辑传感器附属资料并储存。",
+"en": "Edit the sensor details as needed and save.",
+"vi": "Chỉnh sửa thông tin cảm biến và lưu.",
+"th": "แก้ไขข้อมูลเซ็นเซอร์ตามต้องการแล้วบันทึก",
+"ja": "必要に応じて編集し保存。"
+},
+"建立專案": {
+"zh-CN": "建立项目",
+"en": "Create a project",
+"vi": "Tạo dự án",
+"th": "สร้างโปรเจกต์",
+"ja": "プロジェクトの作成"
+},
+"綁定Tangram須建立對應的專案，建立後也方便查看資料。": {
+"zh-CN": "绑定 Tangram 须建立对应项目，建立后也方便查看资料。",
+"en": "Binding a Tangram unit needs a project, which also makes data easier to view.",
+"vi": "Liên kết Tangram cần một dự án, giúp xem dữ liệu dễ hơn.",
+"th": "การผูก Tangram ต้องมีโปรเจกต์ ซึ่งช่วยให้ดูข้อมูลง่ายขึ้น",
+"ja": "Tangram のバインドにはプロジェクトが必要で、データ確認も容易に。"
+},
+"選取產品及感測器定義檔後輸入專案名稱及相關資料即可。": {
+"zh-CN": "选取产品及传感器定义档后输入项目名称及相关资料即可。",
+"en": "Select a product and definition file, then enter the project name and details.",
+"vi": "Chọn sản phẩm và tệp định nghĩa, nhập tên dự án và thông tin.",
+"th": "เลือกสินค้าและไฟล์นิยาม แล้วใส่ชื่อโปรเจกต์และรายละเอียด",
+"ja": "製品と定義ファイルを選び、プロジェクト名などを入力。"
+},
+"設置告警": {
+"zh-CN": "设置告警",
+"en": "Alarm settings",
+"vi": "Cài đặt cảnh báo",
+"th": "ตั้งค่าการแจ้งเตือน",
+"ja": "アラーム設定"
+},
+"可依據使用者需求自行設置告警閥值。": {
+"zh-CN": "可依使用者需求自行设定告警阈值。",
+"en": "Set alarm thresholds to suit your needs.",
+"vi": "Đặt ngưỡng cảnh báo theo nhu cầu.",
+"th": "ตั้งเกณฑ์แจ้งเตือนตามความต้องการ",
+"ja": "必要に応じてアラームのしきい値を設定。"
+},
+"設定告警規則": {
+"zh-CN": "设定告警规则",
+"en": "Set alarm rules",
+"vi": "Thiết lập quy tắc cảnh báo",
+"th": "ตั้งกฎการแจ้งเตือน",
+"ja": "アラームルールの設定"
+},
+"可依使用者需求自行設定。": {
+"zh-CN": "可依使用者需求自行设定。",
+"en": "Configure as you need.",
+"vi": "Tùy chỉnh theo nhu cầu.",
+"th": "ตั้งค่าได้ตามต้องการ",
+"ja": "必要に応じて設定。"
+},
+"查詢感測器資料": {
+"zh-CN": "查询传感器数据",
+"en": "Query sensor data",
+"vi": "Tra cứu dữ liệu cảm biến",
+"th": "ค้นหาข้อมูลเซ็นเซอร์",
+"ja": "センサーデータの照会"
+},
+"平台上可查詢感測器自安裝完成後所有資料。": {
+"zh-CN": "平台上可查询传感器安装后的所有数据。",
+"en": "The platform holds all data since the sensor was installed.",
+"vi": "Nền tảng lưu mọi dữ liệu từ khi lắp cảm biến.",
+"th": "แพลตฟอร์มเก็บข้อมูลทั้งหมดตั้งแต่ติดตั้งเซ็นเซอร์",
+"ja": "設置以降の全データをプラットフォームで照会できます。"
+},
+"進入專案頁面": {
+"zh-CN": "进入项目页面",
+"en": "Open the project page",
+"vi": "Vào trang dự án",
+"th": "เข้าหน้าโปรเจกต์",
+"ja": "プロジェクトページへ"
+},
+"點選左圖紅框區均可進入專案頁面後，選取欲查詢專案之代碼或名稱。": {
+"zh-CN": "点选左图红框区进入项目页面后，选取欲查询项目的代码或名称。",
+"en": "Click a red-boxed area (left), then pick the project code or name.",
+"vi": "Nhấn vùng khung đỏ (trái), chọn mã hoặc tên dự án.",
+"th": "คลิกพื้นที่กรอบแดง (ซ้าย) แล้วเลือกรหัสหรือชื่อโปรเจกต์",
+"ja": "左図の赤枠からプロジェクトページへ進み、コードまたは名称を選択。"
+},
+"進入感測器頁面": {
+"zh-CN": "进入传感器页面",
+"en": "Open the sensor page",
+"vi": "Vào trang cảm biến",
+"th": "เข้าหน้าเซ็นเซอร์",
+"ja": "センサーページへ"
+},
+"點選裝置名稱(紅框區)可進入感測器頁面。": {
+"zh-CN": "点选装置名称（红框区）进入传感器页面。",
+"en": "Click the device name (red box) to open the sensor page.",
+"vi": "Nhấn tên thiết bị (khung đỏ) để vào trang cảm biến.",
+"th": "คลิกชื่ออุปกรณ์ (กรอบแดง) เพื่อเปิดหน้าเซ็นเซอร์",
+"ja": "デバイス名（赤枠）をクリック。"
+},
+"即時數據": {
+"zh-CN": "实时数据",
+"en": "Live data",
+"vi": "Dữ liệu thời gian thực",
+"th": "ข้อมูลเรียลไทม์",
+"ja": "リアルタイムデータ"
+},
+"此頁面為感測器上傳即時數據，點選歷史資料(紅框區)即可查看感測器歷史紀錄。": {
+"zh-CN": "此页面为传感器上传的实时数据，点选历史资料（红框区）即可查看历史记录。",
+"en": "This page shows live readings; click History (red box) for past records.",
+"vi": "Trang hiển thị dữ liệu trực tiếp; nhấn Lịch sử (khung đỏ) để xem bản ghi cũ.",
+"th": "หน้านี้แสดงข้อมูลสด คลิกประวัติ (กรอบแดง) เพื่อดูย้อนหลัง",
+"ja": "センサーの最新データ。「履歴」（赤枠）で過去の記録を表示。"
+},
+"設定範圍": {
+"zh-CN": "设定范围",
+"en": "Set the range",
+"vi": "Đặt phạm vi",
+"th": "กำหนดช่วง",
+"ja": "範囲の設定"
+},
+"選取欲查詢範圍後點擊查詢即會出現開始時間後500筆資料，點擊查詢右方圖示則轉換成折線圖。": {
+"zh-CN": "选取查询范围后点击查询，即显示开始时间后 500 笔数据；点击查询右方图示则转换为折线图。",
+"en": "Choose a range and click Search to show 500 records from the start; the icon next to Search switches to a line chart.",
+"vi": "Chọn phạm vi, nhấn Tìm để hiện 500 bản ghi; biểu tượng bên cạnh chuyển sang biểu đồ.",
+"th": "เลือกช่วงแล้วคลิกค้นหา แสดง 500 รายการแรก ไอคอนข้างปุ่มค้นหาเปลี่ยนเป็นกราฟเส้น",
+"ja": "範囲を選び検索すると開始時刻から 500 件を表示。右のアイコンで折れ線グラフに切替。"
+},
+"查看數據": {
+"zh-CN": "查看数据",
+"en": "View the data",
+"vi": "Xem dữ liệu",
+"th": "ดูข้อมูล",
+"ja": "データの確認"
+},
+"滑鼠置於折線圖中可觀看該點感測資料。": {
+"zh-CN": "鼠标停在折线图上即可查看该点数据。",
+"en": "Hover over the chart to see each reading.",
+"vi": "Di chuột trên biểu đồ để xem từng giá trị.",
+"th": "วางเมาส์บนกราฟเพื่อดูค่าแต่ละจุด",
+"ja": "グラフにマウスを合わせると値を表示。"
+},
+"裝置感測器資料下載": {
+"zh-CN": "装置传感器数据下载",
+"en": "Download device sensor data",
+"vi": "Tải dữ liệu cảm biến thiết bị",
+"th": "ดาวน์โหลดข้อมูลเซ็นเซอร์ของอุปกรณ์",
+"ja": "デバイスセンサーデータのダウンロード"
+},
+"可將感測器資料下載用以數據研究。": {
+"zh-CN": "可下载传感器数据用于数据研究。",
+"en": "Download sensor data for analysis.",
+"vi": "Tải dữ liệu cảm biến để nghiên cứu.",
+"th": "ดาวน์โหลดข้อมูลเซ็นเซอร์เพื่อวิเคราะห์",
+"ja": "分析用にセンサーデータをダウンロード。"
+},
+"感測器歷史紀錄": {
+"zh-CN": "传感器历史记录",
+"en": "Sensor history",
+"vi": "Lịch sử cảm biến",
+"th": "ประวัติเซ็นเซอร์",
+"ja": "センサー履歴"
+},
+"點選歷史資料(紅框區)可進入感測器歷史紀錄頁面。": {
+"zh-CN": "点选历史资料（红框区）进入传感器历史记录页面。",
+"en": "Click History (red box) to open the sensor history page.",
+"vi": "Nhấn Lịch sử (khung đỏ) để vào trang lịch sử.",
+"th": "คลิกประวัติ (กรอบแดง) เพื่อเปิดหน้าประวัติ",
+"ja": "「履歴」（赤枠）から履歴ページへ。"
+},
+"設定範圍並下載": {
+"zh-CN": "设定范围并下载",
+"en": "Set the range and download",
+"vi": "Đặt phạm vi và tải",
+"th": "กำหนดช่วงและดาวน์โหลด",
+"ja": "範囲を設定してダウンロード"
+},
+"選取欲查詢範圍後點擊查詢即會出現開始時間後500筆資料，點擊下方匯出CSV即可下載。": {
+"zh-CN": "选取查询范围后点击查询，即显示开始时间后 500 笔数据，点击下方导出 CSV 即可下载。",
+"en": "Choose a range and click Search to show 500 records, then Export CSV to download.",
+"vi": "Chọn phạm vi, nhấn Tìm để hiện 500 bản ghi, rồi Xuất CSV để tải.",
+"th": "เลือกช่วงแล้วคลิกค้นหาเพื่อแสดง 500 รายการ จากนั้นส่งออก CSV",
+"ja": "範囲を選び検索で 500 件を表示し、「CSV エクスポート」でダウンロード。"
+},
+"CEJ0電池更換": {
+"zh-CN": "CEJ0 电池更换",
+"en": "CEJ0 battery replacement",
+"vi": "Thay pin CEJ0",
+"th": "การเปลี่ยนแบตเตอรี่ CEJ0",
+"ja": "CEJ0 の電池交換"
+},
+"電池電量不足需更換時，按此步驟更換。": {
+"zh-CN": "电池电量不足需更换时，请按以下步骤更换。",
+"en": "When the battery is low, follow these steps.",
+"vi": "Khi pin yếu, làm theo các bước sau.",
+"th": "เมื่อแบตเตอรี่อ่อน ให้ทำตามขั้นตอนนี้",
+"ja": "電池残量が少ないときは以下の手順で交換。"
+},
+"卸下上方四顆螺絲。": {
+"zh-CN": "卸下上方四颗螺丝。",
+"en": "Remove the four screws on top.",
+"vi": "Tháo bốn vít phía trên.",
+"th": "ถอดสกรูสี่ตัวด้านบน",
+"ja": "上部のネジ 4 本を外す。"
+},
+"取下底座，透過本體標籤右下方凹槽將上下兩物件拆開。": {
+"zh-CN": "取下底座，通过本体标签右下方凹槽将上下两部分拆开。",
+"en": "Remove the base and separate the halves using the notch at the lower right of the label.",
+"vi": "Tháo đế, tách hai nửa bằng rãnh ở góc dưới phải nhãn.",
+"th": "ถอดฐานแล้วแยกสองส่วนโดยใช้ร่องมุมขวาล่างของฉลาก",
+"ja": "ベースを外し、ラベル右下の溝から上下を分解。"
+},
+"拆解後更換電池，電池正極面朝上。(電池輕放即可，不可用力擠壓)": {
+"zh-CN": "拆解后更换电池，电池正极朝上。（电池轻放即可，不可用力挤压）",
+"en": "Replace the battery positive side up (place it gently; don't press hard).",
+"vi": "Thay pin, cực dương hướng lên (đặt nhẹ, không ép mạnh).",
+"th": "เปลี่ยนแบตเตอรี่โดยให้ขั้วบวกขึ้น (วางเบา ๆ ห้ามกดแรง)",
+"ja": "電池を＋側を上にして交換（強く押し込まない）。"
+},
+"將機體依反向步驟組裝即可。": {
+"zh-CN": "将机体依反向步骤组装即可。",
+"en": "Reassemble in reverse order.",
+"vi": "Lắp lại theo thứ tự ngược.",
+"th": "ประกอบกลับตามลำดับย้อนกลับ",
+"ja": "逆の手順で組み立てます。"
+},
+"CEJ0喚醒": {
+"zh-CN": "CEJ0 唤醒",
+"en": "Waking up the CEJ0",
+"vi": "Đánh thức CEJ0",
+"th": "การปลุก CEJ0",
+"ja": "CEJ0 のウェイクアップ"
+},
+"可使裝置甦醒用以連接或進入深度睡眠以省電。": {
+"zh-CN": "可唤醒装置以便连接，或进入深度睡眠以省电。",
+"en": "Wake the device to connect, or put it into deep sleep to save power.",
+"vi": "Đánh thức để kết nối hoặc cho ngủ sâu để tiết kiệm pin.",
+"th": "ปลุกอุปกรณ์เพื่อเชื่อมต่อ หรือให้เข้าสู่โหมดหลับลึกเพื่อประหยัดพลังงาน",
+"ja": "接続のためにウェイクアップ、または省電力のためディープスリープへ。"
+},
+"深度睡眠喚醒": {
+"zh-CN": "深度睡眠唤醒",
+"en": "Wake from deep sleep",
+"vi": "Đánh thức từ ngủ sâu",
+"th": "ปลุกจากโหมดหลับลึก",
+"ja": "ディープスリープからの復帰"
+},
+"先用磁鐵靠近CEJ0 (紅色區塊)進行喚醒程序 ，狀態為約5秒慢閃綠燈。(淺睡眠將於每次亮燈時進行資料捉取與異常偵測)": {
+"zh-CN": "先用磁铁靠近 CEJ0（红色区块）进行唤醒，状态为约 5 秒慢闪绿灯。（浅睡眠将于每次亮灯时进行数据撷取与异常侦测）",
+"en": "Hold a magnet near the CEJ0 (red area); the green light blinks slowly for about 5 s. (In light sleep it reads data and checks for anomalies each time it lights.)",
+"vi": "Đưa nam châm gần CEJ0 (vùng đỏ); đèn xanh nháy chậm khoảng 5 giây. (Ở chế độ ngủ nhẹ, mỗi lần sáng sẽ đọc dữ liệu và kiểm tra bất thường.)",
+"th": "นำแม่เหล็กเข้าใกล้ CEJ0 (บริเวณสีแดง) ไฟเขียวกะพริบช้าประมาณ 5 วินาที (ในโหมดหลับตื้นจะเก็บข้อมูลและตรวจความผิดปกติทุกครั้งที่ไฟติด)",
+"ja": "磁石を CEJ0（赤い部分）に近づけると、緑ランプが約 5 秒ゆっくり点滅。（浅いスリープでは点灯ごとにデータ取得と異常検知を実施）"
+},
+"進入深度睡眠": {
+"zh-CN": "进入深度睡眠",
+"en": "Enter deep sleep",
+"vi": "Vào ngủ sâu",
+"th": "เข้าสู่โหมดหลับลึก",
+"ja": "ディープスリープへ"
+},
+"用磁鐵靠近CEJ0 (紅色區塊) 10 秒 ，移開後狀態由綠燈常亮變為燈滅。(深度睡眠後將不作任何感測及異常偵測)": {
+"zh-CN": "用磁铁靠近 CEJ0（红色区块）10 秒，移开后绿灯常亮变为熄灭。（深度睡眠后不进行任何感测及异常侦测）",
+"en": "Hold a magnet near the CEJ0 (red area) for 10 s; after removing it the solid green light goes out. (No sensing or anomaly detection in deep sleep.)",
+"vi": "Giữ nam châm gần CEJ0 (vùng đỏ) 10 giây; khi lấy ra, đèn xanh tắt. (Không đo hay phát hiện bất thường khi ngủ sâu.)",
+"th": "จ่อแม่เหล็กที่ CEJ0 (บริเวณสีแดง) 10 วินาที เมื่อนำออกไฟเขียวจะดับ (ไม่ตรวจวัดใด ๆ ในโหมดหลับลึก)",
+"ja": "磁石を CEJ0（赤い部分）に 10 秒近づけ、離すと緑の点灯が消灯。（ディープスリープ中は計測・異常検知を行いません）"
+},
+"IOT 物聯網平台DM": {
+"zh-CN": "IoT 物联网平台 DM",
+"en": "IoT platform brochure",
+"vi": "Tờ rơi nền tảng IoT",
+"th": "โบรชัวร์แพลตฟอร์ม IoT",
+"ja": "IoT プラットフォーム カタログ"
+},
+"EMS 能源管理 DM": {
+"zh-CN": "EMS 能源管理 DM",
+"en": "EMS energy management brochure",
+"vi": "Tờ rơi quản lý năng lượng EMS",
+"th": "โบรชัวร์การจัดการพลังงาน EMS",
+"ja": "EMS エネルギー管理 カタログ"
+},
+"EMS AI 智慧分析 DM": {
+"zh-CN": "EMS AI 智能分析 DM",
+"en": "EMS AI analytics brochure",
+"vi": "Tờ rơi phân tích AI EMS",
+"th": "โบรชัวร์การวิเคราะห์ AI ของ EMS",
+"ja": "EMS AI 分析 カタログ"
+},
+"網聯IOT DM": {
+"zh-CN": "网联 IoT DM",
+"en": "NETIGATE IoT brochure",
+"vi": "Tờ rơi IoT NETIGATE",
+"th": "โบรชัวร์ IoT ของ NETIGATE",
+"ja": "網聯 IoT カタログ"
+},
+"網聯IOT結合AI 解決方案": {
+"zh-CN": "网联 IoT 结合 AI 解决方案",
+"en": "NETIGATE IoT + AI solutions",
+"vi": "Giải pháp IoT + AI NETIGATE",
+"th": "โซลูชัน IoT + AI ของ NETIGATE",
+"ja": "網聯 IoT × AI ソリューション"
+},
+"生成式地端AI解決方案": {
+"zh-CN": "生成式本地端 AI 解决方案",
+"en": "On-premise generative AI solution",
+"vi": "Giải pháp AI tạo sinh tại chỗ",
+"th": "โซลูชัน Generative AI ภายในองค์กร",
+"ja": "オンプレミス生成 AI ソリューション"
+},
+"震動應用於流體轉速偵測": {
+"zh-CN": "振动应用于流体转速侦测",
+"en": "Vibration-based fluid speed detection",
+"vi": "Đo tốc độ dòng chảy bằng rung",
+"th": "การตรวจวัดความเร็วของไหลด้วยการสั่น",
+"ja": "振動による流体回転数検出"
+},
+"完整DM": {
+"zh-CN": "完整 DM",
+"en": "Full brochure",
+"vi": "Tờ rơi đầy đủ",
+"th": "โบรชัวร์ฉบับเต็ม",
+"ja": "総合カタログ"
+},
+"碳排監控解決方案": {
+"zh-CN": "碳排监控解决方案",
+"en": "Carbon-emission monitoring solution",
+"vi": "Giải pháp giám sát phát thải carbon",
+"th": "โซลูชันตรวจวัดการปล่อยคาร์บอน",
+"ja": "CO2 排出監視ソリューション"
+},
+"2026台中AI應用暨智慧製造展於10月4日圓滿落幕。國內空壓機領導大廠「宣鑫企業有限公司」攜手工業物聯網專家「網聯科技股份有限公司」共同參展，展現傳統動力設備結合前瞻物聯網與人工智慧（AI）技術的落地成果，為製造業邁向智慧轉型與節能減碳提供具體解方，現場吸引眾多業界買家與專家熱烈交流。": {
+"zh-CN": "2026 台中 AI 应用暨智能制造展于 10 月 4 日圆满落幕。国内空压机领导厂商「宣鑫企业有限公司」携手工业物联网专家「网联科技股份有限公司」共同参展，展现传统动力设备结合物联网与人工智能（AI）技术的落地成果，为制造业智能转型与节能减碳提供具体解方，现场吸引众多业界买家与专家热烈交流。",
+"en": "The 2026 Taichung AI Applications & Smart Manufacturing Expo closed on 4 October. Leading Taiwanese air-compressor maker Hsuan Hsin Enterprise exhibited with industrial-IoT specialist NETIGATE, showing how conventional power equipment combined with IoT and AI delivers real results for smart transformation and decarbonisation — and drawing many buyers and experts to the booth.",
+"vi": "Triển lãm Ứng dụng AI & Sản xuất thông minh Đài Trung 2026 khép lại ngày 4/10. Hãng máy nén khí hàng đầu Hsuan Hsin cùng chuyên gia IoT công nghiệp NETIGATE đồng triển lãm, cho thấy thiết bị động lực truyền thống kết hợp IoT và AI mang lại kết quả thực tế cho chuyển đổi thông minh và giảm carbon, thu hút nhiều người mua và chuyên gia.",
+"th": "งาน AI Applications & Smart Manufacturing Expo ไถจง 2026 ปิดฉากเมื่อ 4 ตุลาคม ผู้ผลิตคอมเพรสเซอร์ชั้นนำ Hsuan Hsin ร่วมออกบูธกับ NETIGATE ผู้เชี่ยวชาญ IoT อุตสาหกรรม แสดงผลลัพธ์จริงของการผสานเครื่องจักรต้นกำลังกับ IoT และ AI เพื่อการเปลี่ยนผ่านอัจฉริยะและลดคาร์บอน ดึงดูดผู้ซื้อและผู้เชี่ยวชาญจำนวนมาก",
+"ja": "2026 台中 AI 応用・スマート製造展が 10 月 4 日に閉幕。台湾の大手コンプレッサーメーカー宣鑫企業と産業用 IoT の専門企業・網聯科技が共同出展し、従来の動力設備に IoT と AI を組み合わせた実装成果を披露。スマート化と脱炭素の具体策として、多くのバイヤーや専門家が訪れました。"
+},
+"空壓機素有「製造業第四大公用動力」之稱，耗電量佔廠房營運成本極大比重。宣鑫企業長年專注於高效能、高穩定性空壓系統研發與製造；為響應全球智慧製造與ESG淨零趨勢，宣鑫與網聯科技深化合作，藉由網聯自主研發的「tangramIOT」智慧聯網設備，全面打通底層設備數據串接。": {
+"zh-CN": "空压机素有「制造业第四大公用动力」之称，耗电量占厂房营运成本极大比重。宣鑫企业长年专注高效能、高稳定性空压系统研发与制造；为响应智能制造与 ESG 净零趋势，宣鑫与网联科技深化合作，借由网联自主研发的「tangramIOT」智能联网设备，全面打通底层设备数据串接。",
+"en": "Air compressors — often called manufacturing's fourth utility — account for a large share of a plant's power bill. Hsuan Hsin has long built efficient, reliable compressed-air systems; to meet smart-manufacturing and ESG net-zero goals it partnered with NETIGATE, using NETIGATE's own tangramIOT devices to connect equipment data end to end.",
+"vi": "Máy nén khí — “tiện ích thứ tư” của ngành sản xuất — chiếm phần lớn chi phí điện nhà máy. Hsuan Hsin hợp tác với NETIGATE, dùng thiết bị tangramIOT để kết nối toàn bộ dữ liệu thiết bị, hướng tới sản xuất thông minh và net zero.",
+"th": "คอมเพรสเซอร์อากาศเป็น “สาธารณูปโภคลำดับที่สี่” ของภาคการผลิต และกินค่าไฟโรงงานสูง Hsuan Hsin ร่วมมือกับ NETIGATE ใช้อุปกรณ์ tangramIOT เชื่อมข้อมูลเครื่องจักรอย่างครบวงจร เพื่อการผลิตอัจฉริยะและเป้าหมาย Net Zero",
+"ja": "コンプレッサーは「製造業の第 4 のユーティリティ」と呼ばれ、工場の電力コストの大部分を占めます。宣鑫企業は網聯科技と協業し、自社開発の tangramIOT で設備データを全面的に接続。スマート製造と ESG ネットゼロに対応します。"
+},
+"展會期間，雙方展示了整合 tangramIOT 數據採集、邊緣運算至雲端平台的整套智慧監控架構：": {
+"zh-CN": "展会期间，双方展示了整合 tangramIOT 数据采集、边缘运算至云端平台的整套智能监控架构：",
+"en": "At the expo the partners showed a complete monitoring architecture, from tangramIOT data capture and edge computing to the cloud:",
+"vi": "Tại triển lãm, hai bên giới thiệu kiến trúc giám sát hoàn chỉnh từ thu dữ liệu tangramIOT, xử lý biên đến đám mây:",
+"th": "ในงานได้นำเสนอสถาปัตยกรรมการตรวจวัดครบวงจร ตั้งแต่เก็บข้อมูลด้วย tangramIOT ประมวลผลที่ขอบ จนถึงคลาวด์:",
+"ja": "会場では、tangramIOT によるデータ収集、エッジ処理、クラウドまでの監視構成を紹介しました："
+},
+"精準設備數據採集：透過 tangramIOT 模組，即時擷取空壓機運轉壓力、流量、振動、溫度與能耗等關鍵參數。": {
+"zh-CN": "精准设备数据采集：通过 tangramIOT 模块，实时撷取空压机运转压力、流量、振动、温度与能耗等关键参数。",
+"en": "Precise data capture: tangramIOT modules read compressor pressure, flow, vibration, temperature and energy in real time.",
+"vi": "Thu dữ liệu chính xác: mô-đun tangramIOT đo áp suất, lưu lượng, rung, nhiệt độ và năng lượng theo thời gian thực.",
+"th": "เก็บข้อมูลแม่นยำ: โมดูล tangramIOT อ่านแรงดัน อัตราไหล การสั่น อุณหภูมิ และพลังงานแบบเรียลไทม์",
+"ja": "高精度データ収集：tangramIOT で圧力・流量・振動・温度・消費電力をリアルタイム取得。"
+},
+"雲端邊緣協同平台：數據即時加密回傳至雲端管理平台，實現多設備、跨廠區集中可視化監控。": {
+"zh-CN": "云端边缘协同平台：数据实时加密回传至云端管理平台，实现多设备、跨厂区集中可视化监控。",
+"en": "Edge-to-cloud platform: encrypted data flows to the cloud for centralised, multi-site monitoring.",
+"vi": "Nền tảng biên – đám mây: dữ liệu mã hóa gửi lên đám mây, giám sát tập trung nhiều nhà máy.",
+"th": "แพลตฟอร์มขอบ-คลาวด์: ส่งข้อมูลเข้ารหัสขึ้นคลาวด์ ตรวจวัดหลายโรงงานจากศูนย์กลาง",
+"ja": "エッジ・クラウド連携：暗号化データをクラウドへ送り、複数拠点を一元監視。"
+},
+"AI 智慧預測與節能維運：導入 AI 演算法進行即時能耗分析、故障早期預警與健康診斷，協助工廠避免非預期停機，同時優化供氣效能以大幅降低碳排。": {
+"zh-CN": "AI 智能预测与节能运维：导入 AI 算法进行实时能耗分析、故障预警与健康诊断，协助工厂避免非预期停机，同时优化供气效能以大幅降低碳排。",
+"en": "AI prediction and energy-saving O&M: real-time energy analysis, early fault warnings and health diagnostics prevent unplanned stops and optimise air supply to cut emissions.",
+"vi": "AI dự đoán & vận hành tiết kiệm: phân tích năng lượng, cảnh báo sớm và chẩn đoán giúp tránh dừng máy và giảm phát thải.",
+"th": "AI พยากรณ์และบำรุงรักษาแบบประหยัดพลังงาน: วิเคราะห์พลังงาน เตือนความผิดปกติล่วงหน้า และวินิจฉัยสุขภาพเครื่อง ลดการหยุดเครื่องและคาร์บอน",
+"ja": "AI 予測と省エネ保守：エネルギー分析・故障予兆・健全性診断で突発停止を防ぎ、給気効率を高めて CO2 を削減。"
+},
+"宣鑫企業表示，製造業面臨數位轉型與碳定價雙重壓力，單純提升機械效率已不足以滿足市場需求。透過與網聯科技的跨域結合，宣鑫空壓機從硬體供應升級為具備「智慧大腦」的整合方案，讓產線管理者無論身在何處，皆能一手掌握設備健康狀態與能源消耗曲線。": {
+"zh-CN": "宣鑫企业表示，制造业面临数字转型与碳定价双重压力，单纯提升机械效率已不足以满足市场需求。通过与网联科技的跨域结合，宣鑫空压机从硬件供应升级为具备「智能大脑」的整合方案，让产线管理者无论身在何处，都能掌握设备健康状态与能源消耗曲线。",
+"en": "Hsuan Hsin says manufacturers face both digital transformation and carbon pricing, so mechanical efficiency alone is no longer enough. With NETIGATE, its compressors have evolved from hardware into an integrated solution with a “smart brain”, letting managers track equipment health and energy curves from anywhere.",
+"vi": "Hsuan Hsin cho biết ngành sản xuất chịu áp lực chuyển đổi số và định giá carbon; nhờ NETIGATE, máy nén khí trở thành giải pháp tích hợp có “bộ não thông minh”, quản lý từ xa sức khỏe thiết bị và năng lượng.",
+"th": "Hsuan Hsin ระบุว่าผู้ผลิตเผชิญทั้งการเปลี่ยนผ่านดิจิทัลและการกำหนดราคาคาร์บอน ด้วย NETIGATE คอมเพรสเซอร์จึงกลายเป็นโซลูชันที่มี “สมองอัจฉริยะ” ให้ผู้จัดการติดตามสุขภาพเครื่องและพลังงานได้จากทุกที่",
+"ja": "宣鑫企業は、製造業が DX とカーボンプライシングの二重の圧力にさらされ、機械効率の向上だけでは不十分だと語ります。網聯科技との協業で、コンプレッサーは「スマート頭脳」を持つ統合ソリューションへと進化しました。"
+},
+"網聯科技指出，移動型智慧工業物聯網閘道器TANGRAM 具備高相容性與快速部署特性，搭配雲端 AI 技術，能夠大幅降低傳統工廠導入物聯網的門檻與成本。本次與宣鑫企業的緊密合作，正是OT（營運技術）與IT（資訊技術）深度融合的最佳範例。": {
+"zh-CN": "网联科技指出，移动型智能工业物联网网关 TANGRAM 具备高兼容性与快速部署特性，搭配云端 AI 技术，能大幅降低传统工厂导入物联网的门槛与成本。本次与宣鑫的紧密合作，正是 OT（营运技术）与 IT（信息技术）深度融合的最佳范例。",
+"en": "NETIGATE notes that its TANGRAM mobile industrial IoT gateway is highly compatible and fast to deploy; combined with cloud AI it greatly lowers the cost and barrier of IoT for traditional factories. The partnership is a model of deep OT–IT integration.",
+"vi": "NETIGATE cho biết gateway IoT công nghiệp di động TANGRAM tương thích cao, triển khai nhanh; kết hợp AI đám mây giúp nhà máy truyền thống áp dụng IoT dễ và rẻ hơn — điển hình của hội tụ OT và IT.",
+"th": "NETIGATE ชี้ว่าเกตเวย์ IoT อุตสาหกรรมแบบเคลื่อนที่ TANGRAM เข้ากันได้สูงและติดตั้งเร็ว เมื่อรวมกับ AI บนคลาวด์ช่วยลดต้นทุนการใช้ IoT ของโรงงานดั้งเดิม เป็นต้นแบบการผสาน OT และ IT",
+"ja": "網聯科技は、モバイル型産業用 IoT ゲートウェイ TANGRAM は互換性が高く短期導入が可能で、クラウド AI と組み合わせて従来工場の IoT 導入コストを大幅に下げると説明。今回の協業は OT と IT の融合の好例です。"
+},
+"未來，雙方將持續推動更多產業垂直應用，結合AI自主調控與碳足跡追蹤功能，協助台灣及全球製造業建構高效率、低能耗的次世代智慧工廠。": {
+"zh-CN": "未来，双方将持续推动更多产业垂直应用，结合 AI 自主调控与碳足迹追踪功能，协助台湾及全球制造业建构高效率、低能耗的次世代智能工厂。",
+"en": "Next, the partners will expand into more industries, adding AI self-regulation and carbon-footprint tracking to help manufacturers in Taiwan and worldwide build efficient, low-energy smart factories.",
+"vi": "Tiếp theo, hai bên sẽ mở rộng sang nhiều ngành, bổ sung AI tự điều chỉnh và theo dõi dấu chân carbon, giúp xây nhà máy thông minh tiết kiệm năng lượng.",
+"th": "ต่อไปทั้งสองจะขยายสู่อุตสาหกรรมอื่น เพิ่ม AI ควบคุมอัตโนมัติและติดตามคาร์บอนฟุตพรินต์ ช่วยสร้างโรงงานอัจฉริยะที่ประหยัดพลังงาน",
+"ja": "今後は業界別の用途を広げ、AI による自律制御とカーボンフットプリント追跡を組み合わせ、高効率・低エネルギーの次世代スマート工場づくりを支援します。"
+},
+"2022 #TIMTOSxTMTS工具機聯展 將在2/21(一)～2/26(六) 10點~18點隆重登場拉🎊": {
+"zh-CN": "2022 #TIMTOSxTMTS 工具机联展将于 2/21（一）～2/26（六）10 点～18 点隆重登场 🎊",
+"en": "The 2022 #TIMTOSxTMTS machine-tool show runs 21–26 February, 10:00–18:00 🎊",
+"vi": "Triển lãm máy công cụ #TIMTOSxTMTS 2022 diễn ra 21–26/2, 10:00–18:00 🎊",
+"th": "งานเครื่องมือกล #TIMTOSxTMTS 2022 จัดขึ้น 21–26 ก.พ. เวลา 10:00–18:00 น. 🎊",
+"ja": "2022 #TIMTOSxTMTS 工作機械展は 2/21（月）～2/26（土）10:00～18:00 開催 🎊"
+},
+"歡迎各位蒞臨參觀以下夥伴攤位了解TNAGRAM 和 SquareONE的相關實際應用唷🎉🎉": {
+"zh-CN": "欢迎各位莅临参观以下伙伴摊位，了解 TANGRAM 和 SquareONE 的实际应用 🎉🎉",
+"en": "Visit our partners' booths below to see TANGRAM and SquareONE in action 🎉🎉",
+"vi": "Mời ghé các gian hàng đối tác bên dưới để xem TANGRAM và SquareONE 🎉🎉",
+"th": "แวะชมบูธพันธมิตรด้านล่างเพื่อดู TANGRAM และ SquareONE 🎉🎉",
+"ja": "下記パートナーブースで TANGRAM と SquareONE の活用事例をご覧ください 🎉🎉"
+},
+"您值得信賴的物聯網合作夥伴": {
+"zh-CN": "您值得信赖的物联网合作伙伴",
+"en": "Your trusted IoT partner",
+"vi": "Đối tác IoT đáng tin cậy",
+"th": "พันธมิตร IoT ที่คุณไว้วางใจได้",
+"ja": "信頼できる IoT パートナー"
+},
+"TANGRAM 工具機物聯網聯盟是由一群工具機零組件製造商聯合成，並進一步於107年09月06日成立網聯科技。是一個無排他性，開放架構的物聯網聯盟，結合產官學研等相關資通訊人才組成的團隊，期望解決工具機跨領域不同階層整合問題。針對中小企業廠商積極進行數位轉型，TANGRAM將快速融入工業產品，創造下一世代價值。以及創造TANGRAM品牌，並推出一系列相關物聯網商品，因此TANGRAM也是產品、制定標準化通訊協定與系統架構，希望塑造一個共同財概念為台灣物聯網盡一份心力。": {
+"zh-CN": "TANGRAM 工具机物联网联盟由一群工具机零组件制造商联合组成，并于 2018 年 9 月 6 日成立网联科技。这是一个无排他性、开放架构的物联网联盟，结合产官学研的信息通信人才，期望解决工具机跨领域、跨层级的整合问题。TANGRAM 协助中小企业积极数字转型，快速融入工业产品，创造下一世代价值；同时打造 TANGRAM 品牌，推出一系列物联网产品，并制定标准化通讯协议与系统架构，希望塑造共同财概念，为台湾物联网尽一份心力。",
+"en": "The TANGRAM machine-tool IoT alliance was formed by machine-tool component makers, who founded NETIGATE on 6 September 2018. It is a non-exclusive, open-architecture alliance bringing together ICT talent from industry, government, academia and research to solve cross-domain integration in machine tools. TANGRAM helps SMEs digitalise, builds IoT into industrial products for next-generation value, and — through the TANGRAM brand, products, standard protocols and system architecture — creates shared assets for Taiwan's IoT industry.",
+"vi": "Liên minh IoT máy công cụ TANGRAM do các nhà sản xuất linh kiện máy công cụ lập nên và thành lập NETIGATE ngày 6/9/2018. Đây là liên minh mở, không độc quyền, quy tụ nhân tài ICT từ doanh nghiệp, chính phủ, học thuật và nghiên cứu để giải quyết bài toán tích hợp đa lĩnh vực. TANGRAM giúp doanh nghiệp vừa và nhỏ chuyển đổi số, đưa IoT vào sản phẩm công nghiệp, xây dựng thương hiệu, sản phẩm, giao thức chuẩn và kiến trúc hệ thống như tài sản chung cho ngành IoT Đài Loan.",
+"th": "พันธมิตร IoT เครื่องมือกล TANGRAM ก่อตั้งโดยกลุ่มผู้ผลิตชิ้นส่วนเครื่องมือกล และตั้งบริษัท NETIGATE เมื่อ 6 กันยายน 2018 เป็นพันธมิตรแบบเปิดและไม่ผูกขาด รวมบุคลากร ICT จากภาคอุตสาหกรรม รัฐ สถาบันการศึกษา และงานวิจัย เพื่อแก้ปัญหาการบูรณาการข้ามสาขา TANGRAM ช่วย SME เปลี่ยนผ่านสู่ดิจิทัล นำ IoT สู่ผลิตภัณฑ์อุตสาหกรรม และสร้างแบรนด์ ผลิตภัณฑ์ โปรโตคอลมาตรฐาน และสถาปัตยกรรมระบบเป็นทรัพย์สินร่วมของวงการ IoT ไต้หวัน",
+"ja": "TANGRAM 工作機械 IoT アライアンスは工作機械部品メーカーが結成し、2018 年 9 月 6 日に網聯科技を設立しました。排他性のないオープンなアライアンスとして、産官学研の ICT 人材を結集し、工作機械の分野・階層を越えた統合課題の解決を目指します。中小企業の DX を支援し、IoT を工業製品へ素早く組み込んで次世代の価値を創出。TANGRAM ブランドと製品、標準プロトコル、システム構成を共有財産として台湾の IoT に貢献します。"
+},
+"技術深厚": {
+"zh-CN": "技术深厚",
+"en": "Deep expertise",
+"vi": "Chuyên môn sâu",
+"th": "ความเชี่ยวชาญลึก",
+"ja": "確かな技術力"
+},
+"兼具軟、硬、韌體、平台和App的垂直整合能力，再加上創辦人十餘年豐厚的產業背景，網聯科技不僅具備自主研發和客製化的優勢，更增加了設計彈性，提升附加價值": {
+"zh-CN": "兼具软件、硬件、固件、平台与 App 的垂直整合能力，加上创办人十余年产业背景，网联科技不仅具备自主研发与客制化优势，更增加设计弹性，提升附加价值",
+"en": "Vertical integration across software, hardware, firmware, platform and apps — plus founders with over a decade in the industry — gives NETIGATE in-house R&D, customisation, design flexibility and added value",
+"vi": "Tích hợp dọc phần mềm, phần cứng, firmware, nền tảng, ứng dụng cùng hơn 10 năm kinh nghiệm ngành của nhà sáng lập, giúp tự phát triển, tùy biến linh hoạt và gia tăng giá trị",
+"th": "บูรณาการแนวดิ่งทั้งซอฟต์แวร์ ฮาร์ดแวร์ เฟิร์มแวร์ แพลตฟอร์ม และแอป พร้อมประสบการณ์ผู้ก่อตั้งกว่าสิบปี ทำให้พัฒนาเอง ปรับแต่งได้ และเพิ่มมูลค่า",
+"ja": "ソフト・ハード・ファーム・プラットフォーム・アプリの垂直統合力と、創業者の十数年の業界経験により、自社開発とカスタマイズ、設計の柔軟性と付加価値を実現"
+},
+"無排他性": {
+"zh-CN": "无排他性",
+"en": "Non-exclusive",
+"vi": "Không độc quyền",
+"th": "ไม่ผูกขาด",
+"ja": "非排他"
+},
+"TANGRAM解決方案著重生態系建立，目前由於創辦人本業為工具機相關產業，故從工具機生態系著手，並積極推向民生商用設備、冷鏈物流設備及智慧農業科技等，可滿足不同應用的市場需求": {
+"zh-CN": "TANGRAM 解决方案着重生态系建立，由于创办人本业为工具机相关产业，故从工具机生态系着手，并积极推向民生商用设备、冷链物流设备及智能农业科技等，满足不同应用的市场需求",
+"en": "TANGRAM focuses on building ecosystems. Starting from machine tools — the founders' own industry — it is expanding into commercial equipment, cold-chain logistics and smart agriculture",
+"vi": "TANGRAM tập trung xây dựng hệ sinh thái, khởi đầu từ máy công cụ rồi mở rộng sang thiết bị thương mại, chuỗi lạnh và nông nghiệp thông minh",
+"th": "TANGRAM เน้นสร้างระบบนิเวศ เริ่มจากเครื่องมือกล แล้วขยายสู่อุปกรณ์เชิงพาณิชย์ โลจิสติกส์ห้องเย็น และเกษตรอัจฉริยะ",
+"ja": "TANGRAM はエコシステム構築に注力。創業者の本業である工作機械から始め、業務用機器、コールドチェーン、スマート農業へと展開"
+},
+"創新思維": {
+"zh-CN": "创新思维",
+"en": "Innovative thinking",
+"vi": "Tư duy đổi mới",
+"th": "ความคิดสร้างสรรค์",
+"ja": "革新的な発想"
+},
+"科技日新月異，TANGRAM與時俱進，了解產業痛點並結合IT+OT解決能力，提出最佳解決方案": {
+"zh-CN": "科技日新月异，TANGRAM 与时俱进，了解产业痛点并结合 IT + OT 能力，提出最佳解决方案",
+"en": "Technology moves fast; TANGRAM keeps pace, understanding industry pain points and combining IT and OT to deliver the best solutions",
+"vi": "Công nghệ thay đổi nhanh; TANGRAM hiểu điểm đau ngành và kết hợp IT + OT để đưa ra giải pháp tốt nhất",
+"th": "เทคโนโลยีเปลี่ยนเร็ว TANGRAM เข้าใจปัญหาอุตสาหกรรมและผสาน IT + OT เพื่อโซลูชันที่ดีที่สุด",
+"ja": "変化の速い技術に対応し、業界課題を理解して IT と OT を組み合わせた最適解を提案"
+},
+"高度整合軟硬體為核心技術能力，包含感測器、智慧載具、APP、雲端平台，並搭配27種功能模組，使物聯網更簡單了": {
+"zh-CN": "以高度整合软硬件为核心技术能力，包含传感器、智能载具、App、云端平台，并搭配 27 种功能模块，让物联网更简单",
+"en": "Core strength in integrated hardware and software — sensors, smart devices, apps and cloud — with 27 function modules that make IoT simple",
+"vi": "Năng lực cốt lõi: tích hợp phần cứng – phần mềm gồm cảm biến, thiết bị, ứng dụng, đám mây và 27 mô-đun chức năng",
+"th": "จุดแข็งคือการผสานฮาร์ดแวร์และซอฟต์แวร์ ทั้งเซ็นเซอร์ อุปกรณ์ แอป และคลาวด์ พร้อมโมดูล 27 แบบ ทำให้ IoT ง่ายขึ้น",
+"ja": "センサー・スマートデバイス・アプリ・クラウドを統合する技術と 27 種の機能モジュールで IoT をシンプルに"
+},
+"入選中華電信5G加速器": {
+"zh-CN": "入选中华电信 5G 加速器",
+"en": "Selected for the Chunghwa Telecom 5G Accelerator",
+"vi": "Được chọn vào Chunghwa Telecom 5G Accelerator",
+"th": "ได้รับคัดเลือกเข้า Chunghwa Telecom 5G Accelerator",
+"ja": "中華電信 5G アクセラレーターに選出"
+},
+"目前已整合 WiFi/BLE/NB-IoT/Cat.M1 等通訊技術，後續積極整合5G 架構相關產品與服務，因此期望能攜手中華電信 5G 加速器，發展 5G＋人工智慧物聯網各式應用。": {
+"zh-CN": "目前已整合 WiFi/BLE/NB-IoT/Cat.M1 等通讯技术，并积极整合 5G 架构相关产品与服务，期望携手中华电信 5G 加速器，发展 5G + AIoT 各式应用。",
+"en": "Already integrating Wi-Fi, BLE, NB-IoT and Cat-M1, NETIGATE is adding 5G products and services and working with the Chunghwa Telecom 5G Accelerator on 5G + AIoT applications.",
+"vi": "Đã tích hợp Wi-Fi/BLE/NB-IoT/Cat-M1 và đang bổ sung 5G, hợp tác với Chunghwa Telecom phát triển ứng dụng 5G + AIoT.",
+"th": "รองรับ Wi-Fi/BLE/NB-IoT/Cat-M1 แล้ว และกำลังเพิ่ม 5G ร่วมกับ Chunghwa Telecom พัฒนาแอปพลิเคชัน 5G + AIoT",
+"ja": "Wi-Fi／BLE／NB-IoT／Cat-M1 を統合済みで、5G 製品・サービスも推進。中華電信と 5G＋AIoT の応用を開発。"
+},
+"入選資誠第三屆創業成長加速器": {
+"zh-CN": "入选资诚第三届创业成长加速器",
+"en": "Selected for PwC Taiwan's 3rd Startup Accelerator",
+"vi": "Được chọn vào chương trình tăng tốc khởi nghiệp lần 3 của PwC",
+"th": "ได้รับคัดเลือกเข้าโครงการเร่งการเติบโตสตาร์ตอัปรุ่นที่ 3 ของ PwC",
+"ja": "PwC 台湾 第 3 期スタートアップアクセラレーターに選出"
+},
+"透過與PwC 資源整合，邁向嶄新且更具規模化的經營之路，也已於2021年初完成天使輪募資。": {
+"zh-CN": "通过与 PwC 资源整合，迈向崭新且更具规模化的经营之路，并于 2021 年初完成天使轮募资。",
+"en": "PwC's resources set NETIGATE on a path to scale, and an angel round closed in early 2021.",
+"vi": "Nhờ nguồn lực PwC, NETIGATE mở rộng quy mô và hoàn tất vòng gọi vốn thiên thần đầu 2021.",
+"th": "ด้วยทรัพยากรของ PwC บริษัทก้าวสู่การขยายขนาด และปิดการระดมทุนรอบ Angel ต้นปี 2021",
+"ja": "PwC のリソースを活用して事業拡大へ。2021 年初めにエンジェルラウンドの資金調達を完了。"
+},
+"智慧工廠OpenHouse": {
+"zh-CN": "智能工厂 OpenHouse",
+"en": "Smart Factory Open House",
+"vi": "Smart Factory Open House",
+"th": "Smart Factory Open House",
+"ja": "スマート工場 OpenHouse"
+},
+"與鴻海集團、鼎新電腦、豪力輝等多家垂直整合解決方案提供廠商共同展出在實際加工場域如何應用物聯網解決現場問題。": {
+"zh-CN": "与鸿海集团、鼎新电脑、豪力辉等多家垂直整合解决方案提供商共同展出，示范如何在实际加工场域运用物联网解决现场问题。",
+"en": "Exhibited with Foxconn, Digiwin, Holly and other solution providers to show IoT solving real shop-floor problems.",
+"vi": "Triển lãm cùng Foxconn, Digiwin, Holly… cho thấy IoT giải quyết vấn đề thực tế tại xưởng.",
+"th": "ร่วมจัดแสดงกับ Foxconn, Digiwin, Holly และอื่น ๆ แสดงการใช้ IoT แก้ปัญหาหน้างานจริง",
+"ja": "鴻海、鼎新電脳、豪力輝などと共同出展し、加工現場の課題を IoT で解決する方法を紹介。"
+},
+"入選微軟新創二期": {
+"zh-CN": "入选微软新创二期",
+"en": "Selected for Microsoft for Startups (cohort 2)",
+"vi": "Được chọn vào Microsoft for Startups (khóa 2)",
+"th": "ได้รับคัดเลือกเข้า Microsoft for Startups รุ่นที่ 2",
+"ja": "マイクロソフト スタートアップ第 2 期に選出"
+},
+"與微軟全球加速器平台合作，將微軟物聯網創新中心及其公司Azure的資源引入，幫助提升團隊整體實力。": {
+"zh-CN": "与微软全球加速器平台合作，引入微软物联网创新中心及 Azure 资源，提升团队整体实力。",
+"en": "Microsoft's global accelerator brought in the IoT Innovation Center and Azure resources to strengthen the team.",
+"vi": "Hợp tác với chương trình tăng tốc toàn cầu của Microsoft, tận dụng Trung tâm đổi mới IoT và Azure.",
+"th": "ร่วมกับโครงการเร่งการเติบโตระดับโลกของ Microsoft ได้รับทรัพยากรจากศูนย์นวัตกรรม IoT และ Azure",
+"ja": "マイクロソフトのグローバルアクセラレーターと連携し、IoT イノベーションセンターと Azure を活用。"
+},
+"AMTS展覽": {
+"zh-CN": "AMTS 展览",
+"en": "AMTS exhibition",
+"vi": "Triển lãm AMTS",
+"th": "งานแสดงสินค้า AMTS",
+"ja": "AMTS 展示会"
+},
+"22家廠商聯合IT+OT，展出TANGRAM應用，並提出AR維修應用服務平台。": {
+"zh-CN": "22 家厂商联合 IT + OT 展出 TANGRAM 应用，并推出 AR 维修应用服务平台。",
+"en": "22 companies combined IT and OT to show TANGRAM applications and launched an AR maintenance platform.",
+"vi": "22 doanh nghiệp kết hợp IT + OT giới thiệu TANGRAM và ra mắt nền tảng bảo trì AR.",
+"th": "22 บริษัทผสาน IT + OT จัดแสดง TANGRAM และเปิดตัวแพลตฟอร์มซ่อมบำรุงด้วย AR",
+"ja": "22 社が IT＋OT で TANGRAM の応用を展示し、AR 保守サービス基盤を発表。"
+},
+"TIMTOS展覽": {
+"zh-CN": "TIMTOS 展览",
+"en": "TIMTOS exhibition",
+"vi": "Triển lãm TIMTOS",
+"th": "งานแสดงสินค้า TIMTOS",
+"ja": "TIMTOS 展示会"
+},
+"聯合13家廠商一同展出新產品，並嵌入於18種零組件應用，為網聯科技第一個里程碑。": {
+"zh-CN": "联合 13 家厂商共同展出新产品，并嵌入 18 种零组件应用，为网联科技第一个里程碑。",
+"en": "With 13 partners, launched new products embedded in 18 component applications — NETIGATE's first milestone.",
+"vi": "Cùng 13 đối tác ra mắt sản phẩm mới tích hợp trong 18 loại linh kiện — cột mốc đầu tiên.",
+"th": "ร่วมกับ 13 บริษัทเปิดตัวผลิตภัณฑ์ใหม่ใน 18 ชิ้นส่วน — หมุดหมายแรกของ NETIGATE",
+"ja": "13 社と新製品を共同出展し 18 種の部品に組込み。網聯科技最初のマイルストーン。"
+},
+"第二次聯盟會議": {
+"zh-CN": "第二次联盟会议",
+"en": "Second alliance meeting",
+"vi": "Hội nghị liên minh lần 2",
+"th": "การประชุมพันธมิตรครั้งที่ 2",
+"ja": "第 2 回アライアンス会議"
+},
+"參與家數：22家": {
+"zh-CN": "参与家数：22 家",
+"en": "Members: 22",
+"vi": "Thành viên: 22",
+"th": "สมาชิก: 22 ราย",
+"ja": "参加企業：22 社"
+},
+"進行TANGRAM-prototype開發與測試應用。": {
+"zh-CN": "进行 TANGRAM 原型开发与测试应用。",
+"en": "Developed and tested the TANGRAM prototype.",
+"vi": "Phát triển và thử nghiệm nguyên mẫu TANGRAM.",
+"th": "พัฒนาและทดสอบต้นแบบ TANGRAM",
+"ja": "TANGRAM プロトタイプの開発と試験。"
+},
+"系統具備三種無線通訊、二種供電方式支援13種以上感測資料。": {
+"zh-CN": "系统具备三种无线通讯、两种供电方式，支持 13 种以上感测数据。",
+"en": "Three wireless options, two power modes and 13+ sensor types.",
+"vi": "Ba chuẩn không dây, hai kiểu cấp nguồn, hơn 13 loại cảm biến.",
+"th": "ไร้สาย 3 แบบ แหล่งจ่ายไฟ 2 แบบ รองรับเซ็นเซอร์กว่า 13 ชนิด",
+"ja": "無線 3 方式・給電 2 方式、13 種以上のセンサーに対応。"
+},
+"支援不同上位裝置包含IPC、PLC、手機、伺服器與平台。": {
+"zh-CN": "支持 IPC、PLC、手机、服务器与平台等不同上位装置。",
+"en": "Works with IPCs, PLCs, phones, servers and platforms.",
+"vi": "Hỗ trợ IPC, PLC, điện thoại, máy chủ và nền tảng.",
+"th": "รองรับ IPC, PLC, มือถือ, เซิร์ฟเวอร์ และแพลตฟอร์ม",
+"ja": "IPC・PLC・スマホ・サーバー・プラットフォームなどに対応。"
+},
+"提出無線多對多系統架構。": {
+"zh-CN": "提出无线多对多系统架构。",
+"en": "Proposed a wireless many-to-many architecture.",
+"vi": "Đề xuất kiến trúc không dây nhiều-nhiều.",
+"th": "เสนอสถาปัตยกรรมไร้สายแบบหลายต่อหลาย",
+"ja": "無線の多対多システム構成を提案。"
+},
+"第一次聯盟會議": {
+"zh-CN": "第一次联盟会议",
+"en": "First alliance meeting",
+"vi": "Hội nghị liên minh lần 1",
+"th": "การประชุมพันธมิตรครั้งที่ 1",
+"ja": "第 1 回アライアンス会議"
+},
+"參與家數：12家": {
+"zh-CN": "参与家数：12 家",
+"en": "Members: 12",
+"vi": "Thành viên: 12",
+"th": "สมาชิก: 12 ราย",
+"ja": "参加企業：12 社"
+},
+"完成感測模組規格與需求資料收集。": {
+"zh-CN": "完成传感模块规格与需求资料收集。",
+"en": "Collected sensor-module specs and requirements.",
+"vi": "Thu thập thông số và yêu cầu mô-đun cảm biến.",
+"th": "รวบรวมสเปกและความต้องการของโมดูลเซ็นเซอร์",
+"ja": "センサーモジュールの仕様と要件を収集。"
+},
+"制定TANGRAM硬體與軟體格式與規範架構，實現TANGRAM硬體電路。": {
+"zh-CN": "制定 TANGRAM 硬件与软件格式规范架构，实现 TANGRAM 硬件电路。",
+"en": "Defined TANGRAM hardware and software specs and built the hardware circuit.",
+"vi": "Xây dựng chuẩn phần cứng, phần mềm TANGRAM và hoàn thiện mạch.",
+"th": "กำหนดสเปกฮาร์ดแวร์และซอฟต์แวร์ TANGRAM และสร้างวงจร",
+"ja": "TANGRAM のハード・ソフト仕様を策定し回路を実現。"
+},
+"創立聯盟": {
+"zh-CN": "创立联盟",
+"en": "Alliance founded",
+"vi": "Thành lập liên minh",
+"th": "ก่อตั้งพันธมิตร",
+"ja": "アライアンス設立"
+},
+"參與家數：6家": {
+"zh-CN": "参与家数：6 家",
+"en": "Members: 6",
+"vi": "Thành viên: 6",
+"th": "สมาชิก: 6 ราย",
+"ja": "参加企業：6 社"
+},
+"由力碩及豪力輝兩家發起，結合六家零組件廠商，參考德國工業展產學研協會模式，提出工具機物聯網架構。": {
+"zh-CN": "由力硕及豪力辉两家发起，结合六家零组件厂商，参考德国工业展产学研协会模式，提出工具机物联网架构。",
+"en": "Initiated by Lishuo and Holly with six component makers, modelled on Germany's industry–academia associations, to define a machine-tool IoT architecture.",
+"vi": "Do Lishuo và Holly khởi xướng cùng sáu nhà sản xuất linh kiện, theo mô hình hiệp hội Đức, đề xuất kiến trúc IoT máy công cụ.",
+"th": "ริเริ่มโดย Lishuo และ Holly ร่วมกับผู้ผลิตชิ้นส่วน 6 ราย ตามแบบสมาคมของเยอรมนี เสนอสถาปัตยกรรม IoT เครื่องมือกล",
+"ja": "力碩と豪力輝が発起し、部品メーカー 6 社とドイツの産学研協会モデルを参考に工作機械 IoT 構成を提案。"
+},
+"整合學術與法人能量進行技術支援開發。": {
+"zh-CN": "整合学术与法人能量进行技术支持开发。",
+"en": "Drew on academia and research institutes for development support.",
+"vi": "Huy động học viện và viện nghiên cứu hỗ trợ kỹ thuật.",
+"th": "ใช้ศักยภาพสถาบันการศึกษาและวิจัยสนับสนุนการพัฒนา",
+"ja": "学術機関・研究法人の力を結集して技術開発を支援。"
+},
+"網聯科技代理兩大國際品牌——Tiliter 與 Pipedrive，協助企業提升營運效率與智慧化程度。Tiliter 為澳洲新創，專注於AI影像辨識技術，廣泛應用於零售秤重、自助結帳與場域監控，實現快速、無條碼商品識別。Pipedrive 則是來自美國的 CRM 軟體，提供可視化銷售流程與自動化功能，深受全球中小企業青睞。透過整合這兩項產品，網聯科技協助客戶從現場數據收集到業務管理全面數位轉型，並提供在地化導入與技術支援服務。": {
+"zh-CN": "网联科技代理两大国际品牌——Tiliter 与 Pipedrive，协助企业提升营运效率与智能化程度。Tiliter 为澳洲新创，专注于 AI 影像辨识技术，广泛应用于零售秤重、自助结账与场域监控，实现快速、无条码商品识别。Pipedrive 是来自美国的 CRM 软件，提供可视化销售流程与自动化功能，深受全球中小企业青睐。通过整合这两项产品，网联科技协助客户从现场数据收集到业务管理全面数字转型，并提供在地化导入与技术支持服务。",
+"en": "NETIGATE distributes two international brands, Tiliter and Pipedrive, to make businesses more efficient and intelligent. Tiliter, an Australian startup, specialises in AI image recognition for retail scales, self-checkout and monitoring, identifying products quickly without barcodes. Pipedrive is a US CRM with visual pipelines and automation, popular with SMEs worldwide. Together they let NETIGATE digitalise everything from shop-floor data to sales management, with local implementation and support.",
+"vi": "NETIGATE phân phối hai thương hiệu quốc tế Tiliter và Pipedrive. Tiliter (Úc) chuyên nhận diện hình ảnh AI cho cân bán lẻ, tự thanh toán và giám sát, nhận diện hàng không cần mã vạch. Pipedrive là CRM của Mỹ với quy trình bán hàng trực quan và tự động hóa. NETIGATE giúp khách hàng chuyển đổi số từ dữ liệu hiện trường đến quản lý kinh doanh, kèm triển khai và hỗ trợ tại chỗ.",
+"th": "NETIGATE เป็นตัวแทนสองแบรนด์ระดับโลก Tiliter และ Pipedrive Tiliter สตาร์ตอัปออสเตรเลียเชี่ยวชาญการจดจำภาพด้วย AI สำหรับเครื่องชั่งค้าปลีก ชำระเงินด้วยตนเอง และการเฝ้าระวัง ระบุสินค้าได้โดยไม่ต้องใช้บาร์โค้ด Pipedrive คือ CRM จากสหรัฐฯ ที่มีไปป์ไลน์แบบภาพและระบบอัตโนมัติ NETIGATE ช่วยลูกค้าเปลี่ยนผ่านดิจิทัลตั้งแต่ข้อมูลหน้างานถึงการขาย พร้อมบริการติดตั้งและสนับสนุนในพื้นที่",
+"ja": "網聯科技は Tiliter と Pipedrive の 2 つの海外ブランドを取り扱っています。Tiliter はオーストラリア発の AI 画像認識企業で、小売の計量・セルフレジ・監視でバーコード不要の商品識別を実現。Pipedrive は米国の CRM で、可視化された営業パイプラインと自動化で世界の中小企業に支持されています。現場データから営業管理まで DX を支援し、現地での導入・技術サポートも提供します。"
+},
+"創立時間：​2017 年": {
+"zh-CN": "创立时间：2017 年",
+"en": "Founded: 2017",
+"vi": "Thành lập: 2017",
+"th": "ก่อตั้ง: 2017",
+"ja": "設立：2017 年"
+},
+"總部：​澳洲雪梨": {
+"zh-CN": "总部：澳洲悉尼",
+"en": "HQ: Sydney, Australia",
+"vi": "Trụ sở: Sydney, Úc",
+"th": "สำนักงานใหญ่: ซิดนีย์ ออสเตรเลีย",
+"ja": "本社：オーストラリア・シドニー"
+},
+"全球據點：​除了澳洲外，Tiliter 也在德國慕尼黑和美國紐約設有辦公室，服務遍及 9 個國家": {
+"zh-CN": "全球据点：除澳洲外，Tiliter 也在德国慕尼黑和美国纽约设有办公室，服务遍及 9 个国家",
+"en": "Offices: also in Munich and New York, serving 9 countries",
+"vi": "Văn phòng: Munich, New York; phục vụ 9 quốc gia",
+"th": "สำนักงาน: มิวนิกและนิวยอร์ก ให้บริการ 9 ประเทศ",
+"ja": "拠点：ミュンヘン・ニューヨークにも拠点、9 か国で展開"
+},
+"主要優勢包括：": {
+"zh-CN": "主要优势包括：",
+"en": "Key strengths:",
+"vi": "Ưu điểm chính:",
+"th": "จุดเด่นหลัก:",
+"ja": "主な強み："
+},
+"能夠快速識別新鮮蔬果、麵包等，應用於零售自助結帳與秤重系統。": {
+"zh-CN": "能快速识别新鲜蔬果、面包等，应用于零售自助结账与秤重系统。",
+"en": "Quickly recognises fresh produce, bread and more for self-checkout and scales.",
+"vi": "Nhận diện nhanh rau quả, bánh mì cho tự thanh toán và cân.",
+"th": "จดจำผักผลไม้ ขนมปัง ได้รวดเร็ว ใช้กับชำระเงินด้วยตนเองและเครื่องชั่ง",
+"ja": "青果やパンなどを素早く識別し、セルフレジや計量に活用。"
+},
+"高速識別：": {
+"zh-CN": "高速识别：",
+"en": "Fast recognition:",
+"vi": "Nhận diện nhanh:",
+"th": "จดจำรวดเร็ว:",
+"ja": "高速識別："
+},
+"​在不到 1 秒內準確識別商品，準確率超過 99%。": {
+"zh-CN": "不到 1 秒内准确识别商品，准确率超过 99%。",
+"en": "Identifies items in under a second with over 99% accuracy.",
+"vi": "Nhận diện dưới 1 giây, chính xác trên 99%.",
+"th": "ระบุสินค้าในไม่ถึง 1 วินาที แม่นยำกว่า 99%",
+"ja": "1 秒未満で 99% 超の精度で識別。"
+},
+"降低人為錯誤與損耗：​": {
+"zh-CN": "降低人为错误与损耗：",
+"en": "Fewer errors and losses:",
+"vi": "Giảm sai sót và thất thoát:",
+"th": "ลดความผิดพลาดและการสูญเสีย:",
+"ja": "人為ミスとロスの削減："
+},
+"有效防止錯誤輸入與潛在的偷竊行為。": {
+"zh-CN": "有效防止错误输入与潜在偷窃行为。",
+"en": "Prevents mis-keying and potential theft.",
+"vi": "Ngăn nhập sai và trộm cắp.",
+"th": "ป้องกันการป้อนผิดและการขโมย",
+"ja": "誤入力や不正を防止。"
+},
+"減少塑膠包裝：": {
+"zh-CN": "减少塑料包装：",
+"en": "Less plastic:",
+"vi": "Giảm bao bì nhựa:",
+"th": "ลดพลาสติก:",
+"ja": "プラスチック包装の削減："
+},
+"​透過無需條碼的識別技術，協助零售商減少對塑膠包裝的依賴。": {
+"zh-CN": "无需条码的识别技术，协助零售商减少对塑料包装的依赖。",
+"en": "Barcode-free recognition helps retailers cut plastic packaging.",
+"vi": "Nhận diện không mã vạch giúp giảm bao bì nhựa.",
+"th": "ไม่ต้องใช้บาร์โค้ด ช่วยลดบรรจุภัณฑ์พลาสติก",
+"ja": "バーコード不要で包装用プラスチックを削減。"
+},
+"即插即用：": {
+"zh-CN": "即插即用：",
+"en": "Plug and play:",
+"vi": "Cắm là chạy:",
+"th": "เสียบแล้วใช้ได้:",
+"ja": "プラグアンドプレイ："
+},
+"​可輕鬆整合至現有的 POS 系統，無需大幅更改 IT 架構。": {
+"zh-CN": "可轻松整合至现有 POS 系统，无需大幅更改 IT 架构。",
+"en": "Integrates with existing POS without major IT changes.",
+"vi": "Tích hợp POS hiện có, không cần thay đổi IT lớn.",
+"th": "เชื่อมกับ POS เดิมได้โดยไม่ต้องเปลี่ยนระบบ IT มาก",
+"ja": "既存 POS に簡単に統合、IT 構成の大幅変更不要。"
+},
+"Tiliter 的技術已被多家大型零售商採用": {
+"zh-CN": "Tiliter 的技术已被多家大型零售商采用",
+"en": "Used by major retailers",
+"vi": "Được nhiều nhà bán lẻ lớn sử dụng",
+"th": "ใช้โดยผู้ค้าปลีกรายใหญ่",
+"ja": "大手小売業者が採用"
+},
+"Woolworths：​澳洲最大的連鎖超市之一，在其 1,100 家門市中導入 Tiliter 的 AI 技術。": {
+"zh-CN": "Woolworths：澳洲最大的连锁超市之一，在其 1,100 家门店导入 Tiliter 的 AI 技术。",
+"en": "Woolworths: one of Australia's largest supermarket chains, using Tiliter AI in 1,100 stores.",
+"vi": "Woolworths: chuỗi siêu thị lớn của Úc, dùng AI Tiliter tại 1.100 cửa hàng.",
+"th": "Woolworths: เครือซูเปอร์มาร์เก็ตใหญ่ของออสเตรเลีย ใช้ AI ของ Tiliter ใน 1,100 สาขา",
+"ja": "Woolworths：豪州最大級のスーパーで、1,100 店舗に導入。"
+},
+"Countdown：​紐西蘭的主要超市連鎖品牌。": {
+"zh-CN": "Countdown：新西兰的主要连锁超市品牌。",
+"en": "Countdown: a leading New Zealand supermarket chain.",
+"vi": "Countdown: chuỗi siêu thị lớn của New Zealand.",
+"th": "Countdown: เครือซูเปอร์มาร์เก็ตหลักของนิวซีแลนด์",
+"ja": "Countdown：ニュージーランドの主要スーパー。"
+},
+"Westside Market：​美國紐約的零售商": {
+"zh-CN": "Westside Market：美国纽约的零售商",
+"en": "Westside Market: a New York retailer",
+"vi": "Westside Market: nhà bán lẻ tại New York",
+"th": "Westside Market: ร้านค้าปลีกในนิวยอร์ก",
+"ja": "Westside Market：ニューヨークの小売業者"
+},
+"創立時間：​2010 年": {
+"zh-CN": "创立时间：2010 年",
+"en": "Founded: 2010",
+"vi": "Thành lập: 2010",
+"th": "ก่อตั้ง: 2010",
+"ja": "設立：2010 年"
+},
+"總部：​美國紐約市": {
+"zh-CN": "总部：美国纽约市",
+"en": "HQ: New York City, USA",
+"vi": "Trụ sở: New York, Mỹ",
+"th": "สำนักงานใหญ่: นิวยอร์ก สหรัฐฯ",
+"ja": "本社：米国ニューヨーク"
+},
+"全球據點：​在歐洲和美國設有多個辦公室，包括塔林、塔圖、里斯本、倫敦、布拉格、柏林、都柏林、里加，以及佛羅里達州的聖彼得堡等地": {
+"zh-CN": "全球据点：在欧洲和美国设有多个办公室，包括塔林、塔尔图、里斯本、伦敦、布拉格、柏林、都柏林、里加，以及佛罗里达州圣彼得堡等地",
+"en": "Offices across Europe and the US, including Tallinn, Tartu, Lisbon, London, Prague, Berlin, Dublin, Riga and St. Petersburg, Florida",
+"vi": "Văn phòng tại châu Âu và Mỹ: Tallinn, Tartu, Lisbon, London, Prague, Berlin, Dublin, Riga, St. Petersburg (Florida)",
+"th": "สำนักงานในยุโรปและสหรัฐฯ เช่น ทาลลินน์ ทาร์ทู ลิสบอน ลอนดอน ปราก เบอร์ลิน ดับลิน ริกา และเซนต์ปีเตอร์สเบิร์ก (ฟลอริดา)",
+"ja": "欧米に拠点：タリン、タルトゥ、リスボン、ロンドン、プラハ、ベルリン、ダブリン、リガ、フロリダ州セントピーターズバーグなど"
+},
+"可視化銷售流程：": {
+"zh-CN": "可视化销售流程：",
+"en": "Visual pipeline:",
+"vi": "Quy trình bán hàng trực quan:",
+"th": "ไปป์ไลน์แบบภาพ:",
+"ja": "営業プロセスの可視化："
+},
+"​透過拖放式的界面，清晰呈現銷售管道的每個階段，便於追蹤和管理。": {
+"zh-CN": "通过拖放式界面清晰呈现销售管道每个阶段，便于追踪和管理。",
+"en": "Drag-and-drop stages make every step of the pipeline easy to track.",
+"vi": "Giao diện kéo thả hiển thị rõ từng giai đoạn.",
+"th": "ลากวางเห็นทุกขั้นของไปป์ไลน์ ติดตามง่าย",
+"ja": "ドラッグ＆ドロップで各段階を明確に管理。"
+},
+"自動化工作流程：​": {
+"zh-CN": "自动化工作流程：",
+"en": "Workflow automation:",
+"vi": "Tự động hóa quy trình:",
+"th": "เวิร์กโฟลว์อัตโนมัติ:",
+"ja": "ワークフロー自動化："
+},
+"自動化重複性任務，如跟進提醒、任務分配等，提升團隊效率。": {
+"zh-CN": "自动化重复性任务，如跟进提醒、任务分配等，提升团队效率。",
+"en": "Automates follow-up reminders, task assignment and more.",
+"vi": "Tự động nhắc theo dõi, phân việc…",
+"th": "ทำงานซ้ำ ๆ อัตโนมัติ เช่น เตือนติดตามและมอบหมายงาน",
+"ja": "フォローアップ通知やタスク割当てを自動化。"
+},
+"強大的報告與分析功能：": {
+"zh-CN": "强大的报告与分析功能：",
+"en": "Powerful reporting:",
+"vi": "Báo cáo & phân tích mạnh mẽ:",
+"th": "รายงานและการวิเคราะห์:",
+"ja": "強力なレポートと分析："
+},
+"​提供可自訂的銷售報告和預測，協助企業做出數據驅動的決策。": {
+"zh-CN": "提供可自定义的销售报告与预测，协助企业做出数据驱动的决策。",
+"en": "Custom reports and forecasts for data-driven decisions.",
+"vi": "Báo cáo và dự báo tùy chỉnh cho quyết định dựa trên dữ liệu.",
+"th": "รายงานและการคาดการณ์ปรับแต่งได้ เพื่อการตัดสินใจด้วยข้อมูล",
+"ja": "カスタムレポートと予測でデータに基づく判断を支援。"
+},
+"廣泛的整合能力：": {
+"zh-CN": "广泛的整合能力：",
+"en": "Wide integrations:",
+"vi": "Tích hợp rộng:",
+"th": "การเชื่อมต่อหลากหลาย:",
+"ja": "幅広い連携："
+},
+"​支援超過 400 種第三方應用程式的整合，包括 Gmail、Outlook、Slack、Zoom 等，擴展功能性。": {
+"zh-CN": "支持超过 400 种第三方应用整合，包括 Gmail、Outlook、Slack、Zoom 等。",
+"en": "400+ integrations including Gmail, Outlook, Slack and Zoom.",
+"vi": "Hơn 400 tích hợp: Gmail, Outlook, Slack, Zoom…",
+"th": "เชื่อมกว่า 400 แอป เช่น Gmail, Outlook, Slack, Zoom",
+"ja": "Gmail・Outlook・Slack・Zoom など 400 以上と連携。"
+},
+"行動應用支援：​": {
+"zh-CN": "移动应用支持：",
+"en": "Mobile apps:",
+"vi": "Ứng dụng di động:",
+"th": "แอปมือถือ:",
+"ja": "モバイル対応："
+},
+"提供 iOS 和 Android 的行動應用程式，讓銷售人員隨時隨地管理客戶關係。 ​": {
+"zh-CN": "提供 iOS 和 Android 应用，让销售人员随时随地管理客户关系。",
+"en": "iOS and Android apps let reps manage customers anywhere.",
+"vi": "Ứng dụng iOS và Android quản lý khách hàng mọi nơi.",
+"th": "แอป iOS และ Android จัดการลูกค้าได้ทุกที่",
+"ja": "iOS・Android アプリでどこでも顧客管理。"
+},
+"經銷商需要登入 Tangram AIoT 系統操作，請": {
+"zh-CN": "经销商需要登录 Tangram AIoT 系统操作，请",
+"en": "Distributors sign in to the Tangram AIoT system —",
+"vi": "Nhà phân phối đăng nhập hệ thống Tangram AIoT —",
+"th": "ตัวแทนจำหน่ายเข้าสู่ระบบ Tangram AIoT —",
+"ja": "販売店の方は Tangram AIoT システムに"
+},
+"點此登入": {
+"zh-CN": "点此登录",
+"en": "sign in here",
+"vi": "đăng nhập tại đây",
+"th": "เข้าสู่ระบบที่นี่",
+"ja": "こちらからログイン"
+},
+"如果有興趣加入經銷夥伴的行列，歡迎寫信到 support@netigate.com。": {
+"zh-CN": "如有兴趣加入经销伙伴行列，欢迎来信 support@netigate.com。",
+"en": "Interested in becoming a distributor? Email support@netigate.com.",
+"vi": "Muốn trở thành nhà phân phối? Gửi email tới support@netigate.com.",
+"th": "สนใจเป็นตัวแทนจำหน่าย ติดต่อ support@netigate.com",
+"ja": "販売パートナーをご希望の方は support@netigate.com までご連絡ください。"
+},
+"整機由各個零部件組構成，由下而上建立完整的生態系": {
+"zh-CN": "整机由各个零部件组成，由下而上建立完整生态系",
+"en": "A machine is built from its components — so we build the ecosystem from the bottom up",
+"vi": "Máy được tạo từ linh kiện — xây hệ sinh thái từ dưới lên",
+"th": "เครื่องจักรประกอบจากชิ้นส่วน จึงสร้างระบบนิเวศจากล่างขึ้นบน",
+"ja": "機械は部品から成る――だから下から上へエコシステムを構築"
+},
+"設備製造廠": {
+"zh-CN": "设备制造厂",
+"en": "Equipment makers",
+"vi": "Nhà sản xuất thiết bị",
+"th": "ผู้ผลิตเครื่องจักร",
+"ja": "装置メーカー"
+},
+"零組件製造廠": {
+"zh-CN": "零组件制造厂",
+"en": "Component makers",
+"vi": "Nhà sản xuất linh kiện",
+"th": "ผู้ผลิตชิ้นส่วน",
+"ja": "部品メーカー"
+},
+"還有更多..": {
+"zh-CN": "还有更多…",
+"en": "And more…",
+"vi": "Và nhiều hơn…",
+"th": "และอื่น ๆ…",
+"ja": "ほかにも…"
+},
+"技術領域完整及發展面向規模化，也朝向其他產業設備整合": {
+"zh-CN": "技术领域完整、发展规模化，并朝其他产业设备整合",
+"en": "Complete technology, built to scale, expanding to other industries",
+"vi": "Công nghệ toàn diện, mở rộng quy mô sang ngành khác",
+"th": "เทคโนโลยีครบ ขยายขนาด และต่อยอดสู่อุตสาหกรรมอื่น",
+"ja": "技術領域を網羅し、他業界の設備統合へも拡大"
+},
+"零售業": {
+"zh-CN": "零售业",
+"en": "Retail",
+"vi": "Bán lẻ",
+"th": "ค้าปลีก",
+"ja": "小売"
+},
+"物流業": {
+"zh-CN": "物流业",
+"en": "Logistics",
+"vi": "Logistics",
+"th": "โลจิสติกส์",
+"ja": "物流"
+},
+"農牧業": {
+"zh-CN": "农牧业",
+"en": "Agriculture",
+"vi": "Nông nghiệp",
+"th": "เกษตรและปศุสัตว์",
+"ja": "農畜産業"
+},
+"商用設備": {
+"zh-CN": "商用设备",
+"en": "Commercial equipment",
+"vi": "Thiết bị thương mại",
+"th": "อุปกรณ์เชิงพาณิชย์",
+"ja": "業務用機器"
+},
+"大眾公共設施": {
+"zh-CN": "大众公共设施",
+"en": "Public facilities",
+"vi": "Cơ sở công cộng",
+"th": "สาธารณูปโภค",
+"ja": "公共施設"
+},
+"整合出具有付附加價值的IoT設備": {
+"zh-CN": "整合出具附加价值的 IoT 设备",
+"en": "Value-added IoT equipment",
+"vi": "Thiết bị IoT giá trị gia tăng",
+"th": "อุปกรณ์ IoT ที่เพิ่มมูลค่า",
+"ja": "付加価値のある IoT 設備"
+},
+"工具機整機廠": {
+"zh-CN": "工具机整机厂",
+"en": "Machine-tool builders",
+"vi": "Nhà sản xuất máy công cụ",
+"th": "ผู้ผลิตเครื่องมือกล",
+"ja": "工作機械メーカー"
+},
+"SI廠商": {
+"zh-CN": "SI 厂商",
+"en": "System integrators",
+"vi": "Nhà tích hợp hệ thống",
+"th": "ผู้รวมระบบ (SI)",
+"ja": "SI 企業"
+},
+"大型設備廠": {
+"zh-CN": "大型设备厂",
+"en": "Large-equipment makers",
+"vi": "Nhà sản xuất thiết bị lớn",
+"th": "ผู้ผลิตเครื่องจักรขนาดใหญ่",
+"ja": "大型設備メーカー"
+},
+"合作夥伴": {
+"zh-CN": "合作伙伴",
+"en": "Partners",
+"vi": "Đối tác",
+"th": "พันธมิตร",
+"ja": "パートナー"
+},
+"整機": {
+"zh-CN": "整机",
+"en": "Machines",
+"vi": "Máy hoàn chỉnh",
+"th": "เครื่องจักร",
+"ja": "完成機"
+},
+"加工機": {
+"zh-CN": "加工机",
+"en": "Machining centres",
+"vi": "Máy gia công",
+"th": "เครื่องแปรรูป",
+"ja": "加工機"
+},
+"一次解決多家零組件廠溝通資訊及具有價值的功能模組": {
+"zh-CN": "一次解决多家零组件厂的信息沟通，并提供有价值的功能模块",
+"en": "Solve communication across many component suppliers at once, with valuable function modules",
+"vi": "Giải quyết giao tiếp với nhiều nhà cung cấp linh kiện cùng lúc",
+"th": "แก้ปัญหาการสื่อสารกับผู้ผลิตชิ้นส่วนหลายรายในคราวเดียว",
+"ja": "複数部品メーカーとの情報連携を一括で解決"
+},
+"零組件": {
+"zh-CN": "零组件",
+"en": "Components",
+"vi": "Linh kiện",
+"th": "ชิ้นส่วน",
+"ja": "部品"
+},
+"冷卻機": {
+"zh-CN": "冷却机",
+"en": "Chillers",
+"vi": "Máy làm mát",
+"th": "เครื่องทำความเย็น",
+"ja": "チラー"
+},
+"結合IoT遠端管理系統和TANGRAM專屬App，客戶將不受時、地、物的限制，立即監控機台運轉或停機狀態": {
+"zh-CN": "结合 IoT 远程管理系统与 TANGRAM 专属 App，客户不受时间、地点限制，即可监控机台运转或停机状态",
+"en": "With IoT remote management and the TANGRAM app, customers monitor running or stopped machines anytime, anywhere",
+"vi": "Với quản lý từ xa IoT và ứng dụng TANGRAM, khách hàng giám sát máy mọi lúc mọi nơi",
+"th": "ด้วยการจัดการระยะไกลและแอป TANGRAM ลูกค้าดูสถานะเครื่องได้ทุกที่ทุกเวลา",
+"ja": "IoT 遠隔管理と TANGRAM アプリで、いつでもどこでも稼働・停止を監視"
+},
+"家庭用、工業用及商業用泵浦產品": {
+"zh-CN": "家用、工业用及商用泵浦产品",
+"en": "Domestic, industrial and commercial pumps",
+"vi": "Máy bơm dân dụng, công nghiệp, thương mại",
+"th": "ปั๊มสำหรับบ้าน อุตสาหกรรม และพาณิชย์",
+"ja": "家庭用・産業用・業務用ポンプ"
+},
+"智能水泵監測系統可透過連結TANGRAM，即時收集水泵相關數據，掌握第一手消息": {
+"zh-CN": "智能水泵监测系统连接 TANGRAM，实时收集水泵数据，掌握第一手信息",
+"en": "Smart pump monitoring via TANGRAM collects pump data in real time",
+"vi": "Giám sát bơm thông minh qua TANGRAM, thu dữ liệu tức thì",
+"th": "ระบบตรวจวัดปั๊มอัจฉริยะผ่าน TANGRAM เก็บข้อมูลแบบเรียลไทม์",
+"ja": "TANGRAM と連携したスマートポンプ監視でデータをリアルタイム収集"
+},
+"內置式無線傳輸的微型裝置": {
+"zh-CN": "内置式无线传输微型装置",
+"en": "Embedded wireless micro-device",
+"vi": "Thiết bị vi mô không dây tích hợp",
+"th": "อุปกรณ์ไร้สายขนาดเล็กแบบฝังใน",
+"ja": "内蔵型無線マイクロデバイス"
+},
+"將主軸的第一手資訊即時回饋到工具機上控系統，即時監控": {
+"zh-CN": "将主轴第一手信息实时反馈至工具机上位控制系统，实时监控",
+"en": "Feeds spindle data straight to the machine's controller for live monitoring",
+"vi": "Gửi dữ liệu trục chính về bộ điều khiển máy để giám sát trực tiếp",
+"th": "ส่งข้อมูลสปินเดิลไปยังระบบควบคุมเครื่องแบบเรียลไทม์",
+"ja": "主軸の情報を上位制御へリアルタイムにフィードバック"
+},
+"橫向銑頭、動力刀座": {
+"zh-CN": "横向铣头、动力刀座",
+"en": "Angle heads, driven tool holders",
+"vi": "Đầu phay ngang, đài dao động lực",
+"th": "หัวกัดแนวนอน ที่จับเครื่องมือแบบขับเคลื่อน",
+"ja": "アングルヘッド・駆動工具ホルダー"
+},
+"增加線上監控刀座狀態的功能，滿足在工業4.0的自動化產線的高可靠度需求": {
+"zh-CN": "增加在线监控刀座状态的功能，满足工业 4.0 自动化产线的高可靠度需求",
+"en": "Online tool-holder monitoring meets the reliability needs of Industry 4.0 lines",
+"vi": "Giám sát đài dao trực tuyến, đáp ứng độ tin cậy dây chuyền 4.0",
+"th": "ตรวจสถานะที่จับเครื่องมือออนไลน์ ตอบโจทย์ความน่าเชื่อถือของสายการผลิต 4.0",
+"ja": "工具ホルダーのオンライン監視で Industry 4.0 の高信頼性に対応"
+},
+"變頻節能液壓、水壓整合工業4.0之相關應用": {
+"zh-CN": "变频节能液压、水压整合工业 4.0 相关应用",
+"en": "Inverter-driven hydraulic and water-pressure systems for Industry 4.0",
+"vi": "Thủy lực, áp lực nước biến tần cho Công nghiệp 4.0",
+"th": "ระบบไฮดรอลิกและแรงดันน้ำอินเวอร์เตอร์สำหรับ 4.0",
+"ja": "インバーター省エネ油圧・水圧の Industry 4.0 応用"
+},
+"結合TANGRAM與各供應商共同整合工業4.0大數據分析應用，將問題點收斂到某一機台、某一元件、某一步驟，讓維修問題更加智慧簡化": {
+"zh-CN": "结合 TANGRAM 与各供应商共同整合工业 4.0 大数据分析应用，将问题点收敛到某一机台、某一元件、某一步骤，让维修更加智能简化",
+"en": "TANGRAM and suppliers combine big-data analytics to pinpoint the exact machine, component or step at fault — making maintenance smarter and simpler",
+"vi": "TANGRAM cùng nhà cung cấp phân tích dữ liệu lớn, khoanh vùng lỗi tới từng máy, linh kiện, bước — bảo trì thông minh hơn",
+"th": "TANGRAM และซัพพลายเออร์วิเคราะห์ข้อมูลขนาดใหญ่ ระบุปัญหาถึงเครื่อง ชิ้นส่วน หรือขั้นตอน ทำให้ซ่อมบำรุงง่ายขึ้น",
+"ja": "TANGRAM と各サプライヤーのビッグデータ分析で、問題を機械・部品・工程まで特定し保守を効率化"
+},
+"冷鏈業": {
+"zh-CN": "冷链业",
+"en": "Cold chain",
+"vi": "Chuỗi lạnh",
+"th": "โซ่ความเย็น",
+"ja": "コールドチェーン"
+},
+"各大通路 - 冷凍櫃": {
+"zh-CN": "各大通路－冷冻柜",
+"en": "Retail chains — freezers",
+"vi": "Chuỗi bán lẻ — tủ đông",
+"th": "ร้านค้าเครือข่าย — ตู้แช่",
+"ja": "大手チェーン―冷凍庫"
+},
+"可於20分鐘快速反應失溫故障對應策略，降低冰品損失": {
+"zh-CN": "可于 20 分钟内快速响应失温故障，降低冰品损失",
+"en": "Respond to temperature failures within 20 minutes and cut frozen-goods losses",
+"vi": "Phản ứng sự cố mất nhiệt trong 20 phút, giảm thất thoát",
+"th": "ตอบสนองเหตุอุณหภูมิผิดปกติภายใน 20 นาที ลดการสูญเสียสินค้าแช่แข็ง",
+"ja": "20 分以内に温度異常へ対応し、冷凍品のロスを削減"
+},
+"廚具製造業": {
+"zh-CN": "厨具制造业",
+"en": "Kitchenware manufacturing",
+"vi": "Sản xuất đồ bếp",
+"th": "การผลิตเครื่องครัว",
+"ja": "厨房機器製造"
+},
+"產線自動化": {
+"zh-CN": "产线自动化",
+"en": "Line automation",
+"vi": "Tự động hóa dây chuyền",
+"th": "ระบบอัตโนมัติสายการผลิต",
+"ja": "生産ライン自動化"
+},
+"透過技術經驗及感測器資訊，減輕人員巡檢壓力，並可累積相關數據供後續判讀及分析": {
+"zh-CN": "结合技术经验与传感器信息，减轻人员巡检压力，并累积数据供后续判读分析",
+"en": "Sensors and expertise reduce manual inspections while building data for analysis",
+"vi": "Cảm biến và kinh nghiệm giảm tuần tra thủ công, tích lũy dữ liệu phân tích",
+"th": "เซ็นเซอร์และความเชี่ยวชาญช่วยลดการตรวจด้วยคน และสะสมข้อมูลไว้วิเคราะห์",
+"ja": "技術経験とセンサー情報で巡回点検の負担を減らし、分析用データを蓄積"
+},
+"需求導向流程": {
+"zh-CN": "需求导向流程",
+"en": "Needs-driven process",
+"vi": "Quy trình theo nhu cầu",
+"th": "กระบวนการตามความต้องการ",
+"ja": "ニーズ主導のプロセス"
+},
+"為您的設備提供物聯網解決方案?": {
+"zh-CN": "为您的设备提供物联网解决方案？",
+"en": "Need an IoT solution for your equipment?",
+"vi": "Cần giải pháp IoT cho thiết bị của bạn?",
+"th": "ต้องการโซลูชัน IoT สำหรับเครื่องจักรของคุณ?",
+"ja": "設備の IoT 化をご検討ですか？"
+},
+"聯絡我們": {
+"zh-CN": "联系我们",
+"en": "Contact us",
+"vi": "Liên hệ",
+"th": "ติดต่อเรา",
+"ja": "お問い合わせ"
+},
+"2020經濟部能量登錄": {
+"zh-CN": "2020 经济部能量登录",
+"en": "2020 MOEA capability registration",
+"vi": "Đăng ký năng lực Bộ Kinh tế 2020",
+"th": "การขึ้นทะเบียนศักยภาพกระทรวงเศรษฐการ 2020",
+"ja": "2020 年 経済部 能力登録"
+},
+"AU3 自動化生產製造": {
+"zh-CN": "AU3 自动化生产制造",
+"en": "AU3 Automated production",
+"vi": "AU3 Sản xuất tự động",
+"th": "AU3 การผลิตอัตโนมัติ",
+"ja": "AU3 自動化生産"
+},
+"302.自動監控系統建立（含工程網路）": {
+"zh-CN": "302. 自动监控系统建立（含工程网络）",
+"en": "302. Automated monitoring systems (incl. engineering networks)",
+"vi": "302. Hệ thống giám sát tự động (gồm mạng kỹ thuật)",
+"th": "302. ระบบตรวจวัดอัตโนมัติ (รวมเครือข่ายวิศวกรรม)",
+"ja": "302. 自動監視システム構築（エンジニアリングネットワーク含む）"
+},
+"305.生產技術資料庫之建立": {
+"zh-CN": "305. 生产技术数据库建立",
+"en": "305. Production technology databases",
+"vi": "305. Cơ sở dữ liệu công nghệ sản xuất",
+"th": "305. ฐานข้อมูลเทคโนโลยีการผลิต",
+"ja": "305. 生産技術データベース構築"
+},
+"AU4 自動化系統整合規劃": {
+"zh-CN": "AU4 自动化系统整合规划",
+"en": "AU4 Automation system integration",
+"vi": "AU4 Quy hoạch tích hợp hệ thống tự động",
+"th": "AU4 การวางแผนบูรณาการระบบอัตโนมัติ",
+"ja": "AU4 自動化システム統合計画"
+},
+"405.物聯網系統應用在自動化系統整合規劃": {
+"zh-CN": "405. 物联网系统应用于自动化系统整合规划",
+"en": "405. IoT for automation system integration",
+"vi": "405. Ứng dụng IoT trong tích hợp hệ thống tự động",
+"th": "405. การใช้ IoT ในการบูรณาการระบบอัตโนมัติ",
+"ja": "405. IoT の自動化システム統合への応用"
 }
 }
