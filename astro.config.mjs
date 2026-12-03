@@ -2,7 +2,7 @@ import { defineConfig } from 'astro/config';
 import { LOCALES, DEFAULT_LOCALE } from './src/i18n/config.js';
 
 // Production URL — change to your real domain before deploying.
-const SITE = 'https://www.netigate.com';
+const SITE = 'https://neti-gate.com';
 
 export default defineConfig({
   site: SITE,
