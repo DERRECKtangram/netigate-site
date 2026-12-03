@@ -40,6 +40,7 @@ const currentBase = Astro.url.pathname;
     backdrop-filter: saturate(140%) blur(8px); border-bottom: 1px solid var(--line);
   }
   .site-header__inner { display: flex; align-items: center; justify-content: space-between; gap: 18px; height: 72px; }
+  .brand { flex-shrink: 0; }
   .brand img { height: 40px; width: auto; }
   .nav ul { display: flex; gap: 4px; list-style: none; margin: 0; padding: 0; }
   .nav a {
@@ -54,7 +55,7 @@ const currentBase = Astro.url.pathname;
     border-radius: 10px; cursor: pointer; }
   .burger span { width: 20px; height: 2px; background: var(--ink); border-radius: 2px; transition: .2s; }
 
-  @media (max-width: 1200px) {
+  @media (max-width: 1320px) {
     .burger { display: flex; }
     .nav {
       position: absolute; left: 0; right: 0; top: 72px; background: #fff;
