@@ -1,5 +1,5 @@
 {
- "importedAt": "2026-12-02T07:14:18.760Z",
+ "importedAt": "2026-12-03T02:30:20.237Z",
  "solutions": {
   "machine-tool": {
    "items": [
@@ -830,7 +830,9 @@
   "cloud: 7 (files: 0)",
   "installation: 2 (files: 0)",
   "edm: 1 (files: 12)",
-  "news list: 6"
+  "news list: 6",
+  "localized en: 4",
+  "localized zh-CN: 43"
  ],
  "softwareExtra": [
   {
@@ -843,5 +845,498 @@
   "date": null,
   "html": "",
   "files": []
+ },
+ "localized": {
+  "en": {
+   "https://www.netigate.com/about/about-tangram": {
+    "url": "https://www.netigate.com/en/about/about-tangram",
+    "title": "TANGRAM",
+    "date": null,
+    "html": "<div class=\"col\"><h2>Your Trusted IoT Partner </h2></div><div class=\"col\"><hr></div><div class=\"row\"><div class=\"col\"><figure><img loading=\"lazy\" alt=\"\" src=\"https://www.netigate.com/file/about-html/14/FD61B7E9929640BFB31B2173F82C3B39.jpeg\"></figure></div><div class=\"col\"><p>NETIGATE Co., Ltd was founded on September 06, 2018. It all started with TANGRAM, the alliance of a group of machine tool component manufacturers with the demand for Internet of Things. It is a non-exclusive, open architecture Internet of Things Alliance, a team composed of relevant information and communication technology talents to create the TANGRAM brand. We have launched a series of Internet of Things (IoT) framework, hoping to solve the integration problems at different levels among various fields in the machinery and equipment industry. Therefore, TANGRAM formulated a standardized communication protocol and system architecture, hoping to create shared wealth and contribute to the IoT in Taiwan. </p></div></div><div class=\"col\"><hr></div><div class=\"row\"><div class=\"col\"><h3>Values</h3></div><div class=\"col\"><h3>Extensive technology </h3><p>With the ability to vertically integrate software, hardware, firmware, platforms and apps together with the founder's rich background in the industry for more than 10 years, NETIGATE not only possesses the advantages of independent R&amp;D and customization, but also increases the flexibility of design to enhance added value. </p></div><div class=\"col\"><h3>No exclusivity </h3><p>TANGRAM IoT solution focuses on the establishment of ecological systems. Currently, since the founder's main business is machine-tool-related industry, TANGRAM starts from machine tool ecological system and actively promotes the commercial equipment for household use, cold chain logistics equipment and intelligent agricultural technology to meet the market demand of different applications. </p></div></div><div class=\"row\"><div class=\"col\"><h3>Innovative Thinking </h3><p>As technology rapidly advances, NETIGATE keeps up with the times to identify the industry’s problems and combine IT+OT solution capabilities to come up with the best solutions. </p></div><div class=\"col\"><h3>End to End </h3><p>Our capabilities of core technology regarding highly integrated hardware and software, including sensors, edge computing devices, APPs, and cloud platforms, with 27 functional modules, make the Internet of Things simpler. </p></div></div><div class=\"col\"><hr></div><div class=\"col\"><h2>Milestones</h2></div><div class=\"col\"><div class=\"row\"><div class=\"col\"><p><b>2021/08</b></p></div><div class=\"row\"><div class=\"col\"><h3>Selected by Chunghwa Telecom 5G Accelerator&#160;</h3><p>We have already integrated WiFi/BLE/NB-IoT/Cat.M1 and other communication technologies, and will actively work on integrating products and services related to 5G architecture in the future. Therefore, we hope to develop various applications of 5G + Artificial Intelligence IoT with Chunghwa Telecom's 5G Accelerator.</p></div><div class=\"col\"><figure><img loading=\"lazy\" alt=\"\" src=\"https://www.netigate.com/file/about-html/14/6EF0C21C8A35465087CE5A23FEA792E5.jpeg\"></figure></div></div></div><div class=\"row\"><div class=\"col\"><p><b>2021/03</b></p></div><div class=\"row\"><div class=\"col\"><h3>Selected by PwC's Scale-up&#160;</h3><p>Through the integration of resources with PwC, we are moving towards a new and more scalable operation. We have also completed our Angel Round of fund raising in early 2021.</p></div><div class=\"col\"><figure><img loading=\"lazy\" alt=\"\" src=\"https://www.netigate.com/file/about-html/14/8F73F9D1D08E46EA8DC867DC19F56865.jpeg\"></figure></div></div></div><div class=\"row\"><div class=\"col\"><p><b>2020/12</b></p></div><div class=\"row\"><div class=\"col\"><h3>Smart Factory Open House Day&#160;</h3><p>Together with a number of vertically integrated solution providers, such as FII, Dingxin and HOLD WELL INDUSTRIAL, we exhibited how to apply the IoT to solve field problems in the real processing areas.</p></div><div class=\"col\"><figure><img loading=\"lazy\" alt=\"\" src=\"https://www.netigate.com/file/about-html/14/A5D965B7794C4505B83AA885CC9B0966.jpeg\"></figure></div></div></div><div class=\"row\"><div class=\"col\"><p><b>2020/10</b></p></div><div class=\"row\"><div class=\"col\"><h3>Selected by Microsoft Startup Accelerator&#160;</h3><p>Partnered with Microsoft's Global Accelerator platform to bring in resources from Microsoft's IoT Innovation Center and its company Azure to help enhance the overall strength of the team.</p></div><div class=\"col\"><figure><img loading=\"lazy\" alt=\"\" src=\"https://www.netigate.com/file/about-html/14/C5A20A4323304CE988283D58DB418D1F.jpeg\"></figure></div></div></div><div class=\"row\"><div class=\"col\"><p><b>2019/10</b></p></div><div class=\"row\"><div class=\"col\"><h3>2019 AMTS&#160;</h3><p>Collaborate with 22 manufacturers to promote TANGRAM applications and propose AR Maintenance Application Service.</p></div><div class=\"col\"><figure><img loading=\"lazy\" alt=\"\" src=\"https://www.netigate.com/file/about-html/14/1A297F7EB05D455E98CC9DFD40E806F0.jpeg\"></figure></div></div></div><div class=\"row\"><div class=\"col\"><p><b>2019/03</b></p></div><div class=\"row\"><div class=\"col\"><h3>2019 TIMTOS&#160;</h3><p>Collaborate with 13 manufacturers to promote 18 component-based applications.</p></div><div class=\"col\"><figure><img loading=\"lazy\" alt=\"\" src=\"https://www.netigate.com/file/about-html/14/AF84B64068CC4EA897D5F7E806531525.jpeg\"></figure></div></div></div><div class=\"row\"><div class=\"col\"><p><b>2019/03</b></p></div><div class=\"row\"><div class=\"col\"><h3>Second Alliance<br>Meeting Members：22&#160;<br></h3><p>Develop and test applications for TANGRAM-prototype. The system has three kinds of wireless communication and two kinds of power supply methods. Support more than 13 kinds of sensing data. Also support different host devices including IPC, PLC, mobile phone, server and platform.</p></div><div class=\"col\"><figure><img loading=\"lazy\" alt=\"\" src=\"https://www.netigate.com/file/about-html/14/438713381DB447E489AF179F800F82B6.jpeg\"></figure></div></div></div><div class=\"row\"><div class=\"col\"><p><b>2019/03</b></p></div><div class=\"row\"><div class=\"col\"><h3>First Alliance Meeting<br>Members：12<br></h3><p>Complete the specification and requirement data collection of the sensor module.<br>Develop TANGRAM hardware and software format and specification framework.<br>Implement TANGRAM hardware circuit.</p></div><div class=\"col\"><figure><img loading=\"lazy\" alt=\"\" src=\"https://www.netigate.com/file/about-html/14/9E327AA8146C4BF3A40133330832422B.jpeg\"></figure></div></div></div><div class=\"row\"><div class=\"col\"><p><b>2019/03</b></p></div><div class=\"col\"><h3>Alliance established<br>Members：6<br></h3><p>Initiated by Lishuo and HOLD WELL, combining six-component manufacturers, and referring to the model of the German Industry Exhibition Industry-University-Research Association, the TANGRAM IoT architecture was proposed to play a key role in the development of the Internet of Things.</p></div></div></div>",
+    "files": []
+   },
+   "https://www.netigate.com/about/cooperation": {
+    "url": "https://www.netigate.com/en/about/cooperation",
+    "title": "Cooperation",
+    "date": null,
+    "html": "<div class=\"row\"><div class=\"col\"><h3>B2B2C</h3><p>The whole machine is composed of various components, and build Bottom-up Complete IoT Machine tools IoT Eco-system&#160;</p><p>Equipment Manufacturers<br>Components Manufacturers</p><p>And more…</p><p><a class=\"btn\" href=\"https://www.netigate.com/contact-us\">Contact Us</a></p></div><div class=\"col\"><h3>B2C&#160;<br></h3><p>Complete technology domain and development for scaling up, also towards integration with other industrial devices</p><p>Retailers, Chain stores<br>Logistics<br>Agriculture and Fisheries<br>Commercial Equipment<br>Public Facilities</p><p>And more…</p><p><a class=\"btn\" href=\"https://www.netigate.com/contact-us\">CONTACT US</a></p></div><div class=\"col\"><h3>B2S2C&#160;<br></h3><p>Integration of IoT devices with added value&#160;</p><p>CNC Machine Tool Factory<br>System Integrator</p><p>And more…</p><p><a class=\"btn\" href=\"https://www.netigate.com/contact-us\">CONTACT US</a></p></div></div><div class=\"col\"><hr></div><div class=\"col\"><h2>We bring you the latest innovations with the best partners in the industry<br></h2></div><div class=\"row\"><div class=\"col\"><figure><img loading=\"lazy\" alt=\"\" src=\"https://www.netigate.com/file/about-html/16/07D00EA5EBC44C9489B24BD5AA58A041.jpeg\"></figure></div><div class=\"col\"><figure><img loading=\"lazy\" alt=\"\" src=\"https://www.netigate.com/file/about-html/16/0A9D3ED2983F483AA4246140DEBE62B2.jpeg\"></figure></div><div class=\"col\"><figure><img loading=\"lazy\" alt=\"\" src=\"https://www.netigate.com/file/about-html/16/5A588EE82518408995DCD8C5D382245E.jpeg\"></figure></div><div class=\"col\"><figure><img loading=\"lazy\" alt=\"\" src=\"https://www.netigate.com/file/about-html/16/5853BFED2C704020A7B32AA3E2379A24.jpeg\"></figure></div><div class=\"col\"><figure><img loading=\"lazy\" alt=\"\" src=\"https://www.netigate.com/file/about-html/16/45FFC318AD05483EA363AC6873B59757.jpeg\"></figure></div></div><div class=\"col\"><hr></div><div class=\"col\"><h2>Featured clients <br></h2></div><div class=\"row\"><div class=\"col\"><figure><img loading=\"lazy\" alt=\"\" src=\"https://www.netigate.com/file/about-html/16/B3D16F7FF5DB41088E9F9B8E5AE3A635.jpeg\"></figure><h3>Machine Tool<br>CNC Machine</h3><p>One-time solution for communication with multiple component manufacturers and valuable functional modules</p></div><div class=\"col\"><figure><img loading=\"lazy\" alt=\"\" src=\"https://www.netigate.com/file/about-html/16/9D90E89B2B8D41D8A841EDF26A7AFC11.jpeg\"></figure><h3>Component <br>Cooler&#160;</h3><p>Coupled with the IoT remote management system and TANGRAM's app, will be able to instantly monitor machine operation or downtime regardless of time, place, or physical constraints</p></div><div class=\"col\"><figure><img loading=\"lazy\" alt=\"\" src=\"https://www.netigate.com/file/about-html/16/5EF289B5115F47E6913F3BD97D623608.jpeg\"></figure><h3>Component<br>Domestic、Industrial and Commercial Pump<br></h3><p>Intelligent pump monitoring solution can be connected to TANGRAM to collect pump-related data in real time and keep abreast of first-hand news</p></div><div class=\"col\"><figure><img loading=\"lazy\" alt=\"\" src=\"https://www.netigate.com/file/about-html/16/2DB9C0D69A0445A5BED3856482761C97.jpeg\"></figure><h3>Component<br>Motorized Spindle&#160;</h3><p>Real-time monitoring by feeding first-hand information from the spindle to the tooling machine's upper control system</p></div></div><div class=\"col\"><hr></div><div class=\"row\"><div class=\"col\"><figure><img loading=\"lazy\" alt=\"\" src=\"https://www.netigate.com/file/about-html/16/B877B0F50ACF4781812E6A2B85210461.jpeg\"></figure><h3>Component <br>Angle Head<br></h3><p>Add the function of monitoring the status of tool holders online to meet the demand of high reliability in the automatic production line of Industry 4.0</p></div><div class=\"col\"><figure><img loading=\"lazy\" alt=\"\" src=\"https://www.netigate.com/file/about-html/16/50618D81AACF4D14BAAB5C56F51F7D17.jpeg\"></figure><h3>Application of inverter energy-saving hydraulic and water pressures integrated with Industry 4.0<br></h3><p>TANGRAM and various suppliers jointly integrate Industry 4.0 big data analysis application to narrow down the problem to a certain machine, a certain component and a certain step, so that maintenance problems can be simplified more intelligently</p></div><div class=\"col\"><figure><img loading=\"lazy\" alt=\"\" src=\"https://www.netigate.com/file/about-html/16/77387953EC9840439A17063F97CD4F0C.jpeg\"></figure><h3>Cold Chain<br>Retail&amp; Chain store<br></h3><p>The freezers of all major outlets can respond quickly to the loss of temperature within 20 minutes to reduce the damage to frozen products.&#160;</p></div><div class=\"col\"><figure><img loading=\"lazy\" alt=\"\" src=\"https://www.netigate.com/file/about-html/16/CC472C6A61C64C1A80B6DFADA65AAE55.jpeg\"></figure><h3>Manufacturing industry<br>Automation of kitchenware production line&#160;&#160;<br></h3><p>Through technical experience and sensor information, it can reduce the pressure of personnel inspection and accumulate relevant data for subsequent interpretation and classification.</p></div></div><div class=\"col\"><hr></div><div class=\"row\"><div class=\"col\"><p><b>Are you ready? <br>Let get your IoT solution today.&#160;</b></p></div><div class=\"col\"><p><a class=\"btn\" href=\"https://www.netigate.com/contact-us\">Contact Us</a></p></div></div>",
+    "files": []
+   },
+   "https://www.netigate.com/about/certification": {
+    "url": "https://www.netigate.com/en/about/certification",
+    "title": "Certificate",
+    "date": null,
+    "html": "<div class=\"row\"><div class=\"col\"><figure><img loading=\"lazy\" alt=\"\" src=\"https://www.netigate.com/file/about-html/17/8D84FA2EA43C45268AA100AA83E4B6C0.jpeg\"></figure></div><div class=\"col\"><figure><img loading=\"lazy\" alt=\"\" src=\"https://www.netigate.com/file/about-html/17/E50ED3799F124EA2861D669B973C4740.jpeg\"></figure></div></div>",
+    "files": []
+   },
+   "https://www.netigate.com/about/patent": {
+    "url": "https://www.netigate.com/en/about/patent",
+    "title": "Patent",
+    "date": null,
+    "html": "<div class=\"row\"><div class=\"col\"><figure><img loading=\"lazy\" alt=\"\" src=\"https://www.netigate.com/file/about-html/18/9C76BDB1D25544AC972FDEEF0CAD036B.jpeg\"></figure></div><div class=\"row\"><h2>2020經濟部能量登錄</h2><div class=\"col\"><h4>AU3 自動化生產製造</h4><p>302.自動監控系統建立（含工程網路）<br>305.生產技術資料庫之建立</p></div><div class=\"col\"><h4>AU4 自動化系統整合規劃</h4><p>405.物聯網系統應用在自動化系統整合規劃</p></div></div></div><div class=\"row\"><div class=\"col\"><figure><img loading=\"lazy\" alt=\"\" src=\"https://www.netigate.com/file/about-html/18/1F4A31F3AD5241D4B5B9D9D26042F2C8.jpeg\"></figure></div><div class=\"col\"><figure><img loading=\"lazy\" alt=\"\" src=\"https://www.netigate.com/file/about-html/18/F98E82E4CF1440988DC3591353493BCC.jpeg\"></figure></div></div>",
+    "files": []
+   }
+  },
+  "zh-CN": {
+   "https://www.netigate.com/solution-product/machine-tool-iot-solutions/no.screw_iot_surveillance_solution/螺桿iot監控方案": {
+    "url": "https://www.netigate.com/cn/solution-product/machine-tool-iot-solutions/no.screw_iot_surveillance_solution/螺桿iot監控方案",
+    "title": "螺杆IoT监控方案",
+    "code": "screw_Iot_surveillance_solution",
+    "images": [
+     "https://www.netigate.com/file/product-photo/2c74614fb52a4d82bae3bf9c0b34af4a.jpg"
+    ],
+    "summary": "",
+    "tabs": [
+     {
+      "name": "方案说明",
+      "html": "<div class=\"col\"><figure><img loading=\"lazy\" alt=\"\" src=\"https://www.netigate.com/file/product-tab-html/194/A638EF663B9D4016940C4BC143B14F2B.jpeg\"></figure></div><div class=\"col\"><hr></div><div class=\"col\"><figure><img loading=\"lazy\" alt=\"\" src=\"https://www.netigate.com/file/product-tab-html/194/C24DB5DDD08F490B91203236D71CF33F.jpeg\"></figure></div><div class=\"col\"><figure><img loading=\"lazy\" alt=\"\" src=\"https://www.netigate.com/file/product-tab-html/194/222CE9B38AE845DE8D67E6D6648FF688.jpeg\"></figure></div><div class=\"col\"><hr></div><div class=\"col\"><figure><img loading=\"lazy\" alt=\"\" src=\"https://www.netigate.com/file/product-tab-html/194/37B837A434C44A878DB0A4F8B49576BD.jpeg\"></figure></div>"
+     }
+    ],
+    "files": []
+   },
+   "https://www.netigate.com/solution-product/machine-tool-iot-solutions/no.cutting_fluid_quality_surveillance_solution/切削液品質監控解決方案": {
+    "url": "https://www.netigate.com/cn/solution-product/machine-tool-iot-solutions/no.cutting_fluid_quality_surveillance_solution/切削液品質監控解決方案",
+    "title": "切削液质量监控解决方案",
+    "code": "cutting_fluid_quality_surveillance_solution",
+    "images": [
+     "https://www.netigate.com/file/product-photo/50701234594d4271a1d8f0ed28c171ff.jpg"
+    ],
+    "summary": "",
+    "tabs": [
+     {
+      "name": "方案说明",
+      "html": "<div class=\"col\"><figure><img loading=\"lazy\" alt=\"\" src=\"https://www.netigate.com/file/product-tab-html/192/1FCC8E9DF1EC4468A8E3AA174BC6452D.jpeg\"></figure></div><div class=\"col\"><hr></div><div class=\"col\"><figure><img loading=\"lazy\" alt=\"\" src=\"https://www.netigate.com/file/product-tab-html/192/783C8B78DE4D4889A878D9269D4B909E.jpeg\"></figure></div><div class=\"col\"><figure><img loading=\"lazy\" alt=\"\" src=\"https://www.netigate.com/file/product-tab-html/192/6E20B21FE72E4EE2924D3DC82FE6094B.jpeg\"></figure></div>"
+     }
+    ],
+    "files": []
+   },
+   "https://www.netigate.com/solution-product/machine-tool-iot-solutions/no.printbed_temperature_control_surveillance_solution/床台溫度監控解決方案": {
+    "url": "https://www.netigate.com/cn/solution-product/machine-tool-iot-solutions/no.printbed_temperature_control_surveillance_solution/床台溫度監控解決方案",
+    "title": "床台温度监控解决方案",
+    "code": "printbed_temperature_control_surveillance_solution",
+    "images": [
+     "https://www.netigate.com/file/product-photo/072b1b134a1043348c0b7d02ad3f0036.jpg"
+    ],
+    "summary": "",
+    "tabs": [
+     {
+      "name": "方案说明",
+      "html": "<div class=\"col\"><figure><img loading=\"lazy\" alt=\"\" src=\"https://www.netigate.com/file/product-tab-html/193/AFEC072A3D124A5AB55D2CA4F91AEA78.jpeg\"></figure></div><div class=\"col\"><hr></div><div class=\"col\"><figure><img loading=\"lazy\" alt=\"\" src=\"https://www.netigate.com/file/product-tab-html/193/1EAEDD1B19E644AB87B25401FF3D2F12.jpeg\"></figure></div><div class=\"col\"><figure><img loading=\"lazy\" alt=\"\" src=\"https://www.netigate.com/file/product-tab-html/193/F7D688C891E948BD89A7C3C3BA42F49A.jpeg\"></figure></div>"
+     }
+    ],
+    "files": []
+   },
+   "https://www.netigate.com/solution-product/retail-iot-solutions/no.freezer_iot_surveillance_solution/冷凍庫iot監控解決方案": {
+    "url": "https://www.netigate.com/cn/solution-product/retail-iot-solutions/no.freezer_iot_surveillance_solution/冷凍庫iot監控解決方案",
+    "title": "冷冻库IoT监控解决方案",
+    "code": "freezer_IoT_surveillance_solution",
+    "images": [
+     "https://www.netigate.com/file/product-photo/e7c126ec2cbb4c26b9441492aa2afa08.jpg"
+    ],
+    "summary": "",
+    "tabs": [
+     {
+      "name": "方案說明",
+      "html": "<div class=\"col\"><figure><img loading=\"lazy\" alt=\"\" src=\"https://www.netigate.com/file/product-tab-html/182/687105257AC84C368FAFA64EE259D446.jpeg\"></figure></div><div class=\"col\"><figure><img loading=\"lazy\" alt=\"\" src=\"https://www.netigate.com/file/product-tab-html/182/E95F0AA5417447C4805861D7A3427E6F.jpeg\"></figure></div><div class=\"col\"><figure><img loading=\"lazy\" alt=\"\" src=\"https://www.netigate.com/file/product-tab-html/182/3BA8B7959ED54D6584F57763D24C17EB.jpeg\"></figure></div><div class=\"col\"><figure><img loading=\"lazy\" alt=\"\" src=\"https://www.netigate.com/file/product-tab-html/182/ECDB747669D142888BEAA649003AAEF0.jpeg\"></figure></div>"
+     }
+    ],
+    "files": []
+   },
+   "https://www.netigate.com/product/devices/no.tgm-cej0/嵌入式多重感知智慧物聯網裝置": {
+    "url": "https://www.netigate.com/cn/product/devices/no.tgm-cej0/嵌入式多重感知智慧物聯網裝置",
+    "title": "嵌入式多重感知智能物联网装置",
+    "code": "TGM-CEJ0",
+    "images": [
+     "https://www.netigate.com/file/product-photo/3872ac769b3d4509a4d634173cb482d7.jpg",
+     "https://www.netigate.com/file/product-photo/33b82bcb72dd4dfea3012080d9e63394.jpg",
+     "https://www.netigate.com/file/product-photo/320364ebebce4e72ad51146a5222099f.jpeg"
+    ],
+    "summary": "<p>蓝牙5.1的无线传输接口，具低耗电与远距传输的特性。</p><p>内建传感器：振动、温度、噪音、转速常用传感器<br>防水防尘：整机防水, 支持IP54<br>异常纪录：Flash 纪录异常资(256K空间)<br>快速安装：内置一次性3V锂离子电池，轻巧免接线, 安装简易<br>时间异常监测：可定时或由传感器唤醒做异常资料撷取 <br>体积小：体积小(35.8*38.8*19.4 mm)，包含传感器、电路板、电池可嵌入在有空间限制的物体上</p>",
+    "tabs": [
+     {
+      "name": "产品功能",
+      "html": "<div class=\"row\"><div class=\"col\"><h3>内建传感器</h3><p>振动、温度、噪音、转速常用传感器.</p></div><div class=\"col\"><h3>防水防尘</h3><p>整机防水, 支持IP54</p></div></div><div class=\"row\"><div class=\"col\"><h3>异常纪录 </h3><p>Flash 纪录异常信息(256K空间)</p></div><div class=\"col\"><h3>快速安装</h3><p>快速安装</p></div></div><div class=\"row\"><div class=\"col\"><h3>时间异常监测 </h3><p>可定时或由传感器唤醒做异常资料撷取 </p></div><div class=\"col\"><h3>体积小</h3><p>体积小(35.8*38.8*19.4 mm)，包含传感器、电路板、电池可嵌入在有空间限制的物体上 </p></div></div>"
+     },
+     {
+      "name": "产品特点",
+      "html": "<div class=\"row\"><div class=\"row\"><div class=\"col\"><figure><img loading=\"lazy\" alt=\"\" src=\"https://www.netigate.com/file/product-tab-html/18/08420ECE8C3E4617BC20C2F480F73516.jpeg\"></figure></div><div class=\"col\"><p>内建工业使用高规格传感器，包含温度、振动、噪音、转速，涵盖客户实际应用需求 </p></div></div><div class=\"row\"><div class=\"col\"><figure><img loading=\"lazy\" alt=\"\" src=\"https://www.netigate.com/file/product-tab-html/18/FD3D604E0BF34271BA5DC6402B99BE66.jpeg\"></figure></div><div class=\"col\"><p>蓝牙5.1的无线传输接口，具低耗电与远距传输的特性 </p></div></div></div><div class=\"row\"><div class=\"row\"><div class=\"col\"><figure><img loading=\"lazy\" alt=\"\" src=\"https://www.netigate.com/file/product-tab-html/18/86EA5D91F0664CEAA422A5B0D57D628E.jpeg\"></figure></div><div class=\"col\"><p>产品体积小，且具有高规格质量特性，适用于空间限制与环境严苛的场域</p></div></div><div class=\"row\"><div class=\"col\"><figure><img loading=\"lazy\" alt=\"\" src=\"https://www.netigate.com/file/product-tab-html/18/CD3DA56741D64C4A8EB7D2ED617DC739.jpeg\"></figure></div><div class=\"col\"><p>可定时或由传感器唤醒做异常资料撷取</p></div></div></div>"
+     },
+     {
+      "name": "产品架构图",
+      "html": "<div class=\"col\"><figure><img loading=\"lazy\" alt=\"\" src=\"https://www.netigate.com/file/product-tab-html/19/FB41E1FDF7394CEE85702D5356C0A1E5.jpeg\"></figure></div>"
+     },
+     {
+      "name": "相关影片",
+      "html": "<div class=\"col\"><a target=\"_blank\" href=\"https://www.youtube.com/watch?v=l9uT8YQrZjM\"><figure><img loading=\"lazy\" alt=\"\" src=\"https://www.netigate.com/file/product-tab-html/191/1A7586D4BC4D4834ADE1BB0B4E96D56A.jpeg\"></figure></a></div>"
+     }
+    ],
+    "files": []
+   },
+   "https://www.netigate.com/product/devices/no.tgm-cme0/移動型智慧工業物聯網閘道器": {
+    "url": "https://www.netigate.com/cn/product/devices/no.tgm-cme0/移動型智慧工業物聯網閘道器",
+    "title": "移动型智慧工业物联网网关",
+    "code": "TGM-CME0",
+    "images": [
+     "https://www.netigate.com/file/product-photo/4320ee4c09a241fc9dcf1924f5c09366.jpg",
+     "https://www.netigate.com/file/product-photo/0ac79db9cdb84a66801f9538954be319.jpg",
+     "https://www.netigate.com/file/product-photo/9510b13efdfe48acaf0e6946ef5a66c4.jpg"
+    ],
+    "summary": "<p>丰富的无线接口，支持BT与WiFi, 增加使用上的扩充性，支持NB-IoT和CAT-M(升级), 具备户外移动性<br>内建传感器：振动、温度、噪音常用传感器<br>防水防尘：整机防水, 支持IP54<br>异常纪录：内有Micro SD card 纪录异常信息<br>快速安装：内建备用电池, 可做紧急状态使用, 且提供外部装置电源，安装简易，上电即可使用</p>",
+    "tabs": [
+     {
+      "name": "产品特色",
+      "html": "<div class=\"row\"><div class=\"col\"><h3>内建传感器</h3><p>振动、温度、噪音常用传感器&#160;</p></div><div class=\"col\"><h3>防水防尘</h3><p>整机防水, 支持IP54</p></div></div><div class=\"row\"><div class=\"col\"><h3>异常纪录 </h3><p>内有Micro SD card 纪录异常信息</p></div><div class=\"col\"><h3>快速安装</h3><p>内建备用电池, 可做紧急状态使用, 且提供外部装置电源，安装简易，上电即可使用</p></div></div>"
+     },
+     {
+      "name": "产品功能",
+      "html": "<div class=\"row\"><div class=\"row\"><div class=\"col\"><figure><img loading=\"lazy\" alt=\"\" src=\"https://www.netigate.com/file/product-tab-html/22/0B8248725E4C41F2964AA1EF79A743F8.jpeg\"></figure></div><div class=\"col\"><p>丰富的无线接口，包含WiFi、BT、CAT-NB1/M1可以提供不同距离的数据传输与应用弹性 </p></div></div><div class=\"row\"><div class=\"col\"><figure><img loading=\"lazy\" alt=\"\" src=\"https://www.netigate.com/file/product-tab-html/22/506964C0FF3F48FC976C5D91832CA4AA.jpeg\"></figure></div><div class=\"col\"><p>提供广域CAT-NB1/M1无线通信界面，不会受限于中继器达到即插即用的功能 </p></div></div></div><div class=\"row\"><div class=\"row\"><div class=\"col\"><figure><img loading=\"lazy\" alt=\"\" src=\"https://www.netigate.com/file/product-tab-html/22/04F34CCDD1A248A896D42171027B66DF.jpeg\"></figure></div><div class=\"col\"><p>实体RS-485联机接口搭配Modbus协议，可满足客户既有应用需求Tangram协议简化应用安装时的复杂度，自动侦测外接传感器并分配ID加快应用场域的布建 </p></div></div><div class=\"row\"><div class=\"col\"><figure><img loading=\"lazy\" alt=\"\" src=\"https://www.netigate.com/file/product-tab-html/22/8C5A6F8D4032491BB9631F7B198177EF.jpeg\"></figure></div><div class=\"col\"><p>基本的核心系统规格搭配外部应用的扩充能力，进而具备高度的弹性可满足多数客户的需求 </p></div></div></div>"
+     },
+     {
+      "name": "产品架构图",
+      "html": "<div class=\"col\"><figure><img loading=\"lazy\" alt=\"\" src=\"https://www.netigate.com/file/product-tab-html/23/6B1381489ECC4604A96A53E6E3E61F24.jpeg\"></figure></div>"
+     },
+     {
+      "name": "应用场景",
+      "html": "<div class=\"row\"><div class=\"col\"><p>Smart Device<br>智能产线设备</p><figure><img loading=\"lazy\" alt=\"\" src=\"https://www.netigate.com/file/product-tab-html/186/0BFD01BF9EE54A768EDBD0722E22D41E.jpeg\"></figure></div><div class=\"col\"><p>Smart Components<br>智能零组件</p><figure><img loading=\"lazy\" alt=\"\" src=\"https://www.netigate.com/file/product-tab-html/186/9A95D864B1964081B8861FB750E601C8.jpeg\"></figure></div><div class=\"col\"><p>Smart Factory<br>智慧工厂</p><figure><img loading=\"lazy\" alt=\"\" src=\"https://www.netigate.com/file/product-tab-html/186/7EF0E29196BD40889557BAC4893B6FD7.jpeg\"></figure></div></div>"
+     },
+     {
+      "name": "相關影片",
+      "html": "<div class=\"col\"><a target=\"_blank\" href=\"https://www.youtube.com/watch?v=l9uT8YQrZjM\"><figure><img loading=\"lazy\" alt=\"\" src=\"https://www.netigate.com/file/product-tab-html/191/1A7586D4BC4D4834ADE1BB0B4E96D56A.jpeg\"></figure></a></div>"
+     }
+    ],
+    "files": []
+   },
+   "https://www.netigate.com/product/sensors/no.tgm-sen-phhv1401ma0/tgm-sen-phhv1401ma0": {
+    "url": "https://www.netigate.com/cn/product/sensors/no.tgm-sen-phhv1401ma0/tgm-sen-phhv1401ma0",
+    "title": "TGM-SEN-PHHV1401MA0",
+    "code": "TGM-SEN-PHHV1401MA0",
+    "images": [
+     "https://www.netigate.com/file/product-photo/ff50ed02c9a346e1b6b6476d842fe9bc.jpg"
+    ],
+    "summary": "<p>水质分析传感器</p><p>种类：水质分析<br>形式：PH(A)</p> 0 ~ 14PH精度： ±0.1PH温度量测范围： 0 ~ 60℃液接面： 聚四氟㇠烯工作电压： DC12V~24V",
+    "tabs": [
+     {
+      "name": "产品规格",
+      "html": "<div class=\"row\"><div class=\"col\"><table><tbody><tr><td>编号<br></td><td>TGM-SEN-PHHV1401MA0<br></td></tr><tr><td>种类<br></td><td>水质分析<br></td></tr><tr><td>形式<br></td><td>PH(A)<br></td></tr><tr><td>一般规格<br></td><td>0 ~ 14PH<br>精度：±0.1PH<br>温度量测范围：0 ~ 60℃<br>液接面：聚四氟㇠烯<br>工作电压：DC12V~24V<br></td></tr></tbody></table></div><div class=\"col\"><table><tbody><tr><td>通讯协议</td><td>RS485 Modbus RTU<br></td></tr><tr><td>适用性参考说明</td><td>工具机零组件使用<br></td></tr><tr><td>备注</td><td>传感器 + 转换器<br></td></tr></tbody></table></div></div>"
+     }
+    ],
+    "files": []
+   },
+   "https://www.netigate.com/product/sensors/no.tgm-sen-phhq1401ma0/tgm-sen-phhq1401ma0": {
+    "url": "https://www.netigate.com/cn/product/sensors/no.tgm-sen-phhq1401ma0/tgm-sen-phhq1401ma0",
+    "title": "TGM-SEN-PHHQ1401MA0",
+    "code": "TGM-SEN-PHHQ1401MA0",
+    "images": [
+     "https://www.netigate.com/file/product-photo/6ccb6949ac354978a40f3bba78f3627f.jpg"
+    ],
+    "summary": "<p>水质分析传感器</p><p>种类：水质分析<br>形式：PH(B)</p> 0 ~ 14PH精度： ±0.1PH温度量测范围： 0 ~ 60℃接面： 聚四氟㇠烯作电压： DC9V~30V",
+    "tabs": [
+     {
+      "name": "产品规格",
+      "html": "<div class=\"row\"><div class=\"col\"><table><tbody><tr><td>编号<br></td><td>TGM-SEN-PHHQ1401MA0<br></td></tr><tr><td>种类<br></td><td>水质分析<br></td></tr><tr><td>形式<br></td><td>PH(B)<br></td></tr><tr><td>一般规格<br></td><td>0 ~ 14PH<br>精度: ±0.1PH<br>温度量测范围: 0 ~ 60℃<br>接面: 聚四氟㇠烯<br>作电压: DC9V~30V<br></td></tr></tbody></table></div><div class=\"col\"><table><tbody><tr><td>引脚定义<br></td><td>棕线：DC9V~30V<br>蓝线： DC0V(I-)<br>灰线：4mA~20mA(I+)<br>白线：RS485A<br>黑线：RS485B<br>绿色：屏蔽线<br></td></tr><tr><td>通讯协议</td><td>RS485 Modbus RTU<br>4 ~ 20mA<br>双规格都有提供&#160;<br></td></tr><tr><td>适用性参考说明</td><td>养殖业使用<br></td></tr><tr><td>备注</td><td>(传感器 + 转换器)㇐体<br></td></tr></tbody></table></div></div>"
+     }
+    ],
+    "files": []
+   },
+   "https://www.netigate.com/product/sensors/no.tgm-sen-orpn2000ma0/tgm-sen-orpn2000ma0": {
+    "url": "https://www.netigate.com/cn/product/sensors/no.tgm-sen-orpn2000ma0/tgm-sen-orpn2000ma0",
+    "title": "TGM-SEN-ORPN2000MA0",
+    "code": "TGM-SEN-ORPN2000MA0",
+    "images": [
+     "https://www.netigate.com/file/product-photo/78724abef7564195b34bb9d3b7e482f4.jpg"
+    ],
+    "summary": "<p>水质分析传感器</p><p>种类：水质分析<br>形式：ORP</p> 量测范围： -2000mV ~ 2000mV温度量测范围： 0 ~ 70℃液接面： 聚四氟㇠烯工作电压： DC9V~30V",
+    "tabs": [
+     {
+      "name": "产品规格",
+      "html": "<div class=\"row\"><div class=\"col\"><table><tbody><tr><td>编号<br></td><td>TGM-SEN-ORPN2000MA0<br></td></tr><tr><td>种类<br></td><td>水质分析<br></td></tr><tr><td>形式<br></td><td>ORP<br></td></tr><tr><td>一般规格<br></td><td>量测范围：-2000mV ~ 2000mV<br>温度量测范围：0 ~ 70℃<br>液接面：聚四氟㇠烯<br>工作电压：DC9V~30V<br></td></tr></tbody></table></div><div class=\"col\"><table><tbody><tr><td>引脚定义<br></td><td>棕线：DC9V~30V<br>蓝线：DC0V(I-)<br>灰线：4mA~20mA(I+)<br>白线：RS485A<br>黑线：RS485B<br>绿色：屏蔽线<br></td></tr><tr><td>通讯协议</td><td>RS485 Modbus RTU<br>4 ~ 20mA<br>双规格都有提供<br><br></td></tr><tr><td>适用性参考说明</td><td>养殖业使用<br>ORP(氧化还原电位)：<br>电位越高，氧化性越强，<br>电位越低，氧化性越低<br></td></tr><tr><td>备注</td><td>(传感器 + 转换器)㇐体<br></td></tr></tbody></table></div></div>"
+     }
+    ],
+    "files": []
+   },
+   "https://www.netigate.com/product/sensors/no.tgm-sen-domglr20ma0/tgm-sen-domglr20ma0": {
+    "url": "https://www.netigate.com/cn/product/sensors/no.tgm-sen-domglr20ma0/tgm-sen-domglr20ma0",
+    "title": "TGM-SEN-DOMGLR20MA0",
+    "code": "TGM-SEN-DOMGLR20MA0",
+    "images": [
+     "https://www.netigate.com/file/product-photo/dee52e9fe17245ffa771278d74e086f3.jpg"
+    ],
+    "summary": "<p>水质分析传感器</p><p>种类：水质分析<br>形式：溶解氧</p> 0.00 ~ 20.00mg/L精度： 2%温度量测范围： 0 ~ 60℃灵敏度： 量程的±0.05%介质流速： 15 ~ 30L/h工作电压： DC9V~30V",
+    "tabs": [
+     {
+      "name": "产品特色",
+      "html": "<div class=\"row\"><div class=\"col\"><table><tbody><tr><td>编号<br></td><td>TGM-SEN-DOMGLR20MA0<br></td></tr><tr><td>种类<br></td><td>水质分析<br></td></tr><tr><td>形式<br></td><td>溶解氧&#160;<br></td></tr><tr><td>一般规格<br></td><td>0.00 ~ 20.00mg/L<br>精度：2%<br>温度量测范围：0 ~ 60℃<br>灵敏度: 量程的±0.05%<br>介质流速：15 ~ 30L/h<br>工作电压：DC9V~30V<br></td></tr></tbody></table></div><div class=\"col\"><table><tbody><tr><td>引脚定义<br></td><td>棕线: DC9V~30V<br>蓝线: DC0V(I-)<br>灰线: 4mA~20mA(I+)<br>白线: RS485A<br>黑线: RS485B<br>绿色: 屏蔽线<br></td></tr><tr><td>通讯协议</td><td>RS485 Modbus RTU<br>4 ~ 20mA<br>双规格都有提供<br></td></tr><tr><td>备注</td><td>备注：(传感器 + 转换器)㇐体<br></td></tr></tbody></table></div></div>"
+     }
+    ],
+    "files": []
+   },
+   "https://www.netigate.com/product/sensors/no.tgm-sen-llulstopva0/tgm-sen-llulstopva0": {
+    "url": "https://www.netigate.com/cn/product/sensors/no.tgm-sen-llulstopva0/tgm-sen-llulstopva0",
+    "title": "TGM-SEN-LLULSTOPVA0",
+    "code": "TGM-SEN-LLULSTOPVA0",
+    "images": [
+     "https://www.netigate.com/file/product-photo/2e04a5eab14442859038620f0b6e2416.jpg"
+    ],
+    "summary": "<p>液位分析传感器</p><p>种类：液位<br>形式：超音波(A)</p> 侦测介质： 空气侦测范围： 1cm ~ 150cm角度： 60度侦测精度： ±2cm工作电压： DC3-5.5V",
+    "tabs": [
+     {
+      "name": "产品规格",
+      "html": "<div class=\"row\"><div class=\"col\"><table><tbody><tr><td>编号<br></td><td>TGM-SEN-LLULSTOPVA0<br></td></tr><tr><td>种类<br></td><td>液位<br></td></tr><tr><td>形式<br></td><td>超音波(A)<br></td></tr></tbody></table></div><div class=\"col\"><table><tbody><tr><td>一般规格</td><td>1. 侦测介质: 空气<br>2. 侦测范围: 1cm ~ 150cm<br>3. 角度: 60度<br>4. 侦测精度: ±2cm<br>5. 工作电压: DC3-5.5V</td></tr><tr><td>适用性参考说明</td><td>顶部安装</td></tr></tbody></table></div></div>"
+     }
+    ],
+    "files": []
+   },
+   "https://www.netigate.com/product/sensors/no.tgm-sen-llulsbotma0/tgm-sen-llulstopva0": {
+    "url": "https://www.netigate.com/cn/product/sensors/no.tgm-sen-llulsbotma0/tgm-sen-llulstopva0",
+    "title": "TGM-SEN-LLULSTOPVA0",
+    "code": "TGM-SEN-LLULSBOTMA0",
+    "images": [
+     "https://www.netigate.com/file/product-photo/da9d7de3a78a4b36a840f029781cf566.jpg"
+    ],
+    "summary": "<p>液位分析传感器</p><p>种类：液位<br>形式：超音波(B)</p> 侦测介质： 水侦测范围： 5cm ~ 200cm盲区： ≦ 5cm侦测精度： ±2cm工作电压： DC10V~36V",
+    "tabs": [
+     {
+      "name": "产品规格",
+      "html": "<div class=\"row\"><div class=\"col\"><table><tbody><tr><td>编号<br></td><td>TGM-SEN-LLULSBOTMA0<br></td></tr><tr><td>种类<br></td><td>液位<br></td></tr><tr><td>形式<br></td><td>超音波(B)<br></td></tr><tr><td>一般规格<br></td><td>1. 侦测介质: 水<br>2. 侦测范围: 5cm ~ 200cm<br>3. 盲区: ≦ 5cm<br>4. 侦测精度: ±2cm<br>5. 工作电压: DC10V~36V<br></td></tr></tbody></table></div><div class=\"col\"><table><tbody><tr><td>引脚定义<br></td><td>红线: DC10V~36V<br>黑线: GND<br>黄线: RS485A<br>白线: RS485B<br></td></tr><tr><td>通讯协议</td><td>RS485 Modbus RTU</td></tr><tr><td>适用性参考说明</td><td>底部安装</td></tr><tr><td>备注</td><td>板子带壳</td></tr></tbody></table></div></div>"
+     }
+    ],
+    "files": []
+   },
+   "https://www.netigate.com/product/sensors/no.tgm-sen-tmrtdpt1ma0/tgm-sen-tmrtdpt1ma0": {
+    "url": "https://www.netigate.com/cn/product/sensors/no.tgm-sen-tmrtdpt1ma0/tgm-sen-tmrtdpt1ma0",
+    "title": "TGM-SEN-TMRTDPT1MA0",
+    "code": "TGM-SEN-TMRTDPT1MA0",
+    "images": [
+     "https://www.netigate.com/file/product-photo/a3221755ae45425a9e421078b6b59424.jpg"
+    ],
+    "summary": "<p>温度传感器</p><p>种类：温度<br>形式：白金电阻100Ω或1000Ω</p> 范围： -199.9℃ ~ 600.0℃精度： &lt; ±0.5℃(全量程)分辨率： 0.1℃工作电压： DC10V~30V",
+    "tabs": [
+     {
+      "name": "产品规格",
+      "html": "<div class=\"row\"><div class=\"col\"><table><tbody><tr><td>编号<br></td><td>TGM-SEN-TMRTDPT1MA0<br></td></tr><tr><td>种类<br></td><td>温度<br></td></tr><tr><td>形式<br></td><td>白金电阻100Ω或1000Ω<br></td></tr><tr><td>一般规格<br></td><td>范围：-199.9℃ ~ 600.0℃<br>精度：&lt; ±0.5℃(全量程)<br>分辨率：0.1℃<br>工作电压：DC10V~30V<br></td></tr></tbody></table></div><div class=\"col\"><table><tbody><tr><td>通讯协议</td><td>RS485 Modbus RTU&#160;<br></td></tr><tr><td>适用性参考说明</td><td>PT100传感器头<br>㇐般客户自行提供<br></td></tr><tr><td>备注</td><td>板子带壳<br></td></tr></tbody></table></div></div>"
+     }
+    ],
+    "files": []
+   },
+   "https://www.netigate.com/product/sensors/no.tgm-sen-tmdig051ma0/tgm-sen-tmdig051ma0": {
+    "url": "https://www.netigate.com/cn/product/sensors/no.tgm-sen-tmdig051ma0/tgm-sen-tmdig051ma0",
+    "title": "TGM-SEN-TMDIG051MA0",
+    "code": "TGM-SEN-TMDIG051MA0",
+    "images": [
+     "https://www.netigate.com/file/product-photo/c0cd61f52f4b4cd1b01bbb5691524792.jpg"
+    ],
+    "summary": "<p>温度传感器</p><p>种类：温度<br><br>形式：<br>Digital: 1 Wire<br>半导体数字温度IC<br>Silicon IC: DS18B20</p> 范围： -50℃ ~ 120℃精度： ±0.2℃ ~ ±0.5℃工作电压： DC4.5V~5.2V",
+    "tabs": [
+     {
+      "name": "产品规格",
+      "html": "<div class=\"row\"><div class=\"col\"><table><tbody><tr><td>编号<br></td><td>TGM-SEN-TMDIG051MA0<br></td></tr><tr><td>种类<br></td><td>温度<br></td></tr><tr><td>形式<br></td><td>Digital: 1 Wire<br>半导体数字温度IC<br>Silicon IC: DS18B20<br></td></tr><tr><td>一般规格<br></td><td>范围: -50℃ ~ 120℃<br>精度: ±0.2℃ ~ ±0.5℃<br>工作电压: DC4.5V~5.2V<br></td></tr></tbody></table></div><div class=\"col\"><table><tbody><tr><td>引脚定义<br></td><td>RSDS12：<br>红线:DC4.5V~5.2V<br>绿线: GND<br>黄线: RS485A<br></td></tr><tr><td>通讯协议</td><td>RS485 Modbus RTU<br></td></tr><tr><td>适用性参考说明</td><td>RSDS5：传感器头<br>分两种型式可选<br>1.1. 圆头棒形</td></tr><tr><td>备注</td><td>板子带壳</td></tr></tbody></table></div></div>"
+     }
+    ],
+    "files": []
+   },
+   "https://www.netigate.com/service/tangram-app-related-document/11/如何新增裝置": {
+    "url": "https://www.netigate.com/cn/service",
+    "title": "如何查询传感器历史数据",
+    "date": null,
+    "html": "",
+    "files": []
+   },
+   "https://www.netigate.com/service/tangram-app-related-document/34/如何新增機台": {
+    "url": "https://www.netigate.com/cn/service",
+    "title": "如何查询传感器历史数据",
+    "date": null,
+    "html": "",
+    "files": []
+   },
+   "https://www.netigate.com/service/tangram-app-related-document/35/如何新增廠區": {
+    "url": "https://www.netigate.com/cn/service",
+    "title": "如何查询传感器历史数据",
+    "date": null,
+    "html": "",
+    "files": []
+   },
+   "https://www.netigate.com/service/tangram-app-related-document/9/如何查詢感測器歷史資料": {
+    "url": "https://www.netigate.com/cn/service",
+    "title": "如何查询传感器历史数据",
+    "date": null,
+    "html": "",
+    "files": []
+   },
+   "https://www.netigate.com/service/tangram-app-related-document/14/如何更新韌體": {
+    "url": "https://www.netigate.com/cn/service",
+    "title": "如何查询传感器历史数据",
+    "date": null,
+    "html": "",
+    "files": []
+   },
+   "https://www.netigate.com/service/tangram-app-related-document/15/設定網路連線方式": {
+    "url": "https://www.netigate.com/cn/service",
+    "title": "如何查询传感器历史数据",
+    "date": null,
+    "html": "",
+    "files": []
+   },
+   "https://www.netigate.com/service/tangram-app-related-document/23/如何進行感測器高速資料擷取": {
+    "url": "https://www.netigate.com/cn/service",
+    "title": "如何查询传感器历史数据",
+    "date": null,
+    "html": "",
+    "files": []
+   },
+   "https://www.netigate.com/service/tangram-app-related-document/24/如何進行感測器資料的訊號處理": {
+    "url": "https://www.netigate.com/cn/service",
+    "title": "如何查询传感器历史数据",
+    "date": null,
+    "html": "",
+    "files": []
+   },
+   "https://www.netigate.com/service/tangram-app-related-document/25/如何進行感測器資料的fft運算": {
+    "url": "https://www.netigate.com/cn/service",
+    "title": "如何查询传感器历史数据",
+    "date": null,
+    "html": "",
+    "files": []
+   },
+   "https://www.netigate.com/service/tangram-app-related-document/26/振動計的功能使用": {
+    "url": "https://www.netigate.com/cn/service",
+    "title": "如何查询传感器历史数据",
+    "date": null,
+    "html": "",
+    "files": []
+   },
+   "https://www.netigate.com/service/tangram-iiot-vendor-app-deocument/16/如何綁定專案": {
+    "url": "https://www.netigate.com/cn/service",
+    "title": "如何查询传感器历史数据",
+    "date": null,
+    "html": "",
+    "files": []
+   },
+   "https://www.netigate.com/service/tangram-iiot-vendor-app-deocument/17/如何重新綁定專案": {
+    "url": "https://www.netigate.com/cn/service",
+    "title": "如何查询传感器历史数据",
+    "date": null,
+    "html": "",
+    "files": []
+   },
+   "https://www.netigate.com/service/tangram-iiot-vendor-app-deocument/31/設定裝置的mqtt-伺服器": {
+    "url": "https://www.netigate.com/cn/service",
+    "title": "如何查询传感器历史数据",
+    "date": null,
+    "html": "",
+    "files": []
+   },
+   "https://www.netigate.com/service/tangram-iiot-vendor-app-deocument/39/cme0的gateway設定": {
+    "url": "https://www.netigate.com/cn/service",
+    "title": "如何查询传感器历史数据",
+    "date": null,
+    "html": "",
+    "files": []
+   },
+   "https://www.netigate.com/service/tangram-cloud-doc/18/建立產品類別": {
+    "url": "https://www.netigate.com/cn/service",
+    "title": "如何查询传感器历史数据",
+    "date": null,
+    "html": "",
+    "files": []
+   },
+   "https://www.netigate.com/service/tangram-cloud-doc/19/新增產品": {
+    "url": "https://www.netigate.com/cn/service",
+    "title": "如何查询传感器历史数据",
+    "date": null,
+    "html": "",
+    "files": []
+   },
+   "https://www.netigate.com/service/tangram-cloud-doc/20/新增感測器定義檔": {
+    "url": "https://www.netigate.com/cn/service",
+    "title": "如何查询传感器历史数据",
+    "date": null,
+    "html": "",
+    "files": []
+   },
+   "https://www.netigate.com/service/tangram-cloud-doc/21/建立專案": {
+    "url": "https://www.netigate.com/cn/service",
+    "title": "如何查询传感器历史数据",
+    "date": null,
+    "html": "",
+    "files": []
+   },
+   "https://www.netigate.com/service/tangram-cloud-doc/22/告警設置": {
+    "url": "https://www.netigate.com/cn/service",
+    "title": "如何查询传感器历史数据",
+    "date": null,
+    "html": "",
+    "files": []
+   },
+   "https://www.netigate.com/service/tangram-cloud-doc/27/查詢感測器資料": {
+    "url": "https://www.netigate.com/cn/service",
+    "title": "如何查询传感器历史数据",
+    "date": null,
+    "html": "",
+    "files": []
+   },
+   "https://www.netigate.com/service/tangram-cloud-doc/37/裝置感測器資料下載": {
+    "url": "https://www.netigate.com/cn/service",
+    "title": "如何查询传感器历史数据",
+    "date": null,
+    "html": "",
+    "files": []
+   },
+   "https://www.netigate.com/service/iot-device-installation-setup/28/cej0電池更換": {
+    "url": "https://www.netigate.com/cn/service",
+    "title": "如何查询传感器历史数据",
+    "date": null,
+    "html": "",
+    "files": []
+   },
+   "https://www.netigate.com/service/iot-device-installation-setup/29/cej0喚醒": {
+    "url": "https://www.netigate.com/cn/service",
+    "title": "如何查询传感器历史数据",
+    "date": null,
+    "html": "",
+    "files": []
+   },
+   "https://www.netigate.com/service/tangram-iot-edm/40/tangram-edm": {
+    "url": "https://www.netigate.com/cn/service",
+    "title": "如何查询传感器历史数据",
+    "date": null,
+    "html": "",
+    "files": []
+   },
+   "https://www.netigate.com/about/about-tangram": {
+    "url": "https://www.netigate.com/cn/about/about-tangram",
+    "title": "网联科技",
+    "date": null,
+    "html": "<div class=\"col\"><h2>您值得信赖的物联网合作伙伴 </h2></div><div class=\"col\"><hr></div><div class=\"row\"><div class=\"col\"><figure><img loading=\"lazy\" alt=\"\" src=\"https://www.netigate.com/file/about-html/9/B3975357EB834CA3AB2C917C33A71520.jpeg\"></figure></div><div class=\"col\"><p>TANGRAM 工具机物联网联盟是由一群工具机零组件制造商联合成，并进一步于107年09月06日成立网联科技。是一个无排他性，开放架构的物联网联盟，结合产官学研等相关资通讯人才组成的团队，期望解决工具机跨领域不同阶层整合问题。针对中小企业厂商积极进行数字转型，TANGRAM将快速融入工业产品，创造下一世代价值。我们创造TANGRAM品牌，并推出一系列相关物联网商品，因此TANGRAM也是产品、制定标准化通讯协议与系统架构，希望塑造一个共同财概念为台湾物联网尽一份心力。 </p></div></div><div class=\"col\"><hr></div><div class=\"row\"><div class=\"col\"><h3>Values</h3></div><div class=\"col\"><h3>技术深厚</h3><p>兼具软、硬、韧体、平台和App的垂直整合能力，再加上创办人十余年丰厚的产业背景，网联科技不仅具备自主研发和客制化的优势，更增加了设计弹性，提升附加价值</p></div><div class=\"col\"><h3>无排他性</h3><p>TANGRAM解决方案着重生态系建立，目前由于创办人本业为工具机相关产业，故从工具机生态系着手，并已拓展至工业、智慧冷链、物流、零售等客群及智能鱼塭等，可满足不同应用的市场需求 </p></div></div><div class=\"row\"><div class=\"col\"><h3>创新思维 </h3><p>科技日新月异，TANGRAM与时俱进，了解产业痛点并结合IT+OT解决能力，提出最佳解决方案 </p></div><div class=\"col\"><h3>End to End </h3><p>提供从传感器、智能载具、APP到云端平台的软硬整合的技术解决方案，并搭配27种功能模块，使物联网更简单了 </p></div></div><div class=\"col\"><hr></div><div class=\"col\"><h2>Milestones</h2></div><div class=\"col\"><div class=\"row\"><div class=\"col\"><p><b>2020/03<br>2020/07<br>2020/12</b></p></div><div class=\"row\"><div class=\"col\"><h3>入选中华电信5G加速器 </h3><p>目前已整合 WiFi/BLE/NB-IoT/Cat.M1 等通讯技术，后续积极整合5G 架构相关产品与服务，因此期望能携手中华电信 5G 加速器，发展 5G＋人工智慧物联网各式应用。</p></div><div class=\"col\"><figure><img loading=\"lazy\" alt=\"\" src=\"https://www.netigate.com/file/about-html/9/FA31CA9A91F34DA785309BAC81F36DE0.jpeg\"></figure></div></div></div><div class=\"row\"><div class=\"col\"><p><b>2020/12</b></p></div><div class=\"row\"><div class=\"col\"><h3>入选资诚第三届创业成长加速器 </h3><p>透过与PwC 资源整合，迈向崭新且更具规模化的经营之路，也已于2021年初完成天使轮募资。</p></div><div class=\"col\"><figure><img loading=\"lazy\" alt=\"\" src=\"https://www.netigate.com/file/about-html/9/457DAD1D8DD74507855D8A34848071DE.jpeg\"></figure></div></div></div><div class=\"row\"><div class=\"col\"><p><b>2020/12</b></p></div><div class=\"row\"><div class=\"col\"><h3>智慧工厂OpenHouse </h3><p>与鸿海集团、鼎新计算机、豪力辉等多家垂直整合解决方案提供厂商共同展出在实际加工场域如何应用物联网解决现场问题</p></div><div class=\"col\"><figure><img loading=\"lazy\" alt=\"\" src=\"https://www.netigate.com/file/about-html/9/008BC0C765B34EFCADDE33D257D75650.jpeg\"></figure></div></div></div><div class=\"row\"><div class=\"col\"><p><b>2019/10</b></p></div><div class=\"row\"><div class=\"col\"><h3>入选微软新创二期</h3><p>与微软全球加速器平台合作，将微软物联网创新中心及其公司Azure的资源引入，帮助提升团队整体实力。</p></div><div class=\"col\"><figure><img loading=\"lazy\" alt=\"\" src=\"https://www.netigate.com/file/about-html/9/376BA3CE132746E9A51E0E09C647FEC9.jpeg\"></figure></div></div></div><div class=\"row\"><div class=\"col\"><p><b>2019/10</b></p></div><div class=\"row\"><div class=\"col\"><h3>AMTS展览</h3><p>22家厂商联合IT+OT，展出TANGRAM应用，并提出AR维修应用服务平台。</p></div><div class=\"col\"><figure><img loading=\"lazy\" alt=\"\" src=\"https://www.netigate.com/file/about-html/9/541AA7D42A7F48C4880B5ECD4E3DE5DD.jpeg\"></figure></div></div></div><div class=\"row\"><div class=\"col\"><p><b>2019/03</b></p></div><div class=\"row\"><div class=\"col\"><h3>TIMTOS展览</h3><p>联合13家厂商一同展出新产品，并嵌入于18种零组件应用，为网联科技第一个里程碑。</p></div><div class=\"col\"><figure><img loading=\"lazy\" alt=\"\" src=\"https://www.netigate.com/file/about-html/9/338760D44C8340039CFC92BCD393E73C.jpeg\"></figure></div></div></div><div class=\"row\"><div class=\"col\"><p><b>2019/03</b></p></div><div class=\"row\"><div class=\"col\"><h3>第二次联盟会议<br>参与家数：22家<br></h3><p>进行TANGRAM-prototype开发与测试应用。<br>系统具备三种无线通信、二种供电方式支持13种以上感测数据。<br>支持不同上位装置包含IPC、PLC、手机、服务器与平台。<br>提出无线多对多系统架构。</p></div><div class=\"col\"><figure><img loading=\"lazy\" alt=\"\" src=\"https://www.netigate.com/file/about-html/9/365BD2D495C04E3D898D1FC192010D22.jpeg\"></figure></div></div></div><div class=\"row\"><div class=\"col\"><p><b>2019/03</b></p></div><div class=\"row\"><div class=\"col\"><h3>第一次联盟会议<br>参与家数：12家<br></h3><p>完成感测模块规格与需求数据收集。<br>制定TANGRAM硬件与软件格式与规范架构，实现TANGRAM硬件电路。</p></div><div class=\"col\"><figure><img loading=\"lazy\" alt=\"\" src=\"https://www.netigate.com/file/about-html/9/79B29EFF31204944A10C2DADE34489AC.jpeg\"></figure></div></div></div><div class=\"row\"><div class=\"col\"><p><b>2019/03</b></p></div><div class=\"col\"><h3>创立联盟<br>参与家数：6家<br></h3><p>由力硕及豪力辉两家发起，结合六家零组件厂商，参考德国工业展产学研协会模式，提出工具机物联网架构。<br>整合学术与法人能量进行技术支持开发。</p></div></div></div>",
+    "files": []
+   },
+   "https://www.netigate.com/about/tangramiot": {
+    "url": "https://www.netigate.com/cn/about/tangramiot",
+    "title": "经销商专区",
+    "date": null,
+    "html": "<div class=\"col\"><figure><a target=\"_blank\" href=\"https://www.tangramiot.com/iot/\"><img loading=\"lazy\" alt=\"www.tangramiot.com\" src=\"https://www.netigate.com/file/about-html/10/208FE34100C0433DB137E5668E91740C.jpeg\"></a></figure></div><div class=\"col\"><p>点选：<a target=\"_blank\" href=\"https://tangramiot.com/iot/\">https://tangramiot.com/iot/</a></p></div>",
+    "files": []
+   },
+   "https://www.netigate.com/about/cooperation": {
+    "url": "https://www.netigate.com/cn/about/cooperation",
+    "title": "合作模式",
+    "date": null,
+    "html": "<div class=\"row\"><div class=\"col\"><h3>B2B2C</h3><p>整机由各个零部件组构成，由下而上建立完整的生态系</p><p>设备制造厂<br>零组件制造厂&#160;</p><p>还有更多..</p><p><a class=\"btn\" href=\"https://www.netigate.com/contact-us\">Contact Us</a></p></div><div class=\"col\"><h3>B2C&#160;<br></h3><p>了解不同使用者需求，快速复制到不同领域上</p><p>零售业<br>物流业<br>农牧业<br>商用设备<br>大众公共设施</p><p>还有更多..</p><p><a class=\"btn\" href=\"https://www.netigate.com/contact-us\">CONTACT US</a></p></div><div class=\"col\"><h3>B2S2C&#160;<br></h3><p>整合出具有付附加价值的IoT设备</p><p>工具机整机厂<br>SI厂商<br>大型设备厂</p><p>还有更多..</p><p><a class=\"btn\" href=\"https://www.netigate.com/contact-us\">CONTACT US</a></p></div></div><div class=\"col\"><hr></div><div class=\"col\"><h2>合作伙伴 </h2></div><div class=\"row\"><div class=\"col\"><figure><img loading=\"lazy\" alt=\"\" src=\"https://www.netigate.com/file/about-html/11/BCBFAB0B944E43CE87DA1BE811849677.jpeg\"></figure></div><div class=\"col\"><figure><img loading=\"lazy\" alt=\"\" src=\"https://www.netigate.com/file/about-html/11/80D69F5DCAAC443A9DE48F99E81CFC2B.jpeg\"></figure></div><div class=\"col\"><figure><img loading=\"lazy\" alt=\"\" src=\"https://www.netigate.com/file/about-html/11/E43208AE12B847E983C9F33D4E7121B1.jpeg\"></figure></div><div class=\"col\"><figure><img loading=\"lazy\" alt=\"\" src=\"https://www.netigate.com/file/about-html/11/1FA4F423A45B43C2A5B8C905165052CC.jpeg\"></figure></div><div class=\"col\"><figure><img loading=\"lazy\" alt=\"\" src=\"https://www.netigate.com/file/about-html/11/F8B9D4C526EC4D2A96E0A8CF2F10E617.jpeg\"></figure></div></div><div class=\"col\"><hr></div><div class=\"row\"><div class=\"col\"><figure><img loading=\"lazy\" alt=\"\" src=\"https://www.netigate.com/file/about-html/11/A303CEC2D1DA4142B74F265E16849A47.jpeg\"></figure><h3>整机<br>加工机&#160;</h3><p>一次解决多家零组件厂沟通信息及具有价值的功能模块</p></div><div class=\"col\"><figure><img loading=\"lazy\" alt=\"\" src=\"https://www.netigate.com/file/about-html/11/BA3E6D38F54848A9A89ADBE06C430839.jpeg\"></figure><h3>零组件<br>冷却机&#160;</h3><p>结合IoT远程管理系统和TANGRAM专属App，客户将不受时、地、物的限制，立即监控机台运转或停机状态&#160;</p></div><div class=\"col\"><figure><img loading=\"lazy\" alt=\"\" src=\"https://www.netigate.com/file/about-html/11/7C967755258F429F9979A5E9937F4915.jpeg\"></figure><h3>零组件<br>家庭用、工业用及商业用泵浦产品</h3><p>智能水泵监测系统可透过链接TANGRAM，实时收集水泵相关数据，掌握第一手消息</p></div><div class=\"col\"><figure><img loading=\"lazy\" alt=\"\" src=\"https://www.netigate.com/file/about-html/11/464F4711621E4126836B2FFF1593BF08.jpeg\"></figure><h3>零组件<br>内置式无线传输的微型装置</h3><p>将主轴的第一手信息实时回馈到工具机上控系统，实时监控&#160;</p></div></div><div class=\"col\"><hr></div><div class=\"row\"><div class=\"col\"><figure><img loading=\"lazy\" alt=\"\" src=\"https://www.netigate.com/file/about-html/11/6DF2D1E69E744702914DC21E9F9B7DAD.jpeg\"></figure><h3>零组件<br>横向铣头、动力刀座</h3><p>增加在线监控刀座状态的功能，满足在工业4.0<br>的自动化产线的高可靠度需求&#160;</p></div><div class=\"col\"><figure><img loading=\"lazy\" alt=\"\" src=\"https://www.netigate.com/file/about-html/11/19BFF2AFEE594877A722F7E6B3612875.jpeg\"></figure><h3>零组件<br>变频节能液压、水压整合工业4.0之相关应用</h3><p>结合TANGRAM与各供货商共同整合工业4.0大数据分析应用，将问题点收敛到某一机台、某一组件、某一步骤，让维修问题更加智慧简化</p></div><div class=\"col\"><figure><img loading=\"lazy\" alt=\"\" src=\"https://www.netigate.com/file/about-html/11/322541414FE447C6B9377EBA207F8321.jpeg\"></figure><h3>冷链业<br>各大通路 - 冷冻柜</h3><p>可于20分钟快速反应失温故障对应策略，降低冰品损失</p></div><div class=\"col\"><figure><img loading=\"lazy\" alt=\"\" src=\"https://www.netigate.com/file/about-html/11/71C25166B4E14E6F8FB4841DA421F9E3.jpeg\"></figure><h3>厨具制造业<br>各大通路 - 冷冻柜&#160;</h3><p>透过技术经验及传感器信息，减轻人员巡检压力，并可累积相关数据供后续判读及分析</p></div></div><div class=\"col\"><hr></div><div class=\"col\"><h2>需求导向流程 </h2></div><div class=\"col\"><figure><img loading=\"lazy\" alt=\"\" src=\"https://www.netigate.com/file/about-html/7/612DE8FCF5FD434FB83F42B7554EFDA7.jpeg\"></figure></div><div class=\"col\"><hr></div><div class=\"row\"><div class=\"col\"><p><b>为您的设备提供物联网解决方案? </b></p></div><div class=\"col\"><p><a class=\"btn\" href=\"https://www.netigate.com/contact-us\">联络我们</a></p></div></div>",
+    "files": []
+   },
+   "https://www.netigate.com/about/certification": {
+    "url": "https://www.netigate.com/cn/about/certification",
+    "title": "相关认证",
+    "date": null,
+    "html": "<div class=\"row\"><div class=\"col\"><figure><img loading=\"lazy\" alt=\"\" src=\"https://www.netigate.com/file/about-html/12/8E5D498616D0448BB75EE2463BEB8896.jpeg\"></figure></div><div class=\"col\"><figure><img loading=\"lazy\" alt=\"\" src=\"https://www.netigate.com/file/about-html/12/FAD696453EE24D44A2DD56598455F21B.jpeg\"></figure></div></div>",
+    "files": []
+   },
+   "https://www.netigate.com/about/patent": {
+    "url": "https://www.netigate.com/cn/about/patent",
+    "title": "專利",
+    "date": null,
+    "html": "<div class=\"row\"><div class=\"col\"><figure><img loading=\"lazy\" alt=\"\" src=\"https://www.netigate.com/file/about-html/13/9F1EF90E5A794DF2A0DF899F9F77FB71.jpeg\"></figure></div><div class=\"row\"><h2>2020經濟部能量登錄</h2><div class=\"col\"><h4>AU3 自動化生產製造</h4><p>302.自動監控系統建立（含工程網路）<br>305.生產技術資料庫之建立</p></div><div class=\"col\"><h4>AU4 自動化系統整合規劃</h4><p>405.物聯網系統應用在自動化系統整合規劃</p></div></div></div><div class=\"row\"><div class=\"col\"><figure><img loading=\"lazy\" alt=\"\" src=\"https://www.netigate.com/file/about-html/13/75858DF42545409AA5CC9C264928A807.jpeg\"></figure></div><div class=\"col\"><figure><img loading=\"lazy\" alt=\"\" src=\"https://www.netigate.com/file/about-html/13/1E81473149C5490A980DA62D17BC29B3.jpeg\"></figure></div></div>",
+    "files": []
+   }
+  }
  }
 }
