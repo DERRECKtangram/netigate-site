@@ -5,19 +5,24 @@ import Footer from '../components/Footer.astro';
 import { useTranslations } from '../i18n/ui';
 import { LOCALES, DEFAULT_LOCALE, LOCALE_HTML_LANG, HREFLANG } from '../i18n/config.js';
 import { localizePath, unlocalizePath } from '../i18n/ui';
+import { withSlash, organization, website, abs } from '../lib/seo';
 
-const { lang, title, description } = Astro.props;
+const { lang, title, description, image, type = 'website', jsonLd = [], noindex = false, alternateLocales } = Astro.props;
 const t = useTranslations(lang);
 
 const site = Astro.site?.toString().replace(/\/$/, '') ?? '';
 const basePath = unlocalizePath(Astro.url.pathname);
 const htmlLang = LOCALE_HTML_LANG[lang] ?? lang;
+const canonical = site + withSlash(localizePath(basePath, lang));
+const ogImage = abs(image ?? `/og/og-${lang}.jpg`);
+const OG_LOCALE = { 'zh-TW': 'zh_TW', 'zh-CN': 'zh_CN', en: 'en_US', vi: 'vi_VN', th: 'th_TH', ja: 'ja_JP' };
 
 // hreflang alternates for every locale + x-default
-const alternates = LOCALES.map((loc) => ({
+const alternates = (alternateLocales ?? LOCALES).map((loc) => ({
   hreflang: HREFLANG[loc],
-  href: site + localizePath(basePath, loc),
+  href: site + withSlash(localizePath(basePath, loc)),
 }));
+const graph = { '@context': 'https://schema.org', '@graph': [organization(t), website(lang, t), ...jsonLd] };
 ---
 <!doctype html>
 <html lang={htmlLang}>
@@ -26,21 +31,34 @@ const alternates = LOCALES.map((loc) => ({
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>{title}</title>
     <meta name="description" content={description} />
-    <link rel="icon" type="image/png" href="/images/logo_t.png" />
+    {noindex && <meta name="robots" content="noindex, follow" />}
+    <link rel="icon" href="/favicon.ico" sizes="any" />
+    <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+    <meta name="theme-color" content="#0f2030" />
 
-    <!-- Open Graph -->
-    <meta property="og:type" content="website" />
+    <!-- Open Graph / Twitter -->
+    <meta property="og:type" content={type} />
     <meta property="og:title" content={title} />
     <meta property="og:description" content={description} />
-    <meta property="og:site_name" content="NETIGATE / TANGRAM" />
-    <meta property="og:locale" content={htmlLang} />
+    <meta property="og:url" content={canonical} />
+    <meta property="og:image" content={ogImage} />
+    <meta property="og:site_name" content={t('site.companyName')} />
+    <meta property="og:locale" content={OG_LOCALE[lang] ?? lang} />
+    {LOCALES.filter((l) => l !== lang).map((l) => <meta property="og:locale:alternate" content={OG_LOCALE[l]} />)}
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content={title} />
+    <meta name="twitter:description" content={description} />
+    <meta name="twitter:image" content={ogImage} />
 
     <!-- hreflang alternates -->
-    {alternates.map((a) => (
+    {!noindex && alternates.map((a) => (
       <link rel="alternate" hreflang={a.hreflang} href={a.href} />
     ))}
-    <link rel="alternate" hreflang="x-default" href={site + localizePath(basePath, DEFAULT_LOCALE)} />
-    <link rel="canonical" href={site + localizePath(basePath, lang)} />
+    {!noindex && <link rel="alternate" hreflang="x-default" href={site + withSlash(localizePath(basePath, DEFAULT_LOCALE))} />}
+    {!noindex && <link rel="canonical" href={canonical} />}
+    <link rel="sitemap" type="application/xml" href="/sitemap.xml" />
+    <script type="application/ld+json" set:html={JSON.stringify(graph)} />
   </head>
   <body>
     <Header lang={lang} />

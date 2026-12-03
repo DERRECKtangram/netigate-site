@@ -1,7 +1,8 @@
 ---
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import Detail from '../../components/pages/Detail.astro';
-import { allItems, getItem } from '../../lib/catalog';
+import { allItems } from '../../lib/catalog';
+import { detailMeta } from '../../lib/detailMeta';
 import { DEFAULT_LOCALE } from '../../i18n/config.js';
 import { useTranslations } from '../../i18n/ui';
 
@@ -11,8 +12,8 @@ export function getStaticPaths() {
 const { itemKey } = Astro.props;
 const lang = DEFAULT_LOCALE;
 const t = useTranslations(lang);
-const it = getItem(itemKey, lang)!;
+const meta = detailMeta(itemKey, lang, t);
 ---
-<BaseLayout lang={lang} title={`${it.title} | ${t('nav.' + it.section)} | ${t('site.companyShort')}`} description={it.teaser || it.title}>
+<BaseLayout lang={lang} title={meta.title} description={meta.description} image={meta.image} type={meta.type} jsonLd={meta.jsonLd}>
   <Detail lang={lang} itemKey={itemKey} />
 </BaseLayout>

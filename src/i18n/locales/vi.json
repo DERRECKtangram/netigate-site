@@ -310,40 +310,40 @@
   },
   "meta": {
     "home": {
-      "title": "NETIGATE Co., Ltd. | TANGRAM IoT Solution",
-      "description": "Giải pháp IoT một cửa TANGRAM giúp nhà sản xuất thiết bị áp dụng IoT, bảo trì từ xa AR và phân tích dữ liệu AI."
+      "title": "IoT công nghiệp, Quản lý năng lượng AI & Bảo trì dự đoán | NETIGATE TANGRAM",
+      "description": "NETIGATE TANGRAM: nền tảng IoT công nghiệp trọn gói — kết nối máy móc, quản lý năng lượng AI (EMS), theo dõi nhu cầu điện và carbon, bảo trì dự đoán, sản xuất thông minh."
     },
     "solutions": {
-      "title": "Giải pháp | NETIGATE",
-      "description": "Giải pháp giám sát IoT hoàn chỉnh cho máy công cụ, nhà máy công nghiệp và chuỗi bán lẻ."
+      "title": "Giải pháp IoT công nghiệp: máy công cụ, năng lượng nhà máy, carbon | NETIGATE",
+      "description": "Giải pháp IIoT cho máy công cụ (trục vít, dung dịch cắt, nhiệt độ bàn máy), quản lý nhu cầu điện và kiểm kê carbon, giám sát kho lạnh."
     },
     "hardware": {
-      "title": "Phần cứng | NETIGATE",
-      "description": "Thiết bị IoT và cảm biến TANGRAM giúp nhanh chóng bổ sung kết nối cho thiết bị."
+      "title": "Gateway & cảm biến IoT công nghiệp | Phần cứng TANGRAM | NETIGATE",
+      "description": "Gateway IoT công nghiệp TANGRAM (NB-IoT, LTE-M, BLE, Wi-Fi), thiết bị đa cảm biến rung/nhiệt, cảm biến chất lượng nước, mức và nhiệt độ, tủ linh kiện thông minh."
     },
     "software": {
-      "title": "Phần mềm | NETIGATE",
-      "description": "Phần mềm tùy chỉnh, AI Agent, CRM và nền tảng đám mây — bộ dịch vụ phần mềm hoàn chỉnh."
+      "title": "AI Agent, hệ thống quản lý năng lượng & đám mây IoT | NETIGATE",
+      "description": "Nền tảng AI Agent SAI-A, quản lý năng lượng bằng AI tạo sinh (EMS), TANGRAM IoT Cloud, ứng dụng di động, Pipedrive CRM và phần mềm theo yêu cầu."
     },
     "saas": {
-      "title": "SaaS | NETIGATE",
-      "description": "Dịch vụ đám mây theo thuê bao: AIoT, kho vận và quản lý năng lượng/môi trường."
+      "title": "Dịch vụ AIoT SaaS: quản lý năng lượng & kho | NETIGATE",
+      "description": "Dịch vụ đám mây AIoT theo thuê bao cho quản lý năng lượng, môi trường, kho thông minh và giám sát thiết bị — không cần máy chủ riêng."
     },
     "support": {
-      "title": "Hỗ trợ | NETIGATE",
-      "description": "Tài liệu và hướng dẫn cho TANGRAM APP, nền tảng và phần cứng."
+      "title": "Hỗ trợ & tài liệu TANGRAM: ứng dụng, đám mây, phần cứng | NETIGATE",
+      "description": "Hướng dẫn ứng dụng TANGRAM IIoT, Vendor APP, nền tảng đám mây và lắp đặt phần cứng: thêm thiết bị, cài MQTT, phân tích FFT, tải tài liệu."
     },
     "about": {
-      "title": "Giới thiệu | NETIGATE",
-      "description": "Liên minh IoT Máy công cụ TANGRAM và tầm nhìn, giá trị, cột mốc của NETIGATE."
+      "title": "Về NETIGATE | Liên minh IoT máy công cụ TANGRAM",
+      "description": "NETIGATE ra đời từ liên minh IoT máy công cụ TANGRAM, kết nối OT và IT bằng kiến trúc mở, giúp nhà sản xuất chuyển đổi số và giảm carbon."
     },
     "contact": {
-      "title": "Liên hệ | NETIGATE",
-      "description": "Thông tin liên hệ văn phòng Đài Trung và Thượng Hải cùng mẫu yêu cầu."
+      "title": "Liên hệ NETIGATE | Đài Trung & Thượng Hải",
+      "description": "Tư vấn IoT công nghiệp, quản lý năng lượng AI và kiểm kê carbon. Văn phòng tại Đài Trung (Đài Loan) và Thượng Hải; biểu mẫu trực tuyến."
     },
     "news": {
-      "title": "Tin tức | NETIGATE",
-      "description": "Tin tức, triển lãm và hợp tác mới nhất của NETIGATE."
+      "title": "Tin tức, triển lãm & báo chí | NETIGATE",
+      "description": "Tin tức NETIGATE: Triển lãm AI & Sản xuất thông minh Đài Trung, SaaS giám sát phát thải carbon, chuyển đổi máy công cụ cùng Microsoft."
     }
   },
   "detail": {

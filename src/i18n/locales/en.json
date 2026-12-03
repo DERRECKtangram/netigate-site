@@ -310,40 +310,40 @@
   },
   "meta": {
     "home": {
-      "title": "NETIGATE CO., Ltd. | TANGRAM IoT Solution",
-      "description": "TANGRAM one-stop IoT solution helps equipment makers adopt IoT, AR remote maintenance and AI data analysis."
+      "title": "Industrial IoT, AI Energy Management & Predictive Maintenance | NETIGATE TANGRAM",
+      "description": "NETIGATE TANGRAM is a one-stop industrial IoT (IIoT) platform: machine connectivity, AI energy management (EMS), power demand and carbon tracking, predictive maintenance and smart manufacturing."
     },
     "solutions": {
-      "title": "Solutions | NETIGATE",
-      "description": "Complete IoT monitoring solutions for machine tools, industrial factories and retail chains."
+      "title": "Industrial IoT Solutions: Machine Tools, Factory Energy, Carbon | NETIGATE",
+      "description": "IIoT solutions for machine tools (ball screw, coolant, bed temperature), factory power demand and carbon inventory, and cold-chain freezer monitoring."
     },
     "hardware": {
-      "title": "Hardware | NETIGATE",
-      "description": "TANGRAM IoT devices and sensors to quickly add connectivity to equipment."
+      "title": "Industrial IoT Gateways & Sensors | TANGRAM Hardware | NETIGATE",
+      "description": "TANGRAM industrial IoT gateways (NB-IoT, LTE-M, BLE, Wi-Fi), vibration/temperature multi-sensor devices, water-quality, level and temperature sensors, and smart parts bins."
     },
     "software": {
-      "title": "Software | NETIGATE",
-      "description": "Custom software, AI Agent, CRM and cloud platform — a complete software suite."
+      "title": "AI Agent, Energy Management System & IoT Cloud | Software | NETIGATE",
+      "description": "SAI-A enterprise AI agent platform, generative-AI energy management (EMS), TANGRAM IoT Cloud, mobile app and Pipedrive CRM, plus custom software development."
     },
     "saas": {
-      "title": "SaaS | NETIGATE",
-      "description": "Subscription cloud services: AIoT, warehousing and energy/environment management."
+      "title": "AIoT SaaS Subscriptions: Energy & Warehouse Management | NETIGATE",
+      "description": "Subscription AIoT cloud services for energy and environmental management, smart warehousing and equipment monitoring — no servers to run, live in days."
     },
     "support": {
-      "title": "Support | NETIGATE",
-      "description": "TANGRAM APP, platform and hardware documentation and tutorials."
+      "title": "TANGRAM Support & Documentation: App, Cloud, Hardware | NETIGATE",
+      "description": "How-to guides for the TANGRAM IIoT app, vendor app, IoT cloud and hardware: adding devices, MQTT setup, FFT analysis, plus brochure downloads."
     },
     "about": {
-      "title": "About | NETIGATE",
-      "description": "The TANGRAM Machine-Tool IoT Alliance and NETIGATE's vision, values and milestones."
+      "title": "About NETIGATE | TANGRAM Machine-Tool IoT Alliance",
+      "description": "NETIGATE grew out of the TANGRAM machine-tool IoT alliance, bridging OT and IT with an open architecture to help manufacturers digitalise and cut carbon."
     },
     "contact": {
-      "title": "Contact | NETIGATE",
-      "description": "Taichung and Shanghai office contact details and inquiry form."
+      "title": "Contact NETIGATE | Taichung, Taiwan & Shanghai",
+      "description": "Talk to us about industrial IoT, AI energy management and carbon tracking. Offices in Taichung, Taiwan and Shanghai; online inquiry form."
     },
     "news": {
-      "title": "News | NETIGATE",
-      "description": "Latest news, exhibitions and partnerships from NETIGATE."
+      "title": "News, Exhibitions & Media Coverage | NETIGATE",
+      "description": "NETIGATE news: Taichung AI & Smart Manufacturing Expo, carbon-emission monitoring SaaS, and machine-tool transformation with Microsoft."
     }
   },
   "detail": {

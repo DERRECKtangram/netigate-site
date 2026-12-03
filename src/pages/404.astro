@@ -1,0 +1,19 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import { DEFAULT_LOCALE } from '../i18n/config.js';
+const lang = DEFAULT_LOCALE;
+---
+<BaseLayout lang={lang} title="找不到頁面 Page not found | 網聯科技 NETIGATE" description="找不到您要的頁面。" noindex>
+  <section class="section">
+    <div class="container" style="text-align:center;padding:80px 0">
+      <h1>404</h1>
+      <p>找不到您要的頁面 · Page not found · Không tìm thấy trang · ไม่พบหน้านี้ · ページが見つかりません</p>
+      <p style="margin-top:28px;display:flex;gap:12px;justify-content:center;flex-wrap:wrap">
+        <a class="btn btn--solid" href="/">網聯科技首頁</a>
+        <a class="btn" href="/en/">English</a>
+        <a class="btn" href="/zh-CN/">简体中文</a>
+        <a class="btn" href="/ja/">日本語</a>
+      </p>
+    </div>
+  </section>
+</BaseLayout>

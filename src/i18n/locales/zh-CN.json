@@ -310,40 +310,40 @@
   },
   "meta": {
     "home": {
-      "title": "网联科技股份有限公司 | TANGRAM IoT Solution",
-      "description": "TANGRAM 一站式物联网解决方案，协助设备制造商快速导入 IoT、AR 远距维修与 AI 数据分析。"
+      "title": "工业物联网 IIoT・AI 能源管理・预测性维护｜网联科技 TANGRAM",
+      "description": "网联科技 TANGRAM 一站式工业物联网解决方案：设备联网、AI 能源管理（EMS）、电能需量与碳盘查、预测性维护与智能制造，快速导入。"
     },
     "solutions": {
-      "title": "解决方案 | 网联科技",
-      "description": "工具机、工业工厂与连锁零售的完整 IoT 监控解决方案。"
+      "title": "工业物联网解决方案｜机床・工厂能源・碳盘查｜网联科技",
+      "description": "机床 IoT 监控（丝杠、切削液、床台温度）、工厂电能需量与碳盘查、冷库监控等方案，一站式导入工业物联网。"
     },
     "hardware": {
-      "title": "硬件设备 | 网联科技",
-      "description": "TANGRAM 物联网装置与传感器，快速为设备加值联网能力。"
+      "title": "工业物联网网关与传感器｜TANGRAM 硬件设备｜网联科技",
+      "description": "TANGRAM 工业 IoT 网关（NB-IoT／LTE-M／BLE／WiFi）、振动温度多重传感装置、水质／液位／温度传感器与智能料件盒。"
     },
     "software": {
-      "title": "软件服务 | 网联科技",
-      "description": "定制化软件、AI Agent、CRM 与云端平台的完整软件服务。"
+      "title": "AI Agent・EMS 能源管理系统・云平台｜软件服务｜网联科技",
+      "description": "SAI-A 企业 AI Agent 平台、生成式 AI 能源管理 EMS、TANGRAM IoT 云平台、APP 与 Pipedrive CRM，定制化软件开发。"
     },
     "saas": {
-      "title": "SaaS | 网联科技",
-      "description": "订阅制云端服务：AIoT、仓储与能源环境管理。"
+      "title": "订阅制 AIoT 云服务 SaaS｜能源・仓储管理｜网联科技",
+      "description": "订阅制 AIoT 云服务：能源与环境管理、智慧仓储与设备监控，无需自建服务器，按月付费快速上线。"
     },
     "support": {
-      "title": "技术支持 | 网联科技",
-      "description": "TANGRAM APP、平台与硬件操作文件与教学。"
+      "title": "TANGRAM 技术支持与操作文档｜APP・平台・硬件教程｜网联科技",
+      "description": "TANGRAM IIoT APP、Vendor APP、云平台与硬件安装操作教程，包括设备添加、MQTT 设置、FFT 分析与产品资料下载。"
     },
     "about": {
-      "title": "关于我们 | 网联科技",
-      "description": "TANGRAM 工具机物联网联盟与网联科技的理念、核心价值与里程碑。"
+      "title": "关于网联科技｜TANGRAM 机床物联网联盟",
+      "description": "网联科技源自 TANGRAM 机床物联网联盟，以开放架构整合 OT 与 IT，助力中小制造企业数字化转型与节能减碳。"
     },
     "contact": {
-      "title": "联系我们 | 网联科技",
-      "description": "台中与上海据点联系信息及咨询表单。"
+      "title": "联系我们｜台中・上海｜网联科技",
+      "description": "咨询工业物联网、AI 能源管理与碳盘查方案：台中总部与上海办公室联系方式及在线询问表单。"
     },
     "news": {
-      "title": "新闻中心 | 网联科技",
-      "description": "网联科技最新消息、展览与合作动态。"
+      "title": "新闻中心｜展会・合作・媒体报道｜网联科技",
+      "description": "网联科技最新动态：台中 AI 智能制造展、碳排监控 SaaS、与微软合作的机床智能化转型案例。"
     }
   },
   "detail": {

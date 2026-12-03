@@ -310,40 +310,40 @@
   },
   "meta": {
     "home": {
-      "title": "網聯科技股份有限公司 | TANGRAM IoT Solution",
-      "description": "TANGRAM 一站式物聯網解決方案，協助設備製造商快速導入 IoT、AR 遠距維修與 AI 數據分析。"
+      "title": "工業物聯網 IIoT・AI 能源管理・預知保養｜網聯科技 TANGRAM",
+      "description": "網聯科技 TANGRAM 一站式工業物聯網解決方案：設備聯網、AI 能源管理（EMS）、電能需量與碳盤查、預知保養與智慧製造，台中在地服務，快速導入。"
     },
     "solutions": {
-      "title": "解決方案 | 網聯科技",
-      "description": "工具機、工業工廠與連鎖零售的完整 IoT 監控解決方案。"
+      "title": "工業物聯網解決方案｜工具機・工廠能源・碳盤查｜網聯科技",
+      "description": "工具機 IoT 監控（螺桿、切削液、床台溫度）、工廠電能需量與碳盤查、冷凍庫監控與雲市集補助方案，一站式導入工業物聯網。"
     },
     "hardware": {
-      "title": "硬體設備 | 網聯科技",
-      "description": "TANGRAM 物聯網裝置與感測器，快速為設備加值聯網能力。"
+      "title": "工業物聯網閘道器與感測器｜TANGRAM 硬體設備｜網聯科技",
+      "description": "TANGRAM 工業 IoT 閘道器（NB-IoT／LTE-M／BLE／WiFi）、振動溫度多重感測裝置、水質／液位／溫度感測器與智能料件盒，快速讓設備聯網。"
     },
     "software": {
-      "title": "軟體服務 | 網聯科技",
-      "description": "客製化軟體、AI Agent、CRM 與雲端平台的完整軟體服務。"
+      "title": "AI Agent・EMS 能源管理系統・雲端平台｜軟體服務｜網聯科技",
+      "description": "SAI-A 企業 AI Agent 平台、生成式 AI 能源管理 EMS、TANGRAM IoT 雲端平台、APP 與 Pipedrive CRM，客製化軟體與 Demo 展示。"
     },
     "saas": {
-      "title": "SaaS | 網聯科技",
-      "description": "訂閱制雲端服務：AIoT、倉儲與能源環境管理。"
+      "title": "訂閱制 AIoT 雲端服務 SaaS｜能源・倉儲管理｜網聯科技",
+      "description": "訂閱制 AIoT 雲端服務：能源與環境管理、智慧倉儲與設備監控，免自建伺服器，按月付費快速上線。"
     },
     "support": {
-      "title": "技術支援 | 網聯科技",
-      "description": "TANGRAM APP、平台與硬體操作文件與教學。"
+      "title": "TANGRAM 技術支援與操作文件｜APP・平台・硬體教學｜網聯科技",
+      "description": "TANGRAM IIoT APP、Vendor APP、雲端平台與硬體安裝操作教學，包含裝置新增、MQTT 設定、FFT 分析與型錄 DM 下載。"
     },
     "about": {
-      "title": "關於我們 | 網聯科技",
-      "description": "TANGRAM 工具機物聯網聯盟與網聯科技的理念、核心價值與里程碑。"
+      "title": "關於網聯科技｜TANGRAM 工具機物聯網聯盟",
+      "description": "網聯科技源自 TANGRAM 工具機物聯網聯盟，以開放架構整合 OT 與 IT，協助中小製造業數位轉型與節能減碳。"
     },
     "contact": {
-      "title": "聯絡我們 | 網聯科技",
-      "description": "臺中與上海據點聯絡資訊及詢問表單。"
+      "title": "聯絡我們｜台中・上海｜網聯科技",
+      "description": "洽詢工業物聯網、AI 能源管理與碳盤查方案：台中大雅總部與上海據點聯絡資訊，線上詢問表單快速回覆。"
     },
     "news": {
-      "title": "新聞中心 | 網聯科技",
-      "description": "網聯科技最新消息、展覽與合作動態。"
+      "title": "新聞中心｜展覽・合作・媒體報導｜網聯科技",
+      "description": "網聯科技最新消息：台中 AI 智慧製造展、碳排監控 SaaS、與微軟合作的工具機智慧轉型案例與媒體報導。"
     }
   },
   "detail": {

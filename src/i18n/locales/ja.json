@@ -310,40 +310,40 @@
   },
   "meta": {
     "home": {
-      "title": "NETIGATE株式会社 | TANGRAM IoT Solution",
-      "description": "TANGRAMのワンストップIoTソリューションで、設備メーカーのIoT導入・AR遠隔保守・AIデータ分析を支援します。"
+      "title": "産業用 IoT・AI エネルギー管理・予知保全｜網聯科技 NETIGATE TANGRAM",
+      "description": "網聯科技 TANGRAM はワンストップの産業用 IoT（IIoT）プラットフォーム。設備の IoT 化、AI エネルギー管理（EMS）、電力デマンドと CO2 算定、予知保全、スマート製造を実現します。"
     },
     "solutions": {
-      "title": "ソリューション | NETIGATE",
-      "description": "工作機械・工場・チェーン小売向けの包括的なIoTモニタリングソリューション。"
+      "title": "産業用 IoT ソリューション｜工作機械・工場エネルギー・CO2｜網聯科技",
+      "description": "工作機械の IoT 監視（ボールねじ・切削液・ベッド温度）、工場の電力デマンドとカーボン算定、冷凍庫監視などのソリューション。"
     },
     "hardware": {
-      "title": "ハードウェア | NETIGATE",
-      "description": "TANGRAMのIoTデバイスとセンサーで設備に迅速な接続機能を付加。"
+      "title": "産業用 IoT ゲートウェイ・センサー｜TANGRAM ハードウェア｜網聯科技",
+      "description": "TANGRAM 産業用 IoT ゲートウェイ（NB-IoT／LTE-M／BLE／Wi-Fi）、振動・温度マルチセンサー、水質・液位・温度センサー、スマート部品ボックス。"
     },
     "software": {
-      "title": "ソフトウェア | NETIGATE",
-      "description": "カスタムソフト・AI Agent・CRM・クラウドの総合ソフトウェアサービス。"
+      "title": "AI エージェント・エネルギー管理システム・IoT クラウド｜網聯科技",
+      "description": "企業向け AI エージェント基盤 SAI-A、生成 AI エネルギー管理 EMS、TANGRAM IoT クラウド、アプリ、Pipedrive CRM、カスタムソフト開発。"
     },
     "saas": {
-      "title": "SaaS | NETIGATE",
-      "description": "サブスクリプション型クラウド：AIoT・倉庫・エネルギー環境管理。"
+      "title": "AIoT SaaS サブスクリプション｜エネルギー・倉庫管理｜網聯科技",
+      "description": "エネルギー・環境管理、スマート倉庫、設備監視のためのサブスク型 AIoT クラウド。サーバー不要ですぐに導入できます。"
     },
     "support": {
-      "title": "サポート | NETIGATE",
-      "description": "TANGRAM APP・プラットフォーム・ハードウェアのドキュメントとチュートリアル。"
+      "title": "TANGRAM サポート・マニュアル｜アプリ・クラウド・ハードウェア｜網聯科技",
+      "description": "TANGRAM IIoT アプリ、Vendor APP、IoT クラウド、ハードウェア設置の操作ガイド。デバイス追加、MQTT 設定、FFT 分析、カタログのダウンロード。"
     },
     "about": {
-      "title": "会社概要 | NETIGATE",
-      "description": "TANGRAM工作機械IoTアライアンスとNETIGATEの理念・核心価値・沿革。"
+      "title": "網聯科技について｜TANGRAM 工作機械 IoT アライアンス",
+      "description": "網聯科技は TANGRAM 工作機械 IoT アライアンスから生まれ、オープンな構成で OT と IT をつなぎ、製造業の DX と脱炭素を支援します。"
     },
     "contact": {
-      "title": "お問い合わせ | NETIGATE",
-      "description": "台中・上海拠点の連絡先とお問い合わせフォーム。"
+      "title": "お問い合わせ｜台中・上海｜網聯科技",
+      "description": "産業用 IoT、AI エネルギー管理、CO2 算定のご相談はこちら。台湾・台中本社と上海拠点の連絡先、オンラインお問い合わせフォーム。"
     },
     "news": {
-      "title": "ニュース | NETIGATE",
-      "description": "NETIGATE の最新ニュース、展示会、提携情報。"
+      "title": "ニュース・展示会・メディア掲載｜網聯科技",
+      "description": "網聯科技の最新情報：台中 AI・スマート製造展、CO2 排出監視 SaaS、マイクロソフトとの工作機械スマート化事例。"
     }
   },
   "detail": {

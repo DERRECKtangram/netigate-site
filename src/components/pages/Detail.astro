@@ -10,6 +10,10 @@ const images = it.images ?? [];
 const showNotice = it.bodyLang !== lang && lang !== 'zh-TW';
 const noticeKey = it.bodyLang === 'en' ? 'detail.enOnly' : 'detail.zhOnly';
 const isProduct = it.section === 'solutions' || it.section === 'hardware';
+const esc = (v: string) => v.replace(/&/g, '&amp;').replace(/"/g, '&quot;').replace(/</g, '&lt;');
+let imgN = 0;
+const withAlt = (html?: string, label?: string) =>
+  html?.replace(/alt=""/g, () => `alt="${esc(`${it.title}${label ? ' – ' + label : ''} ${++imgN}`)}"`);
 ---
 <section class="page-hero page-hero--slim">
   <div class="container">
@@ -37,7 +41,7 @@ const isProduct = it.section === 'solutions' || it.section === 'hardware';
               <div class="gallery__thumbs">
                 {images.map((src, i) => (
                   <button type="button" class={i === 0 ? 'is-active' : ''} data-src={src} aria-label={`${it.title} ${i + 1}`}>
-                    <img src={src} alt="" loading="lazy" />
+                    <img src={src} alt={`${it.title} ${i + 1}`} loading="lazy" />
                   </button>
                 ))}
               </div>
@@ -45,7 +49,7 @@ const isProduct = it.section === 'solutions' || it.section === 'hardware';
           </div>
         )}
         <div class="detail__summary">
-          {it.summary && <div class="rich" set:html={it.summary} />}
+          {it.summary && <div class="rich" set:html={withAlt(it.summary)} />}
           <a class="btn btn--solid" href={localizePath('/contact', lang) + '?subject=' + encodeURIComponent(it.title)}>
             {t('detail.inquire')} <span class="arrow">→</span>
           </a>
@@ -61,12 +65,12 @@ const isProduct = it.section === 'solutions' || it.section === 'hardware';
           ))}
         </div>
         {it.tabs!.map((tab, i) => (
-          <div class="tabs__panel rich" role="tabpanel" data-panel={i} hidden={i !== 0} set:html={tab.html} />
+          <div class="tabs__panel rich" role="tabpanel" data-panel={i} hidden={i !== 0} set:html={withAlt(tab.html, tab.name)} />
         ))}
       </div>
     )}
 
-    {it.html && <div class="rich detail__body" set:html={it.html} />}
+    {it.html && <div class="rich detail__body" set:html={withAlt(it.html)} />}
 
     {(it.files ?? []).length > 0 && (
       <div class="files">
