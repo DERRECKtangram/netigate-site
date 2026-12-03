@@ -1,0 +1,926 @@
+[
+ {
+  "src": "/legacy/product-tab-html/322/448FFF4E363E4BEC990ED2B8D9A90CC9.jpeg",
+  "boxes": [
+   {
+    "box": [
+     24,
+     10,
+     170,
+     100
+    ],
+    "color": "#ffffff",
+    "size": 28,
+    "weight": "bold",
+    "align": "center",
+    "text": {
+     "zh-CN": "看板可视化功能",
+     "en": "Dashboard\nvisibility",
+     "vi": "Bảng hiển\nthị trực quan",
+     "th": "แดชบอร์ด\nแสดงผล",
+     "ja": "看板の\n可視化"
+    },
+    "bg": "inpaint"
+   },
+   {
+    "box": [
+     24,
+     152,
+     170,
+     240
+    ],
+    "color": "#ffffff",
+    "size": 28,
+    "weight": "bold",
+    "align": "center",
+    "text": {
+     "zh-CN": "APP 端点功能",
+     "en": "App\nfunctions",
+     "vi": "Chức năng\nứng dụng",
+     "th": "ฟังก์ชัน\nแอป",
+     "ja": "アプリ\n機能"
+    },
+    "bg": "inpaint"
+   },
+   {
+    "box": [
+     24,
+     292,
+     170,
+     380
+    ],
+    "color": "#ffffff",
+    "size": 28,
+    "weight": "bold",
+    "align": "center",
+    "text": {
+     "zh-CN": "端点设备警示功能",
+     "en": "Device\nalerts",
+     "vi": "Cảnh báo\nthiết bị",
+     "th": "การแจ้งเตือน\nอุปกรณ์",
+     "ja": "デバイス\n警告"
+    },
+    "bg": "inpaint"
+   },
+   {
+    "box": [
+     24,
+     436,
+     170,
+     524
+    ],
+    "color": "#ffffff",
+    "size": 28,
+    "weight": "bold",
+    "align": "center",
+    "text": {
+     "zh-CN": "平台预测功能",
+     "en": "Platform\nforecasting",
+     "vi": "Dự báo\nnền tảng",
+     "th": "การพยากรณ์\nแพลตฟอร์ม",
+     "ja": "プラット\nフォーム予測"
+    },
+    "bg": "inpaint"
+   },
+   {
+    "box": [
+     188,
+     32,
+     478,
+     98
+    ],
+    "color": "#222222",
+    "size": 14,
+    "weight": "regular",
+    "align": "left",
+    "text": {
+     "zh-CN": "・料品数量轮播清单\n・安库警示清单\n・料品异动清单",
+     "en": "・Rotating parts-quantity list\n・Safety-stock alert list\n・Parts movement list",
+     "vi": "・Danh sách số lượng linh kiện\n・Cảnh báo tồn kho an toàn\n・Biến động linh kiện",
+     "th": "・รายการ​จำนวน​ชิ้นส่วน\n・เตือน​สต็อก​ขั้น​ต่ำ\n・รายการ​เคลื่อน​ไหว",
+     "ja": "・部品数量のスライド表示\n・安全在庫アラート一覧\n・部品の入出庫一覧"
+    },
+    "valign": "top",
+    "grow": 1.0
+   },
+   {
+    "box": [
+     188,
+     174,
+     486,
+     238
+    ],
+    "color": "#222222",
+    "size": 14,
+    "weight": "regular",
+    "align": "left",
+    "text": {
+     "zh-CN": "・料品搜寻，料柜 LED 指示\n・周转率统计与搜寻，料柜 LED 指示\n・物料储位更换功能",
+     "en": "・Part search with LED bin indicator\n・Turnover stats with LED indicator\n・Change storage locations",
+     "vi": "・Tìm linh kiện, đèn LED chỉ ngăn\n・Thống kê vòng quay, đèn LED\n・Đổi vị trí lưu trữ",
+     "th": "・ค้นหา​ชิ้นส่วน ​ไฟ LED ​บอก​ช่อง\n・สถิติ​การ​หมุนเวียน ​ไฟ LED\n・เปลี่ยน​ตำแหน่ง​จัด​เก็บ",
+     "ja": "・部品検索と LED 表示\n・回転率の集計・検索と LED 表示\n・保管位置の変更"
+    },
+    "valign": "top",
+    "grow": 1.0
+   },
+   {
+    "box": [
+     188,
+     312,
+     478,
+     378
+    ],
+    "color": "#222222",
+    "size": 14,
+    "weight": "regular",
+    "align": "left",
+    "text": {
+     "zh-CN": "・低安库警示推播\n・重量、数量异常警示推播\n・料品数量推播",
+     "en": "・Low-stock push alerts\n・Weight / quantity anomaly alerts\n・Quantity notifications",
+     "vi": "・Thông báo tồn kho thấp\n・Cảnh báo bất thường cân / số lượng\n・Thông báo số lượng",
+     "th": "・แจ้งเตือน​สต็อก​ต่ำ\n・แจ้งเตือน​น้ำหนัก/​จำนวน​ผิดปกติ\n・แจ้ง​จำนวน​ชิ้นส่วน",
+     "ja": "・安全在庫割れのプッシュ通知\n・重量・数量異常のプッシュ通知\n・数量のプッシュ通知"
+    },
+    "valign": "top",
+    "grow": 1.0
+   },
+   {
+    "box": [
+     188,
+     452,
+     478,
+     500
+    ],
+    "color": "#222222",
+    "size": 14,
+    "weight": "regular",
+    "align": "left",
+    "text": {
+     "zh-CN": "・最佳补货、补货点预测功能\n・储位放置最佳化规划功能",
+     "en": "・Restock and reorder-point forecasting\n・Optimised location planning",
+     "vi": "・Dự báo bổ sung và điểm đặt hàng\n・Tối ưu bố trí vị trí",
+     "th": "・พยากรณ์​การ​เติม​สต็อก\n・วางแผน​ตำแหน่ง​ให้​เหมาะสม",
+     "ja": "・最適な補充・発注点の予測\n・保管位置の最適化計画"
+    },
+    "valign": "top",
+    "grow": 1.0
+   },
+   {
+    "box": [
+     522,
+     10,
+     668,
+     34
+    ],
+    "color": "#ffffff",
+    "size": 17,
+    "weight": "bold",
+    "align": "center",
+    "text": {
+     "zh-CN": "线边仓效益",
+     "en": "Line-side benefits",
+     "vi": "Lợi ích kho chuyền",
+     "th": "ประโยชน์คลังข้างไลน์",
+     "ja": "ライン側倉庫の効果"
+    },
+    "bg": "#ff0008"
+   },
+   {
+    "box": [
+     520,
+     38,
+     904,
+     212
+    ],
+    "color": "#e8251f",
+    "size": 17,
+    "weight": "bold",
+    "align": "left",
+    "text": {
+     "zh-CN": "■ 补料方式：看板可视化、LED 灯号\n■ 线边仓盘点人力：2 人／每季 → 0\n■ 线边仓盘点时间：1 天 → 0\n■ 平均补料寻料时间：5 分钟／件 → 30 秒\n■ APP、边缘运用：周转率指示、补货安库指示",
+     "en": "■ Restocking: dashboard + LED indicators\n■ Stocktake staff: 2 per quarter → 0\n■ Stocktake time: 1 day → 0\n■ Time to find parts: 5 min/item → 30 s\n■ App & edge: turnover and low-stock indicators",
+     "vi": "■ Bổ sung: bảng hiển thị + đèn LED\n■ Nhân sự kiểm kê: 2 người/quý → 0\n■ Thời gian kiểm kê: 1 ngày → 0\n■ Tìm linh kiện: 5 phút/món → 30 giây\n■ App & edge: chỉ báo vòng quay, tồn kho",
+     "th": "■ การ​เติม: ​แดชบอร์ด + ไฟ LED\n■ คน​ตรวจ​นับ: 2 ​คน/​ไตรมาส → 0\n■ เวลา​ตรวจ​นับ: 1 ​วัน → 0\n■ เวลา​หา​ชิ้นส่วน: 5 ​นาที → 30 ​วินาที\n■ แอป: ​แสดง​การ​หมุนเวียน​และ​สต็อก​ต่ำ",
+     "ja": "■ 補充方法：看板＋LED 表示\n■ 棚卸人員：四半期 2 人 → 0\n■ 棚卸時間：1 日 → 0\n■ 部品探索時間：5 分／件 → 30 秒\n■ アプリ・エッジ：回転率と在庫補充の表示"
+    },
+    "valign": "top"
+   },
+   {
+    "box": [
+     516,
+     230,
+     700,
+     262
+    ],
+    "color": "#222222",
+    "size": 19,
+    "weight": "regular",
+    "align": "left",
+    "text": {
+     "zh-CN": "应用情境：",
+     "en": "Use cases:",
+     "vi": "Tình huống sử dụng:",
+     "th": "กรณีการใช้งาน:",
+     "ja": "活用シーン："
+    }
+   },
+   {
+    "box": [
+     514,
+     262,
+     906,
+     594
+    ],
+    "color": "#222222",
+    "size": 19,
+    "weight": "regular",
+    "align": "left",
+    "text": {
+     "zh-CN": "1. 可通过 APP 快速搜寻料件，搜寻到该品项时，智能料件盒亮灯指示位置。\n2. 指定智能料件盒可检视内容物资讯，如储柜仓位、品名、规格、图片、剩余数量等。\n3. 拿取料件时自动计算更新数量，补料时也自动更新。\n4. 后台可预测库存量，并与 ERP 线库存串接。",
+     "en": "1. Search parts in the app; the matching smart bin lights up to show its location.\n2. Pick a bin to view its contents: location, name, spec, photo and remaining quantity.\n3. Quantities update automatically when parts are taken or restocked.\n4. The back office forecasts stock and syncs with ERP line-side inventory.",
+     "vi": "1. Tìm linh kiện trên app; ngăn chứa tương ứng sáng đèn chỉ vị trí.\n2. Chọn ngăn để xem vị trí, tên, quy cách, hình ảnh và số lượng còn lại.\n3. Số lượng tự cập nhật khi lấy hoặc bổ sung.\n4. Hệ thống dự báo tồn kho và đồng bộ với ERP.",
+     "th": "1. ค้นหา​ชิ้นส่วน​ใน​แอป ​กล่อง​ที่​ตรง​กัน​จะ​ไฟ​ติด​บอก​ตำแหน่ง\n2. เลือก​กล่อง​เพื่อ​ดู​ตำแหน่ง ชื่อ สเปก รูป ​และ​จำนวน​คง​เหลือ\n3. จำนวน​อัปเดต​อัตโนมัติ​เมื่อ​หยิบ​หรือ​เติม\n4. ระบบ​หลัง​บ้าน​พยากรณ์​สต็อก​และ​เชื่อม​กับ ERP",
+     "ja": "1. アプリで部品を検索すると、該当ボックスが点灯して位置を表示。\n2. ボックスを指定して保管位置・品名・仕様・画像・残数を確認。\n3. 取出し・補充時に数量を自動更新。\n4. 管理画面で在庫を予測し、ERP の在庫と連携。"
+    },
+    "valign": "top"
+   }
+  ]
+ },
+ {
+  "src": "/legacy/product-tab-html/322/3E64C8B4C4724AE4B9F78B5B19730370.jpeg",
+  "boxes": [
+   {
+    "box": [
+     40,
+     40,
+     215,
+     112
+    ],
+    "color": "#ffffff",
+    "size": 26,
+    "weight": "bold",
+    "align": "center",
+    "text": {
+     "zh-CN": "料件入库",
+     "en": "Goods\nreceipt",
+     "vi": "Nhập kho",
+     "th": "รับ​เข้า​คลัง",
+     "ja": "部品入庫"
+    },
+    "bg": "rows",
+    "sampleX": 36,
+    "eraseBox": [
+     40,
+     40,
+     215,
+     112
+    ]
+   },
+   {
+    "box": [
+     40,
+     178,
+     215,
+     250
+    ],
+    "color": "#ffffff",
+    "size": 26,
+    "weight": "bold",
+    "align": "center",
+    "text": {
+     "zh-CN": "制令领料",
+     "en": "Work-order\npicking",
+     "vi": "Xuất theo\nlệnh SX",
+     "th": "เบิก​ตาม​ใบ​สั่ง​ผลิต",
+     "ja": "製造指示\nピッキング"
+    },
+    "bg": "rows",
+    "sampleX": 36,
+    "eraseBox": [
+     40,
+     178,
+     215,
+     250
+    ]
+   },
+   {
+    "box": [
+     40,
+     312,
+     215,
+     386
+    ],
+    "color": "#ffffff",
+    "size": 26,
+    "weight": "bold",
+    "align": "center",
+    "text": {
+     "zh-CN": "盘点系统",
+     "en": "Stock-\ntaking",
+     "vi": "Kiểm kê",
+     "th": "ระบบ​ตรวจ​นับ",
+     "ja": "棚卸\nシステム"
+    },
+    "bg": "rows",
+    "sampleX": 36,
+    "eraseBox": [
+     40,
+     312,
+     215,
+     386
+    ]
+   },
+   {
+    "box": [
+     252,
+     28,
+     562,
+     104
+    ],
+    "color": "#222222",
+    "size": 15,
+    "weight": "bold",
+    "align": "left",
+    "text": {
+     "zh-CN": "・APP 与 LED 导引入库\n・入库重量数量异常确认\n・入库人员追溯",
+     "en": "・App & LED-guided put-away\n・Weight / quantity check on receipt\n・Receiver traceability",
+     "vi": "・Nhập kho theo app & LED\n・Kiểm tra cân / số lượng\n・Truy vết người nhập",
+     "th": "・แอป​และ LED ​นำ​ทาง​เก็บ​ของ\n・ตรวจ​น้ำหนัก/​จำนวน\n・ติดตาม​ผู้​รับ​ของ",
+     "ja": "・アプリと LED で入庫誘導\n・入庫時の重量・数量チェック\n・入庫担当者の追跡"
+    },
+    "valign": "top",
+    "grow": 1.0
+   },
+   {
+    "box": [
+     252,
+     166,
+     562,
+     216
+    ],
+    "color": "#222222",
+    "size": 15,
+    "weight": "bold",
+    "align": "left",
+    "text": {
+     "zh-CN": "・APP 与 LED 导引领料\n・料盘灯号与重量侦测防呆",
+     "en": "・App & LED-guided picking\n・Bin lights + weight error-proofing",
+     "vi": "・Lấy hàng theo app & LED\n・Đèn ngăn + cân chống sai",
+     "th": "・แอป​และ LED ​นำ​ทาง​หยิบ​ของ\n・ไฟ​ช่อง + ​ชั่ง​น้ำหนัก​กัน​ผิด",
+     "ja": "・アプリと LED でピッキング誘導\n・ランプと重量検知でポカヨケ"
+    },
+    "valign": "top",
+    "grow": 1.0
+   },
+   {
+    "box": [
+     252,
+     302,
+     562,
+     378
+    ],
+    "color": "#222222",
+    "size": 15,
+    "weight": "bold",
+    "align": "left",
+    "text": {
+     "zh-CN": "・自动盘点并回传 ERP 系统\n・现场储位周转率 LED 指引\n・料品寻找，现场储位 LED 指引",
+     "en": "・Auto stocktake synced to ERP\n・On-site LED turnover guidance\n・Part search with on-site LEDs",
+     "vi": "・Kiểm kê tự động, đồng bộ ERP\n・LED chỉ vòng quay tại chỗ\n・Tìm linh kiện bằng LED",
+     "th": "・ตรวจ​นับ​อัตโนมัติ​ส่ง​เข้า ERP\n・LED ​บอก​การ​หมุนเวียน\n・ค้นหา​ชิ้นส่วน​ด้วย LED",
+     "ja": "・自動棚卸と ERP 連携\n・現場で回転率を LED 表示\n・部品検索を LED で誘導"
+    },
+    "valign": "top",
+    "grow": 1.0
+   },
+   {
+    "box": [
+     620,
+     0,
+     706,
+     24
+    ],
+    "color": "#ffffff",
+    "size": 17,
+    "weight": "bold",
+    "align": "center",
+    "text": {
+     "zh-CN": "效益",
+     "en": "Benefits",
+     "vi": "Lợi ích",
+     "th": "ประโยชน์",
+     "ja": "効果"
+    },
+    "bg": "#ff0008"
+   },
+   {
+    "box": [
+     618,
+     30,
+     1028,
+     195
+    ],
+    "color": "#e8251f",
+    "size": 18,
+    "weight": "bold",
+    "align": "left",
+    "text": {
+     "zh-CN": "■ 盘点时间：5 天 → 1 天\n■ 平均工单寻料时间：75 分钟 → 10 分钟\n■ IT/OT 整合：储位库存资料串接 ERP\n■ 储位可视化：寻料、领料、入料指示\n■ 异常状况资讯取得：1 天 → 实时",
+     "en": "■ Stocktake: 5 days → 1 day\n■ Picking time per order: 75 → 10 min\n■ IT/OT: bin inventory linked to ERP\n■ Visible bins: find, pick, put-away cues\n■ Anomaly info: 1 day → real time",
+     "vi": "■ Kiểm kê: 5 ngày → 1 ngày\n■ Lấy hàng/lệnh: 75 → 10 phút\n■ IT/OT: tồn kho nối ERP\n■ Hiển thị vị trí: tìm, lấy, nhập\n■ Thông tin bất thường: 1 ngày → tức thì",
+     "th": "■ ตรวจ​นับ: 5 ​วัน → 1 ​วัน\n■ เวลา​หยิบ​ต่อ​ใบ​งาน: 75 → 10 ​นาที\n■ IT/OT: ​สต็อก​เชื่อม ERP\n■ เห็น​ตำแหน่ง: ​หา หยิบ ​เก็บ\n■ ข้อมูล​ผิดปกติ: 1 ​วัน → ​ทันที",
+     "ja": "■ 棚卸時間：5 日 → 1 日\n■ 指示ごとの探索時間：75 分 → 10 分\n■ IT/OT 統合：在庫データを ERP と連携\n■ 位置の可視化：探索・出庫・入庫を表示\n■ 異常情報の取得：1 日 → リアルタイム"
+    },
+    "valign": "top"
+   },
+   {
+    "box": [
+     700,
+     382,
+     912,
+     416
+    ],
+    "color": "#e8251f",
+    "size": 19,
+    "weight": "bold",
+    "align": "center",
+    "text": {
+     "zh-CN": "店面仓实时资讯",
+     "en": "Live store-room data",
+     "vi": "Dữ liệu kho tức thời",
+     "th": "ข้อมูล​คลัง​แบบ​เรียลไทม์",
+     "ja": "店舗倉庫のリアルタイム情報"
+    }
+   },
+   {
+    "box": [
+     922,
+     402,
+     1096,
+     434
+    ],
+    "color": "#e8251f",
+    "size": 19,
+    "weight": "bold",
+    "align": "center",
+    "text": {
+     "zh-CN": "品号库存资讯",
+     "en": "Stock by part no.",
+     "vi": "Tồn kho theo mã",
+     "th": "สต็อก​ตาม​รหัส",
+     "ja": "品番別在庫"
+    }
+   },
+   {
+    "box": [
+     348,
+     512,
+     440,
+     540
+    ],
+    "color": "#2a4f7e",
+    "size": 15,
+    "weight": "bold",
+    "align": "center",
+    "text": {
+     "zh-CN": "IIoT 平台",
+     "en": "IIoT\nplatform",
+     "vi": "Nền tảng\nIIoT",
+     "th": "แพลตฟอร์ม\nIIoT",
+     "ja": "IIoT\n基盤"
+    },
+    "bg": "#ffffff"
+   },
+   {
+    "box": [
+     484,
+     502,
+     830,
+     574
+    ],
+    "color": "#e8251f",
+    "size": 19,
+    "weight": "bold",
+    "align": "left",
+    "text": {
+     "zh-CN": "料架 GPS 定位、传感器资讯、IO 控制、七巧码",
+     "en": "Rack GPS location, sensor data, IO control, Tangram code",
+     "vi": "Định vị GPS kệ, dữ liệu cảm biến, điều khiển IO, mã Tangram",
+     "th": "GPS ​ชั้น​วาง เซ็นเซอร์ IO ​และ​รหัส Tangram",
+     "ja": "棚の GPS 位置、センサー情報、IO 制御、七巧コード"
+    }
+   },
+   {
+    "box": [
+     140,
+     522,
+     310,
+     558
+    ],
+    "color": "#e8251f",
+    "size": 19,
+    "weight": "bold",
+    "align": "center",
+    "text": {
+     "zh-CN": "库存盘点资讯",
+     "en": "Stocktake data",
+     "vi": "Dữ liệu kiểm kê",
+     "th": "ข้อมูล​ตรวจ​นับ",
+     "ja": "棚卸データ"
+    }
+   },
+   {
+    "box": [
+     698,
+     596,
+     836,
+     668
+    ],
+    "color": "#e8251f",
+    "size": 18,
+    "weight": "bold",
+    "align": "left",
+    "text": {
+     "zh-CN": "LED 领料入库指示灯",
+     "en": "LED pick /\nput-away lights",
+     "vi": "Đèn LED\nlấy / nhập",
+     "th": "ไฟ LED ​หยิบ/​เก็บ",
+     "ja": "LED 入出庫\n表示灯"
+    }
+   },
+   {
+    "box": [
+     92,
+     672,
+     328,
+     724
+    ],
+    "color": "#ffffff",
+    "size": 22,
+    "weight": "bold",
+    "align": "center",
+    "text": {
+     "zh-CN": "ERP 库存系统",
+     "en": "ERP inventory",
+     "vi": "Kho ERP",
+     "th": "ระบบ​คลัง ERP",
+     "ja": "ERP 在庫"
+    },
+    "bg": "inpaint"
+   },
+   {
+    "box": [
+     440,
+     672,
+     640,
+     740
+    ],
+    "color": "#e8251f",
+    "size": 19,
+    "weight": "bold",
+    "align": "left",
+    "text": {
+     "zh-CN": "制令领料、\n库存入库",
+     "en": "Work-order picking,\nstock receipt",
+     "vi": "Xuất theo lệnh,\nnhập kho",
+     "th": "เบิก​ตาม​ใบ​สั่ง​ผลิต\nรับ​เข้า​คลัง",
+     "ja": "製造指示の出庫\n在庫入庫"
+    }
+   }
+  ]
+ },
+ {
+  "src": "/legacy/product-tab-html/323/A9E4BEC95B2C45E385A56814DDD1CBE1.jpeg",
+  "boxes": [
+   {
+    "box": [
+     16,
+     28,
+     420,
+     64
+    ],
+    "color": "#222222",
+    "size": 22,
+    "weight": "bold",
+    "align": "left",
+    "text": {
+     "zh-CN": "（一）通讯架构图",
+     "en": "(1) Communication architecture",
+     "vi": "(1) Kiến trúc truyền thông",
+     "th": "(1) สถาปัตยกรรม​การ​สื่อสาร",
+     "ja": "（一）通信構成図"
+    }
+   },
+   {
+    "box": [
+     790,
+     38,
+     890,
+     64
+    ],
+    "color": "#222222",
+    "size": 14,
+    "weight": "regular",
+    "align": "center",
+    "text": {
+     "zh-CN": "互联网",
+     "en": "Internet",
+     "vi": "Internet",
+     "th": "อินเทอร์เน็ต",
+     "ja": "インターネット"
+    }
+   },
+   {
+    "box": [
+     716,
+     120,
+     802,
+     162
+    ],
+    "color": "#222222",
+    "size": 14,
+    "weight": "regular",
+    "align": "center",
+    "text": {
+     "zh-CN": "服务器\n数据库",
+     "en": "Server\ndatabase",
+     "vi": "Máy chủ\ndữ liệu",
+     "th": "เซิร์ฟเวอร์\nฐานข้อมูล",
+     "ja": "サーバー\nDB"
+    }
+   },
+   {
+    "box": [
+     476,
+     328,
+     580,
+     354
+    ],
+    "color": "#222222",
+    "size": 15,
+    "weight": "regular",
+    "align": "center",
+    "text": {
+     "zh-CN": "物联网载具",
+     "en": "IoT device",
+     "vi": "Thiết bị IoT",
+     "th": "อุปกรณ์ IoT",
+     "ja": "IoT デバイス"
+    }
+   },
+   {
+    "box": [
+     664,
+     328,
+     800,
+     354
+    ],
+    "color": "#222222",
+    "size": 15,
+    "weight": "regular",
+    "align": "center",
+    "text": {
+     "zh-CN": "智能手机 + APP",
+     "en": "Smartphone + APP",
+     "vi": "Điện thoại + APP",
+     "th": "สมาร์ตโฟน + APP",
+     "ja": "スマホ + APP"
+    }
+   },
+   {
+    "box": [
+     16,
+     460,
+     520,
+     498
+    ],
+    "color": "#222222",
+    "size": 22,
+    "weight": "bold",
+    "align": "left",
+    "text": {
+     "zh-CN": "（二）组成模组－软硬整合",
+     "en": "(2) Modules — hardware + software",
+     "vi": "(2) Mô-đun — phần cứng + phần mềm",
+     "th": "(2) โมดูล — ​ฮาร์ดแวร์ + ​ซอฟต์แวร์",
+     "ja": "（二）構成モジュール－ハード・ソフト統合"
+    }
+   },
+   {
+    "box": [
+     52,
+     646,
+     164,
+     676
+    ],
+    "color": "#e8251f",
+    "size": 15,
+    "weight": "regular",
+    "align": "center",
+    "text": {
+     "zh-CN": "25 零件盒",
+     "en": "25 parts bins",
+     "vi": "25 ngăn",
+     "th": "กล่อง 25 ช่อง",
+     "ja": "部品箱 25"
+    }
+   },
+   {
+    "box": [
+     172,
+     654,
+     300,
+     686
+    ],
+    "color": "#e8251f",
+    "size": 15,
+    "weight": "regular",
+    "align": "center",
+    "text": {
+     "zh-CN": "25 重量传感器",
+     "en": "25 load sensors",
+     "vi": "25 cảm biến cân",
+     "th": "เซ็นเซอร์​น้ำหนัก 25",
+     "ja": "重量センサー 25"
+    }
+   },
+   {
+    "box": [
+     420,
+     658,
+     540,
+     690
+    ],
+    "color": "#e8251f",
+    "size": 15,
+    "weight": "regular",
+    "align": "center",
+    "text": {
+     "zh-CN": "物联网载具",
+     "en": "IoT device",
+     "vi": "Thiết bị IoT",
+     "th": "อุปกรณ์ IoT",
+     "ja": "IoT デバイス"
+    }
+   }
+  ]
+ },
+ {
+  "src": "/legacy/product-tab-html/323/2D31D2D1D9664341BFD83E1F72E33095.jpeg",
+  "boxes": [
+   {
+    "box": [
+     700,
+     86,
+     906,
+     116
+    ],
+    "color": "#33476b",
+    "size": 17,
+    "weight": "regular",
+    "align": "center",
+    "text": {
+     "zh-CN": "智能料架使用者环境",
+     "en": "Smart-rack user site",
+     "vi": "Môi trường người dùng",
+     "th": "พื้นที่​ผู้​ใช้​ชั้น​วาง​อัจฉริยะ",
+     "ja": "スマート棚の利用環境"
+    }
+   },
+   {
+    "box": [
+     636,
+     224,
+     770,
+     248
+    ],
+    "color": "#4a8cc0",
+    "size": 14,
+    "weight": "regular",
+    "align": "center",
+    "text": {
+     "zh-CN": "ERP/MES 系统",
+     "en": "ERP / MES",
+     "vi": "ERP / MES",
+     "th": "ERP / MES",
+     "ja": "ERP / MES"
+    }
+   },
+   {
+    "box": [
+     290,
+     286,
+     452,
+     308
+    ],
+    "color": "#4a8cc0",
+    "size": 14,
+    "weight": "regular",
+    "align": "center",
+    "text": {
+     "zh-CN": "WMS 后端管理系统",
+     "en": "WMS back office",
+     "vi": "Hệ thống WMS",
+     "th": "ระบบ​หลัง​บ้าน WMS",
+     "ja": "WMS 管理システム"
+    }
+   },
+   {
+    "box": [
+     112,
+     358,
+     298,
+     386
+    ],
+    "color": "#222222",
+    "size": 15,
+    "weight": "regular",
+    "align": "center",
+    "text": {
+     "zh-CN": "Tangram 资料管理中心",
+     "en": "Tangram data center",
+     "vi": "Trung tâm dữ liệu Tangram",
+     "th": "ศูนย์​ข้อมูล Tangram",
+     "ja": "Tangram データ管理センター"
+    }
+   },
+   {
+    "box": [
+     690,
+     350,
+     836,
+     374
+    ],
+    "color": "#4a8cc0",
+    "size": 14,
+    "weight": "regular",
+    "align": "center",
+    "text": {
+     "zh-CN": "WMS 手持装置系统",
+     "en": "WMS handhelds",
+     "vi": "Thiết bị cầm tay WMS",
+     "th": "อุปกรณ์​พก​พา WMS",
+     "ja": "WMS ハンディ端末"
+    }
+   },
+   {
+    "box": [
+     682,
+     538,
+     760,
+     562
+    ],
+    "color": "#4a8cc0",
+    "size": 13,
+    "weight": "regular",
+    "align": "center",
+    "text": {
+     "zh-CN": "智能料架",
+     "en": "Smart rack",
+     "vi": "Kệ thông minh",
+     "th": "ชั้น​อัจฉริยะ",
+     "ja": "スマート棚"
+    }
+   },
+   {
+    "box": [
+     772,
+     538,
+     850,
+     562
+    ],
+    "color": "#4a8cc0",
+    "size": 13,
+    "weight": "regular",
+    "align": "center",
+    "text": {
+     "zh-CN": "智能料架",
+     "en": "Smart rack",
+     "vi": "Kệ thông minh",
+     "th": "ชั้น​อัจฉริยะ",
+     "ja": "スマート棚"
+    }
+   },
+   {
+    "box": [
+     858,
+     538,
+     936,
+     562
+    ],
+    "color": "#4a8cc0",
+    "size": 13,
+    "weight": "regular",
+    "align": "center",
+    "text": {
+     "zh-CN": "智能料架",
+     "en": "Smart rack",
+     "vi": "Kệ thông minh",
+     "th": "ชั้น​อัจฉริยะ",
+     "ja": "スマート棚"
+    }
+   }
+  ]
+ }
+]

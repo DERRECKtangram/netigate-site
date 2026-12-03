@@ -109,6 +109,11 @@ def render(spec):
                     mask = np.zeros(arr.shape[:2], np.uint8); mask[b0:b1, a0:a1] = 255
                     cur = np.array(im); cur = cv2.inpaint(cur, mask, 5, cv2.INPAINT_TELEA)
                     im.paste(Image.fromarray(cur)); d = ImageDraw.Draw(im)
+                elif bg == 'rows':
+                    # fill each row with the colour found at column sampleX (vertical gradients)
+                    sx = b['sampleX']
+                    for yy in range(b0, b1 + 1):
+                        d.line([(a0, yy), (a1, yy)], fill=tuple(int(v) for v in arr[yy, sx]))
                 else:
                     col = ring_color(arr, a0, b0, a1, b1) if bg == 'auto' else hexrgb(bg)
                     d.rectangle([a0, b0, a1, b1], fill=col)
