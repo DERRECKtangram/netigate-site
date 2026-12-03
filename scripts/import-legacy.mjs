@@ -210,5 +210,31 @@ for (const s of ['about-tangram', 'agentbrand', 'tangramiot', 'cooperation', 'ce
 }
 try { data.privacy = await articlePage('/privacy'); } catch (e) { log('ERR privacy ' + e); }
 
+// ---- Localized versions on the legacy site (/en/, /cn/) ----------------------
+data.localized = { en: {}, 'zh-CN': {} };
+const allPages = [
+  ...Object.values(data.solutions).flatMap((c) => c.items.map((i) => ['product', i.url])),
+  ...Object.values(data.hardware).flatMap((c) => c.items.map((i) => ['product', i.url])),
+  ...data.software.map((i) => ['article', i.url]),
+  ...Object.values(data.support).flatMap((c) => c.items.map((i) => ['article', i.url])),
+  ...data.news.map((i) => ['article', i.url]),
+  ...data.about.map((i) => ['article', i.url]),
+];
+for (const [lang, pre] of [['en', '/en'], ['zh-CN', '/cn']]) {
+  let n = 0;
+  for (const [kind, url] of allPages) {
+    const path = new URL(encodeURI(url)).pathname;
+    try {
+      const probe = await get(pre + path);
+      const landed = new URL(probe.url).pathname;
+      if (/^\/(en|cn)\/?\/?$/.test(landed)) continue; // page has no translation → redirected home
+      const page = kind === 'product' ? await productPage(pre + path) : await articlePage(pre + path);
+      if (!page.title) continue;
+      data.localized[lang][url] = page; n++;
+    } catch (e) { log(`ERR ${lang} ${url} ${e}`); }
+  }
+  log(`localized ${lang}: ${n}`);
+}
+
 writeFileSync(new URL('../src/data/legacy-raw.json', import.meta.url), JSON.stringify(data, null, 1) + '\n');
 console.log('done', data.log.filter((l) => l.startsWith('ERR')).length, 'errors');

@@ -1,13 +1,14 @@
 ---
 import { useTranslations, localizePath } from '../../i18n/ui';
-import { getItem, getCategories, isTranslated } from '../../lib/catalog';
+import { getItem, getCategories } from '../../lib/catalog';
 const { lang, itemKey } = Astro.props;
 const t = useTranslations(lang);
 const it = getItem(itemKey, lang)!;
 const sectionHref = localizePath('/' + it.section, lang);
 const cat = it.category ? getCategories(it.section, lang).find((c) => c.key === it.category) : undefined;
 const images = it.images ?? [];
-const showNotice = !isTranslated(itemKey, lang);
+const showNotice = it.bodyLang !== lang && lang !== 'zh-TW';
+const noticeKey = it.bodyLang === 'en' ? 'detail.enOnly' : 'detail.zhOnly';
 const isProduct = it.section === 'solutions' || it.section === 'hardware';
 ---
 <section class="page-hero page-hero--slim">
@@ -25,7 +26,7 @@ const isProduct = it.section === 'solutions' || it.section === 'hardware';
 
 <section class="section detail">
   <div class="container">
-    {showNotice && <p class="detail__notice">{t('detail.zhOnly')}</p>}
+    {showNotice && <p class="detail__notice">{t(noticeKey)}</p>}
 
     {isProduct && (images.length > 0 || it.summary) && (
       <div class="detail__top">

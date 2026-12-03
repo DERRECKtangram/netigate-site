@@ -24,6 +24,7 @@ export type Item = {
   title: string; code?: string; date?: string | null; teaser?: string;
   thumb?: string | null; images?: string[]; summary?: string;
   tabs?: Tab[]; html?: string; files?: FileLink[]; source?: string; external?: string;
+  l10n?: Record<string, Partial<Item>>; bodyLang?: string;
 };
 export type Category = { key: string; name: string; items: string[]; files?: FileLink[] };
 
@@ -39,13 +40,19 @@ export function getItem(key: string, lang: string): Item | undefined {
   const base = (catalog as any).items[key] as Item | undefined;
   if (!base) return undefined;
   const o = overlay(lang, key);
+  // Body precedence: hand-rebuilt localized content > legacy site's own /en,/cn page > zh-TW.
+  // vi / th / ja have no legacy version: an English body reads better than Chinese.
+  const legacy = base.l10n?.[lang] ?? (['vi', 'th', 'ja'].includes(lang) ? base.l10n?.en : undefined);
+  const bodyLang = o.body ? lang : base.l10n?.[lang] ? lang : legacy ? 'en' : 'zh-TW';
+  const loc = { ...(legacy ?? {}), ...(o.body ?? {}) };
   // Chinese teasers are fine on zh-CN; other locales show a teaser only when translated.
   const teaser = o.teaser ?? (lang === 'zh-TW' || lang === 'zh-CN' ? base.teaser : undefined);
-  return { ...base, title: o.title || base.title, teaser };
+  return { ...base, ...loc, title: o.title || loc.title || base.title, teaser, bodyLang };
 }
 
 export function isTranslated(key: string, lang: string): boolean {
-  return lang === 'zh-TW' || Boolean(overlay(lang, key).body);
+  const base = (catalog as any).items[key] as Item | undefined;
+  return lang === 'zh-TW' || Boolean(overlay(lang, key).body) || Boolean(base?.l10n?.[lang]);
 }
 
 export function getCategories(section: string, lang: string): Category[] {

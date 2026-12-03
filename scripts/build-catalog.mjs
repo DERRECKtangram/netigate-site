@@ -104,5 +104,20 @@ sections.about = { items: (raw.about ?? []).filter((a) => a.html).map((a) => add
   html: a.html, files: a.files, source: a.url,
 })) };
 
+// ---- Localized bodies from the legacy /en/ and /cn/ pages ---------------------
+for (const [lang, pages] of Object.entries(raw.localized ?? {})) {
+  for (const it of Object.values(items)) {
+    const p = it.source && pages[it.source];
+    if (!p) continue;
+    const body = {};
+    if (p.title) body.title = p.title;
+    for (const f of ['summary', 'html']) if (p[f]) body[f] = p[f];
+    if (p.tabs?.length) body.tabs = p.tabs;
+    if (p.images?.length) body.images = p.images;
+    if (p.files?.length) body.files = p.files;
+    it.l10n = { ...(it.l10n ?? {}), [lang]: body };
+  }
+}
+
 writeFileSync(new URL('../src/data/catalog.json', import.meta.url), JSON.stringify({ sections, items }, null, 1) + '\n');
 console.log('catalog:', Object.keys(items).length, 'items');
