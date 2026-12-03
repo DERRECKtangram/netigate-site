@@ -10,9 +10,14 @@ export function detailMeta(itemKey: string, lang: string, t: (k: string) => any)
   const brand = t('site.companyShort');
   const body = stripTags([it.summary, it.html, ...(it.tabs ?? []).map((x) => x.html)].join(' '));
   const sameLang = it.bodyLang === lang;
-  const description = clip(it.teaser || (sameLang ? body : '') || `${it.title} — ${section} | ${t('site.companyName')}`, 155);
+  // teaser first, then body text in the same language, to reach a useful snippet length
+  const parts = [it.teaser, sameLang ? body : ''].filter(Boolean) as string[];
+  let desc = parts.join(' ').trim();
+  if (desc.length < 70) desc = [desc, `${it.title} — ${section} | ${t('site.companyName')}`].filter(Boolean).join(' · ');
+  const description = clip(desc, 155);
   const codePart = it.code && it.section === 'hardware' && it.code !== it.title ? ` ${it.code}` : '';
-  const title = `${it.title}${codePart} | ${section} | ${brand}`;
+  let title = `${it.title}${codePart} | ${section} | ${brand}`;
+  if (title.length > 65) title = `${it.title}${codePart} | ${brand}`;
   const url = abs(withSlash(localizePath(`/${it.section}/${it.slug}`, lang)));
   const image = it.images?.[0] ?? it.thumb ?? undefined;
   const cat = it.category ? getCategories(it.section, lang).find((c) => c.key === it.category) : undefined;

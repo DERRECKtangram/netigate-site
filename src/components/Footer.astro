@@ -21,11 +21,13 @@ const copyright = t('footer.copyright').replace('{year}', String(year));
     </nav>
   </div>
   <div class="site-footer__bar">
-    <div class="container">{copyright}</div>
+    <div class="container site-footer__barin"><span>{copyright}</span><a href={localizePath('/privacy', lang)}>{t('privacy.title')}</a></div>
   </div>
 </footer>
 
 <style>
+  .site-footer__barin { display:flex; justify-content:space-between; gap:16px; flex-wrap:wrap; }
+  .site-footer__barin a:hover { color:#fff; }
   .site-footer { background: var(--bg-dark); color: rgba(255,255,255,.72); margin-top: 20px; }
   .site-footer__grid { display: grid; grid-template-columns: 1.6fr 1fr; gap: 40px; padding: 56px 20px 40px; }
   .site-footer__brand img { height: 42px; width: auto; margin-bottom: 18px; }

@@ -344,6 +344,10 @@
     "news": {
       "title": "News, Exhibitions & Media Coverage | NETIGATE",
       "description": "NETIGATE news: Taichung AI & Smart Manufacturing Expo, carbon-emission monitoring SaaS, and machine-tool transformation with Microsoft."
+    },
+    "privacy": {
+      "title": "Privacy Policy | NETIGATE",
+      "description": "How NETIGATE CO., Ltd. collects, uses and protects the personal data you provide through this website."
     }
   },
   "detail": {
@@ -356,5 +360,40 @@
     "docs": "Documents",
     "allNews": "All news",
     "enOnly": ""
+  },
+  "privacy": {
+    "title": "Privacy Policy",
+    "updated": "Last updated: December 2026",
+    "link": "privacy policy",
+    "sections": [
+      [
+        "Scope",
+        "This policy covers the neti-gate.com website operated by NETIGATE CO., Ltd. (“we”). We collect, process and use personal data in accordance with Taiwan's Personal Data Protection Act."
+      ],
+      [
+        "Data we collect and why",
+        "When you use the inquiry form we collect your company name, contact name, gender, email, phone, address and message. We use them only to answer your inquiry, provide product and service information and support you as a customer."
+      ],
+      [
+        "How data is processed",
+        "The inquiry form is sent over an encrypted (HTTPS) connection through the third-party form service FormSubmit to our mailbox, service@tangram.tw. The site is hosted and protected by Cloudflare, which may process connection data such as your IP address for security purposes."
+      ],
+      [
+        "Cookies",
+        "We only use essential browser storage (for example, to remember that you accepted the cookie notice). We do not use advertising or tracking cookies."
+      ],
+      [
+        "Retention and security",
+        "We protect your data with reasonable technical and organisational measures and keep it only as long as needed for the purposes above."
+      ],
+      [
+        "Your rights",
+        "You may ask to access, copy, supplement, correct, stop processing or delete your personal data. Email service@tangram.tw and we will respond promptly."
+      ],
+      [
+        "Changes",
+        "We may update this policy at any time; changes are published on this page."
+      ]
+    ]
   }
 }

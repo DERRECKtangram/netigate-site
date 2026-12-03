@@ -1,5 +1,5 @@
 ---
-import { useTranslations } from '../../i18n/ui';
+import { useTranslations, localizePath } from '../../i18n/ui';
 const { lang } = Astro.props;
 const t = useTranslations(lang);
 const offices = t('contact.offices') ?? [];
@@ -35,19 +35,19 @@ const email = t('contact.email');
       data-subject={`[官網詢問 ${lang}] `}>
       <input type="text" name="_honey" tabindex="-1" autocomplete="off" class="contact__hp" aria-hidden="true" />
       <h3 class="contact__form-title">{f.title}</h3>
-      <label>{f.category}<input type="text" name="category" /></label>
-      <label>{f.company}<input type="text" name="company" /></label>
-      <label>{f.name}<input type="text" name="name" required /></label>
+      <label>{f.category}<input type="text" name="category" maxlength="120" /></label>
+      <label>{f.company}<input type="text" name="company" maxlength="120" /></label>
+      <label>{f.name}<input type="text" name="name" maxlength="80" required /></label>
       <fieldset class="contact__gender">
         <legend>{f.gender}</legend>
         <label class="radio"><input type="radio" name="gender" value="m" /> {f.male}</label>
         <label class="radio"><input type="radio" name="gender" value="f" /> {f.female}</label>
       </fieldset>
-      <label>{f.email}<input type="email" name="email" required /></label>
-      <label>{f.phone}<input type="tel" name="phone" /></label>
-      <label>{f.address}<input type="text" name="address" /></label>
-      <label class="full">{f.content}<textarea name="content" rows="4"></textarea></label>
-      <label class="checkbox"><input type="checkbox" name="privacy" required /> {f.privacy}</label>
+      <label>{f.email}<input type="email" name="email" maxlength="120" required /></label>
+      <label>{f.phone}<input type="tel" name="phone" maxlength="40" /></label>
+      <label>{f.address}<input type="text" name="address" maxlength="200" /></label>
+      <label class="full">{f.content}<textarea name="content" maxlength="3000" rows="4"></textarea></label>
+      <label class="checkbox"><input type="checkbox" name="privacy" required /> <span>{f.privacy}（<a href={localizePath('/privacy', lang)} target="_blank" rel="noopener">{t('privacy.link')}</a>）</span></label>
       <button class="btn btn--solid" type="submit">{f.submit}</button>
       <p class="contact__status" data-contact-status role="status" aria-live="polite" hidden></p>
     </form>
@@ -60,6 +60,7 @@ const email = t('contact.email');
   if (form && subject) {
     (form.elements.namedItem('category') as HTMLInputElement).value = subject;
   }
+  const loadedAt = Date.now();
   if (form) {
     const status = form.querySelector<HTMLElement>('[data-contact-status]')!;
     const btn = form.querySelector<HTMLButtonElement>('button[type="submit"]')!;
@@ -70,7 +71,8 @@ const email = t('contact.email');
       e.preventDefault();
       if (!form.checkValidity()) { show(form.dataset.msgInvalid!, 'err'); return; }
       const fd = new FormData(form);
-      if (fd.get('_honey')) return; // bot
+      if (fd.get('_honey')) return; // bot (hidden field filled)
+      if (Date.now() - loadedAt < 3000) { show(form.dataset.msgSuccess!, 'ok'); return; } // bot (submitted instantly)
       const data: Record<string, string> = {};
       fd.forEach((v, k) => { data[k] = String(v); });
       const payload = {

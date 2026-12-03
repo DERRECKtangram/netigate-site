@@ -1,0 +1,16 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import Privacy from '../../components/pages/Privacy.astro';
+import { useTranslations } from '../../i18n/ui';
+import { NON_DEFAULT_LOCALES } from '../../i18n/config.js';
+
+export function getStaticPaths() {
+  return NON_DEFAULT_LOCALES.map((lang) => ({ params: { lang } }));
+}
+
+const { lang } = Astro.params;
+const t = useTranslations(lang);
+---
+<BaseLayout lang={lang} title={t('meta.privacy.title')} description={t('meta.privacy.description')}>
+  <Privacy lang={lang} />
+</BaseLayout>

@@ -1,0 +1,29 @@
+---
+import { useTranslations } from '../../i18n/ui';
+const { lang } = Astro.props;
+const t = useTranslations(lang);
+const sections = t('privacy.sections') ?? [];
+---
+<section class="page-hero page-hero--slim">
+  <div class="container">
+    <h1>{t('privacy.title')}</h1>
+    <p>{t('privacy.updated')}</p>
+  </div>
+</section>
+<section class="section">
+  <div class="container privacy">
+    {sections.map(([h, body]: [string, string], i: number) => (
+      <div class="privacy__item">
+        <h2>{i + 1}. {h}</h2>
+        <p>{body}</p>
+      </div>
+    ))}
+  </div>
+</section>
+<style>
+  .page-hero--slim { padding: 56px 0 44px; }
+  .privacy { max-width: 820px; }
+  .privacy__item { margin-bottom: 26px; }
+  .privacy__item h2 { font-size: 1.15rem; margin: 0 0 8px; color: var(--brand-dark); }
+  .privacy__item p { margin: 0; color: var(--ink-soft); line-height: 1.8; }
+</style>

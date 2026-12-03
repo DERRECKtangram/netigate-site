@@ -344,6 +344,10 @@
     "news": {
       "title": "Tin tức, triển lãm & báo chí | NETIGATE",
       "description": "Tin tức NETIGATE: Triển lãm AI & Sản xuất thông minh Đài Trung, SaaS giám sát phát thải carbon, chuyển đổi máy công cụ cùng Microsoft."
+    },
+    "privacy": {
+      "title": "Chính sách quyền riêng tư | NETIGATE",
+      "description": "Cách NETIGATE thu thập, sử dụng và bảo vệ dữ liệu cá nhân bạn cung cấp qua trang web này."
     }
   },
   "detail": {
@@ -356,5 +360,40 @@
     "docs": "Tài liệu",
     "allNews": "Tất cả tin tức",
     "enOnly": "Nội dung chi tiết của trang này hiện được cung cấp bằng tiếng Anh."
+  },
+  "privacy": {
+    "title": "Chính sách quyền riêng tư",
+    "updated": "Cập nhật: tháng 12/2026",
+    "link": "chính sách quyền riêng tư",
+    "sections": [
+      [
+        "Phạm vi",
+        "Chính sách này áp dụng cho trang neti-gate.com do Công ty NETIGATE (“chúng tôi”) vận hành. Chúng tôi xử lý dữ liệu cá nhân theo Luật Bảo vệ dữ liệu cá nhân của Đài Loan."
+      ],
+      [
+        "Dữ liệu thu thập và mục đích",
+        "Khi bạn dùng biểu mẫu liên hệ, chúng tôi thu thập tên công ty, tên người liên hệ, giới tính, email, điện thoại, địa chỉ và nội dung, chỉ để trả lời yêu cầu, cung cấp thông tin sản phẩm, dịch vụ và hỗ trợ khách hàng."
+      ],
+      [
+        "Cách xử lý dữ liệu",
+        "Biểu mẫu được gửi qua kết nối mã hóa (HTTPS) thông qua dịch vụ FormSubmit tới hộp thư service@tangram.tw. Trang web được Cloudflare lưu trữ và bảo vệ; Cloudflare có thể xử lý địa chỉ IP vì mục đích bảo mật."
+      ],
+      [
+        "Cookie",
+        "Chúng tôi chỉ dùng bộ nhớ trình duyệt cần thiết (ví dụ ghi nhớ bạn đã chấp nhận thông báo cookie), không dùng cookie quảng cáo hay theo dõi."
+      ],
+      [
+        "Lưu trữ và bảo mật",
+        "Dữ liệu được bảo vệ bằng biện pháp kỹ thuật và quản lý hợp lý và chỉ lưu trong thời gian cần thiết."
+      ],
+      [
+        "Quyền của bạn",
+        "Bạn có thể yêu cầu truy cập, sao chép, bổ sung, sửa, ngừng xử lý hoặc xóa dữ liệu. Vui lòng gửi email tới service@tangram.tw."
+      ],
+      [
+        "Thay đổi",
+        "Chính sách có thể được cập nhật bất kỳ lúc nào và sẽ được công bố trên trang này."
+      ]
+    ]
   }
 }

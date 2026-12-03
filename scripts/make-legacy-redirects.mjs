@@ -25,7 +25,7 @@ const sections = {
   'solution-product/retail-iot-solutions': '/solutions/#retail', 'solution-product/tcloud-industry-solution': '/solutions/#tcloud',
   'product': '/hardware/', 'product/devices': '/hardware/#devices', 'product/sensors': '/hardware/#sensors',
   'software-service-info': '/software/', 'service': '/support/', 'info': '/news/', 'contact-us': '/contact/',
-  'privacy': '/about/', 'about/about-tangram': '/about/',
+  'privacy': '/privacy/', 'about/about-tangram': '/about/',
   'service/tangram-app-related-document': '/support/#app', 'service/tangram-iiot-vendor-app-deocument': '/support/#vendor-app',
   'service/tangram-cloud-doc': '/support/#cloud', 'service/iot-device-installation-setup': '/support/#installation',
   'service/tangram-iot-edm': '/support/#edm',

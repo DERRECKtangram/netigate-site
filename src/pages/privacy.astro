@@ -1,0 +1,11 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import Privacy from '../components/pages/Privacy.astro';
+import { useTranslations } from '../i18n/ui';
+import { DEFAULT_LOCALE } from '../i18n/config.js';
+const lang = DEFAULT_LOCALE;
+const t = useTranslations(lang);
+---
+<BaseLayout lang={lang} title={t('meta.privacy.title')} description={t('meta.privacy.description')}>
+  <Privacy lang={lang} />
+</BaseLayout>

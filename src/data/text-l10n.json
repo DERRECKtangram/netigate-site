@@ -4,7 +4,8 @@
 "en": "Power Demand & Carbon Inventory Solution",
 "vi": "Giải pháp nhu cầu điện & kiểm kê carbon",
 "th": "โซลูชันความต้องการไฟฟ้าและบัญชีคาร์บอน",
-"ja": "電力デマンド・CO2 算定ソリューション"
+"ja": "電力デマンド・CO2 算定ソリューション",
+"zh-TW": "電能需量及碳盤查解決方案"
 },
 "提升企業競爭力，輕鬆實現節能減碳的高效管理解決方案！": {
 "zh-CN": "提升企业竞争力，轻松实现节能减碳的高效管理解决方案！",
@@ -144,14 +145,16 @@
 "en": "Event log: anomalies stored in flash (256 KB)",
 "vi": "Ghi bất thường: lưu vào flash (256 KB)",
 "th": "บันทึกความผิดปกติ: เก็บในแฟลช (256 KB)",
-"ja": "異常記録：フラッシュに記録（256 KB）"
+"ja": "異常記録：フラッシュに記録（256 KB）",
+"zh-TW": "異常紀錄：Flash 紀錄異常資訊(256K空間)"
 },
 "快速安装：內置一次性3V鋰離子電池，輕巧免接線, 安裝簡易": {
 "zh-CN": "快速安装：内置一次性 3V 锂电池，轻巧免接线，安装简易",
 "en": "Quick install: built-in 3 V lithium battery, wire-free and lightweight",
 "vi": "Lắp nhanh: pin lithium 3 V tích hợp, không dây, nhẹ",
 "th": "ติดตั้งเร็ว: แบตเตอรี่ลิเทียม 3V ในตัว ไม่ต้องเดินสาย น้ำหนักเบา",
-"ja": "簡単設置：3V リチウム電池内蔵、配線不要で軽量"
+"ja": "簡単設置：3V リチウム電池内蔵、配線不要で軽量",
+"zh-TW": "快速安裝：內置一次性3V鋰離子電池，輕巧免接線, 安裝簡易"
 },
 "時間異常監測：可定時或由感應器喚醒做異常資料擷取": {
 "zh-CN": "时间异常监测：可定时或由传感器唤醒进行异常数据采集",
@@ -214,7 +217,8 @@
 "en": "Quick installation",
 "vi": "Lắp đặt nhanh",
 "th": "ติดตั้งเร็ว",
-"ja": "簡単設置"
+"ja": "簡単設置",
+"zh-TW": "快速安裝"
 },
 "時間異常監測": {
 "zh-CN": "时间异常监测",
@@ -291,7 +295,8 @@
 "en": "Quick install: backup battery for emergencies, powers external devices, works on power-up",
 "vi": "Lắp nhanh: pin dự phòng khẩn cấp, cấp nguồn thiết bị ngoài, cắm điện là chạy",
 "th": "ติดตั้งเร็ว: แบตเตอรี่สำรองฉุกเฉิน จ่ายไฟให้อุปกรณ์ภายนอก เสียบไฟใช้ได้ทันที",
-"ja": "簡単設置：予備電池内蔵、外部機器へ給電、電源投入ですぐ使用可能"
+"ja": "簡単設置：予備電池内蔵、外部機器へ給電、電源投入ですぐ使用可能",
+"zh-TW": "快速安裝：內建備用電池, 可做緊急狀態使用, 且提供外部裝置電源，安裝簡易，上電即可使用"
 },
 "振動、溫度、噪音常用感測器": {
 "zh-CN": "振动、温度、噪音常用传感器",
@@ -613,7 +618,8 @@
 "en": "0–14 pH, accuracy ±0.1 pH, temperature 0–60 °C, PTFE junction, DC 12–24 V",
 "vi": "0–14 pH, độ chính xác ±0,1 pH, nhiệt độ 0–60 °C, màng PTFE, DC 12–24 V",
 "th": "0–14 pH ความแม่นยำ ±0.1 pH อุณหภูมิ 0–60 °C จุดสัมผัส PTFE ไฟ DC 12–24 V",
-"ja": "0～14 pH、精度 ±0.1 pH、温度 0～60 ℃、液絡部 PTFE、DC12～24V"
+"ja": "0～14 pH、精度 ±0.1 pH、温度 0～60 ℃、液絡部 PTFE、DC12～24V",
+"zh-TW": "0 ~ 14PH精度： ±0.1PH溫度量測範圍： 0 ~ 60℃液接面： 聚四氟乙烯工作電壓： DC12V~24V"
 },
 "編號": {
 "zh-CN": "编号",
@@ -669,7 +675,8 @@
 "en": "Junction: PTFE",
 "vi": "Màng tiếp xúc: PTFE",
 "th": "จุดสัมผัส: PTFE",
-"ja": "液絡部：PTFE"
+"ja": "液絡部：PTFE",
+"zh-TW": "液接面：聚四氟乙烯"
 },
 "工作電壓：DC12V~24V": {
 "zh-CN": "工作电压：DC12V~24V",
@@ -725,7 +732,8 @@
 "en": "0–14 pH, accuracy ±0.1 pH, temperature 0–60 °C, PTFE junction, DC 9–30 V",
 "vi": "0–14 pH, ±0,1 pH, 0–60 °C, màng PTFE, DC 9–30 V",
 "th": "0–14 pH ±0.1 pH 0–60 °C จุดสัมผัส PTFE ไฟ DC 9–30 V",
-"ja": "0～14 pH、精度 ±0.1 pH、温度 0～60 ℃、液絡部 PTFE、DC9～30V"
+"ja": "0～14 pH、精度 ±0.1 pH、温度 0～60 ℃、液絡部 PTFE、DC9～30V",
+"zh-TW": "0 ~ 14PH精度： ±0.1PH溫度量測範圍： 0 ~ 60℃接面： 聚四氟乙烯工作電壓： DC9V~30V"
 },
 "精度: ±0.1PH": {
 "zh-CN": "精度：±0.1PH",
@@ -746,14 +754,16 @@
 "en": "Junction: PTFE",
 "vi": "Màng tiếp xúc: PTFE",
 "th": "จุดสัมผัส: PTFE",
-"ja": "液絡部：PTFE"
+"ja": "液絡部：PTFE",
+"zh-TW": "接面: 聚四氟乙烯"
 },
 "作電壓: DC9V~30V": {
 "zh-CN": "工作电压：DC9V~30V",
 "en": "Supply: DC 9–30 V",
 "vi": "Điện áp: DC 9–30 V",
 "th": "แรงดันไฟ: DC 9–30 V",
-"ja": "動作電圧：DC9～30V"
+"ja": "動作電圧：DC9～30V",
+"zh-TW": "工作電壓: DC9V~30V"
 },
 "引腳定義": {
 "zh-CN": "引脚定义",
@@ -823,7 +833,8 @@
 "en": "Integrated sensor + converter",
 "vi": "Cảm biến + bộ chuyển đổi liền khối",
 "th": "เซ็นเซอร์ + ตัวแปลงในตัว",
-"ja": "センサー＋変換器一体型"
+"ja": "センサー＋変換器一体型",
+"zh-TW": "(感測器 + 轉換器)一體"
 },
 "形式：ORP": {
 "zh-CN": "形式：ORP",
@@ -837,7 +848,8 @@
 "en": "Range −2000 to 2000 mV, temperature 0–70 °C, PTFE junction, DC 9–30 V",
 "vi": "Dải −2000 đến 2000 mV, 0–70 °C, màng PTFE, DC 9–30 V",
 "th": "ช่วง −2000 ถึง 2000 mV อุณหภูมิ 0–70 °C จุดสัมผัส PTFE ไฟ DC 9–30 V",
-"ja": "測定範囲 −2000～2000 mV、温度 0～70 ℃、液絡部 PTFE、DC9～30V"
+"ja": "測定範囲 −2000～2000 mV、温度 0～70 ℃、液絡部 PTFE、DC9～30V",
+"zh-TW": "量測範圍： -2000mV ~ 2000mV溫度量測範圍： 0 ~ 70℃液接面： 聚四氟乙烯工作電壓： DC9V~30V"
 },
 "量測範圍：-2000mV ~ 2000mV": {
 "zh-CN": "量测范围：-2000mV ~ 2000mV",
@@ -886,7 +898,8 @@
 "en": "lower potential = weaker oxidising",
 "vi": "thế càng thấp, tính oxy hóa càng yếu",
 "th": "ศักย์ต่ำ = ออกซิไดซ์อ่อน",
-"ja": "電位が低いほど酸化性が弱い"
+"ja": "電位が低いほど酸化性が弱い",
+"zh-TW": "電位越低，氧化性越弱"
 },
 "形式：溶解氧": {
 "zh-CN": "形式：溶解氧",
@@ -977,7 +990,8 @@
 "en": "Note: integrated sensor + converter",
 "vi": "Ghi chú: cảm biến + bộ chuyển đổi liền khối",
 "th": "หมายเหตุ: เซ็นเซอร์ + ตัวแปลงในตัว",
-"ja": "備考：センサー＋変換器一体型"
+"ja": "備考：センサー＋変換器一体型",
+"zh-TW": "備註：(感測器 + 轉換器)一體"
 },
 "液位分析感測器": {
 "zh-CN": "液位分析传感器",
@@ -1236,7 +1250,8 @@
 "en": "Usually supplied by the customer",
 "vi": "Thường do khách hàng cung cấp",
 "th": "โดยทั่วไปลูกค้าจัดหาเอง",
-"ja": "通常はお客様にてご用意"
+"ja": "通常はお客様にてご用意",
+"zh-TW": "一般客戶自行提供"
 },
 "形式：": {
 "zh-CN": "形式：",
@@ -2097,14 +2112,16 @@
 "en": "Simple, fast, secure services with diverse components and protocols cut IoT running costs and speed up deployment",
 "vi": "Dịch vụ đơn giản, nhanh, an toàn; nhiều thành phần và giao thức giúp giảm chi phí vận hành IoT",
 "th": "บริการที่ง่าย รวดเร็ว ปลอดภัย ลดต้นทุนดูแล IoT และติดตั้งได้เร็วขึ้น",
-"ja": "シンプル・高速・安全な環境と多様なコンポーネントで IoT 運用コストを削減"
+"ja": "シンプル・高速・安全な環境と多様なコンポーネントで IoT 運用コストを削減",
+"zh-TW": "簡單、快速、安全的服務與環境，多樣化的應用元件與協定，降低物聯網維運成本，提高建置效率"
 },
 "24小時即時監控系統，伺服器一狀況與排除，服務零時差": {
 "zh-CN": "24 小时实时监控系统，服务器状况即时排除，服务零时差",
 "en": "24/7 monitoring with immediate server issue resolution",
 "vi": "Giám sát 24/7, xử lý sự cố máy chủ tức thì",
 "th": "ตรวจสอบ 24 ชั่วโมง แก้ไขปัญหาเซิร์ฟเวอร์ทันที",
-"ja": "24 時間監視でサーバー障害に即対応"
+"ja": "24 時間監視でサーバー障害に即対応",
+"zh-TW": "24小時即時監控系統，伺服器狀況即時排除，服務零時差"
 },
 "- 增加洞察力和分析疊加": {
 "zh-CN": "- 增加洞察力和分析叠加",
@@ -2587,7 +2604,8 @@
 "en": "Check the connection on your custom page.",
 "vi": "Kiểm tra kết nối trên trang tùy chỉnh.",
 "th": "ตรวจการเชื่อมต่อในหน้าที่กำหนดเอง",
-"ja": "カスタムページで接続を確認できます。"
+"ja": "カスタムページで接続を確認できます。",
+"zh-TW": "設定完成後可至自定義頁面確認是否成功連線。"
 },
 "如何進行感測器高速資料擷取": {
 "zh-CN": "如何进行传感器高速数据采集",
@@ -2902,7 +2920,8 @@
 "en": "Tap the MQTT Settings icon.",
 "vi": "Nhấn biểu tượng MQTT Settings.",
 "th": "แตะไอคอน MQTT Settings",
-"ja": "MQTT Settings アイコンをタップ。"
+"ja": "MQTT Settings アイコンをタップ。",
+"zh-TW": "點選MQTT Settings圖示進入設定。"
 },
 "依據MQTT Server端資料進行設定，設定完成後始運作。": {
 "zh-CN": "依据 MQTT Server 端资料进行设定，设定完成后即开始运作。",
@@ -3273,7 +3292,8 @@
 "en": "Hold a magnet near the CEJ0 (red area); the green light blinks slowly for about 5 s. (In light sleep it reads data and checks for anomalies each time it lights.)",
 "vi": "Đưa nam châm gần CEJ0 (vùng đỏ); đèn xanh nháy chậm khoảng 5 giây. (Ở chế độ ngủ nhẹ, mỗi lần sáng sẽ đọc dữ liệu và kiểm tra bất thường.)",
 "th": "นำแม่เหล็กเข้าใกล้ CEJ0 (บริเวณสีแดง) ไฟเขียวกะพริบช้าประมาณ 5 วินาที (ในโหมดหลับตื้นจะเก็บข้อมูลและตรวจความผิดปกติทุกครั้งที่ไฟติด)",
-"ja": "磁石を CEJ0（赤い部分）に近づけると、緑ランプが約 5 秒ゆっくり点滅。（浅いスリープでは点灯ごとにデータ取得と異常検知を実施）"
+"ja": "磁石を CEJ0（赤い部分）に近づけると、緑ランプが約 5 秒ゆっくり点滅。（浅いスリープでは点灯ごとにデータ取得と異常検知を実施）",
+"zh-TW": "先用磁鐵靠近CEJ0 (紅色區塊)進行喚醒程序，狀態為約5秒慢閃綠燈。(淺睡眠將於每次亮燈時進行資料擷取與異常偵測)"
 },
 "進入深度睡眠": {
 "zh-CN": "进入深度睡眠",
@@ -3427,7 +3447,8 @@
 "en": "Visit our partners' booths below to see TANGRAM and SquareONE in action 🎉🎉",
 "vi": "Mời ghé các gian hàng đối tác bên dưới để xem TANGRAM và SquareONE 🎉🎉",
 "th": "แวะชมบูธพันธมิตรด้านล่างเพื่อดู TANGRAM และ SquareONE 🎉🎉",
-"ja": "下記パートナーブースで TANGRAM と SquareONE の活用事例をご覧ください 🎉🎉"
+"ja": "下記パートナーブースで TANGRAM と SquareONE の活用事例をご覧ください 🎉🎉",
+"zh-TW": "歡迎各位蒞臨參觀以下夥伴攤位了解TANGRAM 和 SquareONE的相關實際應用唷🎉🎉"
 },
 "您值得信賴的物聯網合作夥伴": {
 "zh-CN": "您值得信赖的物联网合作伙伴",
@@ -3987,7 +4008,8 @@
 "en": "Value-added IoT equipment",
 "vi": "Thiết bị IoT giá trị gia tăng",
 "th": "อุปกรณ์ IoT ที่เพิ่มมูลค่า",
-"ja": "付加価値のある IoT 設備"
+"ja": "付加価値のある IoT 設備",
+"zh-TW": "整合出具有附加價值的IoT設備"
 },
 "工具機整機廠": {
 "zh-CN": "工具机整机厂",

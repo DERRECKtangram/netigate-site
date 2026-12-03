@@ -51,15 +51,27 @@ export function getItem(key: string, lang: string): Item | undefined {
   const loc: Partial<Item> = { ...(legacy ?? {}), ...(o.body ?? {}) };
   // If we've rendered localized images for this page, keep the base layout so they can be swapped in.
   if (lang !== 'zh-TW' && hasLocalizedImages(base)) { delete loc.tabs; delete loc.html; delete loc.images; }
-  // Chinese teasers are fine on zh-CN; other locales show a teaser only when translated.
-  const teaser = o.teaser ?? (lang === 'zh-TW' || lang === 'zh-CN' ? base.teaser : undefined);
+  // Teasers are written in zh-TW; other locales use their own when translated.
+  const teaser = o.teaser ?? (lang === 'zh-TW' ? base.teaser : undefined);
   const merged = { ...base, ...loc, title: o.title || loc.title || base.title, teaser, bodyLang };
-  if (lang === 'zh-TW') return merged;
+  if (lang === 'zh-TW') return fixTypos(merged);
   const out = localizeImages(merged, lang);
+  if (!out.teaser && lang === 'zh-CN') out.teaser = firstText(out);
   if (out.bodyLang !== lang && fullyTranslated(merged, lang)) out.bodyLang = lang;
   return out;
 }
 
+/** zh-TW typo corrections for imported text (src/data/text-l10n.json "zh-TW" entries). */
+function fixTypos(it: Item): Item {
+  return { ...it, summary: translateHtml(it.summary, 'zh-TW'), html: translateHtml(it.html, 'zh-TW'),
+    tabs: it.tabs?.map((t) => ({ ...t, html: translateHtml(t.html, 'zh-TW')! })) };
+}
+/** First ~80 characters of body text, used as a teaser when none was written. */
+function firstText(it: Item) {
+  const t = [it.summary, it.html, it.tabs?.[0]?.html].map((h) => (h ?? '').replace(/<[^>]+>/g, ' ')).join(' ')
+    .replace(/&[a-z#0-9]+;/gi, ' ').replace(/\s+/g, ' ').trim();
+  return t ? (t.length > 80 ? t.slice(0, 80) + '…' : t) : undefined;
+}
 /** True when every Chinese text node of the item's body has a translation for `lang`. */
 function fullyTranslated(it: Partial<Item>, lang: string) {
   const blob = [it.summary, it.html, ...(it.tabs ?? []).map((t) => t.html)].map((h) => '>' + (h ?? '') + '<').join('');

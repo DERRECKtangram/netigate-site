@@ -9,7 +9,7 @@ const sections = {};
 
 const slugify = (s) => String(s).toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-+|-+$/g, '');
 const textOf = (html = '') => html.replace(/<[^>]+>/g, ' ').replace(/&nbsp;/g, ' ').replace(/&amp;/g, '&').replace(/\s+/g, ' ').trim();
-const clip = (s = '', n = 110) => (s.length > n ? s.slice(0, n).replace(/[，。,.\s]+$/, '') + '…' : s);
+const clip = (s = '', n = 110) => (s = s.replace(/㇠/g, '乙').replace(/㇐/g, '一').replace(/炭盤查/g, '碳盤查'), s.length > n ? s.slice(0, n).replace(/[，。,.\s]+$/, '') + '…' : s);
 const firstImg = (html = '') => html.match(/<img[^>]+src="([^"]+)"/)?.[1] ?? null;
 const teaserFrom = (t, title) => clip(String(t ?? '').replace(title ?? '', '').replace(/\d{4}-\d{2}-\d{2}( \d{2}:\d{2}:\d{2})?/g, '').replace(/READ MORE/gi, '').replace(/\s+/g, ' ').trim());
 
@@ -46,7 +46,7 @@ sections.hardware = { categories: HW.map(([k, name]) => ({
     section: 'hardware', category: k, slug: slugify(p.code || p.title),
     title: p.title, code: p.code !== p.title ? p.code : undefined,
     thumb: p.thumb ?? p.images?.[0] ?? null, images: p.images,
-    teaser: teaserFrom(p.teaser, p.title), summary: p.summary, tabs: p.tabs, files: p.files, source: p.url,
+    teaser: clip(textOf(p.summary).replace(p.title, '').trim()) || teaserFrom(p.teaser, p.title), summary: p.summary, tabs: p.tabs, files: p.files, source: p.url,
   })),
 })) };
 

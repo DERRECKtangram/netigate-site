@@ -68,7 +68,7 @@ export const SECTIONS = {
  "service": "/support/",
  "info": "/news/",
  "contact-us": "/contact/",
- "privacy": "/about/",
+ "privacy": "/privacy/",
  "about/about-tangram": "/about/",
  "service/tangram-app-related-document": "/support/#app",
  "service/tangram-iiot-vendor-app-deocument": "/support/#vendor-app",

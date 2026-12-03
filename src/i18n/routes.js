@@ -15,6 +15,7 @@ export const PAGES = [
   { slug: 'news', navKey: 'nav.news' },
   { slug: 'about', navKey: 'nav.about' },
   { slug: 'contact', navKey: 'nav.contact' },
+  { slug: 'privacy', navKey: 'privacy.title' },
 ];
 
 /** The top navigation bar (order shown left-to-right). */
