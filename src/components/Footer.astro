@@ -3,7 +3,6 @@ import { useTranslations, localizePath } from '../i18n/ui';
 import { NAV } from '../i18n/routes.js';
 import SocialIcon from './SocialIcon.astro';
 import social from '../data/social.json';
-import links from '../data/links.json';
 
 const { lang } = Astro.props;
 const t = useTranslations(lang);
@@ -26,7 +25,6 @@ const copyright = t('footer.copyright').replace('{year}', String(year));
       {NAV.map((item) => (
         <a href={localizePath('/' + item.slug, lang)}>{t(item.navKey)}</a>
       ))}
-      <a href={links.platformLogin} target="_blank" rel="noopener">{t('nav.login')} ↗</a>
     </nav>
   </div>
   <div class="site-footer__bar">
