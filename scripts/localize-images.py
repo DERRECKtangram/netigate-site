@@ -123,6 +123,8 @@ def render(spec):
             if b.get('eraseOnly'): continue
             text = b['text'].get(lang) or b['text'].get('en')
             if lang == 'th': text = text.replace('\u2212', '-')
+            text = text.replace('\u2082', '2')
+            if lang in ('en', 'vi', 'th'): text = text.replace('・', '• ')
             flang = b.get('font', lang)
             size = b.get('size', 20); w = b.get('weight', 'regular')
             maxw, maxh = x1 - x0, y1 - y0

@@ -1,0 +1,1125 @@
+[
+ {
+  "src": "/legacy/product-tab-html/314/D7A2D5DEE12A4C68B7CA329D1085D6CC.jpeg",
+  "boxes": [
+   {
+    "box": [
+     84,
+     38,
+     480,
+     74
+    ],
+    "color": "#8cc6e2",
+    "size": 26,
+    "align": "left",
+    "text": {
+     "zh-CN": "电能需量及碳盘查管理解决方案",
+     "en": "Power Demand & Carbon Inventory Solution",
+     "vi": "Giải pháp nhu cầu điện & kiểm kê carbon",
+     "th": "โซลูชัน​จัดการ​ความต้องการ​ไฟฟ้า​และ​บัญชี​คาร์บอน",
+     "ja": "電力デマンド・CO₂ 算定ソリューション"
+    }
+   },
+   {
+    "box": [
+     628,
+     18,
+     900,
+     48
+    ],
+    "color": "#2d4a63",
+    "size": 18,
+    "weight": "bold",
+    "align": "left",
+    "text": {
+     "zh-CN": "产品特色",
+     "en": "Key features",
+     "vi": "Tính năng chính",
+     "th": "คุณสมบัติเด่น",
+     "ja": "製品の特長"
+    }
+   },
+   {
+    "box": [
+     628,
+     54,
+     990,
+     172
+    ],
+    "color": "#333333",
+    "size": 17,
+    "align": "left",
+    "text": {
+     "zh-CN": "采用 NB-IoT 通讯，免网络设定与布线成本，避免与内网对接的资安疑虑；完全独立的网络架构，AIoT 设备与架构，WEB base 架构。",
+     "en": "NB-IoT connectivity: no network setup or cabling, and no security risk from joining your intranet. Fully independent network with AIoT devices on a web-based architecture.",
+     "vi": "Kết nối NB-IoT: không cần cài mạng hay đi dây, không rủi ro bảo mật khi nối mạng nội bộ. Mạng độc lập hoàn toàn, thiết bị AIoT, kiến trúc web.",
+     "th": "ใช้ NB-IoT ​ไม่ต้อง​ตั้งค่า​เครือข่าย​หรือ​เดินสาย ​ไม่มี​ความเสี่ยง​จาก​การ​เชื่อม​อินทราเน็ต ​เครือข่าย​อิสระ​ทั้งหมด ​อุปกรณ์ AIoT ​สถาปัตยกรรม​เว็บ",
+     "ja": "NB-IoT 通信でネットワーク設定・配線が不要。社内網に接続しないためセキュリティ面も安心。完全独立のネットワーク、AIoT 機器、Web ベース構成。"
+    }
+   },
+   {
+    "box": [
+     628,
+     180,
+     990,
+     238
+    ],
+    "color": "#333333",
+    "size": 17,
+    "align": "left",
+    "text": {
+     "zh-CN": "全中文化 APP 界面，非专业人员也能轻松上手。",
+     "en": "Fully Chinese-language app — easy for non-specialists.",
+     "vi": "Ứng dụng tiếng Trung hoàn toàn — dễ dùng cho người không chuyên.",
+     "th": "แอป​ภาษา​จีน​ทั้งหมด ​ใช้งาน​ง่าย​แม้​ไม่ใช่​ผู้เชี่ยวชาญ",
+     "ja": "中国語 UI のアプリで、専門知識がなくても簡単に操作。"
+    }
+   },
+   {
+    "box": [
+     628,
+     248,
+     990,
+     306
+    ],
+    "color": "#333333",
+    "size": 17,
+    "align": "left",
+    "text": {
+     "zh-CN": "系统故障率低、施工快速（免布建网络），客户导入容易。",
+     "en": "Low failure rate and fast installation (no network to build) — easy to adopt.",
+     "vi": "Tỷ lệ lỗi thấp, lắp đặt nhanh (không cần dựng mạng), dễ triển khai.",
+     "th": "อัตรา​ขัดข้อง​ต่ำ ​ติดตั้ง​เร็ว (ไม่ต้อง​วาง​เครือข่าย) ​นำ​ไป​ใช้​ได้​ง่าย",
+     "ja": "故障率が低く、施工も迅速（ネットワーク構築不要）で導入が容易。"
+    }
+   },
+   {
+    "box": [
+     628,
+     316,
+     990,
+     374
+    ],
+    "color": "#333333",
+    "size": 17,
+    "align": "left",
+    "text": {
+     "zh-CN": "定时校正时间，确保电力数据与台电需量一致。",
+     "en": "Scheduled time sync keeps data consistent with Taipower demand readings.",
+     "vi": "Đồng bộ thời gian định kỳ, dữ liệu khớp với số đo nhu cầu của Taipower.",
+     "th": "ซิงก์​เวลา​ตาม​รอบ ​ข้อมูล​ตรง​กับ​ค่า​ความต้องการ​ไฟฟ้า​ของ Taipower",
+     "ja": "定期的な時刻補正で、電力データを台湾電力のデマンド値と一致。"
+    }
+   },
+   {
+    "box": [
+     628,
+     384,
+     990,
+     532
+    ],
+    "color": "#333333",
+    "size": 17,
+    "align": "left",
+    "text": {
+     "zh-CN": "系统含电控箱保护硬件与美观配线，另有大型 LED 看板实时显示总用电量，三色灯提醒用电状态，并保留 3 组干接点控制，可接其他设备实现超约卸载。",
+     "en": "Includes a protected control cabinet with neat wiring, a large LED board showing total usage, a three-colour light for status, and 3 dry-contact outputs for load shedding when over contract.",
+     "vi": "Gồm tủ điều khiển bảo vệ, bảng LED lớn hiển thị tổng điện năng, đèn ba màu báo trạng thái và 3 tiếp điểm khô để cắt tải khi vượt hợp đồng.",
+     "th": "มี​ตู้​ควบคุม​พร้อม​การ​เดินสาย​เรียบร้อย ​จอ LED ​ขนาด​ใหญ่​แสดง​การ​ใช้​ไฟ​รวม ​ไฟ​สาม​สี​บอก​สถานะ ​และ​หน้า​สัมผัส​แห้ง 3 ​ชุด​สำหรับ​ตัด​โหลด",
+     "ja": "保護付き制御盤ときれいな配線、総使用量を表示する大型 LED ボード、状態を知らせる三色灯、契約超過時の負荷遮断用ドライ接点 3 点を装備。"
+    }
+   }
+  ]
+ },
+ {
+  "src": "/legacy/product-tab-html/314/6957D001219A4764A0D3C64D2C8BFEC7.jpeg",
+  "boxes": [
+   {
+    "box": [
+     58,
+     12,
+     450,
+     124
+    ],
+    "color": "#3f7fbf",
+    "size": 16,
+    "align": "left",
+    "valign": "top",
+    "text": {
+     "zh-CN": "- 提供电流、电压、电量、无功、需量、PF 等当前状况及历史记录\n- 提供本月／本年最大需量及时间记录\n- 提供本月／本年用电度数及碳排放量查询",
+     "en": "- Live and historical current, voltage, energy, reactive power, demand and PF\n- Monthly / yearly peak demand with timestamps\n- Monthly / yearly energy and carbon-emission queries",
+     "vi": "- Dòng, áp, điện năng, công suất phản kháng, nhu cầu, PF hiện tại và lịch sử\n- Nhu cầu đỉnh tháng / năm kèm thời điểm\n- Tra cứu điện năng và phát thải tháng / năm",
+     "th": "- กระแส แรงดัน พลังงาน ​กำลัง​รีแอคทีฟ ​ความต้องการ ​PF ​ปัจจุบัน​และ​ย้อนหลัง\n- ความต้องการ​สูงสุด​รายเดือน/ปี ​พร้อม​เวลา\n- สืบค้น​หน่วย​ไฟฟ้า​และ​การ​ปล่อย​คาร์บอน​รายเดือน/ปี",
+     "ja": "- 電流・電圧・電力量・無効電力・デマンド・PF の現在値と履歴\n- 月間／年間の最大デマンドと発生時刻\n- 月間／年間の使用電力量と CO₂ 排出量"
+    }
+   },
+   {
+    "box": [
+     628,
+     12,
+     1010,
+     98
+    ],
+    "color": "#3f7fbf",
+    "size": 16,
+    "align": "left",
+    "valign": "top",
+    "text": {
+     "zh-CN": "- 提供电力系统可视化图表\n- 手机远程查看当前用电状况\n- 搭配用电量告警，有效节省用电",
+     "en": "- Visual charts of the power system\n- Check current usage remotely by phone\n- Usage alerts help save energy",
+     "vi": "- Biểu đồ trực quan hệ thống điện\n- Xem tình trạng điện từ xa bằng điện thoại\n- Cảnh báo giúp tiết kiệm điện",
+     "th": "- กราฟ​แสดง​ระบบ​ไฟฟ้า\n- ดู​การ​ใช้​ไฟ​ผ่าน​มือถือ\n- แจ้งเตือน​ช่วย​ประหยัด​ไฟ",
+     "ja": "- 電力系統の可視化グラフ\n- スマホで使用状況を遠隔確認\n- 使用量アラートで節電"
+    }
+   },
+   {
+    "box": [
+     62,
+     224,
+     230,
+     256
+    ],
+    "color": "#777777",
+    "size": 20,
+    "align": "left",
+    "text": {
+     "zh-CN": "App 显示页面",
+     "en": "App screens",
+     "vi": "Màn hình ứng dụng",
+     "th": "หน้าจอแอป",
+     "ja": "アプリ画面"
+    }
+   },
+   {
+    "box": [
+     58,
+     444,
+     820,
+     674
+    ],
+    "color": "#2b5797",
+    "size": 21,
+    "weight": "bold",
+    "align": "left",
+    "valign": "top",
+    "text": {
+     "zh-CN": "# 检视用电状况，调整最佳契约容量\n# 与公司系统结合，计算产品总耗能与成本，减少非工作时段无谓耗电，降低异常停机、待机等损失，协助企业绿色转型，提升竞争力\n# 以数据迈向净零碳排的第一步，预测未来碳排放量，帮助企业更准确地制定、调整与实现减碳目标",
+     "en": "# Review usage and optimise your contracted capacity\n# Link with company systems to compute energy use and cost per product, cut idle-time waste and losses from stoppages and standby, and support a green transition\n# Take the first data-driven step to net zero: forecast emissions to set, adjust and reach carbon targets",
+     "vi": "# Xem tình hình dùng điện, tối ưu công suất hợp đồng\n# Kết nối hệ thống công ty để tính năng lượng và chi phí từng sản phẩm, giảm lãng phí ngoài giờ và tổn thất dừng máy, hỗ trợ chuyển đổi xanh\n# Bước đầu tiên hướng tới net zero: dự báo phát thải để đặt và đạt mục tiêu carbon",
+     "th": "# ตรวจ​การ​ใช้​ไฟ ​ปรับ​ขนาด​สัญญา​ให้​เหมาะสม\n# เชื่อม​กับ​ระบบ​บริษัท ​คำนวณ​พลังงาน​และ​ต้นทุน​ต่อ​ชิ้น​งาน ​ลด​การ​สูญเสีย​นอก​เวลา​ทำงาน ​สนับสนุน​การ​เปลี่ยน​ผ่าน​สี​เขียว\n# ก้าว​แรก​สู่ Net Zero ​คาดการณ์​การ​ปล่อย​คาร์บอน​เพื่อ​ตั้ง​และ​บรรลุ​เป้าหมาย",
+     "ja": "# 使用状況を把握し、最適な契約容量に調整\n# 社内システムと連携し製品ごとのエネルギーとコストを算出、非稼働時の無駄や停止・待機ロスを削減し、グリーン転換を支援\n# データでネットゼロへの第一歩。排出量を予測し、削減目標の設定・達成を支援"
+    }
+   }
+  ]
+ },
+ {
+  "src": "/legacy/product-tab-html/314/8218C9ED5E8B4C269DC5153A8EFDCB51.jpeg",
+  "boxes": [
+   {
+    "box": [
+     80,
+     40,
+     748,
+     86
+    ],
+    "color": "#111111",
+    "size": 25,
+    "weight": "bold",
+    "align": "left",
+    "text": {
+     "zh-CN": "AI 需量预测：通过 AIoT 传感器进行电力需求预测",
+     "en": "AI demand forecasting with AIoT sensors",
+     "vi": "Dự báo nhu cầu điện bằng AI và cảm biến AIoT",
+     "th": "พยากรณ์​ความต้องการ​ไฟฟ้า​ด้วย AI ​และ​เซ็นเซอร์ AIoT",
+     "ja": "AI デマンド予測：AIoT センサーで電力需要を予測"
+    }
+   },
+   {
+    "box": [
+     84,
+     106,
+     748,
+     184
+    ],
+    "color": "#333333",
+    "size": 18,
+    "align": "left",
+    "text": {
+     "zh-CN": "我们的专业技术专注于利用 AIoT 传感器预测电力需求，融合人工智能（AI）与物联网（IoT），为节能与可持续性开创新的可能。",
+     "en": "We specialise in forecasting electricity demand with AIoT sensors. Combining AI and IoT, our solution opens new possibilities for energy saving and sustainability.",
+     "vi": "Chúng tôi chuyên dự báo nhu cầu điện bằng cảm biến AIoT, kết hợp AI và IoT để mở ra khả năng mới cho tiết kiệm năng lượng và phát triển bền vững.",
+     "th": "เรา​เชี่ยวชาญ​การ​พยากรณ์​ความต้องการ​ไฟฟ้า​ด้วย​เซ็นเซอร์ AIoT ​ผสาน AI ​และ IoT ​เพื่อ​การ​ประหยัด​พลังงาน​และ​ความ​ยั่งยืน",
+     "ja": "AIoT センサーによる電力需要予測を得意とし、AI と IoT の融合で省エネと持続可能性に新たな可能性を拓きます。"
+    }
+   },
+   {
+    "box": [
+     84,
+     204,
+     748,
+     282
+    ],
+    "color": "#333333",
+    "size": 18,
+    "align": "left",
+    "text": {
+     "zh-CN": "在实际案例中，我们与养虾龙头企业「虾觅世界」合作，在其鱼塭部署 11 个 AIoT 传感器，成功预测各种用电设备的需求。",
+     "en": "With leading shrimp farm Shrimp World, we deployed 11 AIoT sensors at their ponds and accurately forecast the demand of each power-consuming device.",
+     "vi": "Cùng trang trại tôm hàng đầu Shrimp World, chúng tôi lắp 11 cảm biến AIoT tại ao nuôi và dự báo chính xác nhu cầu của từng thiết bị.",
+     "th": "ร่วม​กับ​ฟาร์ม​กุ้ง​ชั้นนำ Shrimp World ​ติดตั้ง​เซ็นเซอร์ AIoT 11 ​ตัว​ที่​บ่อ ​และ​พยากรณ์​ความต้องการ​ของ​อุปกรณ์​แต่ละ​ชนิด​ได้​แม่นยำ",
+     "ja": "エビ養殖大手「蝦覓世界」と協力し、養殖池に AIoT センサー 11 台を設置。各設備の電力需要を予測しました。"
+    }
+   },
+   {
+    "box": [
+     84,
+     302,
+     748,
+     332
+    ],
+    "color": "#111111",
+    "size": 18,
+    "weight": "bold",
+    "align": "left",
+    "text": {
+     "zh-CN": "1. 高效能的能源管理",
+     "en": "1. Efficient energy management",
+     "vi": "1. Quản lý năng lượng hiệu quả",
+     "th": "1. การจัดการพลังงานอย่างมีประสิทธิภาพ",
+     "ja": "1. 高効率なエネルギー管理"
+    }
+   },
+   {
+    "box": [
+     84,
+     332,
+     748,
+     402
+    ],
+    "color": "#333333",
+    "size": 18,
+    "align": "left",
+    "text": {
+     "zh-CN": "部署 AIoT 传感器后，虾觅世界能更精确了解各设备的能源使用，并通过实时监控精准调节能源分配，达到更高效能与节能效果。",
+     "en": "With the sensors in place, Shrimp World sees exactly how each device uses energy, and real-time monitoring lets them allocate power precisely for higher efficiency.",
+     "vi": "Nhờ cảm biến, Shrimp World nắm rõ mức dùng năng lượng của từng thiết bị và phân bổ điện chính xác theo thời gian thực.",
+     "th": "ด้วย​เซ็นเซอร์ Shrimp World ​เห็น​การ​ใช้​พลังงาน​ของ​แต่ละ​อุปกรณ์ ​และ​จัดสรร​ไฟ​ได้​แม่นยำ​แบบ​เรียลไทม์",
+     "ja": "センサー導入で各設備のエネルギー使用を正確に把握し、リアルタイム監視で電力配分を最適化しました。"
+    }
+   },
+   {
+    "box": [
+     84,
+     422,
+     748,
+     452
+    ],
+    "color": "#111111",
+    "size": 18,
+    "weight": "bold",
+    "align": "left",
+    "text": {
+     "zh-CN": "2. 数据驱动的结果",
+     "en": "2. Data-driven results",
+     "vi": "2. Kết quả dựa trên dữ liệu",
+     "th": "2. ผลลัพธ์จากข้อมูล",
+     "ja": "2. データに基づく成果"
+    }
+   },
+   {
+    "box": [
+     84,
+     452,
+     748,
+     528
+    ],
+    "color": "#333333",
+    "size": 18,
+    "align": "left",
+    "text": {
+     "zh-CN": "通过我们的 AI 模型，虾觅世界成功预测养殖设施的电力需求，节省能源并有效降低营运成本。",
+     "en": "Using our AI model, Shrimp World forecast its facilities' power demand, saving energy and cutting operating costs.",
+     "vi": "Với mô hình AI, Shrimp World dự báo nhu cầu điện, tiết kiệm năng lượng và giảm chi phí vận hành.",
+     "th": "ด้วย​โมเดล AI ​Shrimp World ​พยากรณ์​ความต้องการ​ไฟฟ้า ​ประหยัด​พลังงาน​และ​ลด​ต้นทุน​การ​ดำเนินงาน",
+     "ja": "AI モデルで養殖施設の電力需要を予測し、省エネと運営コスト削減を実現。"
+    }
+   }
+  ]
+ },
+ {
+  "src": "/legacy/product-tab-html/314/EAE676F77983450BA1B6203B30E03213.jpeg",
+  "boxes": [
+   {
+    "box": [
+     6,
+     6,
+     500,
+     46
+    ],
+    "color": "#111111",
+    "size": 26,
+    "weight": "bold",
+    "align": "left",
+    "text": {
+     "zh-CN": "厂区／设备碳排放管理架构",
+     "en": "Plant / equipment carbon-management architecture",
+     "vi": "Kiến trúc quản lý carbon nhà máy / thiết bị",
+     "th": "สถาปัตยกรรม​จัดการ​คาร์บอน​โรงงาน/​อุปกรณ์",
+     "ja": "工場・設備の CO₂ 管理構成"
+    }
+   },
+   {
+    "box": [
+     110,
+     64,
+     270,
+     96
+    ],
+    "color": "#222222",
+    "size": 18,
+    "weight": "regular",
+    "align": "center",
+    "text": {
+     "zh-CN": "可编程控制",
+     "en": "Programmable control",
+     "vi": "Điều khiển lập trình",
+     "th": "ควบคุมแบบตั้งโปรแกรม",
+     "ja": "プログラム制御"
+    }
+   },
+   {
+    "box": [
+     668,
+     68,
+     800,
+     98
+    ],
+    "color": "#222222",
+    "size": 18,
+    "weight": "regular",
+    "align": "center",
+    "text": {
+     "zh-CN": "远程平台",
+     "en": "Remote platform",
+     "vi": "Nền tảng từ xa",
+     "th": "แพลตฟอร์มระยะไกล",
+     "ja": "リモート管理"
+    }
+   },
+   {
+    "box": [
+     782,
+     300,
+     900,
+     334
+    ],
+    "color": "#222222",
+    "size": 18,
+    "weight": "regular",
+    "align": "center",
+    "text": {
+     "zh-CN": "近端蓝牙",
+     "en": "Local Bluetooth",
+     "vi": "Bluetooth tại chỗ",
+     "th": "บลูทูธระยะใกล้",
+     "ja": "近距離 Bluetooth"
+    }
+   },
+   {
+    "box": [
+     206,
+     416,
+     330,
+     448
+    ],
+    "color": "#222222",
+    "size": 18,
+    "weight": "regular",
+    "align": "center",
+    "text": {
+     "zh-CN": "开关控制",
+     "en": "Switch control",
+     "vi": "Điều khiển công tắc",
+     "th": "ควบคุมสวิตช์",
+     "ja": "スイッチ制御"
+    }
+   },
+   {
+    "box": [
+     874,
+     490,
+     1100,
+     528
+    ],
+    "color": "#111111",
+    "size": 21,
+    "weight": "bold",
+    "align": "left",
+    "text": {
+     "zh-CN": "显示当前需量",
+     "en": "Shows current demand",
+     "vi": "Hiển thị nhu cầu hiện tại",
+     "th": "แสดงค่าความต้องการปัจจุบัน",
+     "ja": "現在のデマンドを表示"
+    }
+   }
+  ]
+ },
+ {
+  "src": "/legacy/product-tab-html/318/D4B772A1EFD9462D901B5F05E2181D04.jpeg",
+  "boxes": [
+   {
+    "box": [
+     10,
+     12,
+     300,
+     52
+    ],
+    "color": "#1f4e8c",
+    "size": 26,
+    "weight": "bold",
+    "align": "left",
+    "text": {
+     "zh-CN": "型号：TGM-CME0",
+     "en": "Model: TGM-CME0",
+     "vi": "Model: TGM-CME0",
+     "th": "รุ่น: TGM-CME0",
+     "ja": "型番：TGM-CME0"
+    }
+   },
+   {
+    "box": [
+     10,
+     56,
+     720,
+     100
+    ],
+    "color": "#1f4e8c",
+    "size": 26,
+    "weight": "bold",
+    "align": "left",
+    "text": {
+     "zh-CN": "TANGRAM 移动型智能工业物联网网关",
+     "en": "TANGRAM mobile smart industrial IoT gateway",
+     "vi": "Gateway IoT công nghiệp di động TANGRAM",
+     "th": "เกตเวย์ IoT ​อุตสาหกรรม​อัจฉริยะ​แบบ​เคลื่อนที่ TANGRAM",
+     "ja": "TANGRAM モバイル型スマート産業用 IoT ゲートウェイ"
+    }
+   },
+   {
+    "box": [
+     10,
+     130,
+     712,
+     270
+    ],
+    "color": "#222222",
+    "size": 19,
+    "weight": "bold",
+    "align": "left",
+    "valign": "top",
+    "text": {
+     "zh-CN": "内建传感器：振动、温度、噪音\n外接传感器：电流、液位、温度、温湿度、酸碱 PH、流量、振动、浓度、转速、压力、DIO 等\n通讯方式：NB-IoT/LTE-M、BLE 蓝牙、WiFi",
+     "en": "Built-in sensors: vibration, temperature, noise\nExternal sensors: current, level, temperature, humidity, pH, flow, vibration, concentration, speed, pressure, DIO and more\nConnectivity: NB-IoT/LTE-M, BLE, Wi-Fi",
+     "vi": "Cảm biến tích hợp: rung, nhiệt độ, tiếng ồn\nCảm biến ngoài: dòng điện, mức, nhiệt độ, độ ẩm, pH, lưu lượng, rung, nồng độ, tốc độ, áp suất, DIO…\nKết nối: NB-IoT/LTE-M, BLE, Wi-Fi",
+     "th": "เซ็นเซอร์​ในตัว: ​การ​สั่น ​อุณหภูมิ ​เสียง\nเซ็นเซอร์​ภายนอก: ​กระแส ​ระดับ ​อุณหภูมิ ​ความชื้น ​pH ​อัตรา​การ​ไหล ​การ​สั่น ​ความ​เข้มข้น ​ความเร็ว ​แรงดัน ​DIO ​ฯลฯ\nการ​เชื่อมต่อ: NB-IoT/LTE-M, BLE, Wi-Fi",
+     "ja": "内蔵センサー：振動、温度、騒音\n外部センサー：電流、液位、温度、温湿度、pH、流量、振動、濃度、回転数、圧力、DIO など\n通信：NB-IoT/LTE-M、BLE、Wi-Fi"
+    }
+   },
+   {
+    "box": [
+     8,
+     302,
+     720,
+     498
+    ],
+    "color": "#222222",
+    "size": 17,
+    "weight": "bold",
+    "align": "left",
+    "valign": "top",
+    "text": {
+     "zh-CN": "> 支持 BT 与 WiFi，提高扩充性\n> 支持 NB-IoT 与 CAT-M1（升级），具户外移动性\n> 内建备用电池，可紧急使用，并提供外部装置电源\n> RS-485 接口，支持 Modbus 串行协议，广泛连接传感器\n> 快速安装，通电即用；整机防泼水防尘 IP54\n> 内含 Micro SD 卡，记录异常与定时感测信息",
+     "en": "> BT and Wi-Fi for easy expansion\n> NB-IoT and CAT-M1 (upgrade) for outdoor mobility\n> Backup battery for emergencies; powers external devices\n> RS-485 with Modbus serial protocol for wide sensor support\n> Quick install, works on power-up; splash- and dust-proof IP54\n> Micro SD card logs anomalies and scheduled readings",
+     "vi": "> BT và Wi-Fi, dễ mở rộng\n> NB-IoT và CAT-M1 (nâng cấp), dùng ngoài trời\n> Pin dự phòng khẩn cấp, cấp nguồn cho thiết bị ngoài\n> RS-485, giao thức Modbus, kết nối nhiều cảm biến\n> Lắp nhanh, cắm điện là chạy; chống nước, bụi IP54\n> Thẻ Micro SD ghi bất thường và dữ liệu định kỳ",
+     "th": "> รองรับ BT ​และ Wi-Fi ​ขยาย​ได้​ง่าย\n> NB-IoT ​และ CAT-M1 (​อัปเกรด) ​ใช้​กลางแจ้ง​ได้\n> แบตเตอรี่​สำรอง ​จ่าย​ไฟ​ให้​อุปกรณ์​ภายนอก\n> RS-485 ​โปรโตคอล Modbus ​ต่อ​เซ็นเซอร์​ได้​หลาก​หลาย\n> ติดตั้ง​เร็ว ​เสียบ​ไฟ​ใช้​ได้​ทันที ​กันน้ำ​กันฝุ่น IP54\n> Micro SD ​บันทึก​ความ​ผิดปกติ​และ​ข้อมูล​ตาม​รอบ",
+     "ja": "> BT・Wi-Fi 対応で拡張が容易\n> NB-IoT・CAT-M1（アップグレード）で屋外移動にも対応\n> 予備電池内蔵、外部機器へ給電可能\n> RS-485・Modbus シリアル通信で多様なセンサーに接続\n> 電源投入ですぐ使える簡単設置、防滴・防塵 IP54\n> Micro SD に異常と定時計測データを記録"
+    }
+   }
+  ]
+ },
+ {
+  "src": "/legacy/product-tab-html/318/A1FF3B4162814332A5801B6496457868.jpeg",
+  "boxes": [
+   {
+    "box": [
+     8,
+     6,
+     240,
+     46
+    ],
+    "color": "#111111",
+    "size": 28,
+    "weight": "bold",
+    "align": "left",
+    "text": {
+     "zh-CN": "组成",
+     "en": "Components",
+     "vi": "Thành phần",
+     "th": "ส่วนประกอบ",
+     "ja": "構成"
+    }
+   },
+   {
+    "box": [
+     30,
+     70,
+     134,
+     96
+    ],
+    "color": "#ffffff",
+    "size": 17,
+    "weight": "regular",
+    "align": "center",
+    "text": {
+     "zh-CN": "产品规格",
+     "en": "Specifications",
+     "vi": "Thông số",
+     "th": "ข้อมูลจำเพาะ",
+     "ja": "製品仕様"
+    }
+   },
+   {
+    "box": [
+     160,
+     82,
+     420,
+     106
+    ],
+    "color": "#2a4f7e",
+    "size": 15,
+    "weight": "bold",
+    "align": "left",
+    "text": {
+     "zh-CN": "电力数据转换器",
+     "en": "Power data converter",
+     "vi": "Bộ chuyển đổi dữ liệu điện",
+     "th": "ตัวแปลงข้อมูลไฟฟ้า",
+     "ja": "電力データ変換器"
+    }
+   },
+   {
+    "box": [
+     158,
+     110,
+     610,
+     282
+    ],
+    "color": "#5a7aa8",
+    "size": 13,
+    "align": "left",
+    "valign": "top",
+    "grow": 1.0,
+    "text": {
+     "zh-CN": "・符合 IEC62053-22 Class 0.5 规范\n・高精度：V/I 优于 0.2%，Wh 优于 0.5%，可双向电能量测\n・需量量测：固定式、滑动式\n・电流反接时可于设定中调整方向，无需重新配线\n・大尺寸 LCD，背光 4 段可调，操作灵敏\n・RS-485 通讯接口，支持 Modbus RTU\n・具电压／电流不平衡、电压合格率等电力品质量测\n・外型小巧，符合 DIN96×96，自锁卡扣安装拆卸方便\n・防尘防水：正面 IP52，机壳 IP20\n・内建 DO×2",
+     "en": "・IEC 62053-22 Class 0.5 compliant\n・V/I accuracy better than 0.2%, Wh better than 0.5%; bidirectional metering\n・Demand: fixed or sliding window\n・Reversed CT? Flip the direction in settings — no rewiring\n・Large LCD, 4-level backlight, responsive keys\n・RS-485 with Modbus RTU\n・Power quality: V/I imbalance, voltage compliance, etc.\n・Compact DIN 96×96 with self-locking clips\n・Front IP52, housing IP20\n・Built-in DO×2",
+     "vi": "・Đạt IEC 62053-22 Class 0.5\n・V/I chính xác hơn 0,2%, Wh hơn 0,5%; đo hai chiều\n・Nhu cầu: cố định / trượt\n・Đảo CT chỉ cần chỉnh trong cài đặt\n・LCD lớn, đèn nền 4 mức\n・RS-485, Modbus RTU\n・Chất lượng điện: mất cân bằng V/I…\n・Nhỏ gọn DIN 96×96, kẹp tự khóa\n・Mặt trước IP52, vỏ IP20\n・Tích hợp DO×2",
+     "th": "・ตาม​มาตรฐาน IEC 62053-22 Class 0.5\n・V/I ​แม่นยำ​กว่า 0.2% Wh ​กว่า 0.5% ​วัด​สอง​ทิศทาง\n・ค่า​ความต้องการ: ​คงที่/​เลื่อน\n・CT ​กลับ​ด้าน ​ปรับ​ใน​การ​ตั้งค่า​ได้\n・จอ LCD ​ใหญ่ ​ไฟ​พื้น​หลัง 4 ​ระดับ\n・RS-485 Modbus RTU\n・วัด​คุณภาพ​ไฟฟ้า ​ความ​ไม่​สมดุล V/I\n・ขนาด DIN 96×96 ​คลิป​ล็อก​ใน​ตัว\n・ด้าน​หน้า IP52 ​ตัว​เครื่อง IP20\n・DO×2 ​ใน​ตัว",
+     "ja": "・IEC 62053-22 Class 0.5 準拠\n・V/I 精度 0.2%、Wh 精度 0.5%、双方向計測\n・デマンド：固定／スライド方式\n・CT 逆接続は設定で方向変更、配線不要\n・大型 LCD、バックライト 4 段階\n・RS-485、Modbus RTU 対応\n・電圧／電流不平衡など電力品質を計測\n・DIN 96×96 の小型、ロック式クリップ\n・前面 IP52、筐体 IP20\n・DO×2 内蔵"
+    }
+   },
+   {
+    "box": [
+     6,
+     262,
+     128,
+     316
+    ],
+    "color": "#5a7aa8",
+    "size": 13,
+    "align": "right",
+    "valign": "top",
+    "text": {
+     "zh-CN": "尺寸：96 (宽)\n96 (高)　97 (深) mm",
+     "en": "Size: 96 W ×\n96 H × 97 D mm",
+     "vi": "Kích thước: 96 R ×\n96 C × 97 S mm",
+     "th": "ขนาด: 96 ก ×\n96 ส × 97 ล มม.",
+     "ja": "寸法：96 W ×\n96 H × 97 D mm"
+    }
+   },
+   {
+    "box": [
+     842,
+     180,
+     1060,
+     205
+    ],
+    "color": "#2a4f7e",
+    "size": 15,
+    "weight": "bold",
+    "align": "left",
+    "text": {
+     "zh-CN": "PM5300 大型看板",
+     "en": "PM5300 large display",
+     "vi": "Bảng hiển thị lớn PM5300",
+     "th": "จอแสดงผล PM5300",
+     "ja": "PM5300 大型表示板"
+    }
+   },
+   {
+    "box": [
+     842,
+     206,
+     1096,
+     360
+    ],
+    "color": "#5a7aa8",
+    "size": 13,
+    "align": "left",
+    "valign": "top",
+    "grow": 1.0,
+    "text": {
+     "zh-CN": "・输入信号：数字化 Modbus RTU\n・工作电源：AC100~240V\n・七段显示器：4 英寸（10 cm）\n・显示位数：4 位\n・固定方式：铝型外壳，吊挂、背墙、嵌入\n・继电器输出：2 组（订制）\n・可搭配 SCADA 监控系统\n・Protocol：Modbus RTU Mode",
+     "en": "・Input: digital Modbus RTU\n・Power: AC 100–240 V\n・7-segment digits: 4 in (10 cm)\n・4 digits\n・Aluminium case; hanging, wall or flush\n・Relay output: 2 sets (custom)\n・Works with SCADA monitoring\n・Protocol: Modbus RTU",
+     "vi": "・Tín hiệu vào: Modbus RTU\n・Nguồn: AC 100–240 V\n・LED 7 đoạn 4 inch (10 cm)\n・4 chữ số\n・Vỏ nhôm; treo, gắn tường, âm\n・Rơ-le: 2 bộ (theo yêu cầu)\n・Kết hợp SCADA\n・Protocol: Modbus RTU",
+     "th": "・อินพุต: Modbus RTU\n・ไฟ​เลี้ยง: AC 100–240 V\n・ตัวเลข 7 ​ส่วน 4 ​นิ้ว (10 ซม.)\n・แสดง 4 ​หลัก\n・ตัว​เครื่อง​อะลูมิเนียม ​แขวน/​ติด​ผนัง/​ฝัง\n・รีเลย์ 2 ​ชุด (​สั่ง​ทำ)\n・ใช้​ร่วม​กับ SCADA\n・Protocol: Modbus RTU",
+     "ja": "・入力：Modbus RTU（デジタル）\n・電源：AC100～240V\n・7 セグメント：4 インチ（10 cm）\n・表示桁数：4 桁\n・アルミ筐体、吊下げ／壁掛け／埋込み\n・リレー出力：2 組（特注）\n・SCADA と連携可能\n・Protocol：Modbus RTU"
+    }
+   },
+   {
+    "box": [
+     700,
+     320,
+     834,
+     374
+    ],
+    "color": "#5a7aa8",
+    "size": 13,
+    "align": "right",
+    "valign": "top",
+    "text": {
+     "zh-CN": "尺寸：560 (宽)\n150 (高)　60 (深) mm",
+     "en": "Size: 560 W ×\n150 H × 60 D mm",
+     "vi": "Kích thước: 560 R ×\n150 C × 60 S mm",
+     "th": "ขนาด: 560 ก ×\n150 ส × 60 ล มม.",
+     "ja": "寸法：560 W ×\n150 H × 60 D mm"
+    }
+   },
+   {
+    "box": [
+     446,
+     348,
+     720,
+     378
+    ],
+    "color": "#2a4f7e",
+    "size": 18,
+    "weight": "bold",
+    "align": "left",
+    "text": {
+     "zh-CN": "DMC301 需量控制盘",
+     "en": "DMC301 demand control panel",
+     "vi": "Tủ điều khiển nhu cầu DMC301",
+     "th": "ตู้ควบคุมความต้องการ DMC301",
+     "ja": "DMC301 デマンド制御盤"
+    }
+   },
+   {
+    "box": [
+     446,
+     382,
+     720,
+     504
+    ],
+    "color": "#5a7aa8",
+    "size": 14,
+    "align": "left",
+    "valign": "top",
+    "grow": 1.0,
+    "text": {
+     "zh-CN": "・工作电源：AC100~240V\n・材质：防锈烤漆 1.6 mm 铁制\n・通讯接口：二组数字化 RS485\n・三色警报指示灯（绿、黄、红）\n・三组 5A 继电器干接点（NO, NC）\n・预留可扩充整合至电力监控系统",
+     "en": "・Power: AC 100–240 V\n・Body: 1.6 mm rust-proof painted steel\n・Interfaces: 2× digital RS-485\n・Three-colour alarm light (G/Y/R)\n・3× 5 A relay dry contacts (NO/NC)\n・Ready to integrate with power monitoring",
+     "vi": "・Nguồn: AC 100–240 V\n・Vỏ thép sơn chống gỉ 1,6 mm\n・Giao tiếp: 2× RS-485\n・Đèn báo ba màu (X/V/Đ)\n・3 tiếp điểm khô rơ-le 5 A (NO/NC)\n・Sẵn sàng tích hợp giám sát điện",
+     "th": "・ไฟ​เลี้ยง: AC 100–240 V\n・เหล็ก​พ่น​สี​กัน​สนิม 1.6 มม.\n・อินเทอร์เฟซ: RS-485 × 2\n・ไฟ​เตือน​สาม​สี (​เขียว/​เหลือง/​แดง)\n・หน้า​สัมผัส​รีเลย์ 5 A × 3 (NO/NC)\n・พร้อม​เชื่อม​ต่อ​ระบบ​ตรวจ​วัด​ไฟฟ้า",
+     "ja": "・電源：AC100～240V\n・材質：防錆塗装 1.6 mm 鋼板\n・通信：デジタル RS-485 ×2\n・三色警告灯（緑・黄・赤）\n・5A リレー接点 ×3（NO, NC）\n・電力監視システムへの統合に対応"
+    }
+   },
+   {
+    "box": [
+     270,
+     520,
+     430,
+     590
+    ],
+    "color": "#5a7aa8",
+    "size": 15,
+    "align": "right",
+    "valign": "top",
+    "text": {
+     "zh-CN": "尺寸：400 (宽)\n500 (高)\n180 (深) mm",
+     "en": "Size: 400 W\n× 500 H\n× 180 D mm",
+     "vi": "Kích thước: 400 R\n× 500 C\n× 180 S mm",
+     "th": "ขนาด: 400 ก\n× 500 ส\n× 180 ล มม.",
+     "ja": "寸法：400 W\n× 500 H\n× 180 D mm"
+    }
+   }
+  ]
+ },
+ {
+  "src": "/legacy/product-tab-html/315/5A848DB20F7F48EBB843CC675502C182.jpeg",
+  "boxes": [
+   {
+    "box": [
+     4,
+     4,
+     470,
+     40
+    ],
+    "color": "#111111",
+    "size": 26,
+    "weight": "bold",
+    "align": "left",
+    "text": {
+     "zh-CN": "应用案例：热处理设备",
+     "en": "Case study: heat-treatment equipment",
+     "vi": "Điển hình: thiết bị nhiệt luyện",
+     "th": "กรณี​ศึกษา: ​อุปกรณ์​อบ​ชุบ",
+     "ja": "導入事例：熱処理設備"
+    }
+   },
+   {
+    "box": [
+     8,
+     52,
+     60,
+     84
+    ],
+    "color": "#222222",
+    "size": 15,
+    "weight": "bold",
+    "align": "center",
+    "text": {
+     "zh-CN": "序号",
+     "en": "No.",
+     "vi": "STT",
+     "th": "ลำดับ",
+     "ja": "No."
+    }
+   },
+   {
+    "box": [
+     64,
+     52,
+     446,
+     84
+    ],
+    "color": "#222222",
+    "size": 16,
+    "weight": "bold",
+    "align": "center",
+    "text": {
+     "zh-CN": "生产制程问题痛点",
+     "en": "Production pain points",
+     "vi": "Vấn đề trong sản xuất",
+     "th": "ปัญหาในกระบวนการผลิต",
+     "ja": "生産工程の課題"
+    }
+   },
+   {
+    "box": [
+     62,
+     90,
+     447,
+     124
+    ],
+    "color": "#222222",
+    "size": 16,
+    "weight": "bold",
+    "align": "left",
+    "text": {
+     "zh-CN": "偶发性电压不稳定 → 监控",
+     "en": "Intermittent voltage instability → monitoring",
+     "vi": "Điện áp chập chờn → giám sát",
+     "th": "แรงดัน​ไม่​เสถียร​เป็น​ครั้ง​คราว → ​ตรวจ​วัด",
+     "ja": "突発的な電圧不安定 → 監視"
+    }
+   },
+   {
+    "box": [
+     62,
+     140,
+     447,
+     174
+    ],
+    "color": "#222222",
+    "size": 16,
+    "weight": "bold",
+    "align": "left",
+    "text": {
+     "zh-CN": "加热体欠相 → 品质瑕疵",
+     "en": "Heater phase loss → quality defects",
+     "vi": "Mất pha bộ gia nhiệt → lỗi chất lượng",
+     "th": "ฮีตเตอร์​ขาด​เฟส → ​ตำหนิ​คุณภาพ",
+     "ja": "ヒーターの欠相 → 品質不良"
+    }
+   },
+   {
+    "box": [
+     62,
+     190,
+     447,
+     248
+    ],
+    "color": "#222222",
+    "size": 16,
+    "weight": "bold",
+    "align": "left",
+    "text": {
+     "zh-CN": "工序须依制程、时间长短掌握炉具状况 → 掌握品质",
+     "en": "Track furnace status by process step and duration → quality control",
+     "vi": "Theo dõi lò theo công đoạn và thời gian → kiểm soát chất lượng",
+     "th": "ติดตาม​สถานะ​เตา​ตาม​ขั้นตอน​และ​เวลา → ​ควบคุม​คุณภาพ",
+     "ja": "工程と時間に応じて炉の状態を把握 → 品質管理"
+    }
+   },
+   {
+    "box": [
+     62,
+     250,
+     447,
+     302
+    ],
+    "color": "#222222",
+    "size": 16,
+    "weight": "bold",
+    "align": "left",
+    "text": {
+     "zh-CN": "须掌握电能需量与耗电功耗 → 产能调配",
+     "en": "Visibility of demand and consumption → capacity planning",
+     "vi": "Nắm nhu cầu và tiêu thụ điện → điều phối sản xuất",
+     "th": "รู้​ค่า​ความต้องการ​และ​การ​ใช้​ไฟ → ​วางแผน​กำลัง​ผลิต",
+     "ja": "デマンドと消費電力を把握 → 生産配分"
+    }
+   },
+   {
+    "box": [
+     62,
+     310,
+     447,
+     346
+    ],
+    "color": "#222222",
+    "size": 16,
+    "weight": "bold",
+    "align": "left",
+    "text": {
+     "zh-CN": "能源高度依赖电力 → 碳排量",
+     "en": "Heavy reliance on electricity → carbon emissions",
+     "vi": "Phụ thuộc lớn vào điện → phát thải carbon",
+     "th": "พึ่ง​พา​ไฟฟ้า​สูง → ​การ​ปล่อย​คาร์บอน",
+     "ja": "電力への依存度が高い → CO₂ 排出"
+    }
+   },
+   {
+    "box": [
+     62,
+     366,
+     447,
+     422
+    ],
+    "color": "#222222",
+    "size": 16,
+    "weight": "bold",
+    "align": "left",
+    "text": {
+     "zh-CN": "需 IoT 感知信息进行电力监控 → 监控 + 调配",
+     "en": "IoT sensing needed for power monitoring → monitoring + dispatch",
+     "vi": "Cần dữ liệu IoT để giám sát điện → giám sát + điều phối",
+     "th": "ต้องการ​ข้อมูล IoT ​เพื่อ​ตรวจ​วัด​ไฟ → ​ตรวจ​วัด + ​จัดสรร",
+     "ja": "IoT による電力監視が必要 → 監視＋配分"
+    }
+   },
+   {
+    "box": [
+     62,
+     424,
+     447,
+     508
+    ],
+    "color": "#222222",
+    "size": 16,
+    "weight": "bold",
+    "align": "left",
+    "text": {
+     "zh-CN": "石墨加热器不知何时需汰换，常于岁修时一并处理 → 设备材料寿命",
+     "en": "Graphite heater replacement timing unknown, usually left to annual overhaul → component life",
+     "vi": "Không rõ thời điểm thay bộ gia nhiệt graphite, thường đợi bảo trì năm → tuổi thọ vật liệu",
+     "th": "ไม่​รู้​เวลา​เปลี่ยน​ฮีตเตอร์​กราไฟต์ ​มัก​รอ​ซ่อม​บำรุง​ประจำ​ปี → ​อายุ​ชิ้นส่วน",
+     "ja": "黒鉛ヒーターの交換時期が不明で年次点検時に対応 → 部材寿命"
+    }
+   },
+   {
+    "box": [
+     520,
+     272,
+     592,
+     302
+    ],
+    "bg": "inpaint",
+    "color": "#ffd400",
+    "size": 19,
+    "weight": "bold",
+    "text": {
+     "zh-CN": "设备 1",
+     "en": "Unit 1",
+     "vi": "Máy 1",
+     "th": "เครื่อง 1",
+     "ja": "設備 1"
+    }
+   },
+   {
+    "box": [
+     608,
+     272,
+     680,
+     302
+    ],
+    "bg": "inpaint",
+    "color": "#ffd400",
+    "size": 19,
+    "weight": "bold",
+    "text": {
+     "zh-CN": "设备 2",
+     "en": "Unit 2",
+     "vi": "Máy 2",
+     "th": "เครื่อง 2",
+     "ja": "設備 2"
+    }
+   },
+   {
+    "box": [
+     714,
+     272,
+     786,
+     302
+    ],
+    "bg": "inpaint",
+    "color": "#ffd400",
+    "size": 19,
+    "weight": "bold",
+    "text": {
+     "zh-CN": "设备 3",
+     "en": "Unit 3",
+     "vi": "Máy 3",
+     "th": "เครื่อง 3",
+     "ja": "設備 3"
+    }
+   },
+   {
+    "box": [
+     832,
+     272,
+     904,
+     302
+    ],
+    "bg": "inpaint",
+    "color": "#ffd400",
+    "size": 19,
+    "weight": "bold",
+    "text": {
+     "zh-CN": "设备 4",
+     "en": "Unit 4",
+     "vi": "Máy 4",
+     "th": "เครื่อง 4",
+     "ja": "設備 4"
+    }
+   },
+   {
+    "box": [
+     968,
+     90,
+     1094,
+     126
+    ],
+    "color": "#e8251f",
+    "size": 20,
+    "weight": "bold",
+    "align": "center",
+    "text": {
+     "zh-CN": "整厂总电",
+     "en": "Plant total",
+     "vi": "Tổng điện nhà máy",
+     "th": "ไฟรวมโรงงาน",
+     "ja": "工場全体"
+    }
+   },
+   {
+    "box": [
+     496,
+     426,
+     600,
+     498
+    ],
+    "color": "#e8251f",
+    "size": 19,
+    "weight": "bold",
+    "align": "center",
+    "text": {
+     "zh-CN": "EMS\n电能监控",
+     "en": "EMS power\nmonitoring",
+     "vi": "EMS giám\nsát điện",
+     "th": "EMS ตรวจวัด\nไฟฟ้า",
+     "ja": "EMS\n電力監視"
+    }
+   }
+  ]
+ },
+ {
+  "src": "/legacy/product-tab-html/315/A03283E69C574B00B3CB7727113798D2.jpeg",
+  "boxes": [
+   {
+    "box": [
+     10,
+     12,
+     330,
+     52
+    ],
+    "color": "#111111",
+    "size": 24,
+    "weight": "bold",
+    "align": "left",
+    "text": {
+     "zh-CN": "现场安装照 1",
+     "en": "Site installation 1",
+     "vi": "Ảnh lắp đặt 1",
+     "th": "ภาพการติดตั้ง 1",
+     "ja": "現場設置写真 1"
+    }
+   }
+  ]
+ },
+ {
+  "src": "/legacy/product-tab-html/315/B9D6FE013B6B46A28135998E54104C88.jpeg",
+  "boxes": [
+   {
+    "box": [
+     30,
+     8,
+     350,
+     48
+    ],
+    "color": "#111111",
+    "size": 24,
+    "weight": "bold",
+    "align": "left",
+    "text": {
+     "zh-CN": "现场安装照 2",
+     "en": "Site installation 2",
+     "vi": "Ảnh lắp đặt 2",
+     "th": "ภาพการติดตั้ง 2",
+     "ja": "現場設置写真 2"
+    }
+   }
+  ]
+ }
+]
