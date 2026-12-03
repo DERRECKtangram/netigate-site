@@ -62,7 +62,7 @@ export function getItem(key: string, lang: string): Item | undefined {
 
 /** True when every Chinese text node of the item's body has a translation for `lang`. */
 function fullyTranslated(it: Partial<Item>, lang: string) {
-  const blob = [it.summary, it.html, ...(it.tabs ?? []).map((t) => t.html)].join('');
+  const blob = [it.summary, it.html, ...(it.tabs ?? []).map((t) => t.html)].map((h) => '>' + (h ?? '') + '<').join('');
   return [...blob.matchAll(/>([^<]+)</g)].map((m) => decode(m[1]).trim())
     .every((t) => !/[\u4e00-\u9fff]/.test(t) || Boolean(TXT[t]?.[lang]));
 }
@@ -83,13 +83,14 @@ const decode = (s: string) => s.replace(/&#(\d+);/g, (_, n) => String.fromCharCo
 const encode = (s: string) => s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
 function translateHtml(html: string | undefined, lang: string) {
   if (!html) return html;
-  return html.replace(/>([^<]+)</g, (whole, raw) => {
+  // wrap so leading/trailing bare text nodes are matched too
+  return ('>' + html + '<').replace(/>([^<]+)</g, (whole, raw) => {
     const text = decode(raw).trim();
     const tr = text && TXT[text]?.[lang];
     if (!tr) return whole;
     const lead = raw.match(/^\s*/)![0], trail = raw.match(/\s*$/)![0];
     return '>' + lead + encode(tr) + trail + '<';
-  });
+  }).slice(1, -1);
 }
 const both = (html: string | undefined, lang: string) => translateHtml(swap(html, lang), lang);
 function localizeImages(it: Item, lang: string): Item {
