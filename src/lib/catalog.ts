@@ -51,7 +51,15 @@ export function getItem(key: string, lang: string): Item | undefined {
   // Chinese teasers are fine on zh-CN; other locales show a teaser only when translated.
   const teaser = o.teaser ?? (lang === 'zh-TW' || lang === 'zh-CN' ? base.teaser : undefined);
   const merged = { ...base, ...loc, title: o.title || loc.title || base.title, teaser, bodyLang };
-  return lang === 'zh-TW' ? merged : localizeImages(merged, lang);
+  if (lang === 'zh-TW') return merged;
+  const out = localizeImages(merged, lang);
+  // Body is fully localized when no Chinese text is left outside the (swapped) images.
+  if (lang !== 'zh-CN' && hasLocalizedImages(base)) {
+    const text = [out.summary, out.html, ...(out.tabs ?? []).map((t) => t.html)].join(' ').replace(/<[^>]+>/g, '');
+    if (!/[\u4e00-\u9fff]/.test(text)) out.bodyLang = lang;
+  }
+  if (lang === 'zh-CN' && out.bodyLang === 'zh-TW' && hasLocalizedImages(base)) out.bodyLang = lang;
+  return out;
 }
 
 /** Swap legacy images for their localized renders (scripts/localize-images.py). */
