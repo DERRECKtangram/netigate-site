@@ -1,0 +1,832 @@
+[
+ {
+  "src": "/legacy/product-tab-html/326/C4D5427BCB6E47B79EC3FD7F5BDCAB91.jpeg",
+  "boxes": [
+   {
+    "box": [
+     74,
+     16,
+     300,
+     52
+    ],
+    "color": "#2e9e5b",
+    "size": 22,
+    "weight": "bold",
+    "align": "left",
+    "text": {
+     "zh-CN": "【购买端】",
+     "en": "[Buyers]",
+     "vi": "[Bên mua]",
+     "th": "[ผู้ซื้อ]",
+     "ja": "【購入側】"
+    }
+   },
+   {
+    "box": [
+     700,
+     18,
+     1060,
+     50
+    ],
+    "color": "#222222",
+    "size": 20,
+    "weight": "regular",
+    "align": "right",
+    "text": {
+     "zh-CN": "※ 以实际申请须知公告为准",
+     "en": "※ Official application notice prevails",
+     "vi": "※ Theo thông báo chính thức",
+     "th": "※ ยึด​ตาม​ประกาศ​ทาง​การ",
+     "ja": "※ 正式な申請要項が優先されます"
+    }
+   },
+   {
+    "box": [
+     76,
+     66,
+     200,
+     102
+    ],
+    "color": "#1a9b9b",
+    "size": 22,
+    "weight": "bold",
+    "align": "left",
+    "text": {
+     "zh-CN": "适用对象",
+     "en": "Eligible",
+     "vi": "Đối tượng",
+     "th": "ผู้มีสิทธิ์",
+     "ja": "対象"
+    }
+   },
+   {
+    "box": [
+     216,
+     64,
+     1040,
+     136
+    ],
+    "color": "#222222",
+    "size": 22,
+    "weight": "regular",
+    "align": "left",
+    "text": {
+     "zh-CN": "依法登记成立的中小型制造业者（实收资本额 1 亿元以下或经常雇用员工 200 人以下）",
+     "en": "Taiwan-registered small and medium manufacturers (paid-in capital under NT$100 million or fewer than 200 employees)",
+     "vi": "Doanh nghiệp sản xuất vừa và nhỏ đăng ký tại Đài Loan (vốn dưới 100 triệu TWD hoặc dưới 200 nhân viên)",
+     "th": "ผู้ผลิต​ขนาด​กลาง​และ​เล็ก​ที่​จด​ทะเบียน​ใน​ไต้หวัน (​ทุน​ต่ำ​กว่า 100 ​ล้าน TWD ​หรือ​พนักงาน​ไม่​เกิน 200 ​คน)",
+     "ja": "台湾で登記された中小製造業（資本金 1 億台湾ドル以下または従業員 200 人以下）"
+    }
+   },
+   {
+    "box": [
+     76,
+     138,
+     200,
+     172
+    ],
+    "color": "#1a9b9b",
+    "size": 22,
+    "weight": "bold",
+    "align": "left",
+    "text": {
+     "zh-CN": "服务内容",
+     "en": "Benefit",
+     "vi": "Quyền lợi",
+     "th": "สิทธิประโยชน์",
+     "ja": "内容"
+    }
+   },
+   {
+    "box": [
+     216,
+     136,
+     1040,
+     174
+    ],
+    "color": "#222222",
+    "size": 22,
+    "weight": "regular",
+    "align": "left",
+    "text": {
+     "zh-CN": "最高可用数字点数抵扣 5 成费用，上限 10 万点",
+     "en": "Digital points cover up to 50% of the cost, capped at 100,000 points",
+     "vi": "Điểm số bù tới 50% chi phí, tối đa 100.000 điểm",
+     "th": "ใช้​คะแนน​ดิจิทัล​ลด​ค่าใช้จ่าย​ได้​สูงสุด 50% ​ไม่​เกิน 100,000 ​คะแนน",
+     "ja": "デジタルポイントで費用の最大 5 割、上限 10 万ポイントまで充当"
+    }
+   },
+   {
+    "box": [
+     104,
+     218,
+     500,
+     266
+    ],
+    "color": "#222222",
+    "size": 28,
+    "weight": "bold",
+    "align": "left",
+    "text": {
+     "zh-CN": "申请点数 3 步骤",
+     "en": "3 steps to apply for points",
+     "vi": "3 bước xin điểm",
+     "th": "3 ขั้นตอนขอคะแนน",
+     "ja": "ポイント申請 3 ステップ"
+    }
+   },
+   {
+    "box": [
+     112,
+     282,
+     494,
+     320
+    ],
+    "color": "#ffffff",
+    "size": 22,
+    "weight": "bold",
+    "align": "center",
+    "text": {
+     "zh-CN": "填写基本资料，完成注册",
+     "en": "Fill in your details and register",
+     "vi": "Điền thông tin và đăng ký",
+     "th": "กรอก​ข้อมูล​และ​ลง​ทะเบียน",
+     "ja": "基本情報を入力して登録"
+    }
+   },
+   {
+    "box": [
+     112,
+     348,
+     494,
+     386
+    ],
+    "color": "#ffffff",
+    "size": 22,
+    "weight": "bold",
+    "align": "center",
+    "text": {
+     "zh-CN": "备妥应附文件",
+     "en": "Prepare the required documents",
+     "vi": "Chuẩn bị hồ sơ cần thiết",
+     "th": "เตรียม​เอกสาร​ที่​จำเป็น",
+     "ja": "必要書類を準備"
+    }
+   },
+   {
+    "box": [
+     112,
+     412,
+     494,
+     450
+    ],
+    "color": "#ffffff",
+    "size": 22,
+    "weight": "bold",
+    "align": "center",
+    "text": {
+     "zh-CN": "送审点数资格",
+     "en": "Submit for eligibility review",
+     "vi": "Nộp xét duyệt điều kiện",
+     "th": "ส่ง​ตรวจ​สอบ​สิทธิ์",
+     "ja": "ポイント資格の審査に提出"
+    }
+   },
+   {
+    "box": [
+     212,
+     508,
+     360,
+     542
+    ],
+    "color": "#f08a24",
+    "size": 22,
+    "weight": "bold",
+    "align": "left",
+    "text": {
+     "zh-CN": "【上架端】",
+     "en": "[Vendors]",
+     "vi": "[Bên bán]",
+     "th": "[ผู้ขาย]",
+     "ja": "【出品側】"
+    }
+   },
+   {
+    "box": [
+     516,
+     508,
+     700,
+     542
+    ],
+    "color": "#2e9e5b",
+    "size": 22,
+    "weight": "bold",
+    "align": "left",
+    "text": {
+     "zh-CN": "【购买端】",
+     "en": "[Buyers]",
+     "vi": "[Bên mua]",
+     "th": "[ผู้ซื้อ]",
+     "ja": "【購入側】"
+    }
+   },
+   {
+    "box": [
+     766,
+     508,
+     900,
+     542
+    ],
+    "color": "#f08a24",
+    "size": 20,
+    "weight": "bold",
+    "align": "left",
+    "text": {
+     "zh-CN": "【上架端】",
+     "en": "[Vendors]",
+     "vi": "[Bên bán]",
+     "th": "[ผู้ขาย]",
+     "ja": "【出品側】"
+    }
+   },
+   {
+    "box": [
+     902,
+     508,
+     1040,
+     542
+    ],
+    "color": "#2e9e5b",
+    "size": 20,
+    "weight": "bold",
+    "align": "left",
+    "text": {
+     "zh-CN": "【购买端】",
+     "en": "[Buyers]",
+     "vi": "[Bên mua]",
+     "th": "[ผู้ซื้อ]",
+     "ja": "【購入側】"
+    }
+   },
+   {
+    "box": [
+     78,
+     548,
+     204,
+     584
+    ],
+    "color": "#1a9b9b",
+    "size": 22,
+    "weight": "bold",
+    "align": "left",
+    "text": {
+     "zh-CN": "联络信息",
+     "en": "Contact",
+     "vi": "Liên hệ",
+     "th": "ติดต่อ",
+     "ja": "連絡先"
+    }
+   },
+   {
+    "box": [
+     216,
+     550,
+     470,
+     584
+    ],
+    "color": "#222222",
+    "size": 19,
+    "weight": "regular",
+    "align": "left",
+    "text": {
+     "zh-CN": "财团法人中国生产力中心",
+     "en": "China Productivity Center",
+     "vi": "Trung tâm Năng suất Trung Hoa",
+     "th": "ศูนย์เพิ่มผลผลิตจีน (CPC)",
+     "ja": "財団法人中国生産力センター"
+    }
+   },
+   {
+    "box": [
+     216,
+     588,
+     470,
+     620
+    ],
+    "color": "#222222",
+    "size": 19,
+    "weight": "regular",
+    "align": "left",
+    "text": {
+     "zh-CN": "寇组长",
+     "en": "Section Chief Kou",
+     "vi": "Trưởng nhóm Kou",
+     "th": "หัวหน้าแผนก Kou",
+     "ja": "寇組長"
+    }
+   },
+   {
+    "box": [
+     520,
+     550,
+     770,
+     584
+    ],
+    "color": "#222222",
+    "size": 19,
+    "weight": "regular",
+    "align": "left",
+    "text": {
+     "zh-CN": "财团法人中国生产力中心",
+     "en": "China Productivity Center",
+     "vi": "Trung tâm Năng suất Trung Hoa",
+     "th": "ศูนย์เพิ่มผลผลิตจีน (CPC)",
+     "ja": "財団法人中国生産力センター"
+    }
+   },
+   {
+    "box": [
+     520,
+     588,
+     770,
+     620
+    ],
+    "color": "#222222",
+    "size": 19,
+    "weight": "regular",
+    "align": "left",
+    "text": {
+     "zh-CN": "黄小姐",
+     "en": "Ms. Huang",
+     "vi": "Bà Huang",
+     "th": "คุณ Huang",
+     "ja": "黄様"
+    }
+   }
+  ]
+ },
+ {
+  "src": "/legacy/product-tab-html/326/A845408F670349839824493846A09376.jpeg",
+  "boxes": [
+   {
+    "box": [
+     240,
+     636,
+     880,
+     694
+    ],
+    "color": "#2a7fb8",
+    "size": 32,
+    "weight": "regular",
+    "align": "center",
+    "text": {
+     "zh-CN": "最高可获政府补助点数 10 万",
+     "en": "Up to 100,000 government subsidy points",
+     "vi": "Tối đa 100.000 điểm trợ cấp của chính phủ",
+     "th": "รับ​คะแนน​อุดหนุน​จาก​รัฐ​สูงสุด 100,000",
+     "ja": "政府補助ポイント最大 10 万"
+    }
+   },
+   {
+    "box": [
+     340,
+     718,
+     770,
+     760
+    ],
+    "color": "#1f4e79",
+    "size": 21,
+    "weight": "regular",
+    "align": "center",
+    "text": {
+     "zh-CN": "1 点 = 新台币 1 元　自付：补助额 = 1：1",
+     "en": "1 point = NT$1 · self-pay : subsidy = 1 : 1",
+     "vi": "1 điểm = 1 TWD · tự trả : trợ cấp = 1 : 1",
+     "th": "1 คะแนน = 1 TWD · จ่ายเอง : อุดหนุน = 1 : 1",
+     "ja": "1 ポイント = 1 台湾ドル　自己負担：補助 = 1：1"
+    }
+   }
+  ]
+ },
+ {
+  "src": "/legacy/product-tab-html/326/2C8FBD9B4DA2442888A1BB26ABE6E7D5.jpeg",
+  "boxes": [
+   {
+    "box": [
+     128,
+     300,
+     900,
+     356
+    ],
+    "color": "#1e8fd0",
+    "size": 36,
+    "weight": "bold",
+    "align": "left",
+    "text": {
+     "zh-CN": "什么是台湾云市集工业馆？",
+     "en": "What is Taiwan's Cloud Marketplace (Industrial)?",
+     "vi": "Chợ đám mây công nghiệp Đài Loan là gì?",
+     "th": "ตลาด​คลาวด์​อุตสาหกรรม​ไต้หวัน​คือ​อะไร?",
+     "ja": "台湾クラウドマーケット工業館とは？"
+    }
+   },
+   {
+    "box": [
+     128,
+     390,
+     850,
+     494
+    ],
+    "color": "#1e8fd0",
+    "size": 20,
+    "weight": "regular",
+    "align": "left",
+    "text": {
+     "zh-CN": "「云市集工业馆数字点数补助计划」是为鼓励中小型制造业采购及使用资讯服务厂商提供的云端解决方案，普及中小型制造业数字化程度，强化数字营运力与数字转型准备度而推行的补助计划。",
+     "en": "The Cloud Marketplace digital-points subsidy encourages SMB manufacturers to buy and use cloud solutions from IT providers, raising digitalisation, digital operations and readiness for transformation.",
+     "vi": "Chương trình trợ cấp điểm số khuyến khích doanh nghiệp sản xuất vừa và nhỏ dùng giải pháp đám mây, nâng cao mức độ số hóa và sẵn sàng chuyển đổi số.",
+     "th": "โครงการ​อุดหนุน​คะแนน​ดิจิทัล ​สนับสนุน​ผู้ผลิต SME ​ให้​ซื้อ​และ​ใช้​โซลูชัน​คลาวด์ ​เพิ่ม​ระดับ​ดิจิทัล​และ​ความ​พร้อม​ใน​การ​เปลี่ยน​ผ่าน",
+     "ja": "中小製造業によるクラウドソリューションの導入を促し、デジタル化とDX への備えを高めるための補助制度です。"
+    },
+    "valign": "top"
+   }
+  ]
+ },
+ {
+  "src": "/legacy/product-tab-html/326/EB685EBAF7524362A49FB02EE927DC00.jpeg",
+  "boxes": [
+   {
+    "box": [
+     132,
+     142,
+     700,
+     182
+    ],
+    "color": "#1e8bc8",
+    "size": 24,
+    "weight": "regular",
+    "align": "left",
+    "text": {
+     "zh-CN": "网联科技 × 云市集工业馆",
+     "en": "NETIGATE × Cloud Marketplace (Industrial)",
+     "vi": "NETIGATE × Chợ đám mây công nghiệp",
+     "th": "NETIGATE × ตลาดคลาวด์อุตสาหกรรม",
+     "ja": "網聯科技 × クラウドマーケット工業館"
+    }
+   },
+   {
+    "box": [
+     132,
+     212,
+     790,
+     270
+    ],
+    "color": "#1e8bc8",
+    "size": 36,
+    "weight": "bold",
+    "align": "left",
+    "text": {
+     "zh-CN": "电能需量及碳盘查管理解决方案",
+     "en": "Power Demand & Carbon Inventory Solution",
+     "vi": "Giải pháp nhu cầu điện & kiểm kê carbon",
+     "th": "โซลูชัน​ความ​ต้องการ​ไฟฟ้า​และ​บัญชี​คาร์บอน",
+     "ja": "電力デマンド・CO2 算定ソリューション"
+    }
+   },
+   {
+    "box": [
+     132,
+     288,
+     850,
+     744
+    ],
+    "color": "#1e8bc8",
+    "size": 19,
+    "weight": "regular",
+    "align": "left",
+    "text": {
+     "zh-CN": "采用全新 Azure 云平台，功能结合以下优势：\n1. 采用 NB-IoT 或 WiFi 通讯，免网络设定与布线成本，避免与内网对接的资安疑虑，完全独立的网络架构。\n2. 系统含电控箱保护硬件与美观配线，平台看板实时显示数值，搭配现场三色灯提醒用电状态，可选配现场需量预测看板有效控制需量。\n3. 采用完整 AIoT（人工智能与物联网）设备与架构（非 WEB base 架构）。\n4. 全中文化 APP 界面，非专业人员也可轻松上手。\n5. 系统低故障率、施工快速（免布建网络），客户导入容易。\n6. 定时校正时间，确保电力数据与台电需量一致。\n7. 可选配额外传感器（如温度、湿度），满足全面监控需求。",
+     "en": "Built on the new Azure cloud platform, combining these advantages:\n1. NB-IoT or Wi-Fi — no network setup or cabling, no intranet security risk; a fully independent network.\n2. Protected control cabinet with neat wiring, a live dashboard and an on-site three-colour light; optional demand-forecast display for effective demand control.\n3. Full AIoT (AI + IoT) devices and architecture (not web-based).\n4. Fully Chinese-language app — easy for non-specialists.\n5. Low failure rate and fast installation (no network to build).\n6. Scheduled time sync keeps data consistent with Taipower demand readings.\n7. Optional extra sensors (e.g. temperature, humidity) for complete monitoring.",
+     "vi": "Xây dựng trên nền tảng Azure mới, kết hợp các ưu điểm:\n1. NB-IoT hoặc Wi-Fi — không cần cài mạng, đi dây; mạng độc lập, an toàn.\n2. Tủ điều khiển bảo vệ, bảng hiển thị trực tiếp và đèn ba màu; tùy chọn bảng dự báo nhu cầu.\n3. Thiết bị và kiến trúc AIoT đầy đủ (không dựa trên web).\n4. Ứng dụng tiếng Trung, dễ dùng.\n5. Ít lỗi, lắp đặt nhanh.\n6. Đồng bộ thời gian, khớp số liệu Taipower.\n7. Tùy chọn thêm cảm biến (nhiệt độ, độ ẩm).",
+     "th": "สร้าง​บน​แพลตฟอร์ม Azure ​ใหม่ ​ด้วย​ข้อดี​ดังนี้:\n1. NB-IoT ​หรือ Wi-Fi ​ไม่​ต้อง​ตั้งค่า​เครือข่าย​หรือ​เดินสาย ​เครือข่าย​อิสระ​ปลอดภัย\n2. ตู้​ควบคุม​พร้อม​แดชบอร์ด​เรียลไทม์​และ​ไฟ​สาม​สี ​เลือก​เพิ่ม​จอ​พยากรณ์​ความ​ต้องการ​ได้\n3. อุปกรณ์​และ​สถาปัตยกรรม AIoT ​เต็ม​รูป​แบบ\n4. แอป​ภาษา​จีน ​ใช้​งาน​ง่าย\n5. ขัดข้อง​น้อย ​ติดตั้ง​เร็ว\n6. ซิงก์​เวลา​ตรง​กับ Taipower\n7. เพิ่ม​เซ็นเซอร์ (​อุณหภูมิ ​ความชื้น) ​ได้",
+     "ja": "新しい Azure クラウド上で、次の利点を兼ね備えています：\n1. NB-IoT または Wi-Fi 通信。ネットワーク設定・配線不要で社内網と分離、安心の独立構成。\n2. 保護付き制御盤ときれいな配線、リアルタイム表示のダッシュボード、現場の三色灯。デマンド予測表示も選択可。\n3. 完全な AIoT（AI＋IoT）機器・構成（Web ベースではない）。\n4. 中国語 UI のアプリで誰でも簡単に操作。\n5. 低故障率・迅速な施工（ネットワーク構築不要）。\n6. 定期的な時刻補正で台湾電力のデマンド値と一致。\n7. 温度・湿度など追加センサーも選択可能。"
+    },
+    "valign": "top"
+   }
+  ]
+ },
+ {
+  "src": "/legacy/product-tab-html/326/136F658D23014231A623AC0A10D90803.jpeg",
+  "boxes": [
+   {
+    "box": [
+     552,
+     80,
+     800,
+     116
+    ],
+    "color": "#1e8bc8",
+    "size": 22,
+    "weight": "regular",
+    "align": "left",
+    "text": {
+     "zh-CN": "系统画面图",
+     "en": "System screens",
+     "vi": "Màn hình hệ thống",
+     "th": "หน้าจอระบบ",
+     "ja": "システム画面"
+    }
+   }
+  ]
+ },
+ {
+  "src": "/legacy/product-tab-html/326/B6F30EA53A454BA5AB8AB7E41A0DF21F.jpeg",
+  "boxes": [
+   {
+    "box": [
+     68,
+     84,
+     300,
+     114
+    ],
+    "color": "#1e8bc8",
+    "size": 20,
+    "weight": "bold",
+    "align": "left",
+    "text": {
+     "zh-CN": "下单方式",
+     "en": "How to order",
+     "vi": "Cách đặt hàng",
+     "th": "วิธีสั่งซื้อ",
+     "ja": "ご注文方法"
+    }
+   },
+   {
+    "box": [
+     124,
+     152,
+     234,
+     194
+    ],
+    "color": "#1e8bc8",
+    "size": 19,
+    "weight": "regular",
+    "align": "center",
+    "text": {
+     "zh-CN": "进入网址",
+     "en": "Open the\nwebsite",
+     "vi": "Vào trang web",
+     "th": "เข้าเว็บไซต์",
+     "ja": "サイトへ\nアクセス"
+    }
+   },
+   {
+    "box": [
+     296,
+     268,
+     502,
+     314
+    ],
+    "color": "#1e8bc8",
+    "size": 19,
+    "weight": "regular",
+    "align": "center",
+    "text": {
+     "zh-CN": "点选制造业者注册",
+     "en": "Register as a\nmanufacturer",
+     "vi": "Đăng ký nhà\nsản xuất",
+     "th": "ลงทะเบียน\nผู้ผลิต",
+     "ja": "製造業者として登録"
+    }
+   },
+   {
+    "box": [
+     540,
+     274,
+     1000,
+     310
+    ],
+    "color": "#1e8bc8",
+    "size": 19,
+    "weight": "regular",
+    "align": "left",
+    "text": {
+     "zh-CN": "需使用工商凭证逐步注册",
+     "en": "Register step by step with a business certificate",
+     "vi": "Đăng ký từng bước bằng chứng thư doanh nghiệp",
+     "th": "ลง​ทะเบียน​ทีละ​ขั้น​ด้วย​ใบรับรอง​ธุรกิจ",
+     "ja": "商工認証で順を追って登録"
+    }
+   },
+   {
+    "box": [
+     126,
+     394,
+     294,
+     436
+    ],
+    "color": "#1e8bc8",
+    "size": 19,
+    "weight": "regular",
+    "align": "center",
+    "text": {
+     "zh-CN": "搜索网联科技",
+     "en": "Search for\nNETIGATE",
+     "vi": "Tìm NETIGATE",
+     "th": "ค้นหา NETIGATE",
+     "ja": "網聯科技を検索"
+    }
+   },
+   {
+    "box": [
+     326,
+     396,
+     1000,
+     432
+    ],
+    "color": "#1e8bc8",
+    "size": 19,
+    "weight": "regular",
+    "align": "left",
+    "text": {
+     "zh-CN": "点选 电能需量及碳盘查管理解决方案 2.0 方案",
+     "en": "Select “Power Demand & Carbon Inventory Solution 2.0”",
+     "vi": "Chọn “Giải pháp nhu cầu điện & kiểm kê carbon 2.0”",
+     "th": "เลือก “​โซลูชัน​ความ​ต้องการ​ไฟฟ้า​และ​บัญชี​คาร์บอน 2.0”",
+     "ja": "「電力デマンド・CO2 算定ソリューション 2.0」を選択"
+    }
+   },
+   {
+    "box": [
+     296,
+     514,
+     604,
+     562
+    ],
+    "color": "#1e8bc8",
+    "size": 19,
+    "weight": "regular",
+    "align": "center",
+    "text": {
+     "zh-CN": "进行线上下单、签约用印上传",
+     "en": "Order online, then sign,\nstamp and upload",
+     "vi": "Đặt hàng trực tuyến, ký,\nđóng dấu và tải lên",
+     "th": "สั่ง​ซื้อ​ออนไลน์ ​ลงนาม​ประทับ​ตรา​และ​อัปโหลด",
+     "ja": "オンライン注文・契約押印をアップロード"
+    }
+   },
+   {
+    "box": [
+     124,
+     642,
+     234,
+     684
+    ],
+    "color": "#1e8bc8",
+    "size": 19,
+    "weight": "regular",
+    "align": "center",
+    "text": {
+     "zh-CN": "进行付款",
+     "en": "Make\npayment",
+     "vi": "Thanh toán",
+     "th": "ชำระเงิน",
+     "ja": "お支払い"
+    }
+   },
+   {
+    "box": [
+     262,
+     624,
+     470,
+     686
+    ],
+    "color": "#1e8bc8",
+    "size": 19,
+    "weight": "regular",
+    "align": "left",
+    "text": {
+     "zh-CN": "说明：\n（假设总金额 40 万）",
+     "en": "Example:\n(total of NT$400,000)",
+     "vi": "Ví dụ:\n(tổng 400.000 TWD)",
+     "th": "ตัวอย่าง:\n(ยอดรวม 400,000 TWD)",
+     "ja": "例：\n（総額 40 万台湾ドルの場合）"
+    }
+   },
+   {
+    "box": [
+     498,
+     636,
+     590,
+     698
+    ],
+    "color": "#ffffff",
+    "size": 17,
+    "weight": "regular",
+    "align": "center",
+    "text": {
+     "zh-CN": "工业馆\n云市集",
+     "en": "Cloud\nMarket-\nplace",
+     "vi": "Chợ\nđám mây",
+     "th": "ตลาด\nคลาวด์",
+     "ja": "クラウド\nマーケット"
+    }
+   },
+   {
+    "box": [
+     716,
+     640,
+     812,
+     690
+    ],
+    "color": "#ffffff",
+    "size": 19,
+    "weight": "regular",
+    "align": "center",
+    "text": {
+     "zh-CN": "网联科技",
+     "en": "NETIGATE",
+     "vi": "NETIGATE",
+     "th": "NETIGATE",
+     "ja": "網聯科技"
+    }
+   },
+   {
+    "box": [
+     958,
+     640,
+     1060,
+     690
+    ],
+    "color": "#ffffff",
+    "size": 19,
+    "weight": "regular",
+    "align": "center",
+    "text": {
+     "zh-CN": "服务业者",
+     "en": "Service\nprovider",
+     "vi": "Nhà cung\ncấp",
+     "th": "ผู้ให้\nบริการ",
+     "ja": "サービス\n事業者"
+    }
+   },
+   {
+    "box": [
+     598,
+     666,
+     700,
+     716
+    ],
+    "color": "#888888",
+    "size": 14,
+    "weight": "regular",
+    "align": "left",
+    "text": {
+     "zh-CN": "扣缴凭单\n及款项",
+     "en": "Tax receipt\n& payment",
+     "vi": "Chứng từ\n& tiền",
+     "th": "ใบหัก ณ ที่จ่าย\nและเงิน",
+     "ja": "源泉徴収票\nと代金"
+    }
+   },
+   {
+    "box": [
+     852,
+     642,
+     940,
+     692
+    ],
+    "color": "#888888",
+    "size": 14,
+    "weight": "regular",
+    "align": "left",
+    "text": {
+     "zh-CN": "扣缴凭单\n发票",
+     "en": "Tax receipt\n/ invoice",
+     "vi": "Chứng từ\n/ hóa đơn",
+     "th": "ใบหัก ณ ที่จ่าย\n/ ใบแจ้งหนี้",
+     "ja": "源泉徴収票\n／請求書"
+    }
+   },
+   {
+    "box": [
+     862,
+     536,
+     930,
+     562
+    ],
+    "color": "#888888",
+    "size": 14,
+    "weight": "regular",
+    "align": "center",
+    "text": {
+     "zh-CN": "款项",
+     "en": "Payment",
+     "vi": "Tiền",
+     "th": "ชำระเงิน",
+     "ja": "代金"
+    }
+   }
+  ]
+ }
+]
