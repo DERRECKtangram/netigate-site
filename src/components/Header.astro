@@ -2,6 +2,7 @@
 import { useTranslations, localizePath } from '../i18n/ui';
 import { NAV } from '../i18n/routes.js';
 import LanguageSwitcher from './LanguageSwitcher.astro';
+import links from '../data/links.json';
 
 const { lang } = Astro.props;
 const t = useTranslations(lang);
@@ -26,6 +27,10 @@ const currentBase = Astro.url.pathname;
     </nav>
 
     <div class="site-header__right">
+      <a class="login" href={links.platformLogin} target="_blank" rel="noopener" title={t('nav.login')}>
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 4-6 8-6s8 2 8 6"/></svg>
+        <span>{t('nav.login')}</span>
+      </a>
       <LanguageSwitcher lang={lang} />
       <button class="burger" type="button" aria-label="Menu" data-burger>
         <span></span><span></span><span></span>
@@ -35,6 +40,10 @@ const currentBase = Astro.url.pathname;
 </header>
 
 <style>
+  .login { display:inline-flex; align-items:center; gap:6px; white-space:nowrap; padding: 8px 12px; border:1px solid var(--line); border-radius: 999px; font-size:.88rem; font-weight:600; color: var(--ink); }
+  .login:hover { color: var(--brand); border-color: var(--brand); }
+  @media (max-width: 1380px) and (min-width: 1201px) { .login span { display:none; } .login { padding: 8px; } }
+  @media (max-width: 520px) { .login span { display:none; } .login { padding: 8px; } }
   .site-header {
     position: sticky; top: 0; z-index: 50; background: rgba(255,255,255,.96);
     backdrop-filter: saturate(140%) blur(8px); border-bottom: 1px solid var(--line);
