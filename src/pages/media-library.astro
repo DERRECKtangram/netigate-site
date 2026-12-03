@@ -1,0 +1,73 @@
+---
+// Internal media library: every image under public/media and public/cases, with copyable URLs.
+// Not linked from the site, excluded from the sitemap and marked noindex.
+import fs from 'node:fs';
+import path from 'node:path';
+import BaseLayout from '../layouts/BaseLayout.astro';
+const SITE = 'https://neti-gate.com';
+const roots = ['media', 'cases'];
+const groups: { name: string; files: string[] }[] = [];
+const walk = (dir: string): string[] => fs.readdirSync(dir, { withFileTypes: true }).flatMap((e) =>
+  e.isDirectory() ? walk(path.join(dir, e.name)) : /\.(jpe?g|png|webp|gif|svg)$/i.test(e.name) ? [path.join(dir, e.name)] : []);
+for (const r of roots) {
+  const base = path.join(process.cwd(), 'public', r);
+  if (!fs.existsSync(base)) continue;
+  const byDir = new Map<string, string[]>();
+  for (const f of walk(base)) {
+    const rel = '/' + path.relative(path.join(process.cwd(), 'public'), f).split(path.sep).join('/');
+    const d = rel.slice(0, rel.lastIndexOf('/'));
+    byDir.set(d, [...(byDir.get(d) ?? []), rel]);
+  }
+  for (const [name, files] of [...byDir].sort()) groups.push({ name, files: files.sort() });
+}
+const total = groups.reduce((n, g) => n + g.files.length, 0);
+---
+<BaseLayout lang="zh-TW" title="圖庫 Media Library｜網聯科技" description="網聯科技網站圖庫" noindex>
+  <section class="page-hero page-hero--slim">
+    <div class="container">
+      <h1>圖庫 Media Library</h1>
+      <p>共 {total} 張圖片。點「複製網址」即可貼到任何地方使用；新增圖片請到 Pages CMS 後台上傳到 media 資料夾。</p>
+    </div>
+  </section>
+  <section class="section">
+    <div class="container">
+      {groups.map((g) => (
+        <div class="lib">
+          <h2>{g.name}/ <small>({g.files.length})</small></h2>
+          <div class="lib__grid">
+            {g.files.map((f) => (
+              <figure class="lib__item">
+                <a href={f} target="_blank" rel="noopener"><img src={f} alt={f} loading="lazy" /></a>
+                <figcaption>
+                  <span>{f.split('/').pop()}</span>
+                  <button type="button" data-copy={SITE + f}>複製網址</button>
+                </figcaption>
+              </figure>
+            ))}
+          </div>
+        </div>
+      ))}
+    </div>
+  </section>
+</BaseLayout>
+
+<script>
+  document.querySelectorAll<HTMLButtonElement>('[data-copy]').forEach((b) => b.addEventListener('click', async () => {
+    try { await navigator.clipboard.writeText(b.dataset.copy!); b.textContent = '已複製 ✓'; }
+    catch { prompt('網址', b.dataset.copy!); }
+    setTimeout(() => { b.textContent = '複製網址'; }, 1500);
+  }));
+</script>
+
+<style>
+  .page-hero--slim { padding: 48px 0 40px; }
+  .lib { margin-bottom: 40px; }
+  .lib h2 { font-size: 1.1rem; margin: 0 0 14px; font-family: ui-monospace, Menlo, Consolas, monospace; }
+  .lib h2 small { color: var(--ink-soft); font-weight: 400; }
+  .lib__grid { display:grid; grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); gap: 14px; }
+  .lib__item { margin:0; border:1px solid var(--line); border-radius: 10px; overflow:hidden; background:#fff; }
+  .lib__item img { width:100%; aspect-ratio: 4/3; object-fit: cover; background: var(--bg-soft); display:block; }
+  .lib__item figcaption { display:flex; align-items:center; justify-content:space-between; gap:8px; padding: 8px 10px; font-size: .78rem; }
+  .lib__item figcaption span { overflow:hidden; text-overflow:ellipsis; white-space:nowrap; color: var(--ink-soft); }
+  .lib__item button { flex-shrink:0; font: inherit; font-weight:600; border:1px solid var(--brand); color: var(--brand); background:#fff; border-radius: 6px; padding: 3px 8px; cursor:pointer; }
+</style>

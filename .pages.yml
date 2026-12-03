@@ -1,0 +1,40 @@
+# Pages CMS (https://app.pagescms.org) — website back office.
+# Sign in with GitHub, open DERRECKtangram/netigate-site, branch main.
+media:
+  - name: media
+    label: 圖庫 Media
+    input: public/media
+    output: /media
+    extensions: [jpg, jpeg, png, webp, gif, svg]
+    rename: safe
+  - name: cases
+    label: 案例圖片 Cases
+    input: public/cases
+    output: /cases
+    extensions: [jpg, jpeg, png, webp]
+    rename: safe
+
+content:
+  - name: social
+    label: 聯絡方式 Contact links
+    type: file
+    path: src/data/social.json
+    fields:
+      - name: whatsapp
+        label: WhatsApp
+        type: object
+        fields:
+          - { name: id, label: 顯示名稱, type: string }
+          - { name: url, label: 連結, type: string }
+      - name: line
+        label: LINE
+        type: object
+        fields:
+          - { name: id, label: LINE ID, type: string }
+          - { name: url, label: 連結, type: string }
+      - name: facebook
+        label: Facebook
+        type: object
+        fields:
+          - { name: id, label: 顯示名稱, type: string }
+          - { name: url, label: 連結, type: string }

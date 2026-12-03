@@ -5,9 +5,13 @@
       "year": "2026",
       "images": [
         "/cases/xuanxin-1.jpg",
+        "/media/photos/2026-taichung-ai-expo-talk-air-compressor.jpg",
+        "/media/slides/02-air-compressor-ai.jpg",
+        "/media/photos/xuanxin-site-demo-dashboard.jpg",
+        "/media/photos/install-compressor-room.jpg",
+        "/media/photos/2026-taichung-ai-expo-xuanxin-booth.jpg",
         "/cases/xuanxin-2.jpg",
         "/cases/xuanxin-3.jpg",
-        "/cases/xuanxin-4.jpg",
         "/cases/xuanxin-press.jpg"
       ],
       "related": [
@@ -35,6 +39,7 @@
           ],
           "results": [
             "於 2026 台中 AI 應用暨智慧製造展聯合展出 OT 與 IT 結合的落地成果。",
+            "2026/06/26 於台中舉辦「AI 智慧空壓機成果發表會」，超過 150 家企業報名參加。",
             "於潭雅神工業廠商協進會低碳轉型觀摩會，由網聯營運長黃士航發表空壓機 AI 助手。",
             "共同協辦經濟部產業發展署補助的「空壓機人工智慧 AI 實作人才培訓」課程；合作成果亦獲工商時報報導。"
           ]
@@ -58,6 +63,7 @@
           ],
           "results": [
             "在 2026 台中 AI 应用暨智能制造展联合展出 OT 与 IT 结合的落地成果。",
+            "2026/06/26 在台中举办“AI 智能空压机成果发布会”，超过 150 家企业报名参加。",
             "在潭雅神工业厂商协进会低碳转型观摩会上，由网联首席运营官黄士航发布空压机 AI 助手。",
             "共同协办经济部产业发展署补助的“空压机人工智能 AI 实作人才培训”课程；合作成果亦获工商时报报道。"
           ]
@@ -81,6 +87,7 @@
           ],
           "results": [
             "Jointly exhibited the OT/IT integration at the 2026 Taichung AI Application & Smart Manufacturing Show.",
+            "Held the AI Smart Air Compressor launch event in Taichung on 26 June 2026, with more than 150 companies registered.",
             "NETIGATE COO Derreck Huang presented the Air Compressor AI Assistant at the Tanyashen industrial association's low-carbon transformation showcase.",
             "Co-organized the government-funded \"Air Compressor AI Hands-on Training\" program; the partnership was also covered by the Commercial Times."
           ]
@@ -104,6 +111,7 @@
           ],
           "results": [
             "Cùng trưng bày thành quả tích hợp OT và IT tại Triển lãm Ứng dụng AI & Sản xuất thông minh Đài Trung 2026.",
+            "Tổ chức sự kiện ra mắt “Máy nén khí thông minh AI” tại Đài Trung ngày 26/06/2026, với hơn 150 doanh nghiệp đăng ký tham dự.",
             "COO NETIGATE Derreck Huang giới thiệu Trợ lý AI cho máy nén khí tại buổi tham quan chuyển đổi carbon thấp của hiệp hội doanh nghiệp Tanyashen.",
             "Đồng tổ chức khóa “Đào tạo thực hành AI cho máy nén khí” do chính phủ tài trợ; hợp tác cũng được báo Commercial Times đưa tin."
           ]
@@ -127,6 +135,7 @@
           ],
           "results": [
             "ร่วมจัดแสดงผลงานการผสาน OT และ IT ในงาน Taichung AI Application & Smart Manufacturing Show 2026",
+            "จัดงานเปิดตัวผลงาน “เครื่องอัดอากาศอัจฉริยะ AI” ที่ไถจงเมื่อวันที่ 26 มิถุนายน 2026 มีบริษัทลงทะเบียนเข้าร่วมกว่า 150 แห่ง",
             "Derreck Huang COO ของ NETIGATE นำเสนอผู้ช่วย AI สำหรับเครื่องอัดอากาศในงานดูงานการเปลี่ยนผ่านสู่คาร์บอนต่ำของสมาคมผู้ประกอบการ Tanyashen",
             "ร่วมจัดหลักสูตร “ฝึกปฏิบัติ AI สำหรับเครื่องอัดอากาศ” ที่ได้รับทุนจากภาครัฐ และความร่วมมือนี้ยังได้รับการรายงานโดย Commercial Times"
           ]
@@ -150,6 +159,7 @@
           ],
           "results": [
             "2026 台中 AI 応用・スマート製造展で OT と IT を融合した導入成果を共同展示。",
+            "2026 年 6 月 26 日に台中で「AI スマートエアコンプレッサー成果発表会」を開催し、150 社以上が参加登録。",
             "潭雅神工業協会の低炭素転換見学会で、網聯 COO の黄士航がエアコンプレッサー AI アシスタントを発表。",
             "政府補助による「エアコンプレッサー AI 実践人材育成」講座を共催。協業は工商時報でも報じられました。"
           ]
@@ -160,7 +170,9 @@
       "slug": "tiangang-gentrex",
       "year": "2026",
       "images": [
-        "/cases/tiangang-1.jpg"
+        "/media/slides/03-tiangang-shoe-machine-ai-service.jpg",
+        "/media/photos/tiangang-demo-event-lin-ding-hao.jpg",
+        "/media/photos/sme-showcase-parameter-ai-talk.jpg"
       ],
       "related": [
         "software/sai-ems",
@@ -169,123 +181,603 @@
       ],
       "i18n": {
         "zh-TW": {
-          "title": "天崗精機 × 網聯科技：GENTREX 智慧綠色低碳解決方案",
-          "customer": "天崗精機",
-          "industry": "精密機械・工具機",
-          "summary": "透過「AIoT 邊緣攝取 + GenAI 雲地智能」，將傳統機台轉型為「設備即服務（EaaS）」，涵蓋碳足跡、能耗預測與生成式 AI 對話助理。",
+          "title": "天崗精機 × 網聯科技：製鞋設備龍頭的全球 AI 售後服務平台",
+          "customer": "天崗精機（TIENKANG，國內製鞋設備龍頭）",
+          "industry": "製鞋設備・發泡射出成型機",
+          "summary": "以「設備聯網 × 參數 AI × 碳足跡追蹤」，協助天崗從設備銷售延伸到碳管理、參數 AI 與全球售後服務；GENTREX 多功能物理發泡射出成型機轉型為「設備即服務（EaaS）」。",
           "challenge": [
-            "機台製造商希望從賣設備延伸到提供持續性的智慧服務。",
-            "客戶需要製程碳足跡數據，但耗電與原料資料仰賴人工統計。",
-            "故障排除與巡檢高度依賴資深技師的經驗。"
+            "設備外銷後，工程師需頻繁跨國支援，海外維修成本高。",
+            "跨國時差與語言問題，遠端排查效率低。",
+            "缺乏即時數據與參數分析，問題排查週期長。",
+            "客戶需要製程碳足跡數據，但耗電與原料資料仰賴人工統計。"
           ],
           "solution": [
-            "EMS 碳足跡監控系統：自動計算耗電與原料，一鍵產出製程碳足跡報表。",
-            "AI 深度學習能耗預測：預測設備未來 1～72 小時的用電趨勢，主動節能避險。",
-            "生成式 AI 對話助理：導入工業級 Multi-Agent，機台化身 24 小時虛擬顧問，以對話進行故障排除與巡檢。"
+            "設備聯網監控：IoT 連接設備，遠端即時掌握運行狀態。",
+            "AI 參數調校：建立設備參數 AI 模型，提供最佳化建議與異常診斷。",
+            "碳足跡追蹤與管理：自動蒐集能耗數據、計算碳排放並產生管理報表。",
+            "生成式 AI 對話助理：導入工業級 Multi-Agent，機台化身 24 小時虛擬顧問。"
           ],
           "results": [
-            "於天崗精機示範觀摩會由網聯執行長林鼎皓發表研發成果。",
-            "讓傳統機台成為可持續提供價值的「設備即服務」。"
+            "客戶溝通次數由 5–7 次降至 1–2 次，減少約 70%。",
+            "問題處理時間由 7–10 天縮短至 1–2 天，減少約 80%。",
+            "減少工程師出差與停機損失，降低海外售後成本並提升客戶滿意度。",
+            "從一次性設備銷售延伸至長期服務與數據價值，建立設備服務新營收模式。",
+            "成果於經濟部產業升級創新平台輔導計畫示範觀摩會發表。"
           ]
         },
         "zh-CN": {
-          "title": "天岗精机 × 网联科技：GENTREX 智能绿色低碳解决方案",
-          "customer": "天岗精机",
-          "industry": "精密机械・机床",
-          "summary": "通过“AIoT 边缘采集 + GenAI 云边智能”，将传统机台转型为“设备即服务（EaaS）”，涵盖碳足迹、能耗预测与生成式 AI 对话助理。",
+          "title": "天岗精机 × 网联科技：制鞋设备龙头的全球 AI 售后服务平台",
+          "customer": "天岗精机（TIENKANG，台湾制鞋设备龙头）",
+          "industry": "制鞋设备・发泡注射成型机",
+          "summary": "以“设备联网 × 参数 AI × 碳足迹追踪”，协助天岗从设备销售延伸到碳管理、参数 AI 与全球售后服务；GENTREX 多功能物理发泡注射成型机转型为“设备即服务（EaaS）”。",
           "challenge": [
-            "机台制造商希望从销售设备延伸到提供持续性的智能服务。",
-            "客户需要制程碳足迹数据，但耗电与原料数据依赖人工统计。",
-            "故障排除与巡检高度依赖资深技师的经验。"
+            "设备出口后，工程师需频繁跨国支援，海外维修成本高。",
+            "跨国时差与语言问题，远程排查效率低。",
+            "缺乏实时数据与参数分析，问题排查周期长。",
+            "客户需要制程碳足迹数据，但耗电与原料数据依赖人工统计。"
           ],
           "solution": [
-            "EMS 碳足迹监控系统：自动计算耗电与原料，一键生成制程碳足迹报表。",
-            "AI 深度学习能耗预测：预测设备未来 1～72 小时的用电趋势，主动节能避险。",
-            "生成式 AI 对话助理：导入工业级 Multi-Agent，机台化身 24 小时虚拟顾问，通过对话进行故障排除与巡检。"
+            "设备联网监控：IoT 连接设备，远程实时掌握运行状态。",
+            "AI 参数调校：建立设备参数 AI 模型，提供优化建议与异常诊断。",
+            "碳足迹追踪与管理：自动采集能耗数据、计算碳排放并生成管理报表。",
+            "生成式 AI 对话助理：导入工业级 Multi-Agent，机台化身 24 小时虚拟顾问。"
           ],
           "results": [
-            "在天岗精机示范观摩会上由网联 CEO 林鼎皓发布研发成果。",
-            "让传统机台成为可持续创造价值的“设备即服务”。"
+            "客户沟通次数由 5–7 次降至 1–2 次，减少约 70%。",
+            "问题处理时间由 7–10 天缩短至 1–2 天，减少约 80%。",
+            "减少工程师出差与停机损失，降低海外售后成本并提升客户满意度。",
+            "从一次性设备销售延伸至长期服务与数据价值，建立设备服务新营收模式。",
+            "成果在经济部产业升级创新平台辅导计划示范观摩会上发布。"
           ]
         },
         "en": {
-          "title": "Tiangang Precision × NETIGATE: GENTREX Smart Green Low-Carbon Solution",
-          "customer": "Tiangang Precision Machinery",
-          "industry": "Precision machinery · Machine tools",
-          "summary": "\"AIoT edge capture + GenAI cloud-edge intelligence\" turns conventional machines into Equipment-as-a-Service (EaaS), covering carbon footprint, energy forecasting and a generative AI assistant.",
+          "title": "Tiangang Precision × NETIGATE: A Global AI After-Sales Platform for a Leading Shoe-Machine Maker",
+          "customer": "Tiangang Precision (TIENKANG), a leading Taiwanese shoe-machinery maker",
+          "industry": "Footwear machinery · Foam injection moulding",
+          "summary": "\"Connected equipment × parameter AI × carbon tracking\" extends Tiangang from selling machines to carbon management, parameter AI and global after-sales service, turning the GENTREX physical-foaming injection machine into Equipment-as-a-Service.",
           "challenge": [
-            "The machine builder wanted to move beyond selling equipment to delivering ongoing smart services.",
-            "Customers need process carbon-footprint data, but power and material usage were tallied by hand.",
-            "Troubleshooting and inspections relied heavily on senior technicians' experience."
+            "Exported machines required engineers to travel abroad frequently, making overseas service expensive.",
+            "Time-zone and language gaps made remote troubleshooting slow.",
+            "Without real-time data and parameter analysis, problems took a long time to resolve.",
+            "Customers need process carbon-footprint data, but power and material usage were tallied by hand."
           ],
           "solution": [
-            "EMS carbon-footprint monitoring: automatically calculates power and material usage and generates process carbon-footprint reports in one click.",
-            "AI deep-learning energy forecasting: predicts equipment power use 1–72 hours ahead for proactive savings.",
-            "Generative AI assistant: an industrial multi-agent system turns each machine into a 24/7 virtual consultant for troubleshooting and inspections by conversation."
+            "Connected monitoring: IoT links each machine for real-time remote status.",
+            "AI parameter tuning: an equipment parameter model gives optimisation advice and fault diagnosis.",
+            "Carbon tracking: energy data is collected automatically, emissions calculated and reports generated.",
+            "Generative AI assistant: an industrial multi-agent system acts as a 24/7 virtual consultant for every machine."
           ],
           "results": [
-            "Presented by NETIGATE CEO Lin Ding-Hao at Tiangang's demonstration event.",
-            "Conventional machines become Equipment-as-a-Service that keeps delivering value."
+            "Customer back-and-forth cut from 5–7 contacts to 1–2 (about 70% fewer).",
+            "Issue resolution time cut from 7–10 days to 1–2 days (about 80% faster).",
+            "Fewer engineer trips and less downtime, lowering overseas service cost and raising customer satisfaction.",
+            "A new service revenue model, extending one-off machine sales into long-term service and data value.",
+            "Results presented at the MOEA Industrial Upgrading Innovation Platform demonstration event."
           ]
         },
         "vi": {
-          "title": "Tiangang × NETIGATE: Giải pháp xanh, carbon thấp thông minh GENTREX",
-          "customer": "Tiangang Precision Machinery",
-          "industry": "Cơ khí chính xác · Máy công cụ",
-          "summary": "“Thu thập biên AIoT + trí tuệ đám mây–biên GenAI” biến máy truyền thống thành “Thiết bị như một dịch vụ (EaaS)”, bao gồm dấu chân carbon, dự báo năng lượng và trợ lý hội thoại AI tạo sinh.",
+          "title": "Tiangang × NETIGATE: Nền tảng hậu mãi AI toàn cầu cho nhà sản xuất máy giày hàng đầu",
+          "customer": "Tiangang Precision (TIENKANG), nhà sản xuất máy giày hàng đầu Đài Loan",
+          "industry": "Máy sản xuất giày · Ép phun tạo bọt",
+          "summary": "“Kết nối thiết bị × AI tham số × theo dõi dấu chân carbon” giúp Tiangang mở rộng từ bán máy sang quản lý carbon, AI tham số và dịch vụ hậu mãi toàn cầu; máy ép phun tạo bọt vật lý GENTREX trở thành “Thiết bị như một dịch vụ”.",
           "challenge": [
-            "Nhà sản xuất máy muốn mở rộng từ bán thiết bị sang cung cấp dịch vụ thông minh liên tục.",
-            "Khách hàng cần dữ liệu dấu chân carbon của quy trình, nhưng điện năng và nguyên liệu vẫn thống kê thủ công.",
-            "Xử lý sự cố và tuần tra phụ thuộc nhiều vào kinh nghiệm kỹ thuật viên lâu năm."
+            "Máy xuất khẩu khiến kỹ sư phải sang nước ngoài hỗ trợ thường xuyên, chi phí bảo trì ở nước ngoài cao.",
+            "Chênh lệch múi giờ và ngôn ngữ làm việc xử lý sự cố từ xa kém hiệu quả.",
+            "Thiếu dữ liệu thời gian thực và phân tích tham số nên xử lý sự cố kéo dài.",
+            "Khách hàng cần dữ liệu dấu chân carbon, nhưng điện năng và nguyên liệu vẫn thống kê thủ công."
           ],
           "solution": [
-            "Hệ thống EMS giám sát dấu chân carbon: tự động tính điện năng và nguyên liệu, xuất báo cáo dấu chân carbon quy trình chỉ với một cú nhấp.",
-            "Dự báo năng lượng bằng học sâu: dự đoán xu hướng dùng điện của thiết bị trong 1–72 giờ tới để chủ động tiết kiệm.",
-            "Trợ lý hội thoại AI tạo sinh: hệ thống Multi-Agent công nghiệp biến mỗi máy thành cố vấn ảo 24/7, xử lý sự cố và tuần tra bằng hội thoại."
+            "Giám sát kết nối: IoT kết nối thiết bị, nắm trạng thái từ xa theo thời gian thực.",
+            "Hiệu chỉnh tham số bằng AI: mô hình AI tham số đưa ra đề xuất tối ưu và chẩn đoán bất thường.",
+            "Theo dõi và quản lý dấu chân carbon: tự động thu thập năng lượng, tính phát thải và xuất báo cáo.",
+            "Trợ lý hội thoại AI tạo sinh: Multi-Agent công nghiệp biến máy thành cố vấn ảo 24/7."
           ],
           "results": [
-            "CEO NETIGATE Lin Ding-Hao trình bày thành quả tại buổi trình diễn của Tiangang.",
-            "Máy truyền thống trở thành “Thiết bị như một dịch vụ” tạo giá trị liên tục."
+            "Số lần trao đổi với khách hàng giảm từ 5–7 xuống 1–2 lần (giảm khoảng 70%).",
+            "Thời gian xử lý sự cố rút ngắn từ 7–10 ngày xuống 1–2 ngày (giảm khoảng 80%).",
+            "Giảm công tác nước ngoài và dừng máy, hạ chi phí hậu mãi và tăng sự hài lòng của khách hàng.",
+            "Mô hình doanh thu dịch vụ mới: từ bán máy một lần sang dịch vụ và giá trị dữ liệu dài hạn.",
+            "Thành quả được trình bày tại buổi trình diễn của chương trình Nền tảng đổi mới nâng cấp công nghiệp (Bộ Kinh tế)."
           ]
         },
         "th": {
-          "title": "Tiangang × NETIGATE: โซลูชันคาร์บอนต่ำอัจฉริยะ GENTREX",
-          "customer": "Tiangang Precision Machinery",
-          "industry": "เครื่องจักรกลความแม่นยำ · เครื่องมือกล",
-          "summary": "“การเก็บข้อมูลที่ Edge ด้วย AIoT + ปัญญาคลาวด์-เอดจ์ด้วย GenAI” เปลี่ยนเครื่องจักรดั้งเดิมให้เป็น “อุปกรณ์ในรูปแบบบริการ (EaaS)” ครอบคลุมคาร์บอนฟุตพรินต์ การพยากรณ์พลังงาน และผู้ช่วยสนทนา AI เชิงสร้างสรรค์",
+          "title": "Tiangang × NETIGATE: แพลตฟอร์มบริการหลังการขาย AI ระดับโลกของผู้นำเครื่องจักรผลิตรองเท้า",
+          "customer": "Tiangang Precision (TIENKANG) ผู้นำเครื่องจักรผลิตรองเท้าของไต้หวัน",
+          "industry": "เครื่องจักรผลิตรองเท้า · ฉีดขึ้นรูปโฟม",
+          "summary": "“เชื่อมต่อเครื่องจักร × AI ปรับพารามิเตอร์ × ติดตามคาร์บอนฟุตพรินต์” ช่วย Tiangang ต่อยอดจากการขายเครื่องสู่การจัดการคาร์บอน AI ปรับพารามิเตอร์ และบริการหลังการขายทั่วโลก เปลี่ยนเครื่องฉีดโฟม GENTREX เป็น “อุปกรณ์ในรูปแบบบริการ”",
           "challenge": [
-            "ผู้ผลิตเครื่องจักรต้องการต่อยอดจากการขายเครื่องสู่การให้บริการอัจฉริยะอย่างต่อเนื่อง",
-            "ลูกค้าต้องการข้อมูลคาร์บอนฟุตพรินต์ของกระบวนการผลิต แต่ข้อมูลไฟฟ้าและวัตถุดิบยังรวบรวมด้วยมือ",
-            "การแก้ไขปัญหาและการตรวจเครื่องพึ่งพาประสบการณ์ของช่างอาวุโสเป็นหลัก"
+            "เครื่องที่ส่งออกทำให้วิศวกรต้องเดินทางไปต่างประเทศบ่อย ค่าซ่อมบำรุงต่างประเทศสูง",
+            "ความต่างของเวลาและภาษาทำให้แก้ปัญหาระยะไกลได้ช้า",
+            "ขาดข้อมูลเรียลไทม์และการวิเคราะห์พารามิเตอร์ ทำให้แก้ปัญหานาน",
+            "ลูกค้าต้องการข้อมูลคาร์บอนฟุตพรินต์ แต่ข้อมูลไฟฟ้าและวัตถุดิบยังเก็บด้วยมือ"
           ],
           "solution": [
-            "ระบบ EMS ติดตามคาร์บอนฟุตพรินต์: คำนวณการใช้ไฟฟ้าและวัตถุดิบอัตโนมัติ และสร้างรายงานคาร์บอนฟุตพรินต์ได้ในคลิกเดียว",
-            "การพยากรณ์พลังงานด้วย Deep Learning: คาดการณ์การใช้ไฟฟ้าล่วงหน้า 1–72 ชั่วโมง เพื่อประหยัดพลังงานเชิงรุก",
-            "ผู้ช่วยสนทนา AI เชิงสร้างสรรค์: ระบบ Multi-Agent ระดับอุตสาหกรรมเปลี่ยนเครื่องจักรเป็นที่ปรึกษาเสมือน 24 ชั่วโมง แก้ปัญหาและตรวจเครื่องผ่านการสนทนา"
+            "ติดตามผ่านการเชื่อมต่อ: IoT เชื่อมเครื่องจักร ดูสถานะระยะไกลแบบเรียลไทม์",
+            "AI ปรับพารามิเตอร์: โมเดล AI ให้คำแนะนำการปรับให้เหมาะสมและวินิจฉัยความผิดปกติ",
+            "ติดตามและจัดการคาร์บอนฟุตพรินต์: เก็บข้อมูลพลังงาน คำนวณการปล่อย และสร้างรายงานอัตโนมัติ",
+            "ผู้ช่วยสนทนา AI เชิงสร้างสรรค์: Multi-Agent ระดับอุตสาหกรรมเป็นที่ปรึกษาเสมือน 24 ชั่วโมง"
           ],
           "results": [
-            "Lin Ding-Hao CEO ของ NETIGATE นำเสนอผลงานในงานสาธิตของ Tiangang",
-            "เครื่องจักรดั้งเดิมกลายเป็น “อุปกรณ์ในรูปแบบบริการ” ที่สร้างคุณค่าได้อย่างต่อเนื่อง"
+            "จำนวนครั้งที่ต้องติดต่อลูกค้าลดจาก 5–7 ครั้งเหลือ 1–2 ครั้ง (ลดราว 70%)",
+            "เวลาแก้ปัญหาลดจาก 7–10 วันเหลือ 1–2 วัน (ลดราว 80%)",
+            "ลดการเดินทางของวิศวกรและการหยุดเครื่อง ลดต้นทุนบริการต่างประเทศ เพิ่มความพึงพอใจลูกค้า",
+            "โมเดลรายได้บริการใหม่ จากการขายเครื่องครั้งเดียวสู่บริการและคุณค่าข้อมูลระยะยาว",
+            "นำเสนอผลงานในงานสาธิตของโครงการแพลตฟอร์มนวัตกรรมยกระดับอุตสาหกรรม กระทรวงเศรษฐการ"
           ]
         },
         "ja": {
-          "title": "天崗精機 × 網聯科技：GENTREX スマートグリーン低炭素ソリューション",
-          "customer": "天崗精機",
-          "industry": "精密機械・工作機械",
-          "summary": "「AIoT エッジ収集 + GenAI クラウド／エッジ知能」により、従来機を「Equipment as a Service（EaaS）」へ転換。カーボンフットプリント、エネルギー予測、生成 AI 対話アシスタントを提供します。",
+          "title": "天崗精機 × 網聯科技：製靴機械トップメーカーのグローバル AI アフターサービス基盤",
+          "customer": "天崗精機（TIENKANG、台湾の製靴機械トップメーカー）",
+          "industry": "製靴機械・発泡射出成形機",
+          "summary": "「設備の IoT 化 × パラメーター AI × カーボンフットプリント追跡」で、天崗精機を設備販売から炭素管理、パラメーター AI、グローバルなアフターサービスへと拡張。GENTREX 物理発泡射出成形機を「Equipment as a Service」に転換しました。",
           "challenge": [
-            "機械メーカーとして、設備販売から継続的なスマートサービスの提供へ広げたい。",
-            "顧客は工程のカーボンフットプリントを求めるが、電力・原材料データは手作業で集計していた。",
-            "故障対応や点検がベテラン技術者の経験に大きく依存していた。"
+            "輸出後の設備対応でエンジニアが頻繁に海外出張し、海外保守コストが高い。",
+            "時差と言語の壁により、リモートでの原因調査が非効率。",
+            "リアルタイムデータとパラメーター分析がなく、問題解決に時間がかかる。",
+            "顧客は工程の CO₂ データを求めるが、電力・原材料は手作業で集計していた。"
           ],
           "solution": [
-            "EMS カーボンフットプリント監視：電力と原材料を自動計算し、工程のカーボンフットプリント報告書をワンクリックで作成。",
-            "AI ディープラーニングによるエネルギー予測：設備の 1～72 時間先の電力使用を予測し、先回りで省エネ。",
-            "生成 AI 対話アシスタント：産業用マルチエージェントで機械が 24 時間対応のバーチャル顧問に。対話で故障対応や点検を実施。"
+            "設備 IoT 監視：設備を接続し、稼働状態をリモートでリアルタイム把握。",
+            "AI パラメーター調整：設備パラメーター AI モデルで最適化提案と異常診断。",
+            "カーボンフットプリント追跡・管理：エネルギーを自動収集し、排出量を算出して報告書を作成。",
+            "生成 AI 対話アシスタント：産業用マルチエージェントで機械が 24 時間対応のバーチャル顧問に。"
           ],
           "results": [
-            "天崗精機のデモ見学会で、網聯 CEO の林鼎皓が研究開発成果を発表。",
-            "従来機が価値を生み続ける「Equipment as a Service」へ。"
+            "顧客とのやり取りが 5～7 回から 1～2 回に（約 70% 削減）。",
+            "問題対応時間が 7～10 日から 1～2 日に（約 80% 短縮）。",
+            "出張と停止損失を減らし、海外アフターサービスコストを削減、顧客満足度が向上。",
+            "一度きりの設備販売から長期サービスとデータ価値へ、新たなサービス収益モデルを構築。",
+            "経済部「産業高度化イノベーションプラットフォーム」のデモ見学会で成果を発表。"
+          ]
+        }
+      }
+    },
+    {
+      "slug": "tpi-bearing-predictive-maintenance",
+      "year": "2026",
+      "images": [
+        "/media/slides/04-tpi-bearing-predictive-maintenance.jpg"
+      ],
+      "related": [
+        "hardware/tgm-cme0",
+        "hardware/tgm-cej0"
+      ],
+      "i18n": {
+        "zh-TW": {
+          "title": "TPI 軸承 × 網聯科技：旋轉設備預測維護解決方案",
+          "customer": "TPI 軸承（TPI BEARINGS）",
+          "industry": "軸承・旋轉設備",
+          "summary": "從軸承銷售延伸 AI 智慧維運服務：高頻振動感測、邊緣運算與 AI 剩餘壽命（RUL）預測，創造設備全生命週期價值。",
+          "challenge": [
+            "傳統方式難以即時掌握軸承早期異常，故障難以提前預警。",
+            "非預期停機影響產線運作，造成生產損失。",
+            "維護依賴人工經驗，診斷判斷不一致。",
+            "錯誤更換或過度維護，增加維修與備品成本。"
+          ],
+          "solution": [
+            "整合型高頻動態感測器精準擷取軸承振動訊號。",
+            "TGM-CME 邊緣運算裝置即時分析並萃取特徵。",
+            "獨家機率失效判斷技術，預測軸承剩餘壽命（RUL）。",
+            "視覺化健康看板，遠端不間斷監控管理。"
+          ],
+          "results": [
+            "導入後預期效益：停機事件減少 50% 以上、故障診斷時間縮短 70% 以上。",
+            "預期維護成本降低 20～30%、設備稼動率提升 10～20%。",
+            "從產品銷售延伸至智能診斷服務，建立「硬體＋軟體＋服務」的訂閱式營收模式。"
+          ]
+        },
+        "zh-CN": {
+          "title": "TPI 轴承 × 网联科技：旋转设备预测性维护解决方案",
+          "customer": "TPI 轴承（TPI BEARINGS）",
+          "industry": "轴承・旋转设备",
+          "summary": "从轴承销售延伸 AI 智能运维服务：高频振动传感、边缘计算与 AI 剩余寿命（RUL）预测，创造设备全生命周期价值。",
+          "challenge": [
+            "传统方式难以实时掌握轴承早期异常，故障难以提前预警。",
+            "非预期停机影响产线运行，造成生产损失。",
+            "维护依赖人工经验，诊断判断不一致。",
+            "错误更换或过度维护，增加维修与备件成本。"
+          ],
+          "solution": [
+            "集成式高频动态传感器精准采集轴承振动信号。",
+            "TGM-CME 边缘计算装置实时分析并提取特征。",
+            "独家概率失效判断技术，预测轴承剩余寿命（RUL）。",
+            "可视化健康看板，远程不间断监控管理。"
+          ],
+          "results": [
+            "导入后预期效益：停机事件减少 50% 以上、故障诊断时间缩短 70% 以上。",
+            "预期维护成本降低 20～30%、设备稼动率提升 10～20%。",
+            "从产品销售延伸至智能诊断服务，建立“硬件＋软件＋服务”的订阅式营收模式。"
+          ]
+        },
+        "en": {
+          "title": "TPI Bearings × NETIGATE: Predictive Maintenance for Rotating Equipment",
+          "customer": "TPI Bearings",
+          "industry": "Bearings · Rotating equipment",
+          "summary": "Extending bearing sales into AI maintenance services: high-frequency vibration sensing, edge computing and AI remaining-useful-life (RUL) prediction create value across the equipment life cycle.",
+          "challenge": [
+            "Early bearing faults are hard to see with traditional methods, so failures come without warning.",
+            "Unplanned stops disrupt production lines and cause losses.",
+            "Maintenance relies on individual experience, so diagnoses are inconsistent.",
+            "Wrong replacements or over-maintenance add repair and spare-part costs."
+          ],
+          "solution": [
+            "Integrated high-frequency dynamic sensors capture bearing vibration precisely.",
+            "The TGM-CME edge device analyses data and extracts features in real time.",
+            "Proprietary probabilistic failure assessment predicts bearing remaining useful life (RUL).",
+            "A visual health dashboard provides continuous remote monitoring."
+          ],
+          "results": [
+            "Expected benefits: over 50% fewer downtime events and over 70% faster fault diagnosis.",
+            "Expected 20–30% lower maintenance cost and 10–20% higher equipment utilisation.",
+            "From product sales to smart diagnostic services — a subscription model of hardware + software + service."
+          ]
+        },
+        "vi": {
+          "title": "TPI Bearings × NETIGATE: Giải pháp bảo trì dự đoán cho thiết bị quay",
+          "customer": "TPI Bearings",
+          "industry": "Vòng bi · Thiết bị quay",
+          "summary": "Mở rộng từ bán vòng bi sang dịch vụ vận hành bảo trì AI: cảm biến rung tần số cao, điện toán biên và dự đoán tuổi thọ còn lại (RUL) bằng AI, tạo giá trị suốt vòng đời thiết bị.",
+          "challenge": [
+            "Phương pháp truyền thống khó phát hiện sớm bất thường của vòng bi, khó cảnh báo trước sự cố.",
+            "Dừng máy ngoài dự kiến ảnh hưởng dây chuyền và gây thiệt hại sản xuất.",
+            "Bảo trì phụ thuộc kinh nghiệm cá nhân, chẩn đoán không đồng nhất.",
+            "Thay sai hoặc bảo trì quá mức làm tăng chi phí sửa chữa và phụ tùng."
+          ],
+          "solution": [
+            "Cảm biến động tần số cao tích hợp thu tín hiệu rung vòng bi chính xác.",
+            "Thiết bị biên TGM-CME phân tích và trích xuất đặc trưng theo thời gian thực.",
+            "Công nghệ đánh giá hỏng hóc theo xác suất độc quyền dự đoán tuổi thọ còn lại (RUL).",
+            "Bảng điều khiển sức khỏe trực quan, giám sát từ xa liên tục."
+          ],
+          "results": [
+            "Hiệu quả kỳ vọng: giảm hơn 50% sự cố dừng máy, rút ngắn hơn 70% thời gian chẩn đoán.",
+            "Kỳ vọng giảm 20–30% chi phí bảo trì và tăng 10–20% hiệu suất sử dụng thiết bị.",
+            "Từ bán sản phẩm sang dịch vụ chẩn đoán thông minh — mô hình thuê bao phần cứng + phần mềm + dịch vụ."
+          ]
+        },
+        "th": {
+          "title": "TPI Bearings × NETIGATE: โซลูชันบำรุงรักษาเชิงพยากรณ์สำหรับเครื่องจักรหมุน",
+          "customer": "TPI Bearings",
+          "industry": "ตลับลูกปืน · เครื่องจักรหมุน",
+          "summary": "ต่อยอดการขายตลับลูกปืนสู่บริการบำรุงรักษาด้วย AI: เซนเซอร์สั่นสะเทือนความถี่สูง Edge Computing และการพยากรณ์อายุใช้งานคงเหลือ (RUL) ด้วย AI สร้างคุณค่าตลอดวงจรชีวิตเครื่องจักร",
+          "challenge": [
+            "วิธีดั้งเดิมตรวจพบความผิดปกติระยะแรกของตลับลูกปืนได้ยาก จึงเตือนล่วงหน้าไม่ได้",
+            "การหยุดเครื่องโดยไม่คาดคิดกระทบสายการผลิตและสร้างความเสียหาย",
+            "การบำรุงรักษาพึ่งประสบการณ์บุคคล การวินิจฉัยไม่สม่ำเสมอ",
+            "การเปลี่ยนผิดหรือบำรุงรักษาเกินจำเป็นเพิ่มค่าซ่อมและอะไหล่"
+          ],
+          "solution": [
+            "เซนเซอร์ไดนามิกความถี่สูงแบบรวมเก็บสัญญาณสั่นของตลับลูกปืนอย่างแม่นยำ",
+            "อุปกรณ์ Edge TGM-CME วิเคราะห์และสกัดคุณลักษณะแบบเรียลไทม์",
+            "เทคโนโลยีประเมินความล้มเหลวเชิงความน่าจะเป็นเฉพาะ พยากรณ์อายุคงเหลือ (RUL)",
+            "แดชบอร์ดสุขภาพเครื่องแบบภาพ ติดตามระยะไกลต่อเนื่อง"
+          ],
+          "results": [
+            "ผลลัพธ์ที่คาดหวัง: เหตุหยุดเครื่องลดลงกว่า 50% และเวลาวินิจฉัยลดลงกว่า 70%",
+            "คาดว่าค่าบำรุงรักษาลดลง 20–30% และอัตราการใช้เครื่องเพิ่มขึ้น 10–20%",
+            "จากการขายสินค้าสู่บริการวินิจฉัยอัจฉริยะ — โมเดลสมาชิกแบบฮาร์ดแวร์ + ซอฟต์แวร์ + บริการ"
+          ]
+        },
+        "ja": {
+          "title": "TPI ベアリング × 網聯科技：回転設備の予知保全ソリューション",
+          "customer": "TPI ベアリング（TPI BEARINGS）",
+          "industry": "ベアリング・回転設備",
+          "summary": "ベアリング販売から AI 保守サービスへ。高周波振動センシング、エッジコンピューティング、AI による残存寿命（RUL）予測で、設備のライフサイクル全体に価値を提供します。",
+          "challenge": [
+            "従来の方法ではベアリングの初期異常を把握しにくく、故障を事前に予測できない。",
+            "予期せぬ停止が生産ラインに影響し、損失が発生する。",
+            "保全が個人の経験に依存し、診断がばらつく。",
+            "誤った交換や過剰保全で修理・予備品コストが増える。"
+          ],
+          "solution": [
+            "統合型高周波ダイナミックセンサーでベアリング振動を高精度に取得。",
+            "TGM-CME エッジデバイスでリアルタイムに解析・特徴抽出。",
+            "独自の確率的故障判定技術でベアリングの残存寿命（RUL）を予測。",
+            "可視化ヘルスダッシュボードでリモート常時監視。"
+          ],
+          "results": [
+            "導入後の期待効果：停止件数 50% 以上削減、故障診断時間 70% 以上短縮。",
+            "保全コスト 20～30% 削減、設備稼働率 10～20% 向上を見込む。",
+            "製品販売からスマート診断サービスへ。「ハード＋ソフト＋サービス」のサブスクリプション型収益モデル。"
+          ]
+        }
+      }
+    },
+    {
+      "slug": "shuanghe-hospital-ems",
+      "year": "2026",
+      "images": [
+        "/media/slides/06-shuanghe-hospital-ems.jpg"
+      ],
+      "related": [
+        "software/sai-ems",
+        "solutions/tgm-esg1"
+      ],
+      "i18n": {
+        "zh-TW": {
+          "title": "雙和醫院 EMS：把高耗能醫療設備變成可管理的能源資料流",
+          "customer": "雙和醫院",
+          "industry": "醫療院所・醫療設備",
+          "summary": "從 CT、MRI 到空調盤體，現場完成感測器扣接、能耗電控箱配置、4G 通訊回傳與 EMS 儀錶板／報表串接，讓院方看見設備用電、比較趨勢並形成管理依據。",
+          "challenge": [
+            "MRI 等醫療設備耗電高，每台 MRI 年排放約 50～104 噸 CO₂e（依美國研究報告與電力碳足跡估算）。",
+            "難以掌握實際耗能與碳排，異常不易發現。",
+            "碳管理缺乏數據依據。"
+          ],
+          "solution": [
+            "現場盤體評估（AEX1／AEAC1／ACPP PANEL）。",
+            "三相電壓與電流扣接感測安裝，搭配工研院無接觸式電錶。",
+            "能耗電控箱＋4G 路由器（TGM＋4G 轉 Wi-Fi）資料回傳。",
+            "EMS 儀錶板、分析與報表。"
+          ],
+          "results": [
+            "5 台設備完成監測：CT、MRI 空調、CT、MRI、AI MRI 與其空調。",
+            "2 棟醫學大樓覆蓋，建立 1 套 EMS 資料閉環（現場量測 → 通訊回傳 → 儀錶板與報表）。",
+            "設備用電透明化、異常更早被看見、報表資料可追溯，為後續節能與 ISO 50001 管理建立可靠基礎。"
+          ]
+        },
+        "zh-CN": {
+          "title": "双和医院 EMS：把高耗能医疗设备变成可管理的能源数据流",
+          "customer": "双和医院",
+          "industry": "医疗机构・医疗设备",
+          "summary": "从 CT、MRI 到空调配电柜，现场完成传感器接线、能耗电控箱配置、4G 通讯回传与 EMS 仪表板／报表对接，让院方看见设备用电、比较趋势并形成管理依据。",
+          "challenge": [
+            "MRI 等医疗设备耗电高，每台 MRI 年排放约 50～104 吨 CO₂e（依美国研究报告与电力碳足迹估算）。",
+            "难以掌握实际能耗与碳排放，异常不易发现。",
+            "碳管理缺乏数据依据。"
+          ],
+          "solution": [
+            "现场配电柜评估（AEX1／AEAC1／ACPP PANEL）。",
+            "三相电压与电流接线传感安装，搭配工研院非接触式电表。",
+            "能耗电控箱＋4G 路由器（TGM＋4G 转 Wi-Fi）数据回传。",
+            "EMS 仪表板、分析与报表。"
+          ],
+          "results": [
+            "5 台设备完成监测：CT、MRI 空调、CT、MRI、AI MRI 与其空调。",
+            "覆盖 2 栋医学大楼，建立 1 套 EMS 数据闭环（现场量测 → 通讯回传 → 仪表板与报表）。",
+            "设备用电透明化、异常更早被发现、报表数据可追溯，为后续节能与 ISO 50001 管理建立可靠基础。"
+          ]
+        },
+        "en": {
+          "title": "Shuang Ho Hospital EMS: Turning Energy-Hungry Medical Equipment into Manageable Energy Data",
+          "customer": "Shuang Ho Hospital",
+          "industry": "Healthcare · Medical equipment",
+          "summary": "From CT and MRI to HVAC panels, we installed clamp-on sensors, energy control boxes, 4G back-haul and EMS dashboards and reports, so the hospital can see equipment power use, compare trends and manage on solid data.",
+          "challenge": [
+            "Medical equipment such as MRI is power-hungry; each MRI emits roughly 50–104 t CO₂e a year (estimated from US research and grid emission factors).",
+            "Actual energy use and emissions were hard to see, and anomalies went unnoticed.",
+            "Carbon management lacked a data foundation."
+          ],
+          "solution": [
+            "On-site panel survey (AEX1 / AEAC1 / ACPP panels).",
+            "Three-phase voltage and clamp-on current sensing, with ITRI non-contact meters.",
+            "Energy control boxes plus 4G routers (TGM + 4G-to-Wi-Fi) for data back-haul.",
+            "EMS dashboards, analysis and reports."
+          ],
+          "results": [
+            "5 machines monitored: CT, MRI HVAC, CT, MRI, and an AI MRI with its HVAC.",
+            "2 medical buildings covered with one closed EMS data loop (measurement → back-haul → dashboards and reports).",
+            "Transparent equipment power use, earlier anomaly detection and traceable reports — a reliable base for energy saving and ISO 50001."
+          ]
+        },
+        "vi": {
+          "title": "Bệnh viện Shuang Ho: Biến thiết bị y tế tiêu thụ nhiều điện thành dòng dữ liệu năng lượng quản lý được",
+          "customer": "Bệnh viện Shuang Ho",
+          "industry": "Y tế · Thiết bị y tế",
+          "summary": "Từ CT, MRI đến tủ điện điều hòa, chúng tôi lắp cảm biến kẹp, hộp điều khiển năng lượng, truyền dữ liệu 4G và kết nối bảng điều khiển, báo cáo EMS, giúp bệnh viện thấy rõ điện năng thiết bị, so sánh xu hướng và quản lý dựa trên dữ liệu.",
+          "challenge": [
+            "Thiết bị y tế như MRI tiêu thụ điện lớn; mỗi máy MRI phát thải khoảng 50–104 tấn CO₂e/năm (ước tính theo nghiên cứu của Mỹ và hệ số phát thải lưới điện).",
+            "Khó nắm bắt điện năng và phát thải thực tế, bất thường khó phát hiện.",
+            "Quản lý carbon thiếu cơ sở dữ liệu."
+          ],
+          "solution": [
+            "Khảo sát tủ điện tại chỗ (AEX1 / AEAC1 / ACPP).",
+            "Lắp cảm biến điện áp ba pha và dòng điện dạng kẹp, kèm đồng hồ không tiếp xúc của ITRI.",
+            "Hộp điều khiển năng lượng + router 4G (TGM + 4G sang Wi-Fi) truyền dữ liệu.",
+            "Bảng điều khiển, phân tích và báo cáo EMS."
+          ],
+          "results": [
+            "Giám sát 5 thiết bị: CT, điều hòa MRI, CT, MRI, AI MRI và điều hòa đi kèm.",
+            "Phủ 2 tòa nhà y khoa, xây dựng 1 vòng dữ liệu EMS khép kín (đo tại chỗ → truyền dữ liệu → bảng điều khiển và báo cáo).",
+            "Điện năng thiết bị minh bạch, bất thường được phát hiện sớm, báo cáo truy xuất được — nền tảng tin cậy cho tiết kiệm năng lượng và ISO 50001."
+          ]
+        },
+        "th": {
+          "title": "โรงพยาบาล Shuang Ho: เปลี่ยนเครื่องมือแพทย์ที่ใช้ไฟสูงให้เป็นข้อมูลพลังงานที่บริหารได้",
+          "customer": "โรงพยาบาล Shuang Ho",
+          "industry": "สถานพยาบาล · เครื่องมือแพทย์",
+          "summary": "ตั้งแต่ CT, MRI ถึงตู้ไฟระบบปรับอากาศ เราติดตั้งเซนเซอร์แบบคล้อง กล่องควบคุมพลังงาน ส่งข้อมูลผ่าน 4G และเชื่อมแดชบอร์ด/รายงาน EMS ให้โรงพยาบาลเห็นการใช้ไฟของเครื่อง เปรียบเทียบแนวโน้ม และบริหารบนข้อมูลจริง",
+          "challenge": [
+            "เครื่องมือแพทย์อย่าง MRI ใช้ไฟสูง เครื่อง MRI หนึ่งเครื่องปล่อยราว 50–104 ตัน CO₂e ต่อปี (ประมาณจากงานวิจัยในสหรัฐฯ และค่าการปล่อยของไฟฟ้า)",
+            "ยากจะรู้การใช้พลังงานและการปล่อยคาร์บอนจริง ความผิดปกติตรวจพบยาก",
+            "การจัดการคาร์บอนขาดข้อมูลรองรับ"
+          ],
+          "solution": [
+            "สำรวจตู้ไฟหน้างาน (AEX1 / AEAC1 / ACPP)",
+            "ติดตั้งเซนเซอร์แรงดันสามเฟสและกระแสแบบคล้อง พร้อมมิเตอร์ไร้สัมผัสของ ITRI",
+            "กล่องควบคุมพลังงาน + เราเตอร์ 4G (TGM + 4G เป็น Wi-Fi) ส่งข้อมูล",
+            "แดชบอร์ด การวิเคราะห์ และรายงาน EMS"
+          ],
+          "results": [
+            "ติดตามเครื่องได้ 5 เครื่อง: CT, ระบบปรับอากาศ MRI, CT, MRI, AI MRI และระบบปรับอากาศ",
+            "ครอบคลุม 2 อาคารการแพทย์ สร้างวงจรข้อมูล EMS 1 ชุด (วัดหน้างาน → ส่งข้อมูล → แดชบอร์ดและรายงาน)",
+            "การใช้ไฟของเครื่องโปร่งใส เห็นความผิดปกติเร็วขึ้น รายงานตรวจย้อนได้ เป็นฐานที่เชื่อถือได้สำหรับการประหยัดพลังงานและ ISO 50001"
+          ]
+        },
+        "ja": {
+          "title": "雙和病院 EMS：エネルギー多消費の医療機器を「管理できるエネルギーデータ」に",
+          "customer": "雙和病院",
+          "industry": "医療機関・医療機器",
+          "summary": "CT・MRI から空調盤まで、クランプ式センサー、エネルギー制御ボックス、4G 通信、EMS ダッシュボード／レポート連携を現場で構築。病院が設備の電力使用を把握し、傾向を比較し、管理の根拠を持てるようにしました。",
+          "challenge": [
+            "MRI などの医療機器は電力消費が大きく、MRI 1 台あたり年間約 50～104 t-CO₂e（米国の研究と電力排出係数による試算）。",
+            "実際のエネルギー使用と排出量を把握しにくく、異常に気づきにくい。",
+            "炭素管理にデータの裏付けがない。"
+          ],
+          "solution": [
+            "現場の分電盤調査（AEX1／AEAC1／ACPP PANEL）。",
+            "三相電圧とクランプ式電流センサーの設置、工研院の非接触電力計を併用。",
+            "エネルギー制御ボックス＋4G ルーター（TGM＋4G→Wi-Fi）でデータ送信。",
+            "EMS ダッシュボード、分析、レポート。"
+          ],
+          "results": [
+            "5 台の設備を監視：CT、MRI 空調、CT、MRI、AI MRI とその空調。",
+            "医学棟 2 棟をカバーし、EMS データループ（現場計測 → 通信 → ダッシュボード・レポート）を 1 系統構築。",
+            "設備電力の見える化、異常の早期発見、追跡可能なレポートにより、省エネと ISO 50001 管理の確かな基盤に。"
+          ]
+        }
+      }
+    },
+    {
+      "slug": "fengyuan-heat-treatment",
+      "year": "2023",
+      "images": [
+        "/media/slides/05-heat-treatment-energy-case.jpg",
+        "/cases/fengyuan-1.jpg",
+        "/media/photos/sme-showcase-energy-advisor-talk.jpg",
+        "/media/photos/sme-showcase-heat-treatment-case.jpg"
+      ],
+      "related": [
+        "solutions/tgm-esg1",
+        "solutions/tangram-tcloud-solution"
+      ],
+      "i18n": {
+        "zh-TW": {
+          "title": "豐源熱處理：電能監控到碳排放管理，用電與碳排降低 15%",
+          "customer": "豐源熱處理廠",
+          "industry": "金屬熱處理",
+          "summary": "台中潭雅神地區的熱處理廠導入網聯電能碳排監控解決方案，成為可開放參觀的綠色工廠示範廠區。",
+          "challenge": [
+            "熱處理爐是高耗能製程，電費占營運成本相當比重。",
+            "供應鏈客戶要求提供碳排放數據，人工計算費時且難以查核。"
+          ],
+          "solution": [
+            "導入網聯電能需量及碳盤查解決方案，自動蒐集各設備用電。",
+            "依用電數據自動計算碳排放量，符合供應鏈揭露需求。",
+            "透過經濟部雲市集方案，以政府補助降低導入成本。",
+            "以 AI 預測石墨加熱器等耗材壽命，降低異常停機。"
+          ],
+          "results": [
+            "電力用量與碳排放量有效降低約 15%。",
+            "年省成本約新台幣 51 萬元、年減碳約 83 噸。",
+            "以 AI 預測石墨加熱器耗損並提供設備維護建議；EMS AI 能源顧問可直接以對話查詢各設備用電排名。",
+            "達到供應鏈碳排量自動計算的合規要求。",
+            "成為潭雅神地區可開放參觀的示範廠區。"
+          ]
+        },
+        "zh-CN": {
+          "title": "丰源热处理：从电能监控到碳排放管理，用电与碳排放降低 15%",
+          "customer": "丰源热处理厂",
+          "industry": "金属热处理",
+          "summary": "台中潭雅神地区的热处理厂导入网联电能碳排监控解决方案，成为可开放参观的绿色工厂示范厂区。",
+          "challenge": [
+            "热处理炉是高耗能制程，电费占运营成本相当比重。",
+            "供应链客户要求提供碳排放数据，人工计算费时且难以核查。"
+          ],
+          "solution": [
+            "导入网联电能需量及碳盘查解决方案，自动收集各设备用电。",
+            "根据用电数据自动计算碳排放量，满足供应链披露需求。",
+            "通过经济部云市集方案，以政府补助降低导入成本。",
+            "以 AI 预测石墨加热器等耗材寿命，减少异常停机。"
+          ],
+          "results": [
+            "电力用量与碳排放量有效降低约 15%。",
+            "年省成本约新台币 51 万元、年减碳约 83 吨。",
+            "以 AI 预测石墨加热器损耗并提供设备维护建议；EMS AI 能源顾问可直接通过对话查询各设备用电排名。",
+            "达到供应链碳排放量自动计算的合规要求。",
+            "成为潭雅神地区可开放参观的示范厂区。"
+          ]
+        },
+        "en": {
+          "title": "Fengyuan Heat Treatment: From Power Monitoring to Carbon Management, 15% Lower Energy and Emissions",
+          "customer": "Fengyuan Heat Treatment",
+          "industry": "Metal heat treatment",
+          "summary": "A heat-treatment plant in Taichung's Tanyashen area adopted NETIGATE's power and carbon monitoring solution and became a green-factory demonstration site open to visitors.",
+          "challenge": [
+            "Heat-treatment furnaces are energy-intensive, and electricity is a major share of operating cost.",
+            "Supply-chain customers require carbon-emission data, which was slow and hard to verify when calculated by hand."
+          ],
+          "solution": [
+            "Deployed NETIGATE's power demand and carbon inventory solution to collect each machine's power use automatically.",
+            "Carbon emissions are calculated automatically from power data to meet supply-chain disclosure needs.",
+            "Government subsidies through the MOEA cloud marketplace program lowered the adoption cost.",
+            "AI predicts the life of consumables such as graphite heaters to reduce unplanned stops."
+          ],
+          "results": [
+            "Power use and carbon emissions reduced by about 15%.",
+            "Saves about NT$510,000 a year and cuts about 83 tonnes of CO₂ a year.",
+            "AI predicts graphite-heater wear and suggests maintenance; the EMS AI energy advisor answers questions such as which machines used the most power today.",
+            "Meets supply-chain compliance requirements for automatic carbon calculation.",
+            "Now a demonstration site in the Tanyashen area open to visitors."
+          ]
+        },
+        "vi": {
+          "title": "Fengyuan Heat Treatment: Từ giám sát điện năng đến quản lý carbon, giảm 15% điện và phát thải",
+          "customer": "Fengyuan Heat Treatment",
+          "industry": "Nhiệt luyện kim loại",
+          "summary": "Nhà máy nhiệt luyện tại khu Tanyashen, Đài Trung triển khai giải pháp giám sát điện năng và carbon của NETIGATE, trở thành nhà máy xanh mẫu mở cửa cho tham quan.",
+          "challenge": [
+            "Lò nhiệt luyện tiêu thụ nhiều năng lượng, tiền điện chiếm tỷ trọng lớn trong chi phí vận hành.",
+            "Khách hàng trong chuỗi cung ứng yêu cầu dữ liệu phát thải carbon, tính thủ công tốn thời gian và khó kiểm chứng."
+          ],
+          "solution": [
+            "Triển khai giải pháp nhu cầu điện và kiểm kê carbon của NETIGATE, tự động thu thập điện năng từng thiết bị.",
+            "Tự động tính lượng phát thải carbon từ dữ liệu điện, đáp ứng yêu cầu công bố của chuỗi cung ứng.",
+            "Giảm chi phí triển khai nhờ trợ cấp chính phủ qua chương trình chợ đám mây của Bộ Kinh tế.",
+            "AI dự đoán tuổi thọ vật tư tiêu hao như bộ gia nhiệt graphite để giảm dừng máy bất thường."
+          ],
+          "results": [
+            "Giảm khoảng 15% lượng điện tiêu thụ và phát thải carbon.",
+            "Tiết kiệm khoảng 510.000 Đài tệ và giảm khoảng 83 tấn CO₂ mỗi năm.",
+            "AI dự đoán hao mòn bộ gia nhiệt graphite và đề xuất bảo trì; cố vấn năng lượng EMS AI trả lời trực tiếp các câu hỏi như thiết bị nào tiêu thụ điện nhiều nhất hôm nay.",
+            "Đáp ứng yêu cầu tuân thủ về tính toán carbon tự động của chuỗi cung ứng.",
+            "Trở thành nhà máy mẫu mở cửa cho tham quan tại khu Tanyashen."
+          ]
+        },
+        "th": {
+          "title": "Fengyuan Heat Treatment: จากการติดตามไฟฟ้าสู่การจัดการคาร์บอน ลดไฟฟ้าและการปล่อยคาร์บอน 15%",
+          "customer": "Fengyuan Heat Treatment",
+          "industry": "การอบชุบโลหะ",
+          "summary": "โรงงานอบชุบในพื้นที่ Tanyashen เมืองไถจง นำโซลูชันติดตามไฟฟ้าและคาร์บอนของ NETIGATE มาใช้ และกลายเป็นโรงงานสีเขียวต้นแบบที่เปิดให้เยี่ยมชม",
+          "challenge": [
+            "เตาอบชุบใช้พลังงานสูง ค่าไฟเป็นสัดส่วนสำคัญของต้นทุนการดำเนินงาน",
+            "ลูกค้าในซัพพลายเชนต้องการข้อมูลการปล่อยคาร์บอน ซึ่งการคำนวณด้วยมือใช้เวลานานและตรวจสอบยาก"
+          ],
+          "solution": [
+            "ติดตั้งโซลูชันความต้องการไฟฟ้าและการทำบัญชีคาร์บอนของ NETIGATE เก็บข้อมูลการใช้ไฟของแต่ละเครื่องอัตโนมัติ",
+            "คำนวณการปล่อยคาร์บอนจากข้อมูลไฟฟ้าโดยอัตโนมัติ ตอบโจทย์การเปิดเผยข้อมูลของซัพพลายเชน",
+            "ลดต้นทุนการติดตั้งด้วยเงินอุดหนุนภาครัฐผ่านโครงการ Cloud Marketplace ของกระทรวงเศรษฐการ",
+            "AI พยากรณ์อายุวัสดุสิ้นเปลือง เช่น ฮีตเตอร์กราไฟต์ เพื่อลดการหยุดเครื่องผิดปกติ"
+          ],
+          "results": [
+            "ลดการใช้ไฟฟ้าและการปล่อยคาร์บอนได้ประมาณ 15%",
+            "ประหยัดได้ราว 510,000 ดอลลาร์ไต้หวันต่อปี และลดคาร์บอนราว 83 ตันต่อปี",
+            "AI พยากรณ์การสึกหรอของฮีตเตอร์กราไฟต์และแนะนำการบำรุงรักษา ที่ปรึกษาพลังงาน EMS AI ตอบคำถามได้ทันที เช่น วันนี้เครื่องไหนใช้ไฟมากที่สุด",
+            "ผ่านข้อกำหนดของซัพพลายเชนด้านการคำนวณคาร์บอนอัตโนมัติ",
+            "เป็นโรงงานต้นแบบในพื้นที่ Tanyashen ที่เปิดให้เยี่ยมชม"
+          ]
+        },
+        "ja": {
+          "title": "豊源熱処理：電力監視から CO₂ 排出管理へ、電力と排出量を 15% 削減",
+          "customer": "豊源熱処理",
+          "industry": "金属熱処理",
+          "summary": "台中・潭雅神地区の熱処理工場が網聯の電力・CO₂ 排出監視ソリューションを導入し、見学可能なグリーン工場のモデル拠点となりました。",
+          "challenge": [
+            "熱処理炉はエネルギー多消費工程で、電気代が運営コストの大きな割合を占める。",
+            "サプライチェーンの顧客から CO₂ 排出データを求められるが、手計算では時間がかかり検証も難しい。"
+          ],
+          "solution": [
+            "網聯の電力デマンド・炭素棚卸ソリューションを導入し、各設備の電力を自動収集。",
+            "電力データから CO₂ 排出量を自動算出し、サプライチェーンの開示要件に対応。",
+            "経済部のクラウドマーケット施策による政府補助で導入コストを低減。",
+            "AI で黒鉛ヒーターなど消耗品の寿命を予測し、突発停止を削減。"
+          ],
+          "results": [
+            "電力使用量と CO₂ 排出量を約 15% 削減。",
+            "年間約 51 万台湾ドルのコスト削減、年間約 83 トンの CO₂ 削減。",
+            "AI が黒鉛ヒーターの消耗を予測して保全を提案。EMS AI エネルギー顧問に「今日いちばん電力を使った設備は？」と対話で質問できます。",
+            "サプライチェーンの CO₂ 自動算出に関するコンプライアンス要件を達成。",
+            "潭雅神地区で見学可能なモデル工場に。"
           ]
         }
       }
@@ -427,139 +919,6 @@
             "食材の鮮度を確保し、消費者が安心して購入可能に。",
             "エネルギー消費をより効果的に管理し、カーボンフットプリントを削減。",
             "網聯科技に招かれ、デジタル転換の歩みを共有。"
-          ]
-        }
-      }
-    },
-    {
-      "slug": "fengyuan-heat-treatment",
-      "year": "2023",
-      "images": [
-        "/cases/fengyuan-1.jpg"
-      ],
-      "related": [
-        "solutions/tgm-esg1",
-        "solutions/tangram-tcloud-solution"
-      ],
-      "i18n": {
-        "zh-TW": {
-          "title": "豐源熱處理：電能監控到碳排放管理，用電與碳排降低 15%",
-          "customer": "豐源熱處理廠",
-          "industry": "金屬熱處理",
-          "summary": "台中潭雅神地區的熱處理廠導入網聯電能碳排監控解決方案，成為可開放參觀的綠色工廠示範廠區。",
-          "challenge": [
-            "熱處理爐是高耗能製程，電費占營運成本相當比重。",
-            "供應鏈客戶要求提供碳排放數據，人工計算費時且難以查核。"
-          ],
-          "solution": [
-            "導入網聯電能需量及碳盤查解決方案，自動蒐集各設備用電。",
-            "依用電數據自動計算碳排放量，符合供應鏈揭露需求。",
-            "透過經濟部雲市集方案，以政府補助降低導入成本。"
-          ],
-          "results": [
-            "電力用量與碳排放量有效降低約 15%。",
-            "達到供應鏈碳排量自動計算的合規要求。",
-            "成為潭雅神地區可開放參觀的示範廠區。"
-          ]
-        },
-        "zh-CN": {
-          "title": "丰源热处理：从电能监控到碳排放管理，用电与碳排放降低 15%",
-          "customer": "丰源热处理厂",
-          "industry": "金属热处理",
-          "summary": "台中潭雅神地区的热处理厂导入网联电能碳排监控解决方案，成为可开放参观的绿色工厂示范厂区。",
-          "challenge": [
-            "热处理炉是高耗能制程，电费占运营成本相当比重。",
-            "供应链客户要求提供碳排放数据，人工计算费时且难以核查。"
-          ],
-          "solution": [
-            "导入网联电能需量及碳盘查解决方案，自动收集各设备用电。",
-            "根据用电数据自动计算碳排放量，满足供应链披露需求。",
-            "通过经济部云市集方案，以政府补助降低导入成本。"
-          ],
-          "results": [
-            "电力用量与碳排放量有效降低约 15%。",
-            "达到供应链碳排放量自动计算的合规要求。",
-            "成为潭雅神地区可开放参观的示范厂区。"
-          ]
-        },
-        "en": {
-          "title": "Fengyuan Heat Treatment: From Power Monitoring to Carbon Management, 15% Lower Energy and Emissions",
-          "customer": "Fengyuan Heat Treatment",
-          "industry": "Metal heat treatment",
-          "summary": "A heat-treatment plant in Taichung's Tanyashen area adopted NETIGATE's power and carbon monitoring solution and became a green-factory demonstration site open to visitors.",
-          "challenge": [
-            "Heat-treatment furnaces are energy-intensive, and electricity is a major share of operating cost.",
-            "Supply-chain customers require carbon-emission data, which was slow and hard to verify when calculated by hand."
-          ],
-          "solution": [
-            "Deployed NETIGATE's power demand and carbon inventory solution to collect each machine's power use automatically.",
-            "Carbon emissions are calculated automatically from power data to meet supply-chain disclosure needs.",
-            "Government subsidies through the MOEA cloud marketplace program lowered the adoption cost."
-          ],
-          "results": [
-            "Power use and carbon emissions reduced by about 15%.",
-            "Meets supply-chain compliance requirements for automatic carbon calculation.",
-            "Now a demonstration site in the Tanyashen area open to visitors."
-          ]
-        },
-        "vi": {
-          "title": "Fengyuan Heat Treatment: Từ giám sát điện năng đến quản lý carbon, giảm 15% điện và phát thải",
-          "customer": "Fengyuan Heat Treatment",
-          "industry": "Nhiệt luyện kim loại",
-          "summary": "Nhà máy nhiệt luyện tại khu Tanyashen, Đài Trung triển khai giải pháp giám sát điện năng và carbon của NETIGATE, trở thành nhà máy xanh mẫu mở cửa cho tham quan.",
-          "challenge": [
-            "Lò nhiệt luyện tiêu thụ nhiều năng lượng, tiền điện chiếm tỷ trọng lớn trong chi phí vận hành.",
-            "Khách hàng trong chuỗi cung ứng yêu cầu dữ liệu phát thải carbon, tính thủ công tốn thời gian và khó kiểm chứng."
-          ],
-          "solution": [
-            "Triển khai giải pháp nhu cầu điện và kiểm kê carbon của NETIGATE, tự động thu thập điện năng từng thiết bị.",
-            "Tự động tính lượng phát thải carbon từ dữ liệu điện, đáp ứng yêu cầu công bố của chuỗi cung ứng.",
-            "Giảm chi phí triển khai nhờ trợ cấp chính phủ qua chương trình chợ đám mây của Bộ Kinh tế."
-          ],
-          "results": [
-            "Giảm khoảng 15% lượng điện tiêu thụ và phát thải carbon.",
-            "Đáp ứng yêu cầu tuân thủ về tính toán carbon tự động của chuỗi cung ứng.",
-            "Trở thành nhà máy mẫu mở cửa cho tham quan tại khu Tanyashen."
-          ]
-        },
-        "th": {
-          "title": "Fengyuan Heat Treatment: จากการติดตามไฟฟ้าสู่การจัดการคาร์บอน ลดไฟฟ้าและการปล่อยคาร์บอน 15%",
-          "customer": "Fengyuan Heat Treatment",
-          "industry": "การอบชุบโลหะ",
-          "summary": "โรงงานอบชุบในพื้นที่ Tanyashen เมืองไถจง นำโซลูชันติดตามไฟฟ้าและคาร์บอนของ NETIGATE มาใช้ และกลายเป็นโรงงานสีเขียวต้นแบบที่เปิดให้เยี่ยมชม",
-          "challenge": [
-            "เตาอบชุบใช้พลังงานสูง ค่าไฟเป็นสัดส่วนสำคัญของต้นทุนการดำเนินงาน",
-            "ลูกค้าในซัพพลายเชนต้องการข้อมูลการปล่อยคาร์บอน ซึ่งการคำนวณด้วยมือใช้เวลานานและตรวจสอบยาก"
-          ],
-          "solution": [
-            "ติดตั้งโซลูชันความต้องการไฟฟ้าและการทำบัญชีคาร์บอนของ NETIGATE เก็บข้อมูลการใช้ไฟของแต่ละเครื่องอัตโนมัติ",
-            "คำนวณการปล่อยคาร์บอนจากข้อมูลไฟฟ้าโดยอัตโนมัติ ตอบโจทย์การเปิดเผยข้อมูลของซัพพลายเชน",
-            "ลดต้นทุนการติดตั้งด้วยเงินอุดหนุนภาครัฐผ่านโครงการ Cloud Marketplace ของกระทรวงเศรษฐการ"
-          ],
-          "results": [
-            "ลดการใช้ไฟฟ้าและการปล่อยคาร์บอนได้ประมาณ 15%",
-            "ผ่านข้อกำหนดของซัพพลายเชนด้านการคำนวณคาร์บอนอัตโนมัติ",
-            "เป็นโรงงานต้นแบบในพื้นที่ Tanyashen ที่เปิดให้เยี่ยมชม"
-          ]
-        },
-        "ja": {
-          "title": "豊源熱処理：電力監視から CO₂ 排出管理へ、電力と排出量を 15% 削減",
-          "customer": "豊源熱処理",
-          "industry": "金属熱処理",
-          "summary": "台中・潭雅神地区の熱処理工場が網聯の電力・CO₂ 排出監視ソリューションを導入し、見学可能なグリーン工場のモデル拠点となりました。",
-          "challenge": [
-            "熱処理炉はエネルギー多消費工程で、電気代が運営コストの大きな割合を占める。",
-            "サプライチェーンの顧客から CO₂ 排出データを求められるが、手計算では時間がかかり検証も難しい。"
-          ],
-          "solution": [
-            "網聯の電力デマンド・炭素棚卸ソリューションを導入し、各設備の電力を自動収集。",
-            "電力データから CO₂ 排出量を自動算出し、サプライチェーンの開示要件に対応。",
-            "経済部のクラウドマーケット施策による政府補助で導入コストを低減。"
-          ],
-          "results": [
-            "電力使用量と CO₂ 排出量を約 15% 削減。",
-            "サプライチェーンの CO₂ 自動算出に関するコンプライアンス要件を達成。",
-            "潭雅神地区で見学可能なモデル工場に。"
           ]
         }
       }
@@ -1087,7 +1446,37 @@
   "milestones": [
     {
       "date": "2026-06",
-      "image": "/cases/ms-computex2026.jpg",
+      "image": "/media/slides/11-ai-air-compressor-launch-2026-06-26.jpg",
+      "i18n": {
+        "zh-TW": {
+          "title": "2026/06/26｜AI 智慧空壓機成果發表會（台中）",
+          "text": "與宣鑫企業共同發表「打造空壓機 AI 靈魂」成果，產業交流與 AI 空壓機應用展示，超過 150 家企業報名參加。"
+        },
+        "zh-CN": {
+          "title": "2026/06/26｜AI 智能空压机成果发布会（台中）",
+          "text": "与宣鑫企业共同发布“打造空压机 AI 灵魂”成果，进行产业交流与 AI 空压机应用展示，超过 150 家企业报名参加。"
+        },
+        "en": {
+          "title": "26 Jun 2026 | AI Smart Air Compressor Launch (Taichung)",
+          "text": "Presented \"Giving Air Compressors an AI Soul\" with Xuan Xin, with industry exchange and live AI compressor demos — more than 150 companies registered."
+        },
+        "vi": {
+          "title": "26/06/2026 | Ra mắt máy nén khí thông minh AI (Đài Trung)",
+          "text": "Cùng Xuan Xin công bố thành quả “Trao linh hồn AI cho máy nén khí”, giao lưu ngành và trình diễn ứng dụng — hơn 150 doanh nghiệp đăng ký."
+        },
+        "th": {
+          "title": "26 มิ.ย. 2026 | งานเปิดตัวเครื่องอัดอากาศอัจฉริยะ AI (ไถจง)",
+          "text": "ร่วมกับ Xuan Xin นำเสนอผลงาน “เติมจิตวิญญาณ AI ให้เครื่องอัดอากาศ” พร้อมการแลกเปลี่ยนและสาธิต มีบริษัทลงทะเบียนกว่า 150 แห่ง"
+        },
+        "ja": {
+          "title": "2026/06/26｜AI スマートエアコンプレッサー成果発表会（台中）",
+          "text": "宣鑫企業と共に「エアコンプレッサーに AI の魂を」の成果を発表。業界交流と AI 応用デモに 150 社以上が参加登録しました。"
+        }
+      }
+    },
+    {
+      "date": "2026-06",
+      "image": "/media/photos/computex-2026-booth-visitors.jpg",
       "i18n": {
         "zh-TW": {
           "title": "COMPUTEX 2026｜智慧載具創業加速器 Demo Day",
