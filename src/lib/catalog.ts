@@ -12,6 +12,7 @@
 // ---------------------------------------------------------------------------
 import catalog from '../data/catalog.json';
 import imageL10n from '../data/image-l10n.json';
+import tabNames from '../data/tab-names.json';
 import zhCN from '../data/catalog-i18n/zh-CN.json';
 import en from '../data/catalog-i18n/en.json';
 import vi from '../data/catalog-i18n/vi.json';
@@ -77,7 +78,7 @@ function localizeImages(it: Item, lang: string): Item {
     ...it,
     summary: swap(it.summary, lang),
     html: swap(it.html, lang),
-    tabs: it.tabs?.map((t) => ({ ...t, html: swap(t.html, lang)! })),
+    tabs: it.tabs?.map((t) => ({ ...t, name: (tabNames as any)[lang]?.[t.name] ?? t.name, html: swap(t.html, lang)! })),
     images: it.images?.map((src) => IMG[src]?.[lang] ?? src),
     thumb: it.thumb ? (IMG[it.thumb]?.[lang] ?? it.thumb) : it.thumb,
   };
