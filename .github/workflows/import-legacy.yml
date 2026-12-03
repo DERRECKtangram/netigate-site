@@ -4,10 +4,14 @@ on:
   workflow_dispatch:
   push:
     branches: [main]
-    paths: [scripts/import-legacy.mjs, .github/workflows/import-legacy.yml]
+    paths: [scripts/import-legacy.mjs, scripts/build-catalog.mjs, scripts/mirror-assets.mjs, .github/workflows/import-legacy.yml]
 
 permissions:
   contents: write
+
+concurrency:
+  group: import-legacy
+  cancel-in-progress: true
 
 jobs:
   import:
@@ -23,12 +27,14 @@ jobs:
           ln -s /tmp/ld/node_modules "$GITHUB_WORKSPACE/node_modules"
       - run: node scripts/import-legacy.mjs
       - run: node scripts/build-catalog.mjs
+      - run: node scripts/mirror-assets.mjs
       - name: Commit result
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           rm -f node_modules
-          git add src/data/legacy-raw.json src/data/catalog.json
+          git add src/data/legacy-raw.json src/data/catalog.json public/legacy
           git diff --cached --quiet && exit 0
           git commit -m "chore: import legacy netigate.com content"
+          git pull --rebase origin main
           git push
