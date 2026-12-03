@@ -1,0 +1,43 @@
+---
+import { useTranslations, localizePath } from '../i18n/ui';
+import { getPromo } from '../lib/promos';
+const { lang, soft = false } = Astro.props;
+const t = useTranslations(lang);
+const items = [
+  { route: '/air-compressor-ai', p: getPromo('compressor-ai', lang), img: '/media/videos/compressor-ai-voice-start-stop.jpg' },
+  { route: '/ai-workforce', p: getPromo('ai-workforce', lang), img: null },
+];
+---
+<section class={`section ${soft ? 'section--soft' : ''}`}>
+  <div class="container">
+    <p class="eyebrow">NEW</p>
+    <h2 class="section-title">{t('home.newTitle')}</h2>
+    <p class="section-intro">{t('home.newText')}</p>
+    <div class="np">
+      {items.map(({ route, p, img }) => (
+        <a class="np__card" href={localizePath(route, lang)}>
+          {img ? <img src={img} alt={p.title} loading="lazy" /> : <span class="np__art" aria-hidden="true">🤖</span>}
+          <div>
+            <p class="np__eyebrow">{p.eyebrow}</p>
+            <h3>{p.title}</h3>
+            <p>{p.lead}</p>
+            <span class="np__more">{t('home.newMore')} →</span>
+          </div>
+        </a>
+      ))}
+    </div>
+  </div>
+</section>
+<style>
+  .np { display:grid; grid-template-columns: 1fr 1fr; gap: 22px; margin-top: 24px; }
+  .np__card { display:grid; grid-template-columns: 130px 1fr; gap: 20px; padding: 20px; border:1px solid var(--line); border-radius: var(--radius); background:#fff; transition: border-color .15s, transform .15s; }
+  .np__card:hover { border-color: var(--brand); transform: translateY(-2px); }
+  .np__card img, .np__art { width: 130px; aspect-ratio: 9/14; object-fit: cover; border-radius: 12px; background: linear-gradient(135deg,#123a52,#0083ab); display:grid; place-items:center; font-size: 3rem; }
+  .np__eyebrow { color: var(--brand); font-weight: 700; font-size: .85rem; margin: 0 0 6px; }
+  .np__card h3 { margin: 0 0 8px; font-size: 1.12rem; line-height: 1.4; }
+  .np__card p { margin: 0; color: var(--ink-soft); font-size: .93rem; display:-webkit-box; -webkit-line-clamp: 4; -webkit-box-orient: vertical; overflow:hidden; }
+  .np__card .np__eyebrow { color: var(--brand); -webkit-line-clamp: 1; }
+  .np__more { display:inline-block; margin-top: 10px; color: var(--brand); font-weight: 700; font-size: .92rem; }
+  @media (max-width: 900px){ .np { grid-template-columns: 1fr; } }
+  @media (max-width: 480px){ .np__card { grid-template-columns: 1fr; } .np__card img, .np__art { width: 100%; aspect-ratio: 16/9; } }
+</style>

@@ -1,0 +1,1557 @@
+{
+ "compressor-ai": {
+  "image": "/media/videos/compressor-ai-voice-start-stop.jpg",
+  "videos": [
+   "compressor-ai-voice-start-stop",
+   "compressor-ai-multilingual-query"
+  ],
+  "cta2": "/cases/xuanxin-air-compressor",
+  "related": [
+   "hardware/tgm-cme0",
+   "software/sai-a-ai-agent",
+   "software/sai-ems"
+  ],
+  "i18n": {
+   "zh-TW": {
+    "metaTitle": "空壓機 AI 遠端遙控｜用說的就能開關機、查狀態｜網聯科技 TANGRAM",
+    "metaDesc": "網聯科技空壓機 AI 遠端遙控：在手機上對 AI 助理說一句話，就能遠端啟停空壓機、即時查詢壓力、溫度、電流與耗材使用時數，中英文都聽得懂。",
+    "eyebrow": "最新產品 ・ 空壓機 AI 助手",
+    "title": "空壓機 AI 遠端遙控：用說的，就能控制空壓機",
+    "lead": "在手機上跟 AI 助理說一句「幫空壓機開機」，現場的空壓機就啟動；問「現在溫度多少？」，AI 立刻回報排氣、振動與進氣溫度。中文、英文都聽得懂，不用找按鈕、不用到機房。",
+    "cta": "預約實機展示",
+    "cta2": "看宣鑫空壓機案例",
+    "videosTitle": "實機影片",
+    "videos": [
+     "說一句話，遠端開機／關機——HMI 面板上的狀態同步變化",
+     "用英文問「宣鑫 Demo 空壓機的溫度？」，AI 即時回報排氣、振動、進氣溫度"
+    ],
+    "sections": [
+     {
+      "title": "AI 助理能幫你做什麼",
+      "style": "grid",
+      "cards": [
+       [
+        "🗣",
+        "語音／文字遠端啟停",
+        "對 AI 說「開機」「關機」，指令透過 TANGRAM 聯網模組送到空壓機控制器，不必到機房按按鈕。"
+       ],
+       [
+        "📊",
+        "即時狀態查詢",
+        "壓力、頻率、電流、電壓、功率、轉速與各點溫度，一句話問完，AI 用白話整理給你。"
+       ],
+       [
+        "🧰",
+        "耗材使用時數",
+        "空濾器、潤滑油、潤滑脂、油分器、油濾器用了多少小時，AI 直接回報，保養不再靠記憶。"
+       ],
+       [
+        "🌐",
+        "多語言對話",
+        "中文、英文都能問；外籍同仁或海外客戶也能直接用自己的語言操作與查詢。"
+       ],
+       [
+        "✅",
+        "指令結果回讀",
+        "送出控制指令後，AI 會回讀機台實際狀態再回覆你；狀態尚未更新時，會提醒稍後再確認。"
+       ],
+       [
+        "🔗",
+        "延伸遠端售服",
+        "結合 TANGRAM 平台與 SAI-A 2.0 智慧售服，設備商可遠端協助客戶排除問題。"
+       ]
+      ]
+     },
+     {
+      "title": "怎麼運作",
+      "style": "steps",
+      "cards": [
+       [
+        "1",
+        "安裝聯網模組",
+        "在空壓機控制器旁安裝 TANGRAM 智慧聯網模組，擷取運轉數據並接收控制指令。"
+       ],
+       [
+        "2",
+        "雲端平台＋AI Agent",
+        "數據即時上傳 TANGRAM 平台，AI Agent 讀懂設備狀態與操作權限。"
+       ],
+       [
+        "3",
+        "手機上對話",
+        "用手機上的 AI 助理講話或打字，查狀態、下指令、問保養。"
+       ]
+      ]
+     },
+     {
+      "title": "適用情境",
+      "style": "grid",
+      "cards": [
+       [
+        "🌙",
+        "夜間・假日省電",
+        "下班忘了關？在家說一句就能關機，避免空轉浪費。"
+       ],
+       [
+        "🛠",
+        "設備商遠端售服",
+        "客戶來電時先遠端看狀態、查耗材時數，減少出差與停機時間。"
+       ],
+       [
+        "🏭",
+        "多廠區管理",
+        "主管不必逐廠巡檢，一支手機掌握每台空壓機。"
+       ]
+      ]
+     }
+    ],
+    "closing": [
+     "讓空壓機聽得懂人話",
+     "適用既有空壓機加裝，也可由空壓機製造商整合為出廠標配。歡迎預約實機展示，看 AI 怎麼控制你的設備。"
+    ]
+   },
+   "zh-CN": {
+    "metaTitle": "空压机 AI 远程遥控｜说一句话就能开关机、查状态｜网联科技 TANGRAM",
+    "metaDesc": "网联科技空压机 AI 远程遥控：在手机上对 AI 助理说一句话，即可远程启停空压机，实时查询压力、温度、电流与耗材使用时数，中英文都能听懂。",
+    "eyebrow": "最新产品 ・ 空压机 AI 助手",
+    "title": "空压机 AI 远程遥控：说一句话，就能控制空压机",
+    "lead": "在手机上跟 AI 助理说一句“帮空压机开机”，现场的空压机就启动；问“现在温度多少？”，AI 立刻回报排气、振动与进气温度。中文、英文都听得懂，不用找按钮、不用跑机房。",
+    "cta": "预约实机演示",
+    "cta2": "查看宣鑫空压机案例",
+    "videosTitle": "实机视频",
+    "videos": [
+     "说一句话，远程开机／关机——HMI 面板上的状态同步变化",
+     "用英文问“宣鑫 Demo 空压机的温度？”，AI 实时回报排气、振动、进气温度"
+    ],
+    "sections": [
+     {
+      "title": "AI 助理能帮你做什么",
+      "style": "grid",
+      "cards": [
+       [
+        "🗣",
+        "语音／文字远程启停",
+        "对 AI 说“开机”“关机”，指令通过 TANGRAM 联网模块发送到空压机控制器，不必到机房按按钮。"
+       ],
+       [
+        "📊",
+        "实时状态查询",
+        "压力、频率、电流、电压、功率、转速与各点温度，一句话问完，AI 用白话整理给你。"
+       ],
+       [
+        "🧰",
+        "耗材使用时数",
+        "空滤器、润滑油、润滑脂、油分器、油滤器用了多少小时，AI 直接回报，保养不再靠记忆。"
+       ],
+       [
+        "🌐",
+        "多语言对话",
+        "中文、英文都能问；外籍同事或海外客户也能直接用自己的语言操作与查询。"
+       ],
+       [
+        "✅",
+        "指令结果回读",
+        "发送控制指令后，AI 会回读机台实际状态再回复；状态尚未更新时，会提醒稍后再确认。"
+       ],
+       [
+        "🔗",
+        "延伸远程售后",
+        "结合 TANGRAM 平台与 SAI-A 2.0 智能售后，设备商可远程协助客户排除问题。"
+       ]
+      ]
+     },
+     {
+      "title": "如何运作",
+      "style": "steps",
+      "cards": [
+       [
+        "1",
+        "安装联网模块",
+        "在空压机控制器旁安装 TANGRAM 智能联网模块，采集运行数据并接收控制指令。"
+       ],
+       [
+        "2",
+        "云平台＋AI Agent",
+        "数据实时上传 TANGRAM 平台，AI Agent 读懂设备状态与操作权限。"
+       ],
+       [
+        "3",
+        "手机上对话",
+        "用手机上的 AI 助理说话或打字，查状态、下指令、问保养。"
+       ]
+      ]
+     },
+     {
+      "title": "适用场景",
+      "style": "grid",
+      "cards": [
+       [
+        "🌙",
+        "夜间・假日省电",
+        "下班忘了关？在家说一句就能关机，避免空转浪费。"
+       ],
+       [
+        "🛠",
+        "设备商远程售后",
+        "客户来电时先远程看状态、查耗材时数，减少出差与停机时间。"
+       ],
+       [
+        "🏭",
+        "多厂区管理",
+        "主管不必逐厂巡检，一部手机掌握每台空压机。"
+       ]
+      ]
+     }
+    ],
+    "closing": [
+     "让空压机听得懂人话",
+     "既有空压机可加装，也可由空压机制造商整合为出厂标配。欢迎预约实机演示，看 AI 如何控制你的设备。"
+    ]
+   },
+   "en": {
+    "metaTitle": "Air Compressor AI Remote Control | Start, Stop and Check Status by Voice | NETIGATE",
+    "metaDesc": "NETIGATE's AI remote control for air compressors: tell the AI assistant on your phone to start or stop a compressor, and get live pressure, temperature, current and consumable hours — in Chinese or English.",
+    "eyebrow": "New product · Air Compressor AI Assistant",
+    "title": "Air Compressor AI Remote Control: Just Say It",
+    "lead": "Say \"turn on the compressor\" to the AI assistant on your phone and the machine on site starts up. Ask \"what's the temperature now?\" and the AI reports discharge, vibration and intake temperatures instantly. It understands Chinese and English — no buttons to hunt for, no trip to the compressor room.",
+    "cta": "Book a live demo",
+    "cta2": "See the Xuan Xin case study",
+    "videosTitle": "See it in action",
+    "videos": [
+     "One sentence starts or stops the compressor remotely — watch the HMI panel change",
+     "Asking in English for the temperature of the Xuan Xin demo compressor: the AI reports discharge, vibration and intake temperatures"
+    ],
+    "sections": [
+     {
+      "title": "What the AI assistant does",
+      "style": "grid",
+      "cards": [
+       [
+        "🗣",
+        "Start/stop by voice or text",
+        "Say \"start\" or \"stop\"; the command goes through the TANGRAM connectivity module to the compressor controller — no need to walk to the machine."
+       ],
+       [
+        "📊",
+        "Live status",
+        "Pressure, frequency, current, voltage, power, speed and every temperature point — ask once and the AI sums it up in plain language."
+       ],
+       [
+        "🧰",
+        "Consumable hours",
+        "Hours used on the air filter, lubricating oil, grease, oil separator and oil filter — reported on request, so maintenance no longer relies on memory."
+       ],
+       [
+        "🌐",
+        "Multilingual",
+        "Ask in Chinese or English; foreign staff and overseas customers can operate and query in their own language."
+       ],
+       [
+        "✅",
+        "Result read-back",
+        "After sending a command, the AI reads back the machine's actual state before replying, and tells you to check again if the state has not updated yet."
+       ],
+       [
+        "🔗",
+        "Remote after-sales service",
+        "With the TANGRAM platform and SAI-A 2.0 smart service, compressor makers can help customers troubleshoot remotely."
+       ]
+      ]
+     },
+     {
+      "title": "How it works",
+      "style": "steps",
+      "cards": [
+       [
+        "1",
+        "Install the module",
+        "A TANGRAM connectivity module next to the compressor controller collects operating data and receives commands."
+       ],
+       [
+        "2",
+        "Cloud platform + AI agent",
+        "Data streams to the TANGRAM platform, where the AI agent understands equipment status and permissions."
+       ],
+       [
+        "3",
+        "Talk on your phone",
+        "Speak or type to the AI assistant on your phone to check status, send commands or ask about maintenance."
+       ]
+      ]
+     },
+     {
+      "title": "Where it helps",
+      "style": "grid",
+      "cards": [
+       [
+        "🌙",
+        "Nights and weekends",
+        "Forgot to switch off? Stop it from home with one sentence and avoid idle running."
+       ],
+       [
+        "🛠",
+        "Remote service for makers",
+        "Check status and consumable hours before dispatching anyone, cutting trips and downtime."
+       ],
+       [
+        "🏭",
+        "Multi-site plants",
+        "Managers see every compressor from one phone instead of walking each site."
+       ]
+      ]
+     }
+    ],
+    "closing": [
+     "Compressors that understand people",
+     "Retrofit existing compressors, or let compressor makers build it in as standard. Book a live demo and see AI control your equipment."
+    ]
+   },
+   "vi": {
+    "metaTitle": "Điều khiển máy nén khí từ xa bằng AI | Bật, tắt, xem trạng thái bằng giọng nói | NETIGATE",
+    "metaDesc": "Điều khiển máy nén khí từ xa bằng AI của NETIGATE: nói với trợ lý AI trên điện thoại để bật/tắt máy, xem áp suất, nhiệt độ, dòng điện và giờ sử dụng vật tư theo thời gian thực — tiếng Trung hoặc tiếng Anh.",
+    "eyebrow": "Sản phẩm mới · Trợ lý AI máy nén khí",
+    "title": "Điều khiển máy nén khí từ xa bằng AI: chỉ cần nói",
+    "lead": "Nói với trợ lý AI trên điện thoại “bật máy nén khí”, máy tại xưởng sẽ khởi động. Hỏi “nhiệt độ bây giờ bao nhiêu?”, AI báo ngay nhiệt độ xả, rung và khí nạp. Hiểu cả tiếng Trung lẫn tiếng Anh — không cần tìm nút, không cần xuống phòng máy.",
+    "cta": "Đặt lịch demo thực tế",
+    "cta2": "Xem dự án Xuan Xin",
+    "videosTitle": "Video thực tế",
+    "videos": [
+     "Một câu nói để bật/tắt máy từ xa — trạng thái trên màn hình HMI thay đổi theo",
+     "Hỏi bằng tiếng Anh nhiệt độ của máy demo Xuan Xin — AI báo ngay nhiệt độ xả, rung và khí nạp"
+    ],
+    "sections": [
+     {
+      "title": "Trợ lý AI làm được gì",
+      "style": "grid",
+      "cards": [
+       [
+        "🗣",
+        "Bật/tắt bằng giọng nói hoặc tin nhắn",
+        "Nói “bật” hoặc “tắt”, lệnh đi qua mô-đun kết nối TANGRAM tới bộ điều khiển — không cần ra tận máy."
+       ],
+       [
+        "📊",
+        "Trạng thái thời gian thực",
+        "Áp suất, tần số, dòng, áp, công suất, tốc độ và nhiệt độ các điểm — hỏi một câu, AI tóm tắt dễ hiểu."
+       ],
+       [
+        "🧰",
+        "Giờ sử dụng vật tư",
+        "Số giờ đã dùng của lọc gió, dầu bôi trơn, mỡ, bộ tách dầu và lọc dầu — bảo trì không còn dựa vào trí nhớ."
+       ],
+       [
+        "🌐",
+        "Đa ngôn ngữ",
+        "Hỏi bằng tiếng Trung hoặc tiếng Anh; nhân viên nước ngoài và khách hàng quốc tế dùng được ngôn ngữ của mình."
+       ],
+       [
+        "✅",
+        "Đọc lại kết quả lệnh",
+        "Sau khi gửi lệnh, AI đọc lại trạng thái thực của máy rồi mới trả lời; nếu chưa cập nhật sẽ nhắc kiểm tra lại."
+       ],
+       [
+        "🔗",
+        "Hậu mãi từ xa",
+        "Kết hợp nền tảng TANGRAM và dịch vụ thông minh SAI-A 2.0, nhà sản xuất có thể hỗ trợ khách hàng từ xa."
+       ]
+      ]
+     },
+     {
+      "title": "Cách hoạt động",
+      "style": "steps",
+      "cards": [
+       [
+        "1",
+        "Lắp mô-đun kết nối",
+        "Mô-đun TANGRAM đặt cạnh bộ điều khiển, thu dữ liệu vận hành và nhận lệnh."
+       ],
+       [
+        "2",
+        "Nền tảng đám mây + AI Agent",
+        "Dữ liệu lên nền tảng TANGRAM, AI Agent hiểu trạng thái thiết bị và quyền thao tác."
+       ],
+       [
+        "3",
+        "Trò chuyện trên điện thoại",
+        "Nói hoặc gõ với trợ lý AI để xem trạng thái, ra lệnh, hỏi về bảo trì."
+       ]
+      ]
+     },
+     {
+      "title": "Tình huống ứng dụng",
+      "style": "grid",
+      "cards": [
+       [
+        "🌙",
+        "Ban đêm, cuối tuần",
+        "Quên tắt máy? Một câu nói từ nhà là tắt, tránh chạy không tải."
+       ],
+       [
+        "🛠",
+        "Hậu mãi từ xa cho nhà sản xuất",
+        "Xem trạng thái và giờ vật tư trước khi cử người, giảm công tác và dừng máy."
+       ],
+       [
+        "🏭",
+        "Quản lý nhiều nhà máy",
+        "Quản lý nắm mọi máy nén khí chỉ với một chiếc điện thoại."
+       ]
+      ]
+     }
+    ],
+    "closing": [
+     "Máy nén khí hiểu lời nói",
+     "Lắp thêm cho máy hiện có hoặc để nhà sản xuất tích hợp sẵn. Đặt lịch demo để xem AI điều khiển thiết bị của bạn."
+    ]
+   },
+   "th": {
+    "metaTitle": "ควบคุมเครื่องอัดอากาศระยะไกลด้วย AI | สั่งเปิด-ปิด ดูสถานะด้วยเสียง | NETIGATE",
+    "metaDesc": "ระบบควบคุมเครื่องอัดอากาศระยะไกลด้วย AI ของ NETIGATE: พูดกับผู้ช่วย AI บนมือถือเพื่อเปิด-ปิดเครื่อง และดูแรงดัน อุณหภูมิ กระแสไฟ และชั่วโมงการใช้วัสดุสิ้นเปลืองแบบเรียลไทม์ รองรับภาษาจีนและอังกฤษ",
+    "eyebrow": "ผลิตภัณฑ์ใหม่ · ผู้ช่วย AI สำหรับเครื่องอัดอากาศ",
+    "title": "ควบคุมเครื่องอัดอากาศระยะไกลด้วย AI: แค่พูด",
+    "lead": "พูดกับผู้ช่วย AI บนมือถือว่า “เปิดเครื่องอัดอากาศ” เครื่องที่หน้างานก็เริ่มทำงาน ถามว่า “ตอนนี้อุณหภูมิเท่าไร?” AI ตอบอุณหภูมิลมออก การสั่นสะเทือน และอากาศขาเข้าทันที เข้าใจทั้งภาษาจีนและอังกฤษ ไม่ต้องหาปุ่ม ไม่ต้องเดินไปห้องเครื่อง",
+    "cta": "นัดชมการสาธิต",
+    "cta2": "ดูกรณีศึกษา Xuan Xin",
+    "videosTitle": "วิดีโอการใช้งานจริง",
+    "videos": [
+     "พูดประโยคเดียว เปิด/ปิดเครื่องจากระยะไกล — สถานะบนจอ HMI เปลี่ยนตาม",
+     "ถามเป็นภาษาอังกฤษถึงอุณหภูมิของเครื่องสาธิต Xuan Xin — AI ตอบอุณหภูมิลมออก การสั่น และอากาศขาเข้า"
+    ],
+    "sections": [
+     {
+      "title": "ผู้ช่วย AI ทำอะไรได้บ้าง",
+      "style": "grid",
+      "cards": [
+       [
+        "🗣",
+        "สั่งเปิด/ปิดด้วยเสียงหรือข้อความ",
+        "พูดว่า “เปิด” หรือ “ปิด” คำสั่งจะส่งผ่านโมดูล TANGRAM ไปยังตัวควบคุม ไม่ต้องเดินไปที่เครื่อง"
+       ],
+       [
+        "📊",
+        "สถานะแบบเรียลไทม์",
+        "แรงดัน ความถี่ กระแส แรงดันไฟ กำลังไฟ รอบ และอุณหภูมิทุกจุด ถามครั้งเดียว AI สรุปให้เข้าใจง่าย"
+       ],
+       [
+        "🧰",
+        "ชั่วโมงการใช้วัสดุสิ้นเปลือง",
+        "ชั่วโมงใช้งานของไส้กรองอากาศ น้ำมันหล่อลื่น จาระบี ตัวแยกน้ำมัน และไส้กรองน้ำมัน บำรุงรักษาโดยไม่ต้องพึ่งความจำ"
+       ],
+       [
+        "🌐",
+        "หลายภาษา",
+        "ถามเป็นภาษาจีนหรืออังกฤษได้ พนักงานต่างชาติและลูกค้าต่างประเทศใช้ภาษาของตนเองได้"
+       ],
+       [
+        "✅",
+        "อ่านผลคำสั่งกลับ",
+        "หลังส่งคำสั่ง AI จะอ่านสถานะจริงของเครื่องก่อนตอบ หากยังไม่อัปเดตจะแจ้งให้ตรวจสอบอีกครั้ง"
+       ],
+       [
+        "🔗",
+        "บริการหลังการขายระยะไกล",
+        "ผสานแพลตฟอร์ม TANGRAM และบริการอัจฉริยะ SAI-A 2.0 ให้ผู้ผลิตช่วยลูกค้าได้จากระยะไกล"
+       ]
+      ]
+     },
+     {
+      "title": "หลักการทำงาน",
+      "style": "steps",
+      "cards": [
+       [
+        "1",
+        "ติดตั้งโมดูล",
+        "ติดตั้งโมดูล TANGRAM ข้างตัวควบคุม เพื่อเก็บข้อมูลการทำงานและรับคำสั่ง"
+       ],
+       [
+        "2",
+        "คลาวด์ + AI Agent",
+        "ข้อมูลขึ้นแพลตฟอร์ม TANGRAM และ AI Agent เข้าใจสถานะเครื่องและสิทธิ์การใช้งาน"
+       ],
+       [
+        "3",
+        "คุยผ่านมือถือ",
+        "พูดหรือพิมพ์กับผู้ช่วย AI เพื่อดูสถานะ สั่งงาน หรือถามเรื่องบำรุงรักษา"
+       ]
+      ]
+     },
+     {
+      "title": "สถานการณ์การใช้งาน",
+      "style": "grid",
+      "cards": [
+       [
+        "🌙",
+        "กลางคืนและวันหยุด",
+        "ลืมปิดเครื่อง? พูดคำเดียวจากบ้านก็ปิดได้ ไม่เปลืองไฟจากการเดินเปล่า"
+       ],
+       [
+        "🛠",
+        "บริการระยะไกลของผู้ผลิต",
+        "ดูสถานะและชั่วโมงวัสดุก่อนส่งช่าง ลดการเดินทางและเวลาหยุดเครื่อง"
+       ],
+       [
+        "🏭",
+        "บริหารหลายโรงงาน",
+        "ผู้จัดการดูเครื่องอัดอากาศทุกเครื่องได้จากมือถือเครื่องเดียว"
+       ]
+      ]
+     }
+    ],
+    "closing": [
+     "เครื่องอัดอากาศที่เข้าใจภาษาคน",
+     "ติดตั้งเพิ่มกับเครื่องเดิมได้ หรือให้ผู้ผลิตรวมเป็นมาตรฐานจากโรงงาน นัดชมการสาธิตเพื่อดู AI ควบคุมเครื่องของคุณ"
+    ]
+   },
+   "ja": {
+    "metaTitle": "エアコンプレッサー AI リモート操作｜話しかけるだけで起動・停止・状態確認｜網聯科技",
+    "metaDesc": "網聯科技のエアコンプレッサー AI リモート操作：スマートフォンの AI アシスタントに話しかけるだけで、起動・停止、圧力・温度・電流・消耗品使用時間をリアルタイムに確認。中国語・英語に対応。",
+    "eyebrow": "新製品・エアコンプレッサー AI アシスタント",
+    "title": "エアコンプレッサー AI リモート操作：話しかけるだけで制御",
+    "lead": "スマートフォンの AI アシスタントに「コンプレッサーを起動して」と言えば、現場の機械が動き出します。「今の温度は？」と聞けば、吐出・振動・吸気温度をすぐに回答。中国語も英語も理解し、ボタンを探す必要も機械室へ行く必要もありません。",
+    "cta": "実機デモを予約",
+    "cta2": "宣鑫の導入事例を見る",
+    "videosTitle": "実機動画",
+    "videos": [
+     "ひと言でリモート起動／停止——HMI パネルの状態も連動して変化",
+     "英語で「宣鑫デモ機の温度は？」と質問。AI が吐出・振動・吸気温度を即答"
+    ],
+    "sections": [
+     {
+      "title": "AI アシスタントができること",
+      "style": "grid",
+      "cards": [
+       [
+        "🗣",
+        "音声・テキストで起動／停止",
+        "「起動」「停止」と伝えるだけ。指令は TANGRAM 接続モジュール経由でコントローラーへ届き、機械室へ行く必要はありません。"
+       ],
+       [
+        "📊",
+        "リアルタイム状態確認",
+        "圧力、周波数、電流、電圧、電力、回転数、各部温度をひと言で確認。AI がわかりやすくまとめます。"
+       ],
+       [
+        "🧰",
+        "消耗品の使用時間",
+        "エアフィルター、潤滑油、グリス、オイルセパレーター、オイルフィルターの使用時間を即回答。保全を記憶に頼りません。"
+       ],
+       [
+        "🌐",
+        "多言語対応",
+        "中国語でも英語でも質問可能。外国籍スタッフや海外顧客も自分の言語で操作・確認できます。"
+       ],
+       [
+        "✅",
+        "実行結果の読み戻し",
+        "指令送信後、機械の実際の状態を読み戻してから回答。状態が未更新の場合は再確認を促します。"
+       ],
+       [
+        "🔗",
+        "リモートアフターサービス",
+        "TANGRAM プラットフォームと SAI-A 2.0 スマートサービスで、メーカーが顧客をリモート支援できます。"
+       ]
+      ]
+     },
+     {
+      "title": "しくみ",
+      "style": "steps",
+      "cards": [
+       [
+        "1",
+        "モジュールを設置",
+        "コントローラーの横に TANGRAM 接続モジュールを設置し、運転データの収集と指令の受信を行います。"
+       ],
+       [
+        "2",
+        "クラウド＋AI エージェント",
+        "データを TANGRAM プラットフォームへ送信。AI エージェントが設備状態と権限を把握します。"
+       ],
+       [
+        "3",
+        "スマホで会話",
+        "スマートフォンの AI アシスタントに話す・入力するだけで、状態確認、指令、保全の相談ができます。"
+       ]
+      ]
+     },
+     {
+      "title": "活用シーン",
+      "style": "grid",
+      "cards": [
+       [
+        "🌙",
+        "夜間・休日の省エネ",
+        "止め忘れても自宅からひと言で停止し、空運転を防止。"
+       ],
+       [
+        "🛠",
+        "メーカーのリモートサービス",
+        "出動前に状態と消耗品時間を確認し、出張と停止時間を削減。"
+       ],
+       [
+        "🏭",
+        "複数拠点の管理",
+        "各工場を巡回しなくても、スマホ 1 台で全台を把握。"
+       ]
+      ]
+     }
+    ],
+    "closing": [
+     "人の言葉がわかるエアコンプレッサーへ",
+     "既設機への後付けも、メーカーによる標準搭載も可能です。実機デモで AI が設備を操作する様子をご覧ください。"
+    ]
+   }
+  }
+ },
+ "ai-workforce": {
+  "image": null,
+  "videos": [],
+  "cta2": null,
+  "related": [
+   "software/sai-a-ai-agent"
+  ],
+  "i18n": {
+   "zh-TW": {
+    "metaTitle": "AI 數位勞動力導入服務｜溝通雲 AI 客服・行銷自動化｜網聯科技",
+    "metaDesc": "網聯科技 AI 數位勞動力導入服務：以溝通雲平台整合 AI 客服、派工、行銷自動化與數據洞察，從診斷、PoC、建置到上線一條龍，讓 24 小時上班的 AI 員工接手重複工作。",
+    "eyebrow": "最新服務 ・ AI 數位勞動力",
+    "title": "AI 數位勞動力：幫企業「僱用」一批 24 小時上班的 AI 員工",
+    "lead": "我們不只賣軟體授權。網聯以「溝通雲」AI 商業溝通中樞，進駐你現有的 LINE 與工作流程，從診斷、提案、建置到上線一條龍——AI 接手重複的溝通與協調，人專注把關品質與決策。",
+    "cta": "預約實機展示",
+    "cta2": null,
+    "videosTitle": null,
+    "videos": [],
+    "sections": [
+     {
+      "title": "溝通雲：一個平台，三大引擎",
+      "intro": "行銷、客服、數據跑在同一份顧客 360 資料上，不再是兩套系統兩份名單。支援 LINE、官網、FB／IG、WhatsApp、SMS 與語音來電。",
+      "style": "grid",
+      "cards": [
+       [
+        "📣",
+        "行銷自動化",
+        "獲客表單與導流 QR、自然語言分眾、AI 意圖評分、AI 設計圖文選單、自動旅程、A/B 群發、優惠券與推薦裂變。"
+       ],
+       [
+        "💬",
+        "AI 客服平台",
+        "多通道收件匣、AI 看圖聽音辨影片、知識庫自動附手冊圖解、AI 語音接聽電話、開工單、派工與三方約時間。"
+       ],
+       [
+        "✨",
+        "AI 數據洞察",
+        "用講的問數據、流失與 LTV 預測、跨通路歸因，來客、營收、服務收費與滿意度一次看。"
+       ]
+      ]
+     },
+     {
+      "title": "AI 員工花名冊：導入完成即到職",
+      "style": "grid",
+      "cards": [
+       [
+        "💧",
+        "AI 客服專員",
+        "24 小時接待、看圖判讀、開工單、需要時轉真人。"
+       ],
+       [
+        "🔧",
+        "派工協調員",
+        "建議派哪位師傅、自動協調三方時間、追蹤完工回報。"
+       ],
+       [
+        "📞",
+        "通話祕書",
+        "通話錄音自動轉逐字稿、摘要與待辦。"
+       ],
+       [
+        "📈",
+        "行銷企劃",
+        "分眾、自動旅程、文案、優惠券與社群增粉。"
+       ],
+       [
+        "📊",
+        "數據分析師",
+        "用中文問數據、預測流失、分析通路成效。"
+       ],
+       [
+        "🛡",
+        "保固專員",
+        "序號保固、到期提醒、電子保固卡與滿意度回訪。"
+       ],
+       [
+        "🧠",
+        "AI 行銷策略長",
+        "一句話擬好整檔活動：策略、分眾、素材、旅程與量測。"
+       ],
+       [
+        "🎓",
+        "AI 人資訓練長",
+        "同仁隨時問「這流程怎麼做」，依角色給可照做的步驟。"
+       ],
+       [
+        "🔐",
+        "AI 資安稽核長",
+        "依稽核日誌研判異常、追溯操作，提供資安摘要與建議。"
+       ]
+      ]
+     },
+     {
+      "title": "導入旅程：六個階段一條龍",
+      "style": "steps",
+      "cards": [
+       [
+        "0",
+        "診斷與提案",
+        "研究你的獲客與售後結構，找出被例行協調吃掉的人力。"
+       ],
+       [
+        "1",
+        "眼見為憑 PoC",
+        "用你自己的產品手冊與 FAQ 建可實際對話的示範環境。"
+       ],
+       [
+        "2",
+        "合約與範疇治理",
+        "主約＋功能規格書雙軌，分段交付、分段驗收。"
+       ],
+       [
+        "3",
+        "敏捷建置",
+        "每完成一個模組就部署到測試環境，週週看得到。"
+       ],
+       [
+        "4",
+        "上線切換",
+        "既有 LINE 官方帳號離峰切換，5 分鐘內可回退，顧客無感。"
+       ],
+       [
+        "5",
+        "持續營運與迭代",
+        "教育訓練、營運回顧，需求以「天」為單位補齊。"
+       ]
+      ]
+     },
+     {
+      "title": "安心與合作模式",
+      "style": "grid",
+      "cards": [
+       [
+        "🔒",
+        "資安與權限",
+        "五級角色權限與對話可見性隔離、API 限流與異常偵測、稽核日誌全程留軌。"
+       ],
+       [
+        "☁️",
+        "資料與備援",
+        "雲端部署、資料庫時間點還原（PITR）、上線前完整切換演練。"
+       ],
+       [
+        "🗓",
+        "時程與保固",
+        "典型 3–4 個月分四階段交付；驗收後保固 12 個月，可搭配年度維護。"
+       ],
+       [
+        "📁",
+        "資料歸屬",
+        "客戶產業資料與知識庫歸客戶；支援品牌客製並備有移轉文件，不綁架式鎖定。"
+       ],
+       [
+        "🏛",
+        "政府補助協力",
+        "可協助 AI／數位轉型補助計畫書撰寫與執行期查核文件。"
+       ]
+      ]
+     }
+    ],
+    "closing": [
+     "讓 AI 處理繁瑣，讓人專注把每一位顧客服務好",
+     "示範環境與完整簡報系列備索。告訴我們你的產業與通路，我們用你自己的資料做給你看。"
+    ]
+   },
+   "zh-CN": {
+    "metaTitle": "AI 数字劳动力导入服务｜沟通云 AI 客服・营销自动化｜网联科技",
+    "metaDesc": "网联科技 AI 数字劳动力导入服务：以沟通云平台整合 AI 客服、派工、营销自动化与数据洞察，从诊断、PoC、建置到上线一条龙，让 24 小时上班的 AI 员工接手重复工作。",
+    "eyebrow": "最新服务 ・ AI 数字劳动力",
+    "title": "AI 数字劳动力：帮企业“雇用”一批 24 小时上班的 AI 员工",
+    "lead": "我们不只卖软件授权。网联以“沟通云”AI 商业沟通中枢，进驻你现有的 LINE 与工作流程，从诊断、提案、建置到上线一条龙——AI 接手重复的沟通与协调，人专注把关质量与决策。",
+    "cta": "预约实机演示",
+    "cta2": null,
+    "videosTitle": null,
+    "videos": [],
+    "sections": [
+     {
+      "title": "沟通云：一个平台，三大引擎",
+      "intro": "营销、客服、数据运行在同一份客户 360 数据上，不再是两套系统两份名单。支持 LINE、官网、FB／IG、WhatsApp、SMS 与语音来电。",
+      "style": "grid",
+      "cards": [
+       [
+        "📣",
+        "营销自动化",
+        "获客表单与引流二维码、自然语言分群、AI 意向评分、AI 设计图文菜单、自动旅程、A/B 群发、优惠券与推荐裂变。"
+       ],
+       [
+        "💬",
+        "AI 客服平台",
+        "多通道收件箱、AI 看图听音辨视频、知识库自动附手册图解、AI 语音接听电话、开工单、派工与三方约时间。"
+       ],
+       [
+        "✨",
+        "AI 数据洞察",
+        "用说的问数据、流失与 LTV 预测、跨渠道归因，来客、营收、服务收费与满意度一次看。"
+       ]
+      ]
+     },
+     {
+      "title": "AI 员工花名册：导入完成即到岗",
+      "style": "grid",
+      "cards": [
+       [
+        "💧",
+        "AI 客服专员",
+        "24 小时接待、看图判读、开工单、需要时转人工。"
+       ],
+       [
+        "🔧",
+        "派工协调员",
+        "建议派哪位师傅、自动协调三方时间、追踪完工回报。"
+       ],
+       [
+        "📞",
+        "通话秘书",
+        "通话录音自动转逐字稿、摘要与待办。"
+       ],
+       [
+        "📈",
+        "营销策划",
+        "分群、自动旅程、文案、优惠券与社群增粉。"
+       ],
+       [
+        "📊",
+        "数据分析师",
+        "用中文问数据、预测流失、分析渠道成效。"
+       ],
+       [
+        "🛡",
+        "保修专员",
+        "序号保修、到期提醒、电子保修卡与满意度回访。"
+       ],
+       [
+        "🧠",
+        "AI 营销策略长",
+        "一句话拟好整档活动：策略、分群、素材、旅程与衡量。"
+       ],
+       [
+        "🎓",
+        "AI 人资培训长",
+        "同事随时问“这个流程怎么做”，按角色给出可照做的步骤。"
+       ],
+       [
+        "🔐",
+        "AI 安全稽核长",
+        "依稽核日志研判异常、追溯操作，提供安全摘要与建议。"
+       ]
+      ]
+     },
+     {
+      "title": "导入旅程：六个阶段一条龙",
+      "style": "steps",
+      "cards": [
+       [
+        "0",
+        "诊断与提案",
+        "研究你的获客与售后结构，找出被例行协调占用的人力。"
+       ],
+       [
+        "1",
+        "眼见为凭 PoC",
+        "用你自己的产品手册与 FAQ 建立可实际对话的演示环境。"
+       ],
+       [
+        "2",
+        "合同与范围治理",
+        "主合同＋功能规格书双轨，分段交付、分段验收。"
+       ],
+       [
+        "3",
+        "敏捷建置",
+        "每完成一个模块就部署到测试环境，每周都看得到。"
+       ],
+       [
+        "4",
+        "上线切换",
+        "既有 LINE 官方账号在离峰切换，5 分钟内可回退，客户无感。"
+       ],
+       [
+        "5",
+        "持续运营与迭代",
+        "教育培训、运营回顾，需求以“天”为单位补齐。"
+       ]
+      ]
+     },
+     {
+      "title": "安心与合作模式",
+      "style": "grid",
+      "cards": [
+       [
+        "🔒",
+        "安全与权限",
+        "五级角色权限与对话可见性隔离、API 限流与异常侦测、稽核日志全程留痕。"
+       ],
+       [
+        "☁️",
+        "数据与备援",
+        "云端部署、数据库时间点还原（PITR）、上线前完整切换演练。"
+       ],
+       [
+        "🗓",
+        "时程与保修",
+        "典型 3–4 个月分四阶段交付；验收后保修 12 个月，可搭配年度维护。"
+       ],
+       [
+        "📁",
+        "数据归属",
+        "客户行业数据与知识库归客户；支持品牌定制并备有迁移文件，不做绑定式锁定。"
+       ],
+       [
+        "🏛",
+        "政府补助协力",
+        "可协助 AI／数字化转型补助计划书撰写与执行期查核文件。"
+       ]
+      ]
+     }
+    ],
+    "closing": [
+     "让 AI 处理繁琐，让人专注把每一位客户服务好",
+     "演示环境与完整简报系列备索。告诉我们你的行业与渠道，我们用你自己的数据做给你看。"
+    ]
+   },
+   "en": {
+    "metaTitle": "AI Digital Workforce Service | Communication Cloud for AI Service & Marketing | NETIGATE",
+    "metaDesc": "NETIGATE's AI digital workforce service: the Communication Cloud unifies AI customer service, dispatch, marketing automation and data insights, delivered end to end from diagnosis and PoC to go-live.",
+    "eyebrow": "New service · AI digital workforce",
+    "title": "AI Digital Workforce: Hire a Team of AI Staff Who Work 24/7",
+    "lead": "We don't just sell software licences. With our Communication Cloud, an AI-native communication hub, NETIGATE moves into your existing LINE accounts and workflows and takes you from diagnosis and proposal to build and go-live — AI handles repetitive communication and coordination, while people focus on quality and decisions.",
+    "cta": "Book a live demo",
+    "cta2": null,
+    "videosTitle": null,
+    "videos": [],
+    "sections": [
+     {
+      "title": "Communication Cloud: one platform, three engines",
+      "intro": "Marketing, service and data share one Customer 360 record — no more two systems and two lists. Works with LINE, website, Facebook/Instagram, WhatsApp, SMS and phone calls.",
+      "style": "grid",
+      "cards": [
+       [
+        "📣",
+        "Marketing automation",
+        "Lead forms and trackable QR codes, natural-language segmentation, AI intent scoring, AI-designed rich menus, automated journeys, A/B broadcasts, coupons and referrals."
+       ],
+       [
+        "💬",
+        "AI customer service",
+        "Omnichannel inbox, AI that reads photos, voice and video, answers with manual illustrations, takes phone calls by voice, opens tickets and schedules technicians."
+       ],
+       [
+        "✨",
+        "AI data insights",
+        "Ask your data in plain language, churn and LTV prediction, cross-channel attribution, and traffic, revenue, service fees and satisfaction in one view."
+       ]
+      ]
+     },
+     {
+      "title": "Your AI staff roster — on the job from day one",
+      "style": "grid",
+      "cards": [
+       [
+        "💧",
+        "AI service agent",
+        "24/7 reception, reads photos, opens tickets, hands over to a person when needed."
+       ],
+       [
+        "🔧",
+        "Dispatch coordinator",
+        "Suggests which technician to send, coordinates three-way schedules, tracks completion."
+       ],
+       [
+        "📞",
+        "Call secretary",
+        "Turns call recordings into transcripts, summaries and to-dos."
+       ],
+       [
+        "📈",
+        "Marketing planner",
+        "Segments, automated journeys, copy, coupons and social growth."
+       ],
+       [
+        "📊",
+        "Data analyst",
+        "Answers data questions, predicts churn and analyses channel performance."
+       ],
+       [
+        "🛡",
+        "Warranty officer",
+        "Serial-number warranties, expiry reminders, e-warranty cards and satisfaction follow-up."
+       ],
+       [
+        "🧠",
+        "AI chief marketing strategist",
+        "Drafts a whole campaign from one sentence: strategy, segments, assets, journey and measurement."
+       ],
+       [
+        "🎓",
+        "AI training officer",
+        "Staff ask \"how do I do this?\" and get role-specific steps."
+       ],
+       [
+        "🔐",
+        "AI security auditor",
+        "Reviews audit logs for anomalies, traces actions and summarises security findings."
+       ]
+      ]
+     },
+     {
+      "title": "Six stages, end to end",
+      "style": "steps",
+      "cards": [
+       [
+        "0",
+        "Diagnosis & proposal",
+        "We study how you win and serve customers and find where people are tied up in routine coordination."
+       ],
+       [
+        "1",
+        "PoC with your data",
+        "A working demo built on your own manuals and FAQs that decision-makers can test themselves."
+       ],
+       [
+        "2",
+        "Contract & scope",
+        "Master contract plus functional spec; staged delivery and staged acceptance."
+       ],
+       [
+        "3",
+        "Agile build",
+        "Each module is deployed to a test environment as soon as it's done — progress you can see every week."
+       ],
+       [
+        "4",
+        "Go-live",
+        "Your existing LINE account is switched over off-peak, with rollback within 5 minutes — customers notice nothing."
+       ],
+       [
+        "5",
+        "Operate & improve",
+        "Training, operations reviews and fixes delivered in days, not quarters."
+       ]
+      ]
+     },
+     {
+      "title": "Safeguards and engagement model",
+      "style": "grid",
+      "cards": [
+       [
+        "🔒",
+        "Security & permissions",
+        "Five role levels with conversation visibility isolation, API rate limiting and anomaly alerts, full audit logs."
+       ],
+       [
+        "☁️",
+        "Data & resilience",
+        "Cloud deployment, point-in-time database recovery (PITR) and full cut-over rehearsals before go-live."
+       ],
+       [
+        "🗓",
+        "Timeline & warranty",
+        "Typically 3–4 months in four stages; 12-month warranty after acceptance, with optional annual maintenance."
+       ],
+       [
+        "📁",
+        "Data ownership",
+        "Your industry data and knowledge base stay yours; full white-labelling and migration documents — no lock-in."
+       ],
+       [
+        "🏛",
+        "Grant support",
+        "Help with AI and digital-transformation grant proposals and the paperwork during execution."
+       ]
+      ]
+     }
+    ],
+    "closing": [
+     "Let AI handle the tedious work, so people can take great care of every customer",
+     "Demo environment and full deck series available on request. Tell us your industry and channels, and we'll show you with your own data."
+    ]
+   },
+   "vi": {
+    "metaTitle": "Dịch vụ lực lượng lao động số AI | Communication Cloud | NETIGATE",
+    "metaDesc": "Dịch vụ lực lượng lao động số AI của NETIGATE: Communication Cloud hợp nhất CSKH AI, điều phối, tự động hóa marketing và phân tích dữ liệu, triển khai trọn gói từ chẩn đoán, PoC đến vận hành.",
+    "eyebrow": "Dịch vụ mới · Lực lượng lao động số AI",
+    "title": "Lực lượng lao động số AI: “tuyển” đội ngũ nhân viên AI làm việc 24/7",
+    "lead": "Chúng tôi không chỉ bán bản quyền phần mềm. Với Communication Cloud — trung tâm giao tiếp AI, NETIGATE tích hợp vào LINE và quy trình hiện có của bạn, trọn gói từ chẩn đoán, đề xuất, xây dựng đến vận hành — AI lo phần giao tiếp và điều phối lặp lại, con người tập trung vào chất lượng và quyết định.",
+    "cta": "Đặt lịch demo thực tế",
+    "cta2": null,
+    "videosTitle": null,
+    "videos": [],
+    "sections": [
+     {
+      "title": "Communication Cloud: một nền tảng, ba động cơ",
+      "intro": "Marketing, CSKH và dữ liệu dùng chung một hồ sơ Customer 360 — không còn hai hệ thống, hai danh sách. Hỗ trợ LINE, website, Facebook/Instagram, WhatsApp, SMS và cuộc gọi.",
+      "style": "grid",
+      "cards": [
+       [
+        "📣",
+        "Tự động hóa marketing",
+        "Form thu khách và mã QR theo dõi nguồn, phân nhóm bằng ngôn ngữ tự nhiên, chấm điểm ý định bằng AI, menu do AI thiết kế, hành trình tự động, gửi A/B, coupon và giới thiệu."
+       ],
+       [
+        "💬",
+        "CSKH bằng AI",
+        "Hộp thư đa kênh, AI hiểu ảnh, giọng nói và video, trả lời kèm hình minh họa, nghe điện thoại bằng giọng nói, tạo phiếu và điều phối kỹ thuật viên."
+       ],
+       [
+        "✨",
+        "Phân tích dữ liệu AI",
+        "Hỏi dữ liệu bằng lời, dự báo rời bỏ và LTV, phân bổ hiệu quả đa kênh; lượt khách, doanh thu, phí dịch vụ và mức hài lòng trên một màn hình."
+       ]
+      ]
+     },
+     {
+      "title": "Danh sách nhân viên AI — làm việc ngay khi triển khai xong",
+      "style": "grid",
+      "cards": [
+       [
+        "💧",
+        "Nhân viên CSKH AI",
+        "Tiếp nhận 24/7, đọc ảnh, tạo phiếu, chuyển người thật khi cần."
+       ],
+       [
+        "🔧",
+        "Điều phối viên",
+        "Đề xuất kỹ thuật viên, tự động sắp lịch ba bên, theo dõi hoàn thành."
+       ],
+       [
+        "📞",
+        "Thư ký cuộc gọi",
+        "Chuyển ghi âm cuộc gọi thành văn bản, tóm tắt và việc cần làm."
+       ],
+       [
+        "📈",
+        "Chuyên viên marketing",
+        "Phân nhóm, hành trình tự động, nội dung, coupon và tăng người theo dõi."
+       ],
+       [
+        "📊",
+        "Chuyên viên dữ liệu",
+        "Trả lời câu hỏi dữ liệu, dự báo rời bỏ, phân tích kênh."
+       ],
+       [
+        "🛡",
+        "Chuyên viên bảo hành",
+        "Bảo hành theo số sê-ri, nhắc hạn, thẻ bảo hành điện tử và khảo sát hài lòng."
+       ],
+       [
+        "🧠",
+        "Giám đốc chiến lược marketing AI",
+        "Một câu là có cả chiến dịch: chiến lược, phân nhóm, nội dung, hành trình và đo lường."
+       ],
+       [
+        "🎓",
+        "Trưởng đào tạo AI",
+        "Nhân viên hỏi “quy trình này làm sao?” và nhận các bước theo vai trò."
+       ],
+       [
+        "🔐",
+        "Kiểm toán bảo mật AI",
+        "Phân tích nhật ký để phát hiện bất thường, truy vết thao tác và tóm tắt bảo mật."
+       ]
+      ]
+     },
+     {
+      "title": "Sáu giai đoạn trọn gói",
+      "style": "steps",
+      "cards": [
+       [
+        "0",
+        "Chẩn đoán & đề xuất",
+        "Nghiên cứu cách bạn thu hút và phục vụ khách, tìm nơi nhân lực bị chiếm bởi việc điều phối."
+       ],
+       [
+        "1",
+        "PoC bằng dữ liệu của bạn",
+        "Môi trường demo đối thoại thật dựa trên sổ tay và FAQ của chính bạn."
+       ],
+       [
+        "2",
+        "Hợp đồng & phạm vi",
+        "Hợp đồng chính + đặc tả chức năng; giao và nghiệm thu theo giai đoạn."
+       ],
+       [
+        "3",
+        "Xây dựng linh hoạt",
+        "Mỗi mô-đun xong là triển khai lên môi trường thử nghiệm, thấy tiến độ hàng tuần."
+       ],
+       [
+        "4",
+        "Chuyển đổi vận hành",
+        "Tài khoản LINE hiện có được chuyển giờ thấp điểm, quay lại trong 5 phút nếu cần, khách hàng không nhận ra."
+       ],
+       [
+        "5",
+        "Vận hành & cải tiến",
+        "Đào tạo, đánh giá vận hành, yêu cầu được xử lý tính bằng ngày."
+       ]
+      ]
+     },
+     {
+      "title": "An tâm và mô hình hợp tác",
+      "style": "grid",
+      "cards": [
+       [
+        "🔒",
+        "Bảo mật & phân quyền",
+        "Năm cấp vai trò và cách ly hiển thị hội thoại, giới hạn API và cảnh báo bất thường, nhật ký kiểm toán đầy đủ."
+       ],
+       [
+        "☁️",
+        "Dữ liệu & dự phòng",
+        "Triển khai đám mây, khôi phục cơ sở dữ liệu theo thời điểm (PITR), diễn tập chuyển đổi trước khi vận hành."
+       ],
+       [
+        "🗓",
+        "Tiến độ & bảo hành",
+        "Thường 3–4 tháng, bốn giai đoạn; bảo hành 12 tháng sau nghiệm thu, có gói bảo trì hằng năm."
+       ],
+       [
+        "📁",
+        "Quyền sở hữu dữ liệu",
+        "Dữ liệu ngành và kho tri thức thuộc về khách hàng; hỗ trợ tùy biến thương hiệu và tài liệu chuyển giao, không khóa chặt."
+       ],
+       [
+        "🏛",
+        "Hỗ trợ trợ cấp",
+        "Hỗ trợ soạn hồ sơ xin trợ cấp AI/chuyển đổi số và tài liệu trong quá trình thực hiện."
+       ]
+      ]
+     }
+    ],
+    "closing": [
+     "Để AI lo việc lặp lại, con người tập trung phục vụ từng khách hàng",
+     "Có sẵn môi trường demo và bộ tài liệu đầy đủ. Cho chúng tôi biết ngành và kênh của bạn, chúng tôi sẽ trình diễn bằng chính dữ liệu của bạn."
+    ]
+   },
+   "th": {
+    "metaTitle": "บริการแรงงานดิจิทัล AI | Communication Cloud | NETIGATE",
+    "metaDesc": "บริการแรงงานดิจิทัล AI ของ NETIGATE: Communication Cloud รวมบริการลูกค้าด้วย AI การจัดส่งช่าง การตลาดอัตโนมัติ และการวิเคราะห์ข้อมูล ดำเนินการครบตั้งแต่วินิจฉัย PoC จนถึงใช้งานจริง",
+    "eyebrow": "บริการใหม่ · แรงงานดิจิทัล AI",
+    "title": "แรงงานดิจิทัล AI: “จ้าง” ทีมพนักงาน AI ที่ทำงาน 24 ชั่วโมง",
+    "lead": "เราไม่ได้ขายแค่ไลเซนส์ซอฟต์แวร์ ด้วย Communication Cloud ศูนย์กลางการสื่อสารแบบ AI NETIGATE เข้าไปทำงานใน LINE และขั้นตอนงานเดิมของคุณ ครบตั้งแต่วินิจฉัย เสนอแผน สร้างระบบ จนถึงใช้งานจริง AI รับงานสื่อสารและประสานงานซ้ำ ๆ ส่วนคนโฟกัสที่คุณภาพและการตัดสินใจ",
+    "cta": "นัดชมการสาธิต",
+    "cta2": null,
+    "videosTitle": null,
+    "videos": [],
+    "sections": [
+     {
+      "title": "Communication Cloud: หนึ่งแพลตฟอร์ม สามเครื่องยนต์",
+      "intro": "การตลาด บริการลูกค้า และข้อมูลใช้ Customer 360 ชุดเดียวกัน ไม่ต้องมีสองระบบสองรายชื่อ รองรับ LINE เว็บไซต์ Facebook/Instagram WhatsApp SMS และโทรศัพท์",
+      "style": "grid",
+      "cards": [
+       [
+        "📣",
+        "การตลาดอัตโนมัติ",
+        "ฟอร์มหาลูกค้าและ QR ติดตามแหล่งที่มา แบ่งกลุ่มด้วยภาษาธรรมชาติ ให้คะแนนความสนใจด้วย AI เมนูที่ AI ออกแบบ เส้นทางอัตโนมัติ ส่งแบบ A/B คูปองและการแนะนำต่อ"
+       ],
+       [
+        "💬",
+        "บริการลูกค้าด้วย AI",
+        "กล่องข้อความหลายช่องทาง AI เข้าใจภาพ เสียง และวิดีโอ ตอบพร้อมภาพจากคู่มือ รับสายด้วยเสียง เปิดใบงาน และจัดส่งช่าง"
+       ],
+       [
+        "✨",
+        "วิเคราะห์ข้อมูลด้วย AI",
+        "ถามข้อมูลด้วยคำพูด พยากรณ์การเลิกใช้และ LTV วิเคราะห์ผลข้ามช่องทาง ดูลูกค้า รายได้ ค่าบริการ และความพึงพอใจในหน้าเดียว"
+       ]
+      ]
+     },
+     {
+      "title": "รายชื่อพนักงาน AI — เริ่มงานทันทีเมื่อติดตั้งเสร็จ",
+      "style": "grid",
+      "cards": [
+       [
+        "💧",
+        "พนักงานบริการลูกค้า AI",
+        "รับเรื่อง 24 ชั่วโมง อ่านภาพ เปิดใบงาน และส่งต่อคนเมื่อจำเป็น"
+       ],
+       [
+        "🔧",
+        "ผู้ประสานงานจัดส่งช่าง",
+        "แนะนำช่างที่เหมาะสม นัดเวลาสามฝ่ายอัตโนมัติ ติดตามการปิดงาน"
+       ],
+       [
+        "📞",
+        "เลขานุการการโทร",
+        "แปลงเสียงบันทึกการโทรเป็นข้อความ สรุป และรายการที่ต้องทำ"
+       ],
+       [
+        "📈",
+        "นักวางแผนการตลาด",
+        "แบ่งกลุ่ม เส้นทางอัตโนมัติ ข้อความ คูปอง และเพิ่มผู้ติดตาม"
+       ],
+       [
+        "📊",
+        "นักวิเคราะห์ข้อมูล",
+        "ตอบคำถามข้อมูล พยากรณ์การเลิกใช้ และวิเคราะห์ช่องทาง"
+       ],
+       [
+        "🛡",
+        "เจ้าหน้าที่รับประกัน",
+        "รับประกันตามหมายเลขเครื่อง แจ้งหมดอายุ บัตรรับประกันอิเล็กทรอนิกส์ และติดตามความพึงพอใจ"
+       ],
+       [
+        "🧠",
+        "ผู้บริหารกลยุทธ์การตลาด AI",
+        "ประโยคเดียวได้แคมเปญครบ: กลยุทธ์ กลุ่มเป้าหมาย สื่อ เส้นทาง และการวัดผล"
+       ],
+       [
+        "🎓",
+        "หัวหน้าฝ่ายฝึกอบรม AI",
+        "พนักงานถาม “ขั้นตอนนี้ทำอย่างไร” แล้วได้คำแนะนำตามบทบาท"
+       ],
+       [
+        "🔐",
+        "ผู้ตรวจสอบความปลอดภัย AI",
+        "วิเคราะห์บันทึกเพื่อหาความผิดปกติ ตรวจย้อนการใช้งาน และสรุปด้านความปลอดภัย"
+       ]
+      ]
+     },
+     {
+      "title": "หกขั้นตอนแบบครบวงจร",
+      "style": "steps",
+      "cards": [
+       [
+        "0",
+        "วินิจฉัยและเสนอแผน",
+        "ศึกษาวิธีหาลูกค้าและบริการหลังการขาย หาจุดที่คนถูกใช้ไปกับงานประสานงานซ้ำ ๆ"
+       ],
+       [
+        "1",
+        "PoC ด้วยข้อมูลของคุณ",
+        "สร้างระบบสาธิตที่คุยได้จริงจากคู่มือและ FAQ ของคุณเอง"
+       ],
+       [
+        "2",
+        "สัญญาและขอบเขต",
+        "สัญญาหลัก + เอกสารสเปกฟังก์ชัน ส่งมอบและตรวจรับเป็นช่วง"
+       ],
+       [
+        "3",
+        "พัฒนาแบบ Agile",
+        "เสร็จแต่ละโมดูลก็ขึ้นระบบทดสอบทันที เห็นความคืบหน้าทุกสัปดาห์"
+       ],
+       [
+        "4",
+        "เปลี่ยนไปใช้งานจริง",
+        "ย้ายบัญชี LINE เดิมช่วงนอกเวลาเร่งด่วน ย้อนกลับได้ใน 5 นาที ลูกค้าไม่รู้สึกถึงการเปลี่ยนแปลง"
+       ],
+       [
+        "5",
+        "ดูแลและพัฒนาต่อเนื่อง",
+        "ฝึกอบรม ทบทวนการดำเนินงาน และแก้ไขคำขอภายในไม่กี่วัน"
+       ]
+      ]
+     },
+     {
+      "title": "ความมั่นใจและรูปแบบความร่วมมือ",
+      "style": "grid",
+      "cards": [
+       [
+        "🔒",
+        "ความปลอดภัยและสิทธิ์",
+        "สิทธิ์ห้าระดับและการแยกการมองเห็นบทสนทนา จำกัดอัตรา API และแจ้งเตือนความผิดปกติ บันทึกตรวจสอบครบถ้วน"
+       ],
+       [
+        "☁️",
+        "ข้อมูลและการสำรอง",
+        "ติดตั้งบนคลาวด์ กู้คืนฐานข้อมูลตามช่วงเวลา (PITR) และซ้อมการเปลี่ยนระบบก่อนใช้งานจริง"
+       ],
+       [
+        "🗓",
+        "ระยะเวลาและการรับประกัน",
+        "โดยทั่วไป 3–4 เดือน สี่ระยะ รับประกัน 12 เดือนหลังตรวจรับ เลือกบำรุงรักษารายปีได้"
+       ],
+       [
+        "📁",
+        "ความเป็นเจ้าของข้อมูล",
+        "ข้อมูลอุตสาหกรรมและฐานความรู้เป็นของลูกค้า รองรับการปรับแบรนด์และมีเอกสารการย้ายระบบ ไม่ผูกขาด"
+       ],
+       [
+        "🏛",
+        "ช่วยเรื่องเงินสนับสนุน",
+        "ช่วยเขียนข้อเสนอขอทุน AI/การเปลี่ยนผ่านดิจิทัล และเอกสารระหว่างดำเนินโครงการ"
+       ]
+      ]
+     }
+    ],
+    "closing": [
+     "ให้ AI ทำงานจุกจิก ให้คนดูแลลูกค้าทุกคนอย่างดีที่สุด",
+     "มีระบบสาธิตและชุดเอกสารครบถ้วน บอกเราถึงอุตสาหกรรมและช่องทางของคุณ แล้วเราจะสาธิตด้วยข้อมูลของคุณเอง"
+    ]
+   },
+   "ja": {
+    "metaTitle": "AI デジタル労働力導入サービス｜コミュニケーションクラウド｜網聯科技",
+    "metaDesc": "網聯科技の AI デジタル労働力導入サービス：コミュニケーションクラウドで AI 顧客対応、手配、マーケティング自動化、データ分析を統合し、診断・PoC・構築・本稼働までワンストップで支援します。",
+    "eyebrow": "新サービス・AI デジタル労働力",
+    "title": "AI デジタル労働力：24 時間働く AI 社員を「雇用」する",
+    "lead": "ソフトウェアのライセンス販売だけではありません。網聯は AI ネイティブの「コミュニケーションクラウド」で既存の LINE と業務フローに入り込み、診断・提案・構築・本稼働までワンストップで支援。繰り返しのやり取りや調整は AI が担い、人は品質と判断に集中できます。",
+    "cta": "実機デモを予約",
+    "cta2": null,
+    "videosTitle": null,
+    "videos": [],
+    "sections": [
+     {
+      "title": "コミュニケーションクラウド：1 つの基盤に 3 つのエンジン",
+      "intro": "マーケティング、顧客対応、データが同じ顧客 360 データ上で動き、システムも名簿も二重になりません。LINE、Web、Facebook／Instagram、WhatsApp、SMS、電話に対応。",
+      "style": "grid",
+      "cards": [
+       [
+        "📣",
+        "マーケティング自動化",
+        "獲得フォームと流入 QR、自然言語セグメント、AI 意向スコア、AI デザインのリッチメニュー、自動ジャーニー、A/B 配信、クーポンと紹介施策。"
+       ],
+       [
+        "💬",
+        "AI カスタマーサービス",
+        "マルチチャネル受信箱、画像・音声・動画を理解する AI、マニュアル図解付き回答、AI による電話応対、チケット発行と技術者手配。"
+       ],
+       [
+        "✨",
+        "AI データインサイト",
+        "話しかけてデータを分析、離反・LTV 予測、チャネル横断の効果分析。来客・売上・サービス料・満足度を一画面で。"
+       ]
+      ]
+     },
+     {
+      "title": "AI 社員名簿：導入完了と同時に着任",
+      "style": "grid",
+      "cards": [
+       [
+        "💧",
+        "AI カスタマー担当",
+        "24 時間受付、画像判読、チケット発行、必要に応じて有人へ引き継ぎ。"
+       ],
+       [
+        "🔧",
+        "手配コーディネーター",
+        "派遣する技術者を提案し、三者の日程を自動調整、完了報告を追跡。"
+       ],
+       [
+        "📞",
+        "通話秘書",
+        "通話録音を文字起こし・要約・ToDo に自動変換。"
+       ],
+       [
+        "📈",
+        "マーケティング担当",
+        "セグメント、自動ジャーニー、コピー、クーポン、SNS 集客。"
+       ],
+       [
+        "📊",
+        "データアナリスト",
+        "データの質問に回答し、離反予測やチャネル分析を実施。"
+       ],
+       [
+        "🛡",
+        "保証担当",
+        "シリアル保証、期限通知、電子保証書、満足度フォロー。"
+       ],
+       [
+        "🧠",
+        "AI マーケティング戦略責任者",
+        "ひと言でキャンペーン全体を設計：戦略・セグメント・素材・ジャーニー・効果測定。"
+       ],
+       [
+        "🎓",
+        "AI 教育責任者",
+        "社員が「この手順は？」と聞けば、役割に応じた手順を回答。"
+       ],
+       [
+        "🔐",
+        "AI セキュリティ監査責任者",
+        "監査ログから異常を判定し、操作を追跡してセキュリティ要約を提示。"
+       ]
+      ]
+     },
+     {
+      "title": "導入の 6 ステップ",
+      "style": "steps",
+      "cards": [
+       [
+        "0",
+        "診断と提案",
+        "集客とアフターサービスの構造を調べ、定型的な調整に取られている工数を特定。"
+       ],
+       [
+        "1",
+        "自社データで PoC",
+        "自社の製品マニュアルと FAQ で、実際に対話できるデモ環境を構築。"
+       ],
+       [
+        "2",
+        "契約と範囲管理",
+        "基本契約＋機能仕様書の二本立て。段階的な納品と検収。"
+       ],
+       [
+        "3",
+        "アジャイル構築",
+        "モジュールごとにテスト環境へ反映し、毎週進捗を確認できます。"
+       ],
+       [
+        "4",
+        "本稼働への切替",
+        "既存の LINE 公式アカウントをオフピークに切替。5 分以内に切り戻し可能で、顧客は気づきません。"
+       ],
+       [
+        "5",
+        "運用と改善",
+        "教育、運用レビュー、改善要望は「日」単位で対応。"
+       ]
+      ]
+     },
+     {
+      "title": "安心の仕組みと契約モデル",
+      "style": "grid",
+      "cards": [
+       [
+        "🔒",
+        "セキュリティと権限",
+        "5 段階の権限と会話の可視範囲分離、API レート制限と異常検知、監査ログを全記録。"
+       ],
+       [
+        "☁️",
+        "データとバックアップ",
+        "クラウド運用、データベースのポイントインタイムリカバリ（PITR）、本稼働前の切替リハーサル。"
+       ],
+       [
+        "🗓",
+        "期間と保証",
+        "通常 3～4 か月・4 段階で納品。検収後 12 か月保証、年間保守も選択可能。"
+       ],
+       [
+        "📁",
+        "データの帰属",
+        "業界データとナレッジベースはお客様のもの。ブランドカスタマイズと移行文書を用意し、囲い込みはしません。"
+       ],
+       [
+        "🏛",
+        "補助金申請の支援",
+        "AI・DX 関連補助金の計画書作成と実施期間中の書類対応を支援。"
+       ]
+      ]
+     }
+    ],
+    "closing": [
+     "面倒な仕事は AI に、人は一人ひとりのお客様に",
+     "デモ環境と資料一式をご用意しています。業種とチャネルを教えていただければ、御社のデータで実際にお見せします。"
+    ]
+   }
+  }
+ }
+}

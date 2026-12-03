@@ -50,7 +50,10 @@
     "newsTitle": "News Center",
     "newsText": "NETIGATE was founded to bring mass production to the shop floor, helping manufacturers along their digital and IoT transformation. We deliver IoT application solutions and advance emerging IoT technology through key events and alliances.",
     "casesTitle": "Customer case studies",
-    "casesText": "See how customers across industries use TANGRAM to cut energy use, reduce downtime and track carbon."
+    "casesText": "See how customers across industries use TANGRAM to cut energy use, reduce downtime and track carbon.",
+    "newTitle": "New products & services",
+    "newText": "Control air compressors just by talking, and hire AI staff who work around the clock.",
+    "newMore": "Learn more"
   },
   "news": {
     "items": [

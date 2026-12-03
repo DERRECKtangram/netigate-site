@@ -1,6 +1,7 @@
 ---
 import { getSectionItems } from '../../lib/catalog';
 import { allCases } from '../../lib/cases';
+import NewProducts from '../NewProducts.astro';
 import { useTranslations, localizePath } from '../../i18n/ui';
 const { lang } = Astro.props;
 const t = useTranslations(lang);
@@ -105,6 +106,8 @@ const icons: Record<string, string> = {
     </div>
   </div>
 </section>
+
+<NewProducts lang={lang} />
 
 <!-- Case studies -->
 <section class="section">

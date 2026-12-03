@@ -2,6 +2,7 @@
 import { useTranslations } from '../../i18n/ui';
 import { getSectionItems } from '../../lib/catalog';
 import ItemCard from '../ItemCard.astro';
+import NewProducts from '../NewProducts.astro';
 const { lang } = Astro.props;
 const t = useTranslations(lang);
 const items = getSectionItems('software', lang);
@@ -18,3 +19,5 @@ const items = getSectionItems('software', lang);
     {items.map((it) => <ItemCard lang={lang} item={{ ...it, date: null }} />)}
   </div>
 </section>
+
+<NewProducts lang={lang} soft />

@@ -50,7 +50,10 @@
     "newsTitle": "Trung tâm tin tức",
     "newsText": "NETIGATE hướng tới hiện thực hóa sản xuất hàng loạt, đồng hành cùng doanh nghiệp trong hành trình chuyển đổi số và IoT. Chúng tôi cung cấp các giải pháp ứng dụng IoT và thúc đẩy công nghệ IoT mới thông qua những sự kiện và liên minh quan trọng.",
     "casesTitle": "Dự án khách hàng",
-    "casesText": "Xem khách hàng các ngành dùng TANGRAM để giảm năng lượng, giảm dừng máy và theo dõi carbon."
+    "casesText": "Xem khách hàng các ngành dùng TANGRAM để giảm năng lượng, giảm dừng máy và theo dõi carbon.",
+    "newTitle": "Sản phẩm & dịch vụ mới",
+    "newText": "Điều khiển máy nén khí chỉ bằng lời nói, và “tuyển” nhân viên AI làm việc 24/7.",
+    "newMore": "Tìm hiểu thêm"
   },
   "news": {
     "items": [

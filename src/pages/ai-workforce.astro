@@ -1,0 +1,11 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import Promo from '../components/pages/Promo.astro';
+import { getPromo } from '../lib/promos';
+import { DEFAULT_LOCALE } from '../i18n/config.js';
+const lang = DEFAULT_LOCALE;
+const p = getPromo('ai-workforce', lang);
+---
+<BaseLayout lang={lang} title={p.metaTitle} description={p.metaDesc} image={p.image ?? undefined}>
+  <Promo lang={lang} slug="ai-workforce" />
+</BaseLayout>

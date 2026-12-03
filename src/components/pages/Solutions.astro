@@ -2,6 +2,7 @@
 import { useTranslations, localizePath } from '../../i18n/ui';
 import { getCategories, getItem } from '../../lib/catalog';
 import ItemCard from '../ItemCard.astro';
+import NewProducts from '../NewProducts.astro';
 const { lang } = Astro.props;
 const t = useTranslations(lang);
 const categories = getCategories('solutions', lang);
@@ -32,6 +33,8 @@ const categories = getCategories('solutions', lang);
     </div>
   </div>
 </section>
+
+<NewProducts lang={lang} soft />
 
 <style>
   .sol__block { padding: 30px 0; border-bottom: 1px solid var(--line); scroll-margin-top: 90px; }
