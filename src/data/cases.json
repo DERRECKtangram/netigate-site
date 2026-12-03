@@ -3,8 +3,18 @@
     {
       "slug": "xuanxin-air-compressor",
       "year": "2026",
-      "images": ["/cases/xuanxin-1.jpg", "/cases/xuanxin-2.jpg", "/cases/xuanxin-3.jpg", "/cases/xuanxin-4.jpg"],
-      "related": ["hardware/tgm-cme0", "software/sai-ems", "software/sai-a-ai-agent"],
+      "images": [
+        "/cases/xuanxin-1.jpg",
+        "/cases/xuanxin-2.jpg",
+        "/cases/xuanxin-3.jpg",
+        "/cases/xuanxin-4.jpg",
+        "/cases/xuanxin-press.jpg"
+      ],
+      "related": [
+        "hardware/tgm-cme0",
+        "software/sai-ems",
+        "software/sai-a-ai-agent"
+      ],
       "i18n": {
         "zh-TW": {
           "title": "宣鑫空壓機 × 網聯科技：讓傳統空壓機長出「AI 大腦」",
@@ -149,8 +159,14 @@
     {
       "slug": "tiangang-gentrex",
       "year": "2026",
-      "images": ["/cases/tiangang-1.jpg"],
-      "related": ["software/sai-ems", "software/sai-a-ai-agent", "solutions/tgm-esg1"],
+      "images": [
+        "/cases/tiangang-1.jpg"
+      ],
+      "related": [
+        "software/sai-ems",
+        "software/sai-a-ai-agent",
+        "solutions/tgm-esg1"
+      ],
       "i18n": {
         "zh-TW": {
           "title": "天崗精機 × 網聯科技：GENTREX 智慧綠色低碳解決方案",
@@ -277,8 +293,15 @@
     {
       "slug": "shrimp-world-cold-chain",
       "year": "2023",
-      "images": ["/cases/shrimp-1.jpg", "/cases/shrimp-2.jpg", "/cases/shrimp-3.jpg"],
-      "related": ["solutions/freezer-iot-surveillance-solution", "solutions/tgm-esg1"],
+      "images": [
+        "/cases/shrimp-1.jpg",
+        "/cases/shrimp-2.jpg",
+        "/cases/shrimp-3.jpg"
+      ],
+      "related": [
+        "solutions/freezer-iot-surveillance-solution",
+        "solutions/tgm-esg1"
+      ],
       "i18n": {
         "zh-TW": {
           "title": "蝦覓世界：冷凍設備能源監控，守住鮮度也降低碳足跡",
@@ -411,8 +434,13 @@
     {
       "slug": "fengyuan-heat-treatment",
       "year": "2023",
-      "images": ["/cases/fengyuan-1.jpg"],
-      "related": ["solutions/tgm-esg1", "solutions/tangram-tcloud-solution"],
+      "images": [
+        "/cases/fengyuan-1.jpg"
+      ],
+      "related": [
+        "solutions/tgm-esg1",
+        "solutions/tangram-tcloud-solution"
+      ],
       "i18n": {
         "zh-TW": {
           "title": "豐源熱處理：電能監控到碳排放管理，用電與碳排降低 15%",
@@ -539,8 +567,13 @@
     {
       "slug": "ruige-thread-rolling",
       "year": "2024",
-      "images": ["/cases/ruige-1.jpg"],
-      "related": ["hardware/tgm-cej0", "solutions/tgm-esg1"],
+      "images": [
+        "/cases/ruige-1.jpg"
+      ],
+      "related": [
+        "hardware/tgm-cej0",
+        "solutions/tgm-esg1"
+      ],
       "i18n": {
         "zh-TW": {
           "title": "鋭格精機：滾牙機整合 IoT，能源、碳排與良率一次掌握",
@@ -662,7 +695,10 @@
       "slug": "holdwell-speedwell",
       "year": "2025",
       "images": [],
-      "related": ["hardware/tgm-cej0", "hardware/tgm-cme0"],
+      "related": [
+        "hardware/tgm-cej0",
+        "hardware/tgm-cme0"
+      ],
       "i18n": {
         "zh-TW": {
           "title": "HOLD WELL × TANGRAM：流體驅動刀座與齒輪箱的 AI 智慧監測",
@@ -783,8 +819,14 @@
     {
       "slug": "carbon-tracking-saas",
       "year": "2023",
-      "images": [],
-      "related": ["solutions/tgm-esg1", "software/sai-ems", "news/tangram-saas"],
+      "images": [
+        "/cases/carbon-press.jpg"
+      ],
+      "related": [
+        "solutions/tgm-esg1",
+        "software/sai-ems",
+        "news/tangram-saas"
+      ],
       "i18n": {
         "zh-TW": {
           "title": "碳排放自動追蹤 SaaS：塑膠產業標竿案例與近 20 家客戶導入",
@@ -911,8 +953,13 @@
     {
       "slug": "smart-parts-box",
       "year": "2022",
-      "images": ["/cases/partsbox-1.jpg"],
-      "related": ["hardware/tgm-wms-c0001", "software/app"],
+      "images": [
+        "/cases/partsbox-1.jpg"
+      ],
+      "related": [
+        "hardware/tgm-wms-c0001",
+        "software/app"
+      ],
       "i18n": {
         "zh-TW": {
           "title": "智慧零件盒：現場倉庫存 IoT 化，找料、補料、盤點不再靠人力",
@@ -1042,60 +1089,150 @@
       "date": "2026-06",
       "image": "/cases/ms-computex2026.jpg",
       "i18n": {
-        "zh-TW": { "title": "COMPUTEX 2026｜智慧載具創業加速器 Demo Day", "text": "於臺塑汽車貨運 × 明志科技大學「智慧載具創業加速器」Demo Day 登台，發表「打造工業設備的 AI 靈魂」，展示 TGM-CME0 邊緣運算裝置、EMS AI 能源大腦與 AI 預知保養。" },
-        "zh-CN": { "title": "COMPUTEX 2026｜智能载具创业加速器 Demo Day", "text": "在台塑汽车货运 × 明志科技大学“智能载具创业加速器”Demo Day 登台，发布“打造工业设备的 AI 灵魂”，展示 TGM-CME0 边缘计算装置、EMS AI 能源大脑与 AI 预测性维护。" },
-        "en": { "title": "COMPUTEX 2026 | Smart Mobility Accelerator Demo Day", "text": "Pitched \"Giving Industrial Equipment an AI Soul\" at the Formosa Plastics Transport × Ming Chi University accelerator Demo Day, showcasing the TGM-CME0 edge device, the EMS AI energy brain and AI predictive maintenance." },
-        "vi": { "title": "COMPUTEX 2026 | Demo Day Chương trình tăng tốc phương tiện thông minh", "text": "Trình bày “Trao linh hồn AI cho thiết bị công nghiệp” tại Demo Day của chương trình tăng tốc do Formosa Plastics Transport và Đại học Ming Chi tổ chức, giới thiệu thiết bị biên TGM-CME0, bộ não năng lượng EMS AI và bảo trì dự đoán AI." },
-        "th": { "title": "COMPUTEX 2026 | Demo Day โครงการเร่งการเติบโตยานยนต์อัจฉริยะ", "text": "ขึ้นเวทีนำเสนอ “เติมจิตวิญญาณ AI ให้เครื่องจักรอุตสาหกรรม” ในงาน Demo Day ของ Formosa Plastics Transport × มหาวิทยาลัย Ming Chi พร้อมสาธิตอุปกรณ์ Edge TGM-CME0, สมองพลังงาน EMS AI และการบำรุงรักษาเชิงพยากรณ์ด้วย AI" },
-        "ja": { "title": "COMPUTEX 2026｜スマートモビリティ・アクセラレーター Demo Day", "text": "台塑汽車貨運 × 明志科技大学のアクセラレーター Demo Day に登壇し「産業設備に AI の魂を」を発表。TGM-CME0 エッジデバイス、EMS AI エネルギーブレイン、AI 予知保全を紹介しました。" }
+        "zh-TW": {
+          "title": "COMPUTEX 2026｜智慧載具創業加速器 Demo Day",
+          "text": "於臺塑汽車貨運 × 明志科技大學「智慧載具創業加速器」Demo Day 登台，發表「打造工業設備的 AI 靈魂」，展示 TGM-CME0 邊緣運算裝置、EMS AI 能源大腦與 AI 預知保養。"
+        },
+        "zh-CN": {
+          "title": "COMPUTEX 2026｜智能载具创业加速器 Demo Day",
+          "text": "在台塑汽车货运 × 明志科技大学“智能载具创业加速器”Demo Day 登台，发布“打造工业设备的 AI 灵魂”，展示 TGM-CME0 边缘计算装置、EMS AI 能源大脑与 AI 预测性维护。"
+        },
+        "en": {
+          "title": "COMPUTEX 2026 | Smart Mobility Accelerator Demo Day",
+          "text": "Pitched \"Giving Industrial Equipment an AI Soul\" at the Formosa Plastics Transport × Ming Chi University accelerator Demo Day, showcasing the TGM-CME0 edge device, the EMS AI energy brain and AI predictive maintenance."
+        },
+        "vi": {
+          "title": "COMPUTEX 2026 | Demo Day Chương trình tăng tốc phương tiện thông minh",
+          "text": "Trình bày “Trao linh hồn AI cho thiết bị công nghiệp” tại Demo Day của chương trình tăng tốc do Formosa Plastics Transport và Đại học Ming Chi tổ chức, giới thiệu thiết bị biên TGM-CME0, bộ não năng lượng EMS AI và bảo trì dự đoán AI."
+        },
+        "th": {
+          "title": "COMPUTEX 2026 | Demo Day โครงการเร่งการเติบโตยานยนต์อัจฉริยะ",
+          "text": "ขึ้นเวทีนำเสนอ “เติมจิตวิญญาณ AI ให้เครื่องจักรอุตสาหกรรม” ในงาน Demo Day ของ Formosa Plastics Transport × มหาวิทยาลัย Ming Chi พร้อมสาธิตอุปกรณ์ Edge TGM-CME0, สมองพลังงาน EMS AI และการบำรุงรักษาเชิงพยากรณ์ด้วย AI"
+        },
+        "ja": {
+          "title": "COMPUTEX 2026｜スマートモビリティ・アクセラレーター Demo Day",
+          "text": "台塑汽車貨運 × 明志科技大学のアクセラレーター Demo Day に登壇し「産業設備に AI の魂を」を発表。TGM-CME0 エッジデバイス、EMS AI エネルギーブレイン、AI 予知保全を紹介しました。"
+        }
       }
     },
     {
       "date": "2024-06",
       "image": "/cases/ms-nvidia2024.jpg",
       "i18n": {
-        "zh-TW": { "title": "COMPUTEX / InnoVEX 2024｜NVIDIA 貴賓到訪", "text": "董事長 Angus 與營運長 Derreck 與 NVIDIA 亞太區行銷主管交流，分享以 NVIDIA 晶片架構打造的台灣第一台工業製造專用 AI PC——SAI-A 賽亞，100% 地端運算。" },
-        "zh-CN": { "title": "COMPUTEX / InnoVEX 2024｜NVIDIA 贵宾到访", "text": "董事长 Angus 与首席运营官 Derreck 与 NVIDIA 亚太区营销主管交流，分享以 NVIDIA 芯片架构打造的台湾第一台工业制造专用 AI PC——SAI-A 赛亚，100% 本地运算。" },
-        "en": { "title": "COMPUTEX / InnoVEX 2024 | Visit from NVIDIA", "text": "Chairman Angus and COO Derreck met NVIDIA's APAC marketing lead to present SAI-A, Taiwan's first AI PC built for industrial manufacturing on NVIDIA architecture, running 100% on-premises." },
-        "vi": { "title": "COMPUTEX / InnoVEX 2024 | NVIDIA đến thăm", "text": "Chủ tịch Angus và COO Derreck trao đổi với trưởng bộ phận marketing APAC của NVIDIA, giới thiệu SAI-A — AI PC đầu tiên của Đài Loan dành cho sản xuất công nghiệp, dựa trên kiến trúc NVIDIA, xử lý 100% tại chỗ." },
-        "th": { "title": "COMPUTEX / InnoVEX 2024 | NVIDIA เยี่ยมชมบูธ", "text": "ประธาน Angus และ COO Derreck พูดคุยกับหัวหน้าฝ่ายการตลาด APAC ของ NVIDIA นำเสนอ SAI-A AI PC เครื่องแรกของไต้หวันสำหรับการผลิตในอุตสาหกรรม บนสถาปัตยกรรม NVIDIA ประมวลผลภายในองค์กร 100%" },
-        "ja": { "title": "COMPUTEX / InnoVEX 2024｜NVIDIA が来訪", "text": "会長の Angus と COO の Derreck が NVIDIA アジア太平洋マーケティング責任者と意見交換。NVIDIA アーキテクチャで構築した台湾初の製造業向け AI PC「SAI-A」（100% オンプレミス）を紹介しました。" }
+        "zh-TW": {
+          "title": "COMPUTEX / InnoVEX 2024｜NVIDIA 貴賓到訪",
+          "text": "董事長 Angus 與營運長 Derreck 與 NVIDIA 亞太區行銷主管交流，分享以 NVIDIA 晶片架構打造的台灣第一台工業製造專用 AI PC——SAI-A 賽亞，100% 地端運算。"
+        },
+        "zh-CN": {
+          "title": "COMPUTEX / InnoVEX 2024｜NVIDIA 贵宾到访",
+          "text": "董事长 Angus 与首席运营官 Derreck 与 NVIDIA 亚太区营销主管交流，分享以 NVIDIA 芯片架构打造的台湾第一台工业制造专用 AI PC——SAI-A 赛亚，100% 本地运算。"
+        },
+        "en": {
+          "title": "COMPUTEX / InnoVEX 2024 | Visit from NVIDIA",
+          "text": "Chairman Angus and COO Derreck met NVIDIA's APAC marketing lead to present SAI-A, Taiwan's first AI PC built for industrial manufacturing on NVIDIA architecture, running 100% on-premises."
+        },
+        "vi": {
+          "title": "COMPUTEX / InnoVEX 2024 | NVIDIA đến thăm",
+          "text": "Chủ tịch Angus và COO Derreck trao đổi với trưởng bộ phận marketing APAC của NVIDIA, giới thiệu SAI-A — AI PC đầu tiên của Đài Loan dành cho sản xuất công nghiệp, dựa trên kiến trúc NVIDIA, xử lý 100% tại chỗ."
+        },
+        "th": {
+          "title": "COMPUTEX / InnoVEX 2024 | NVIDIA เยี่ยมชมบูธ",
+          "text": "ประธาน Angus และ COO Derreck พูดคุยกับหัวหน้าฝ่ายการตลาด APAC ของ NVIDIA นำเสนอ SAI-A AI PC เครื่องแรกของไต้หวันสำหรับการผลิตในอุตสาหกรรม บนสถาปัตยกรรม NVIDIA ประมวลผลภายในองค์กร 100%"
+        },
+        "ja": {
+          "title": "COMPUTEX / InnoVEX 2024｜NVIDIA が来訪",
+          "text": "会長の Angus と COO の Derreck が NVIDIA アジア太平洋マーケティング責任者と意見交換。NVIDIA アーキテクチャで構築した台湾初の製造業向け AI PC「SAI-A」（100% オンプレミス）を紹介しました。"
+        }
       }
     },
     {
       "date": "2024-05",
       "image": "/cases/ms-innovex2024.jpg",
       "i18n": {
-        "zh-TW": { "title": "InnoVEX 2024 創新競賽 15 強", "text": "從全球 70 多個參賽團隊中脫穎而出，以 TANGRAM AIoT 平台與全地端 AI PC SAI-A 進入決賽 Top 15。" },
-        "zh-CN": { "title": "InnoVEX 2024 创新竞赛 15 强", "text": "从全球 70 多个参赛团队中脱颖而出，以 TANGRAM AIoT 平台与全本地 AI PC SAI-A 进入决赛 Top 15。" },
-        "en": { "title": "InnoVEX 2024 Pitch Contest — Top 15", "text": "Selected from more than 70 teams worldwide as a Top 15 finalist with the TANGRAM AIoT platform and the fully on-premises SAI-A AI PC." },
-        "vi": { "title": "Top 15 cuộc thi đổi mới InnoVEX 2024", "text": "Vượt qua hơn 70 đội trên toàn cầu, lọt vào Top 15 chung kết với nền tảng TANGRAM AIoT và AI PC tại chỗ SAI-A." },
-        "th": { "title": "InnoVEX 2024 Pitch Contest — 15 ทีมสุดท้าย", "text": "ได้รับคัดเลือกจากกว่า 70 ทีมทั่วโลกเข้าสู่รอบชิงชนะเลิศ 15 ทีม ด้วยแพลตฟอร์ม TANGRAM AIoT และ AI PC แบบออนพรีมิส SAI-A" },
-        "ja": { "title": "InnoVEX 2024 イノベーションコンテスト トップ 15", "text": "世界 70 以上のチームから、TANGRAM AIoT プラットフォームと完全オンプレミスの AI PC「SAI-A」で決勝トップ 15 に選出。" }
+        "zh-TW": {
+          "title": "InnoVEX 2024 創新競賽 15 強",
+          "text": "從全球 70 多個參賽團隊中脫穎而出，以 TANGRAM AIoT 平台與全地端 AI PC SAI-A 進入決賽 Top 15。"
+        },
+        "zh-CN": {
+          "title": "InnoVEX 2024 创新竞赛 15 强",
+          "text": "从全球 70 多个参赛团队中脱颖而出，以 TANGRAM AIoT 平台与全本地 AI PC SAI-A 进入决赛 Top 15。"
+        },
+        "en": {
+          "title": "InnoVEX 2024 Pitch Contest — Top 15",
+          "text": "Selected from more than 70 teams worldwide as a Top 15 finalist with the TANGRAM AIoT platform and the fully on-premises SAI-A AI PC."
+        },
+        "vi": {
+          "title": "Top 15 cuộc thi đổi mới InnoVEX 2024",
+          "text": "Vượt qua hơn 70 đội trên toàn cầu, lọt vào Top 15 chung kết với nền tảng TANGRAM AIoT và AI PC tại chỗ SAI-A."
+        },
+        "th": {
+          "title": "InnoVEX 2024 Pitch Contest — 15 ทีมสุดท้าย",
+          "text": "ได้รับคัดเลือกจากกว่า 70 ทีมทั่วโลกเข้าสู่รอบชิงชนะเลิศ 15 ทีม ด้วยแพลตฟอร์ม TANGRAM AIoT และ AI PC แบบออนพรีมิส SAI-A"
+        },
+        "ja": {
+          "title": "InnoVEX 2024 イノベーションコンテスト トップ 15",
+          "text": "世界 70 以上のチームから、TANGRAM AIoT プラットフォームと完全オンプレミスの AI PC「SAI-A」で決勝トップ 15 に選出。"
+        }
       }
     },
     {
       "date": "2024-01",
       "image": null,
       "i18n": {
-        "zh-TW": { "title": "CES 2024｜拉斯維加斯 Eureka Park", "text": "於 Venetian Expo Hall G Eureka Park 展出 TANGRAM 平台：從節能、碳排放追蹤到設備狀態預估的 AI 模型。" },
-        "zh-CN": { "title": "CES 2024｜拉斯维加斯 Eureka Park", "text": "在 Venetian Expo Hall G Eureka Park 展出 TANGRAM 平台：从节能、碳排放追踪到设备状态预估的 AI 模型。" },
-        "en": { "title": "CES 2024 | Eureka Park, Las Vegas", "text": "Exhibited the TANGRAM platform at Eureka Park, Venetian Expo Hall G — from energy saving and carbon tracking to AI models that estimate equipment condition." },
-        "vi": { "title": "CES 2024 | Eureka Park, Las Vegas", "text": "Trưng bày nền tảng TANGRAM tại Eureka Park, Venetian Expo Hall G — từ tiết kiệm năng lượng, theo dõi carbon đến mô hình AI dự đoán tình trạng thiết bị." },
-        "th": { "title": "CES 2024 | Eureka Park ลาสเวกัส", "text": "จัดแสดงแพลตฟอร์ม TANGRAM ที่ Eureka Park, Venetian Expo Hall G ตั้งแต่การประหยัดพลังงาน การติดตามคาร์บอน ไปจนถึงโมเดล AI ประเมินสภาพเครื่องจักร" },
-        "ja": { "title": "CES 2024｜ラスベガス Eureka Park", "text": "Venetian Expo Hall G の Eureka Park で TANGRAM プラットフォームを出展。省エネ、CO₂ 追跡から設備状態を推定する AI モデルまでを紹介しました。" }
+        "zh-TW": {
+          "title": "CES 2024｜拉斯維加斯 Eureka Park",
+          "text": "於 Venetian Expo Hall G Eureka Park 展出 TANGRAM 平台：從節能、碳排放追蹤到設備狀態預估的 AI 模型。"
+        },
+        "zh-CN": {
+          "title": "CES 2024｜拉斯维加斯 Eureka Park",
+          "text": "在 Venetian Expo Hall G Eureka Park 展出 TANGRAM 平台：从节能、碳排放追踪到设备状态预估的 AI 模型。"
+        },
+        "en": {
+          "title": "CES 2024 | Eureka Park, Las Vegas",
+          "text": "Exhibited the TANGRAM platform at Eureka Park, Venetian Expo Hall G — from energy saving and carbon tracking to AI models that estimate equipment condition."
+        },
+        "vi": {
+          "title": "CES 2024 | Eureka Park, Las Vegas",
+          "text": "Trưng bày nền tảng TANGRAM tại Eureka Park, Venetian Expo Hall G — từ tiết kiệm năng lượng, theo dõi carbon đến mô hình AI dự đoán tình trạng thiết bị."
+        },
+        "th": {
+          "title": "CES 2024 | Eureka Park ลาสเวกัส",
+          "text": "จัดแสดงแพลตฟอร์ม TANGRAM ที่ Eureka Park, Venetian Expo Hall G ตั้งแต่การประหยัดพลังงาน การติดตามคาร์บอน ไปจนถึงโมเดล AI ประเมินสภาพเครื่องจักร"
+        },
+        "ja": {
+          "title": "CES 2024｜ラスベガス Eureka Park",
+          "text": "Venetian Expo Hall G の Eureka Park で TANGRAM プラットフォームを出展。省エネ、CO₂ 追跡から設備状態を推定する AI モデルまでを紹介しました。"
+        }
       }
     },
     {
       "date": "2020-10",
       "image": null,
       "i18n": {
-        "zh-TW": { "title": "入選微軟新創第二期", "text": "入選微軟新創計畫，與微軟攜手推動台灣產業數位轉型。" },
-        "zh-CN": { "title": "入选微软新创第二期", "text": "入选微软新创计划，与微软携手推动台湾产业数字化转型。" },
-        "en": { "title": "Selected for Microsoft's Startup Program (Cohort 2)", "text": "Joined Microsoft's startup program to drive digital transformation of Taiwanese industry together." },
-        "vi": { "title": "Được chọn vào chương trình khởi nghiệp Microsoft (khóa 2)", "text": "Tham gia chương trình khởi nghiệp của Microsoft, cùng thúc đẩy chuyển đổi số cho ngành công nghiệp Đài Loan." },
-        "th": { "title": "ได้รับคัดเลือกเข้าโครงการสตาร์ทอัพของ Microsoft (รุ่นที่ 2)", "text": "เข้าร่วมโครงการสตาร์ทอัพของ Microsoft เพื่อร่วมขับเคลื่อนการเปลี่ยนผ่านสู่ดิจิทัลของอุตสาหกรรมไต้หวัน" },
-        "ja": { "title": "マイクロソフト・スタートアップ第 2 期に選出", "text": "マイクロソフトのスタートアップ支援プログラムに選ばれ、台湾産業のデジタル転換を共に推進。" }
+        "zh-TW": {
+          "title": "入選微軟新創第二期",
+          "text": "入選微軟新創計畫，與微軟攜手推動台灣產業數位轉型。"
+        },
+        "zh-CN": {
+          "title": "入选微软新创第二期",
+          "text": "入选微软新创计划，与微软携手推动台湾产业数字化转型。"
+        },
+        "en": {
+          "title": "Selected for Microsoft's Startup Program (Cohort 2)",
+          "text": "Joined Microsoft's startup program to drive digital transformation of Taiwanese industry together."
+        },
+        "vi": {
+          "title": "Được chọn vào chương trình khởi nghiệp Microsoft (khóa 2)",
+          "text": "Tham gia chương trình khởi nghiệp của Microsoft, cùng thúc đẩy chuyển đổi số cho ngành công nghiệp Đài Loan."
+        },
+        "th": {
+          "title": "ได้รับคัดเลือกเข้าโครงการสตาร์ทอัพของ Microsoft (รุ่นที่ 2)",
+          "text": "เข้าร่วมโครงการสตาร์ทอัพของ Microsoft เพื่อร่วมขับเคลื่อนการเปลี่ยนผ่านสู่ดิจิทัลของอุตสาหกรรมไต้หวัน"
+        },
+        "ja": {
+          "title": "マイクロソフト・スタートアップ第 2 期に選出",
+          "text": "マイクロソフトのスタートアップ支援プログラムに選ばれ、台湾産業のデジタル転換を共に推進。"
+        }
       }
     }
   ]
