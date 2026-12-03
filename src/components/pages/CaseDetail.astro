@@ -1,0 +1,124 @@
+---
+import { useTranslations, localizePath } from '../../i18n/ui';
+import { getCase, allCases } from '../../lib/cases';
+import { getItem } from '../../lib/catalog';
+import ItemCard from '../ItemCard.astro';
+const { lang, slug } = Astro.props;
+const t = useTranslations(lang);
+const c = getCase(slug, lang)!;
+const related = c.related.map((k) => getItem(k, lang)).filter(Boolean);
+const others = allCases(lang).filter((x) => x.slug !== slug).slice(0, 3);
+const blocks = [
+  { key: 'challenge', icon: '⚠', items: c.challenge },
+  { key: 'solution', icon: '⚙', items: c.solution },
+  { key: 'results', icon: '✔', items: c.results },
+];
+---
+<section class="page-hero page-hero--slim">
+  <div class="container">
+    <nav class="crumbs" aria-label="breadcrumb">
+      <a href={localizePath('/', lang)}>{t('nav.home')}</a><span>/</span>
+      <a href={localizePath('/cases', lang)}>{t('nav.cases')}</a>
+    </nav>
+    <h1>{c.title}</h1>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
+    <div class="case-top">
+      {c.images.length > 0 && (
+        <div class="gallery" data-gallery>
+          <img class="gallery__main" src={c.images[0]} alt={c.title} data-gallery-main />
+          {c.images.length > 1 && (
+            <div class="gallery__thumbs">
+              {c.images.map((src, i) => (
+                <button type="button" class={i === 0 ? 'is-active' : ''} data-src={src} aria-label={`${c.title} ${i + 1}`}>
+                  <img src={src} alt={`${c.title} ${i + 1}`} loading="lazy" />
+                </button>
+              ))}
+            </div>
+          )}
+        </div>
+      )}
+      <div>
+        <dl class="facts">
+          <div><dt>{t('cases.customer')}</dt><dd>{c.customer}</dd></div>
+          <div><dt>{t('cases.industry')}</dt><dd>{c.industry}</dd></div>
+        </dl>
+        <p class="case-lead">{c.summary}</p>
+        <a class="btn btn--solid" href={localizePath('/contact', lang) + '?subject=' + encodeURIComponent(c.title)}>{t('cases.ctaBtn')} <span class="arrow">→</span></a>
+      </div>
+    </div>
+
+    <div class="case-blocks">
+      {blocks.map((b) => (
+        <div class={`case-block case-block--${b.key}`}>
+          <h2><span aria-hidden="true">{b.icon}</span>{t('cases.' + b.key)}</h2>
+          <ul>{b.items.map((x) => <li>{x}</li>)}</ul>
+        </div>
+      ))}
+    </div>
+
+    {related.length > 0 && (
+      <div class="case-related">
+        <h2>{t('cases.related')}</h2>
+        <div class="grid grid--3">{related.map((it) => <ItemCard lang={lang} item={it} />)}</div>
+      </div>
+    )}
+
+    <div class="case-related">
+      <h2>{t('cases.more')}</h2>
+      <div class="grid grid--3">
+        {others.map((o) => (
+          <a class="card card--link" href={localizePath(`/cases/${o.slug}`, lang)}>
+            {o.images[0] && <img class="card__thumb" src={o.images[0]} alt={o.title} loading="lazy" />}
+            <h3>{o.title}</h3>
+            <span class="card__more">{t('cases.viewCase')} →</span>
+          </a>
+        ))}
+      </div>
+    </div>
+
+    <div class="detail__foot">
+      <a class="btn" href={localizePath('/cases', lang)}>{t('cases.back')}</a>
+    </div>
+  </div>
+</section>
+
+<script>
+  document.querySelectorAll<HTMLElement>('[data-gallery]').forEach((g) => {
+    const main = g.querySelector<HTMLImageElement>('[data-gallery-main]')!;
+    g.querySelectorAll<HTMLButtonElement>('[data-src]').forEach((b) => b.addEventListener('click', () => {
+      main.src = b.dataset.src!;
+      g.querySelectorAll('[data-src]').forEach((x) => x.classList.toggle('is-active', x === b));
+    }));
+  });
+</script>
+
+<style>
+  .page-hero--slim { padding: 48px 0 40px; }
+  .crumbs { display:flex; flex-wrap:wrap; gap:8px; font-size:.88rem; color: rgba(255,255,255,.7); margin-bottom: 10px; }
+  .crumbs a:hover { color:#fff; }
+  .case-top { display:grid; grid-template-columns: 7fr 5fr; gap: 36px; align-items:start; margin-bottom: 44px; }
+  .gallery__main { width:100%; aspect-ratio: 16/10; object-fit: cover; background: var(--bg-soft); border:1px solid var(--line); border-radius: var(--radius); }
+  .gallery__thumbs { display:flex; gap:10px; margin-top:12px; flex-wrap:wrap; }
+  .gallery__thumbs button { padding:0; border:2px solid transparent; border-radius:8px; background:none; cursor:pointer; width:88px; height:56px; overflow:hidden; }
+  .gallery__thumbs button.is-active { border-color: var(--brand); }
+  .gallery__thumbs img { width:100%; height:100%; object-fit:cover; }
+  .facts { display:grid; gap: 10px; margin: 0 0 18px; }
+  .facts div { display:grid; grid-template-columns: 90px 1fr; gap: 10px; padding-bottom: 10px; border-bottom: 1px solid var(--line); }
+  .facts dt { color: var(--ink-soft); font-size: .9rem; }
+  .facts dd { margin:0; font-weight: 600; }
+  .case-lead { font-size: 1.06rem; margin: 0 0 22px; }
+  .case-blocks { display:grid; grid-template-columns: repeat(3, 1fr); gap: 22px; }
+  .case-block { border:1px solid var(--line); border-top: 4px solid var(--brand); border-radius: var(--radius); padding: 22px; background:#fff; }
+  .case-block--challenge { border-top-color: #e0892b; }
+  .case-block--results { border-top-color: #2e9e5b; }
+  .case-block h2 { font-size: 1.12rem; margin: 0 0 12px; display:flex; gap: 8px; align-items:center; }
+  .case-block ul { margin:0; padding-left: 1.1em; display:grid; gap: 8px; color: var(--ink-soft); }
+  .case-related { margin-top: 48px; }
+  .case-related h2 { font-size: 1.25rem; margin: 0 0 18px; }
+  .detail__foot { display:flex; gap:12px; margin-top: 48px; padding-top: 24px; border-top:1px solid var(--line); }
+  @media (max-width: 960px){ .case-top, .case-blocks { grid-template-columns: 1fr; } }
+</style>

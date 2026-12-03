@@ -1,0 +1,11 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import Cases from '../components/pages/Cases.astro';
+import { useTranslations } from '../i18n/ui';
+import { DEFAULT_LOCALE } from '../i18n/config.js';
+const lang = DEFAULT_LOCALE;
+const t = useTranslations(lang);
+---
+<BaseLayout lang={lang} title={t('meta.cases.title')} description={t('meta.cases.description')} image="/cases/xuanxin-1.jpg">
+  <Cases lang={lang} />
+</BaseLayout>

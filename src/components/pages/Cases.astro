@@ -1,0 +1,83 @@
+---
+import { useTranslations, localizePath } from '../../i18n/ui';
+import { allCases, milestones } from '../../lib/cases';
+const { lang } = Astro.props;
+const t = useTranslations(lang);
+const cases = allCases(lang);
+const ms = milestones(lang);
+---
+<section class="page-hero">
+  <div class="container">
+    <h1>{t('cases.title')}</h1>
+    <p>{t('cases.intro')}</p>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container cases">
+    {cases.map((c) => (
+      <a class="case-card" href={localizePath(`/cases/${c.slug}`, lang)}>
+        {c.images[0] && <img src={c.images[0]} alt={c.title} loading="lazy" />}
+        <div class="case-card__body">
+          <p class="case-card__meta"><span>{c.industry}</span><span>{c.year}</span></p>
+          <h2>{c.title}</h2>
+          <p>{c.summary}</p>
+          <span class="case-card__more">{t('cases.viewCase')} →</span>
+        </div>
+      </a>
+    ))}
+  </div>
+</section>
+
+<section class="section section--soft">
+  <div class="container">
+    <h2 class="section-title">{t('cases.milestones')}</h2>
+    <ol class="ms">
+      {ms.map((m) => (
+        <li class="ms__item">
+          <time>{m.date.replace('-', '.')}</time>
+          <div class="ms__card">
+            {m.image && <img src={m.image} alt={m.title} loading="lazy" />}
+            <div>
+              <h3>{m.title}</h3>
+              <p>{m.text}</p>
+            </div>
+          </div>
+        </li>
+      ))}
+    </ol>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container cta">
+    <h2>{t('cases.cta')}</h2>
+    <p>{t('cases.ctaText')}</p>
+    <a class="btn btn--solid" href={localizePath('/contact', lang)}>{t('cases.ctaBtn')} <span class="arrow">→</span></a>
+  </div>
+</section>
+
+<style>
+  .cases { display:grid; grid-template-columns: repeat(2, 1fr); gap: 26px; }
+  .case-card { display:flex; flex-direction:column; border:1px solid var(--line); border-radius: var(--radius); background:#fff; overflow:hidden; transition: border-color .15s, transform .15s, box-shadow .15s; }
+  .case-card:hover { border-color: var(--brand); transform: translateY(-3px); box-shadow: 0 10px 28px rgba(0,0,0,.07); }
+  .case-card img { width:100%; aspect-ratio: 16/9; object-fit: cover; background: var(--bg-soft); }
+  .case-card__body { padding: 20px 22px 24px; display:flex; flex-direction:column; flex:1; }
+  .case-card__meta { display:flex; justify-content:space-between; gap:10px; margin:0 0 6px; color: var(--brand); font-weight:600; font-size:.85rem; }
+  .case-card h2 { font-size: 1.18rem; margin: 0 0 10px; line-height:1.4; }
+  .case-card p { margin:0; color: var(--ink-soft); }
+  .case-card__more { margin-top: auto; padding-top: 14px; color: var(--brand); font-weight:700; font-size:.92rem; }
+  .ms { list-style:none; margin: 24px 0 0; padding: 0 0 0 22px; border-left: 3px solid var(--brand); display:grid; gap: 22px; }
+  .ms__item { position:relative; }
+  .ms__item::before { content:""; position:absolute; left:-31px; top:6px; width:15px; height:15px; border-radius:50%; background:#fff; border:3px solid var(--brand); }
+  .ms time { color: var(--brand); font-weight:700; }
+  .ms__card { display:grid; grid-template-columns: 200px 1fr; gap: 18px; margin-top: 6px; background:#fff; border:1px solid var(--line); border-radius: var(--radius); padding: 16px; }
+  .ms__card:not(:has(img)) { grid-template-columns: 1fr; }
+  .ms__card img { width:100%; aspect-ratio: 3/2; object-fit: cover; border-radius: 8px; }
+  .ms h3 { margin: 0 0 6px; font-size: 1.05rem; }
+  .ms p { margin: 0; color: var(--ink-soft); }
+  .cta { text-align:center; max-width: 720px; }
+  .cta h2 { margin: 0 0 10px; }
+  .cta p { color: var(--ink-soft); margin: 0 0 22px; }
+  @media (max-width: 860px){ .cases { grid-template-columns: 1fr; } .ms__card { grid-template-columns: 1fr; } }
+</style>

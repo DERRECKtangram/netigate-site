@@ -1,0 +1,19 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import CaseDetail from '../../components/pages/CaseDetail.astro';
+import { allCases } from '../../lib/cases';
+import { caseMeta } from '../../lib/caseMeta';
+import { useTranslations } from '../../i18n/ui';
+import { DEFAULT_LOCALE } from '../../i18n/config.js';
+
+export function getStaticPaths() {
+  return allCases(DEFAULT_LOCALE).map((c) => ({ params: { slug: c.slug } }));
+}
+const { slug } = Astro.params;
+const lang = DEFAULT_LOCALE;
+const t = useTranslations(lang);
+const m = caseMeta(slug, lang, t);
+---
+<BaseLayout lang={lang} title={m.title} description={m.description} image={m.image} type="article" jsonLd={m.jsonLd}>
+  <CaseDetail lang={lang} slug={slug} />
+</BaseLayout>

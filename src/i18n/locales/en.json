@@ -16,7 +16,8 @@
     "about": "About",
     "contact": "Contact",
     "dataQuery": "Data Query",
-    "language": "Language"
+    "language": "Language",
+    "cases": "Case Studies"
   },
   "buttons": {
     "more": "MORE",
@@ -47,7 +48,9 @@
     "aiTitle": "TANGRAM x AI",
     "aiText": "Assisting data analysis to improve product quality control, accuracy, predictive maintenance, lifespan and performance.",
     "newsTitle": "News Center",
-    "newsText": "NETIGATE was founded to bring mass production to the shop floor, helping manufacturers along their digital and IoT transformation. We deliver IoT application solutions and advance emerging IoT technology through key events and alliances."
+    "newsText": "NETIGATE was founded to bring mass production to the shop floor, helping manufacturers along their digital and IoT transformation. We deliver IoT application solutions and advance emerging IoT technology through key events and alliances.",
+    "casesTitle": "Customer case studies",
+    "casesText": "See how customers across industries use TANGRAM to cut energy use, reduce downtime and track carbon."
   },
   "news": {
     "items": [
@@ -348,6 +351,10 @@
     "privacy": {
       "title": "Privacy Policy | NETIGATE",
       "description": "How NETIGATE CO., Ltd. collects, uses and protects the personal data you provide through this website."
+    },
+    "cases": {
+      "title": "Case Studies | AIoT for Air Compressors, Machinery & Heat Treatment | NETIGATE",
+      "description": "NETIGATE TANGRAM customer case studies: Xuan Xin air-compressor AI assistant, Tiangang GENTREX, 15% lower energy and emissions at Fengyuan Heat Treatment, cold-chain monitoring at Shrimp World and more."
     }
   },
   "detail": {
@@ -395,5 +402,22 @@
         "We may update this policy at any time; changes are published on this page."
       ]
     ]
+  },
+  "cases": {
+    "title": "Case Studies",
+    "intro": "From air compressors and precision machinery to seafood cold chains — see how NETIGATE helps customers put connectivity, energy management and AI to work.",
+    "customer": "Customer",
+    "industry": "Industry",
+    "challenge": "The challenge",
+    "solution": "The NETIGATE solution",
+    "results": "Results",
+    "related": "Related products & solutions",
+    "milestones": "Events & milestones",
+    "cta": "Wondering what this could look like in your plant?",
+    "ctaText": "Tell us about your equipment and goals, and our consultants will plan the right rollout for you.",
+    "ctaBtn": "Book a consultation",
+    "viewCase": "Read the case",
+    "back": "← All case studies",
+    "more": "More case studies"
   }
 }

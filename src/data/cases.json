@@ -1,0 +1,1102 @@
+{
+  "cases": [
+    {
+      "slug": "xuanxin-air-compressor",
+      "year": "2026",
+      "images": ["/cases/xuanxin-1.jpg", "/cases/xuanxin-2.jpg", "/cases/xuanxin-3.jpg", "/cases/xuanxin-4.jpg"],
+      "related": ["hardware/tgm-cme0", "software/sai-ems", "software/sai-a-ai-agent"],
+      "i18n": {
+        "zh-TW": {
+          "title": "宣鑫空壓機 × 網聯科技：讓傳統空壓機長出「AI 大腦」",
+          "customer": "宣鑫企業（空壓機製造商）",
+          "industry": "空壓機・工廠公用設備",
+          "summary": "以 tangramIOT 智慧聯網模組與空壓機 AI 助手，為傳統空壓機補上數據採集、跨廠區監控、AI 預測與節能，並延伸為遠端智慧售服。",
+          "challenge": [
+            "空壓機是廠房的「第四大公用動力」，長期是耗電與碳排的大宗，只靠提升機械效率已不夠。",
+            "非生產時段的管路漏氣難以察覺，造成無效耗電。",
+            "多台空壓機同時運轉容易超過契約容量，產生超約罰款。",
+            "濾心、油品老化只能被動維修，常造成無預警停機。"
+          ],
+          "solution": [
+            "tangramIOT 智慧聯網模組即時採集壓力、流量、振動、溫度與能耗等關鍵指標。",
+            "邊緣運算搭配雲端平台，跨廠區集中監控設備狀態與能源曲線。",
+            "空壓機 AI 助手：智慧抓漏告警、依需求自動調壓與多台輪值的契約容量控制、預測濾心與油品壽命的預知保養。",
+            "結合 SAI-A 2.0 × LINE 智慧售服，讓設備問題可用對話快速排除。"
+          ],
+          "results": [
+            "於 2026 台中 AI 應用暨智慧製造展聯合展出 OT 與 IT 結合的落地成果。",
+            "於潭雅神工業廠商協進會低碳轉型觀摩會，由網聯營運長黃士航發表空壓機 AI 助手。",
+            "共同協辦經濟部產業發展署補助的「空壓機人工智慧 AI 實作人才培訓」課程；合作成果亦獲工商時報報導。"
+          ]
+        },
+        "zh-CN": {
+          "title": "宣鑫空压机 × 网联科技：让传统空压机长出“AI 大脑”",
+          "customer": "宣鑫企业（空压机制造商）",
+          "industry": "空压机・工厂公用设备",
+          "summary": "以 tangramIOT 智能联网模块与空压机 AI 助手，为传统空压机补上数据采集、跨厂区监控、AI 预测与节能，并延伸为远程智能售后服务。",
+          "challenge": [
+            "空压机是厂房的“第四大公用动力”，长期是耗电与碳排放的大户，仅靠提升机械效率已不够。",
+            "非生产时段的管路漏气难以察觉，造成无效耗电。",
+            "多台空压机同时运转容易超过合同容量，产生超约罚款。",
+            "滤芯、油品老化只能被动维修，常造成无预警停机。"
+          ],
+          "solution": [
+            "tangramIOT 智能联网模块实时采集压力、流量、振动、温度与能耗等关键指标。",
+            "边缘计算搭配云平台，跨厂区集中监控设备状态与能源曲线。",
+            "空压机 AI 助手：智能检漏告警、按需自动调压与多台轮值的合同容量控制、预测滤芯与油品寿命的预测性维护。",
+            "结合 SAI-A 2.0 × LINE 智能售后服务，设备问题可通过对话快速排除。"
+          ],
+          "results": [
+            "在 2026 台中 AI 应用暨智能制造展联合展出 OT 与 IT 结合的落地成果。",
+            "在潭雅神工业厂商协进会低碳转型观摩会上，由网联首席运营官黄士航发布空压机 AI 助手。",
+            "共同协办经济部产业发展署补助的“空压机人工智能 AI 实作人才培训”课程；合作成果亦获工商时报报道。"
+          ]
+        },
+        "en": {
+          "title": "Xuan Xin × NETIGATE: Giving Conventional Air Compressors an AI Brain",
+          "customer": "Xuan Xin Enterprise (air compressor manufacturer)",
+          "industry": "Air compressors · Plant utilities",
+          "summary": "The tangramIOT connectivity module and an Air Compressor AI Assistant add data collection, multi-site monitoring, AI prediction and energy saving to conventional compressors, and extend into remote smart after-sales service.",
+          "challenge": [
+            "Compressed air is a plant's \"fourth utility\" and one of its largest sources of power use and carbon emissions; better mechanics alone are no longer enough.",
+            "Pipe leaks outside production hours go unnoticed and waste electricity.",
+            "Running several compressors at once can exceed the contracted capacity and trigger penalty charges.",
+            "Filter and oil wear is only handled reactively, often causing unplanned downtime."
+          ],
+          "solution": [
+            "The tangramIOT module collects pressure, flow, vibration, temperature and energy data in real time.",
+            "Edge computing plus a cloud platform gives centralized, multi-site monitoring of equipment status and energy curves.",
+            "Air Compressor AI Assistant: smart leak alerts, contracted-capacity control with demand-based pressure adjustment and unit rotation, and predictive maintenance of filters and oil.",
+            "Combined with SAI-A 2.0 × LINE smart service, equipment issues can be resolved through conversation."
+          ],
+          "results": [
+            "Jointly exhibited the OT/IT integration at the 2026 Taichung AI Application & Smart Manufacturing Show.",
+            "NETIGATE COO Derreck Huang presented the Air Compressor AI Assistant at the Tanyashen industrial association's low-carbon transformation showcase.",
+            "Co-organized the government-funded \"Air Compressor AI Hands-on Training\" program; the partnership was also covered by the Commercial Times."
+          ]
+        },
+        "vi": {
+          "title": "Xuan Xin × NETIGATE: Trao “bộ não AI” cho máy nén khí truyền thống",
+          "customer": "Xuan Xin Enterprise (nhà sản xuất máy nén khí)",
+          "industry": "Máy nén khí · Thiết bị tiện ích nhà máy",
+          "summary": "Mô-đun kết nối tangramIOT và Trợ lý AI cho máy nén khí bổ sung thu thập dữ liệu, giám sát đa nhà máy, dự đoán AI và tiết kiệm năng lượng cho máy nén khí truyền thống, đồng thời mở rộng sang dịch vụ hậu mãi thông minh từ xa.",
+          "challenge": [
+            "Khí nén là “nguồn động lực tiện ích thứ tư” của nhà máy và là nguồn tiêu thụ điện, phát thải carbon lớn; chỉ nâng cao hiệu suất cơ khí là chưa đủ.",
+            "Rò rỉ đường ống ngoài giờ sản xuất khó phát hiện, gây lãng phí điện.",
+            "Nhiều máy nén chạy cùng lúc dễ vượt công suất hợp đồng và bị phạt.",
+            "Lõi lọc và dầu xuống cấp chỉ được xử lý bị động, thường gây dừng máy đột ngột."
+          ],
+          "solution": [
+            "Mô-đun tangramIOT thu thập theo thời gian thực áp suất, lưu lượng, rung động, nhiệt độ và năng lượng.",
+            "Điện toán biên kết hợp nền tảng đám mây giúp giám sát tập trung trạng thái thiết bị và đường cong năng lượng giữa các nhà máy.",
+            "Trợ lý AI cho máy nén khí: cảnh báo rò rỉ thông minh, kiểm soát công suất hợp đồng bằng điều áp theo nhu cầu và luân phiên máy, bảo trì dự đoán cho lõi lọc và dầu.",
+            "Kết hợp dịch vụ thông minh SAI-A 2.0 × LINE để xử lý sự cố thiết bị qua hội thoại."
+          ],
+          "results": [
+            "Cùng trưng bày thành quả tích hợp OT và IT tại Triển lãm Ứng dụng AI & Sản xuất thông minh Đài Trung 2026.",
+            "COO NETIGATE Derreck Huang giới thiệu Trợ lý AI cho máy nén khí tại buổi tham quan chuyển đổi carbon thấp của hiệp hội doanh nghiệp Tanyashen.",
+            "Đồng tổ chức khóa “Đào tạo thực hành AI cho máy nén khí” do chính phủ tài trợ; hợp tác cũng được báo Commercial Times đưa tin."
+          ]
+        },
+        "th": {
+          "title": "Xuan Xin × NETIGATE: เติม “สมอง AI” ให้เครื่องอัดอากาศแบบดั้งเดิม",
+          "customer": "Xuan Xin Enterprise (ผู้ผลิตเครื่องอัดอากาศ)",
+          "industry": "เครื่องอัดอากาศ · ระบบสาธารณูปโภคในโรงงาน",
+          "summary": "โมดูลเชื่อมต่อ tangramIOT และผู้ช่วย AI สำหรับเครื่องอัดอากาศ เพิ่มการเก็บข้อมูล การเฝ้าติดตามข้ามโรงงาน การพยากรณ์ด้วย AI และการประหยัดพลังงาน พร้อมต่อยอดเป็นบริการหลังการขายอัจฉริยะระยะไกล",
+          "challenge": [
+            "ลมอัดคือ “พลังงานสาธารณูปโภคลำดับที่สี่” ของโรงงาน และเป็นแหล่งใช้ไฟฟ้าและปล่อยคาร์บอนรายใหญ่ การปรับปรุงประสิทธิภาพเชิงกลอย่างเดียวไม่เพียงพออีกต่อไป",
+            "การรั่วของท่อนอกเวลาผลิตตรวจพบได้ยาก ทำให้สิ้นเปลืองไฟฟ้า",
+            "การเดินเครื่องหลายเครื่องพร้อมกันอาจเกินกำลังไฟตามสัญญาและถูกปรับ",
+            "ไส้กรองและน้ำมันเสื่อมสภาพถูกซ่อมแบบตั้งรับ มักทำให้เครื่องหยุดโดยไม่คาดคิด"
+          ],
+          "solution": [
+            "โมดูล tangramIOT เก็บข้อมูลแรงดัน อัตราการไหล การสั่นสะเทือน อุณหภูมิ และพลังงานแบบเรียลไทม์",
+            "Edge computing ร่วมกับแพลตฟอร์มคลาวด์ เฝ้าติดตามสถานะเครื่องและกราฟพลังงานจากหลายโรงงานได้จากศูนย์กลาง",
+            "ผู้ช่วย AI สำหรับเครื่องอัดอากาศ: แจ้งเตือนการรั่วอัจฉริยะ ควบคุมกำลังไฟตามสัญญาด้วยการปรับแรงดันตามความต้องการและสลับเครื่อง และบำรุงรักษาเชิงพยากรณ์สำหรับไส้กรองและน้ำมัน",
+            "ผสานบริการอัจฉริยะ SAI-A 2.0 × LINE แก้ปัญหาเครื่องจักรผ่านการสนทนา"
+          ],
+          "results": [
+            "ร่วมจัดแสดงผลงานการผสาน OT และ IT ในงาน Taichung AI Application & Smart Manufacturing Show 2026",
+            "Derreck Huang COO ของ NETIGATE นำเสนอผู้ช่วย AI สำหรับเครื่องอัดอากาศในงานดูงานการเปลี่ยนผ่านสู่คาร์บอนต่ำของสมาคมผู้ประกอบการ Tanyashen",
+            "ร่วมจัดหลักสูตร “ฝึกปฏิบัติ AI สำหรับเครื่องอัดอากาศ” ที่ได้รับทุนจากภาครัฐ และความร่วมมือนี้ยังได้รับการรายงานโดย Commercial Times"
+          ]
+        },
+        "ja": {
+          "title": "宣鑫 × 網聯科技：従来型エアコンプレッサーに「AI の頭脳」を",
+          "customer": "宣鑫企業（エアコンプレッサーメーカー）",
+          "industry": "エアコンプレッサー・工場ユーティリティ",
+          "summary": "tangramIOT 接続モジュールとエアコンプレッサー AI アシスタントにより、従来機にデータ収集・複数拠点監視・AI 予測・省エネを加え、リモートのスマートアフターサービスへと発展させました。",
+          "challenge": [
+            "圧縮空気は工場の「第4のユーティリティ」であり、電力消費と CO₂ 排出の大きな要因。機械効率の向上だけでは不十分です。",
+            "非稼働時間帯の配管エア漏れに気づきにくく、無駄な電力を消費していました。",
+            "複数台の同時運転で契約電力を超過し、超過料金が発生しやすい状況でした。",
+            "フィルターやオイルの劣化は事後保全のみで、突発停止の原因となっていました。"
+          ],
+          "solution": [
+            "tangramIOT モジュールで圧力・流量・振動・温度・エネルギーをリアルタイム収集。",
+            "エッジコンピューティングとクラウドで、複数拠点の設備状態とエネルギー曲線を一元監視。",
+            "エアコンプレッサー AI アシスタント：エア漏れのスマート警報、需要に応じた自動調圧と台数ローテーションによる契約電力制御、フィルター・オイル寿命の予知保全。",
+            "SAI-A 2.0 × LINE スマートサービスと連携し、設備トラブルを対話で迅速に解決。"
+          ],
+          "results": [
+            "2026 台中 AI 応用・スマート製造展で OT と IT を融合した導入成果を共同展示。",
+            "潭雅神工業協会の低炭素転換見学会で、網聯 COO の黄士航がエアコンプレッサー AI アシスタントを発表。",
+            "政府補助による「エアコンプレッサー AI 実践人材育成」講座を共催。協業は工商時報でも報じられました。"
+          ]
+        }
+      }
+    },
+    {
+      "slug": "tiangang-gentrex",
+      "year": "2026",
+      "images": ["/cases/tiangang-1.jpg"],
+      "related": ["software/sai-ems", "software/sai-a-ai-agent", "solutions/tgm-esg1"],
+      "i18n": {
+        "zh-TW": {
+          "title": "天崗精機 × 網聯科技：GENTREX 智慧綠色低碳解決方案",
+          "customer": "天崗精機",
+          "industry": "精密機械・工具機",
+          "summary": "透過「AIoT 邊緣攝取 + GenAI 雲地智能」，將傳統機台轉型為「設備即服務（EaaS）」，涵蓋碳足跡、能耗預測與生成式 AI 對話助理。",
+          "challenge": [
+            "機台製造商希望從賣設備延伸到提供持續性的智慧服務。",
+            "客戶需要製程碳足跡數據，但耗電與原料資料仰賴人工統計。",
+            "故障排除與巡檢高度依賴資深技師的經驗。"
+          ],
+          "solution": [
+            "EMS 碳足跡監控系統：自動計算耗電與原料，一鍵產出製程碳足跡報表。",
+            "AI 深度學習能耗預測：預測設備未來 1～72 小時的用電趨勢，主動節能避險。",
+            "生成式 AI 對話助理：導入工業級 Multi-Agent，機台化身 24 小時虛擬顧問，以對話進行故障排除與巡檢。"
+          ],
+          "results": [
+            "於天崗精機示範觀摩會由網聯執行長林鼎皓發表研發成果。",
+            "讓傳統機台成為可持續提供價值的「設備即服務」。"
+          ]
+        },
+        "zh-CN": {
+          "title": "天岗精机 × 网联科技：GENTREX 智能绿色低碳解决方案",
+          "customer": "天岗精机",
+          "industry": "精密机械・机床",
+          "summary": "通过“AIoT 边缘采集 + GenAI 云边智能”，将传统机台转型为“设备即服务（EaaS）”，涵盖碳足迹、能耗预测与生成式 AI 对话助理。",
+          "challenge": [
+            "机台制造商希望从销售设备延伸到提供持续性的智能服务。",
+            "客户需要制程碳足迹数据，但耗电与原料数据依赖人工统计。",
+            "故障排除与巡检高度依赖资深技师的经验。"
+          ],
+          "solution": [
+            "EMS 碳足迹监控系统：自动计算耗电与原料，一键生成制程碳足迹报表。",
+            "AI 深度学习能耗预测：预测设备未来 1～72 小时的用电趋势，主动节能避险。",
+            "生成式 AI 对话助理：导入工业级 Multi-Agent，机台化身 24 小时虚拟顾问，通过对话进行故障排除与巡检。"
+          ],
+          "results": [
+            "在天岗精机示范观摩会上由网联 CEO 林鼎皓发布研发成果。",
+            "让传统机台成为可持续创造价值的“设备即服务”。"
+          ]
+        },
+        "en": {
+          "title": "Tiangang Precision × NETIGATE: GENTREX Smart Green Low-Carbon Solution",
+          "customer": "Tiangang Precision Machinery",
+          "industry": "Precision machinery · Machine tools",
+          "summary": "\"AIoT edge capture + GenAI cloud-edge intelligence\" turns conventional machines into Equipment-as-a-Service (EaaS), covering carbon footprint, energy forecasting and a generative AI assistant.",
+          "challenge": [
+            "The machine builder wanted to move beyond selling equipment to delivering ongoing smart services.",
+            "Customers need process carbon-footprint data, but power and material usage were tallied by hand.",
+            "Troubleshooting and inspections relied heavily on senior technicians' experience."
+          ],
+          "solution": [
+            "EMS carbon-footprint monitoring: automatically calculates power and material usage and generates process carbon-footprint reports in one click.",
+            "AI deep-learning energy forecasting: predicts equipment power use 1–72 hours ahead for proactive savings.",
+            "Generative AI assistant: an industrial multi-agent system turns each machine into a 24/7 virtual consultant for troubleshooting and inspections by conversation."
+          ],
+          "results": [
+            "Presented by NETIGATE CEO Lin Ding-Hao at Tiangang's demonstration event.",
+            "Conventional machines become Equipment-as-a-Service that keeps delivering value."
+          ]
+        },
+        "vi": {
+          "title": "Tiangang × NETIGATE: Giải pháp xanh, carbon thấp thông minh GENTREX",
+          "customer": "Tiangang Precision Machinery",
+          "industry": "Cơ khí chính xác · Máy công cụ",
+          "summary": "“Thu thập biên AIoT + trí tuệ đám mây–biên GenAI” biến máy truyền thống thành “Thiết bị như một dịch vụ (EaaS)”, bao gồm dấu chân carbon, dự báo năng lượng và trợ lý hội thoại AI tạo sinh.",
+          "challenge": [
+            "Nhà sản xuất máy muốn mở rộng từ bán thiết bị sang cung cấp dịch vụ thông minh liên tục.",
+            "Khách hàng cần dữ liệu dấu chân carbon của quy trình, nhưng điện năng và nguyên liệu vẫn thống kê thủ công.",
+            "Xử lý sự cố và tuần tra phụ thuộc nhiều vào kinh nghiệm kỹ thuật viên lâu năm."
+          ],
+          "solution": [
+            "Hệ thống EMS giám sát dấu chân carbon: tự động tính điện năng và nguyên liệu, xuất báo cáo dấu chân carbon quy trình chỉ với một cú nhấp.",
+            "Dự báo năng lượng bằng học sâu: dự đoán xu hướng dùng điện của thiết bị trong 1–72 giờ tới để chủ động tiết kiệm.",
+            "Trợ lý hội thoại AI tạo sinh: hệ thống Multi-Agent công nghiệp biến mỗi máy thành cố vấn ảo 24/7, xử lý sự cố và tuần tra bằng hội thoại."
+          ],
+          "results": [
+            "CEO NETIGATE Lin Ding-Hao trình bày thành quả tại buổi trình diễn của Tiangang.",
+            "Máy truyền thống trở thành “Thiết bị như một dịch vụ” tạo giá trị liên tục."
+          ]
+        },
+        "th": {
+          "title": "Tiangang × NETIGATE: โซลูชันคาร์บอนต่ำอัจฉริยะ GENTREX",
+          "customer": "Tiangang Precision Machinery",
+          "industry": "เครื่องจักรกลความแม่นยำ · เครื่องมือกล",
+          "summary": "“การเก็บข้อมูลที่ Edge ด้วย AIoT + ปัญญาคลาวด์-เอดจ์ด้วย GenAI” เปลี่ยนเครื่องจักรดั้งเดิมให้เป็น “อุปกรณ์ในรูปแบบบริการ (EaaS)” ครอบคลุมคาร์บอนฟุตพรินต์ การพยากรณ์พลังงาน และผู้ช่วยสนทนา AI เชิงสร้างสรรค์",
+          "challenge": [
+            "ผู้ผลิตเครื่องจักรต้องการต่อยอดจากการขายเครื่องสู่การให้บริการอัจฉริยะอย่างต่อเนื่อง",
+            "ลูกค้าต้องการข้อมูลคาร์บอนฟุตพรินต์ของกระบวนการผลิต แต่ข้อมูลไฟฟ้าและวัตถุดิบยังรวบรวมด้วยมือ",
+            "การแก้ไขปัญหาและการตรวจเครื่องพึ่งพาประสบการณ์ของช่างอาวุโสเป็นหลัก"
+          ],
+          "solution": [
+            "ระบบ EMS ติดตามคาร์บอนฟุตพรินต์: คำนวณการใช้ไฟฟ้าและวัตถุดิบอัตโนมัติ และสร้างรายงานคาร์บอนฟุตพรินต์ได้ในคลิกเดียว",
+            "การพยากรณ์พลังงานด้วย Deep Learning: คาดการณ์การใช้ไฟฟ้าล่วงหน้า 1–72 ชั่วโมง เพื่อประหยัดพลังงานเชิงรุก",
+            "ผู้ช่วยสนทนา AI เชิงสร้างสรรค์: ระบบ Multi-Agent ระดับอุตสาหกรรมเปลี่ยนเครื่องจักรเป็นที่ปรึกษาเสมือน 24 ชั่วโมง แก้ปัญหาและตรวจเครื่องผ่านการสนทนา"
+          ],
+          "results": [
+            "Lin Ding-Hao CEO ของ NETIGATE นำเสนอผลงานในงานสาธิตของ Tiangang",
+            "เครื่องจักรดั้งเดิมกลายเป็น “อุปกรณ์ในรูปแบบบริการ” ที่สร้างคุณค่าได้อย่างต่อเนื่อง"
+          ]
+        },
+        "ja": {
+          "title": "天崗精機 × 網聯科技：GENTREX スマートグリーン低炭素ソリューション",
+          "customer": "天崗精機",
+          "industry": "精密機械・工作機械",
+          "summary": "「AIoT エッジ収集 + GenAI クラウド／エッジ知能」により、従来機を「Equipment as a Service（EaaS）」へ転換。カーボンフットプリント、エネルギー予測、生成 AI 対話アシスタントを提供します。",
+          "challenge": [
+            "機械メーカーとして、設備販売から継続的なスマートサービスの提供へ広げたい。",
+            "顧客は工程のカーボンフットプリントを求めるが、電力・原材料データは手作業で集計していた。",
+            "故障対応や点検がベテラン技術者の経験に大きく依存していた。"
+          ],
+          "solution": [
+            "EMS カーボンフットプリント監視：電力と原材料を自動計算し、工程のカーボンフットプリント報告書をワンクリックで作成。",
+            "AI ディープラーニングによるエネルギー予測：設備の 1～72 時間先の電力使用を予測し、先回りで省エネ。",
+            "生成 AI 対話アシスタント：産業用マルチエージェントで機械が 24 時間対応のバーチャル顧問に。対話で故障対応や点検を実施。"
+          ],
+          "results": [
+            "天崗精機のデモ見学会で、網聯 CEO の林鼎皓が研究開発成果を発表。",
+            "従来機が価値を生み続ける「Equipment as a Service」へ。"
+          ]
+        }
+      }
+    },
+    {
+      "slug": "shrimp-world-cold-chain",
+      "year": "2023",
+      "images": ["/cases/shrimp-1.jpg", "/cases/shrimp-2.jpg", "/cases/shrimp-3.jpg"],
+      "related": ["solutions/freezer-iot-surveillance-solution", "solutions/tgm-esg1"],
+      "i18n": {
+        "zh-TW": {
+          "title": "蝦覓世界：冷凍設備能源監控，守住鮮度也降低碳足跡",
+          "customer": "蝦覓世界",
+          "industry": "水產養殖・食品加工",
+          "summary": "創立於 1973 年的白蝦養殖與加工品牌，透過網聯的能源監控設備監看冷凍櫃運作並優化冷凍冷藏能耗。",
+          "challenge": [
+            "自產自銷的水產品牌，必須確保冷凍冷藏的食材始終新鮮。",
+            "冷凍冷藏設備 24 小時運轉，是主要的能源支出。",
+            "希望在擴大生產的同時兼顧環保、降低碳足跡。"
+          ],
+          "solution": [
+            "以網聯能源監控設備即時監看冷凍櫃運作狀態。",
+            "分析冷凍冷藏設備用電，找出可優化的能耗。",
+            "積木式架構，可依需求逐步擴充監控點。"
+          ],
+          "results": [
+            "確保食材鮮度，讓消費者安心購買。",
+            "更有效地管理能源消耗，降低碳足跡。",
+            "受邀至網聯科技分享數位轉型歷程。"
+          ]
+        },
+        "zh-CN": {
+          "title": "虾觅世界：冷冻设备能源监控，守住鲜度也降低碳足迹",
+          "customer": "虾觅世界",
+          "industry": "水产养殖・食品加工",
+          "summary": "创立于 1973 年的白虾养殖与加工品牌，通过网联的能源监控设备监看冷冻柜运行并优化冷冻冷藏能耗。",
+          "challenge": [
+            "自产自销的水产品牌，必须确保冷冻冷藏的食材始终新鲜。",
+            "冷冻冷藏设备 24 小时运行，是主要的能源支出。",
+            "希望在扩大生产的同时兼顾环保、降低碳足迹。"
+          ],
+          "solution": [
+            "以网联能源监控设备实时监看冷冻柜运行状态。",
+            "分析冷冻冷藏设备用电，找出可优化的能耗。",
+            "积木式架构，可按需逐步扩充监控点。"
+          ],
+          "results": [
+            "确保食材鲜度，让消费者放心购买。",
+            "更有效地管理能源消耗，降低碳足迹。",
+            "受邀至网联科技分享数字化转型历程。"
+          ]
+        },
+        "en": {
+          "title": "Shrimp World: Freezer Energy Monitoring for Freshness and a Lower Carbon Footprint",
+          "customer": "Shrimp World",
+          "industry": "Aquaculture · Food processing",
+          "summary": "A white-shrimp farming and processing brand founded in 1973 uses NETIGATE energy-monitoring devices to watch its freezers and optimize refrigeration energy use.",
+          "challenge": [
+            "As a farm-to-consumer seafood brand, frozen and chilled products must stay fresh at all times.",
+            "Freezers and cold rooms run 24/7 and are the main energy expense.",
+            "The company wanted to grow production while cutting its carbon footprint."
+          ],
+          "solution": [
+            "NETIGATE energy-monitoring devices track freezer operation in real time.",
+            "Refrigeration power data is analysed to find energy that can be saved.",
+            "A building-block architecture lets monitoring points be added step by step."
+          ],
+          "results": [
+            "Product freshness is assured, so consumers can buy with confidence.",
+            "Energy use is managed more effectively, reducing the carbon footprint.",
+            "Invited to NETIGATE to share its digital transformation story."
+          ]
+        },
+        "vi": {
+          "title": "Shrimp World: Giám sát năng lượng tủ đông, giữ độ tươi và giảm dấu chân carbon",
+          "customer": "Shrimp World",
+          "industry": "Nuôi trồng thủy sản · Chế biến thực phẩm",
+          "summary": "Thương hiệu nuôi và chế biến tôm thẻ chân trắng thành lập năm 1973 dùng thiết bị giám sát năng lượng của NETIGATE để theo dõi tủ đông và tối ưu năng lượng làm lạnh.",
+          "challenge": [
+            "Là thương hiệu thủy sản tự sản xuất và tự bán, thực phẩm đông lạnh phải luôn tươi.",
+            "Thiết bị cấp đông và trữ lạnh chạy 24/7, là khoản chi năng lượng chính.",
+            "Doanh nghiệp muốn mở rộng sản xuất đồng thời giảm dấu chân carbon."
+          ],
+          "solution": [
+            "Thiết bị giám sát năng lượng của NETIGATE theo dõi hoạt động tủ đông theo thời gian thực.",
+            "Phân tích điện năng của thiết bị làm lạnh để tìm phần năng lượng có thể tối ưu.",
+            "Kiến trúc dạng khối cho phép bổ sung điểm giám sát dần theo nhu cầu."
+          ],
+          "results": [
+            "Đảm bảo độ tươi của sản phẩm, người tiêu dùng yên tâm mua sắm.",
+            "Quản lý năng lượng hiệu quả hơn, giảm dấu chân carbon.",
+            "Được mời đến NETIGATE chia sẻ hành trình chuyển đổi số."
+          ]
+        },
+        "th": {
+          "title": "Shrimp World: ติดตามพลังงานตู้แช่แข็ง รักษาความสด ลดคาร์บอนฟุตพรินต์",
+          "customer": "Shrimp World",
+          "industry": "การเพาะเลี้ยงสัตว์น้ำ · การแปรรูปอาหาร",
+          "summary": "แบรนด์เลี้ยงและแปรรูปกุ้งขาวที่ก่อตั้งในปี 1973 ใช้อุปกรณ์ติดตามพลังงานของ NETIGATE เฝ้าดูการทำงานของตู้แช่แข็งและปรับการใช้พลังงานระบบทำความเย็น",
+          "challenge": [
+            "ในฐานะแบรนด์อาหารทะเลที่ผลิตและขายเอง สินค้าแช่แข็งต้องสดใหม่เสมอ",
+            "ตู้แช่แข็งและห้องเย็นทำงาน 24 ชั่วโมง เป็นค่าใช้จ่ายพลังงานหลัก",
+            "ต้องการขยายการผลิตควบคู่กับการลดคาร์บอนฟุตพรินต์"
+          ],
+          "solution": [
+            "อุปกรณ์ติดตามพลังงานของ NETIGATE เฝ้าดูสถานะตู้แช่แข็งแบบเรียลไทม์",
+            "วิเคราะห์การใช้ไฟของระบบทำความเย็นเพื่อหาจุดที่ประหยัดได้",
+            "สถาปัตยกรรมแบบบล็อกช่วยเพิ่มจุดติดตามได้ทีละขั้นตามความต้องการ"
+          ],
+          "results": [
+            "รับประกันความสดของสินค้า ผู้บริโภคซื้อได้อย่างมั่นใจ",
+            "บริหารการใช้พลังงานได้มีประสิทธิภาพขึ้น ลดคาร์บอนฟุตพรินต์",
+            "ได้รับเชิญมาแบ่งปันเส้นทางการเปลี่ยนผ่านสู่ดิจิทัลที่ NETIGATE"
+          ]
+        },
+        "ja": {
+          "title": "蝦覓世界：冷凍設備のエネルギー監視で鮮度を守り、カーボンフットプリントも削減",
+          "customer": "蝦覓世界",
+          "industry": "水産養殖・食品加工",
+          "summary": "1973 年創業のバナメイエビ養殖・加工ブランド。網聯のエネルギー監視機器で冷凍庫の稼働を見守り、冷凍・冷蔵のエネルギー消費を最適化しています。",
+          "challenge": [
+            "自社生産・自社販売の水産ブランドとして、冷凍・冷蔵品の鮮度を常に保つ必要がある。",
+            "24 時間稼働の冷凍・冷蔵設備が主なエネルギーコスト。",
+            "生産拡大と同時に環境負荷とカーボンフットプリントを抑えたい。"
+          ],
+          "solution": [
+            "網聯のエネルギー監視機器で冷凍庫の稼働状態をリアルタイム監視。",
+            "冷凍・冷蔵設備の電力を分析し、最適化できる消費を特定。",
+            "ブロック型アーキテクチャで監視ポイントを段階的に拡張可能。"
+          ],
+          "results": [
+            "食材の鮮度を確保し、消費者が安心して購入可能に。",
+            "エネルギー消費をより効果的に管理し、カーボンフットプリントを削減。",
+            "網聯科技に招かれ、デジタル転換の歩みを共有。"
+          ]
+        }
+      }
+    },
+    {
+      "slug": "fengyuan-heat-treatment",
+      "year": "2023",
+      "images": ["/cases/fengyuan-1.jpg"],
+      "related": ["solutions/tgm-esg1", "solutions/tangram-tcloud-solution"],
+      "i18n": {
+        "zh-TW": {
+          "title": "豐源熱處理：電能監控到碳排放管理，用電與碳排降低 15%",
+          "customer": "豐源熱處理廠",
+          "industry": "金屬熱處理",
+          "summary": "台中潭雅神地區的熱處理廠導入網聯電能碳排監控解決方案，成為可開放參觀的綠色工廠示範廠區。",
+          "challenge": [
+            "熱處理爐是高耗能製程，電費占營運成本相當比重。",
+            "供應鏈客戶要求提供碳排放數據，人工計算費時且難以查核。"
+          ],
+          "solution": [
+            "導入網聯電能需量及碳盤查解決方案，自動蒐集各設備用電。",
+            "依用電數據自動計算碳排放量，符合供應鏈揭露需求。",
+            "透過經濟部雲市集方案，以政府補助降低導入成本。"
+          ],
+          "results": [
+            "電力用量與碳排放量有效降低約 15%。",
+            "達到供應鏈碳排量自動計算的合規要求。",
+            "成為潭雅神地區可開放參觀的示範廠區。"
+          ]
+        },
+        "zh-CN": {
+          "title": "丰源热处理：从电能监控到碳排放管理，用电与碳排放降低 15%",
+          "customer": "丰源热处理厂",
+          "industry": "金属热处理",
+          "summary": "台中潭雅神地区的热处理厂导入网联电能碳排监控解决方案，成为可开放参观的绿色工厂示范厂区。",
+          "challenge": [
+            "热处理炉是高耗能制程，电费占运营成本相当比重。",
+            "供应链客户要求提供碳排放数据，人工计算费时且难以核查。"
+          ],
+          "solution": [
+            "导入网联电能需量及碳盘查解决方案，自动收集各设备用电。",
+            "根据用电数据自动计算碳排放量，满足供应链披露需求。",
+            "通过经济部云市集方案，以政府补助降低导入成本。"
+          ],
+          "results": [
+            "电力用量与碳排放量有效降低约 15%。",
+            "达到供应链碳排放量自动计算的合规要求。",
+            "成为潭雅神地区可开放参观的示范厂区。"
+          ]
+        },
+        "en": {
+          "title": "Fengyuan Heat Treatment: From Power Monitoring to Carbon Management, 15% Lower Energy and Emissions",
+          "customer": "Fengyuan Heat Treatment",
+          "industry": "Metal heat treatment",
+          "summary": "A heat-treatment plant in Taichung's Tanyashen area adopted NETIGATE's power and carbon monitoring solution and became a green-factory demonstration site open to visitors.",
+          "challenge": [
+            "Heat-treatment furnaces are energy-intensive, and electricity is a major share of operating cost.",
+            "Supply-chain customers require carbon-emission data, which was slow and hard to verify when calculated by hand."
+          ],
+          "solution": [
+            "Deployed NETIGATE's power demand and carbon inventory solution to collect each machine's power use automatically.",
+            "Carbon emissions are calculated automatically from power data to meet supply-chain disclosure needs.",
+            "Government subsidies through the MOEA cloud marketplace program lowered the adoption cost."
+          ],
+          "results": [
+            "Power use and carbon emissions reduced by about 15%.",
+            "Meets supply-chain compliance requirements for automatic carbon calculation.",
+            "Now a demonstration site in the Tanyashen area open to visitors."
+          ]
+        },
+        "vi": {
+          "title": "Fengyuan Heat Treatment: Từ giám sát điện năng đến quản lý carbon, giảm 15% điện và phát thải",
+          "customer": "Fengyuan Heat Treatment",
+          "industry": "Nhiệt luyện kim loại",
+          "summary": "Nhà máy nhiệt luyện tại khu Tanyashen, Đài Trung triển khai giải pháp giám sát điện năng và carbon của NETIGATE, trở thành nhà máy xanh mẫu mở cửa cho tham quan.",
+          "challenge": [
+            "Lò nhiệt luyện tiêu thụ nhiều năng lượng, tiền điện chiếm tỷ trọng lớn trong chi phí vận hành.",
+            "Khách hàng trong chuỗi cung ứng yêu cầu dữ liệu phát thải carbon, tính thủ công tốn thời gian và khó kiểm chứng."
+          ],
+          "solution": [
+            "Triển khai giải pháp nhu cầu điện và kiểm kê carbon của NETIGATE, tự động thu thập điện năng từng thiết bị.",
+            "Tự động tính lượng phát thải carbon từ dữ liệu điện, đáp ứng yêu cầu công bố của chuỗi cung ứng.",
+            "Giảm chi phí triển khai nhờ trợ cấp chính phủ qua chương trình chợ đám mây của Bộ Kinh tế."
+          ],
+          "results": [
+            "Giảm khoảng 15% lượng điện tiêu thụ và phát thải carbon.",
+            "Đáp ứng yêu cầu tuân thủ về tính toán carbon tự động của chuỗi cung ứng.",
+            "Trở thành nhà máy mẫu mở cửa cho tham quan tại khu Tanyashen."
+          ]
+        },
+        "th": {
+          "title": "Fengyuan Heat Treatment: จากการติดตามไฟฟ้าสู่การจัดการคาร์บอน ลดไฟฟ้าและการปล่อยคาร์บอน 15%",
+          "customer": "Fengyuan Heat Treatment",
+          "industry": "การอบชุบโลหะ",
+          "summary": "โรงงานอบชุบในพื้นที่ Tanyashen เมืองไถจง นำโซลูชันติดตามไฟฟ้าและคาร์บอนของ NETIGATE มาใช้ และกลายเป็นโรงงานสีเขียวต้นแบบที่เปิดให้เยี่ยมชม",
+          "challenge": [
+            "เตาอบชุบใช้พลังงานสูง ค่าไฟเป็นสัดส่วนสำคัญของต้นทุนการดำเนินงาน",
+            "ลูกค้าในซัพพลายเชนต้องการข้อมูลการปล่อยคาร์บอน ซึ่งการคำนวณด้วยมือใช้เวลานานและตรวจสอบยาก"
+          ],
+          "solution": [
+            "ติดตั้งโซลูชันความต้องการไฟฟ้าและการทำบัญชีคาร์บอนของ NETIGATE เก็บข้อมูลการใช้ไฟของแต่ละเครื่องอัตโนมัติ",
+            "คำนวณการปล่อยคาร์บอนจากข้อมูลไฟฟ้าโดยอัตโนมัติ ตอบโจทย์การเปิดเผยข้อมูลของซัพพลายเชน",
+            "ลดต้นทุนการติดตั้งด้วยเงินอุดหนุนภาครัฐผ่านโครงการ Cloud Marketplace ของกระทรวงเศรษฐการ"
+          ],
+          "results": [
+            "ลดการใช้ไฟฟ้าและการปล่อยคาร์บอนได้ประมาณ 15%",
+            "ผ่านข้อกำหนดของซัพพลายเชนด้านการคำนวณคาร์บอนอัตโนมัติ",
+            "เป็นโรงงานต้นแบบในพื้นที่ Tanyashen ที่เปิดให้เยี่ยมชม"
+          ]
+        },
+        "ja": {
+          "title": "豊源熱処理：電力監視から CO₂ 排出管理へ、電力と排出量を 15% 削減",
+          "customer": "豊源熱処理",
+          "industry": "金属熱処理",
+          "summary": "台中・潭雅神地区の熱処理工場が網聯の電力・CO₂ 排出監視ソリューションを導入し、見学可能なグリーン工場のモデル拠点となりました。",
+          "challenge": [
+            "熱処理炉はエネルギー多消費工程で、電気代が運営コストの大きな割合を占める。",
+            "サプライチェーンの顧客から CO₂ 排出データを求められるが、手計算では時間がかかり検証も難しい。"
+          ],
+          "solution": [
+            "網聯の電力デマンド・炭素棚卸ソリューションを導入し、各設備の電力を自動収集。",
+            "電力データから CO₂ 排出量を自動算出し、サプライチェーンの開示要件に対応。",
+            "経済部のクラウドマーケット施策による政府補助で導入コストを低減。"
+          ],
+          "results": [
+            "電力使用量と CO₂ 排出量を約 15% 削減。",
+            "サプライチェーンの CO₂ 自動算出に関するコンプライアンス要件を達成。",
+            "潭雅神地区で見学可能なモデル工場に。"
+          ]
+        }
+      }
+    },
+    {
+      "slug": "ruige-thread-rolling",
+      "year": "2024",
+      "images": ["/cases/ruige-1.jpg"],
+      "related": ["hardware/tgm-cej0", "solutions/tgm-esg1"],
+      "i18n": {
+        "zh-TW": {
+          "title": "鋭格精機：滾牙機整合 IoT，能源、碳排與良率一次掌握",
+          "customer": "鋭格精機（滾牙機製造商）",
+          "industry": "工具機・滾牙機",
+          "summary": "被譽為「滾牙機中的法拉利」的鋭格精機，將網聯的 IoT 技術整合進機台，讓設備具備能源監控、碳排放追蹤與良率判斷能力。",
+          "challenge": [
+            "國際客戶愈來愈重視設備的智慧化與碳排資訊。",
+            "希望以本土技術提升自家產品的國際競爭力。"
+          ],
+          "solution": [
+            "將網聯 IoT 技術直接整合到鋭格的滾牙機中。",
+            "機台內建能源監控與碳排放追蹤。",
+            "依加工數據進行良率判斷。"
+          ],
+          "results": [
+            "機台更智能，製程效率與環保水平同步提升。",
+            "提升產品的國際競爭力；合作亦獲台灣智慧自動化與機器人協會專文報導。"
+          ]
+        },
+        "zh-CN": {
+          "title": "锐格精机：滚丝机整合 IoT，能源、碳排与良率一次掌握",
+          "customer": "锐格精机（滚丝机制造商）",
+          "industry": "机床・滚丝机",
+          "summary": "被誉为“滚丝机中的法拉利”的锐格精机，将网联的 IoT 技术整合进机台，让设备具备能源监控、碳排放追踪与良率判断能力。",
+          "challenge": [
+            "国际客户越来越重视设备的智能化与碳排放信息。",
+            "希望以本土技术提升自家产品的国际竞争力。"
+          ],
+          "solution": [
+            "将网联 IoT 技术直接整合到锐格的滚丝机中。",
+            "机台内置能源监控与碳排放追踪。",
+            "根据加工数据进行良率判断。"
+          ],
+          "results": [
+            "机台更智能，制程效率与环保水平同步提升。",
+            "提升产品的国际竞争力；合作亦获台湾智能自动化与机器人协会专文报道。"
+          ]
+        },
+        "en": {
+          "title": "Ruige Precision: IoT-Enabled Thread Rolling Machines Track Energy, Carbon and Yield",
+          "customer": "Ruige Precision (thread rolling machine maker)",
+          "industry": "Machine tools · Thread rolling",
+          "summary": "Known as \"the Ferrari of thread rolling machines\", Ruige Precision integrated NETIGATE's IoT technology into its machines, adding energy monitoring, carbon tracking and yield assessment.",
+          "challenge": [
+            "International customers increasingly expect smart equipment with carbon data.",
+            "The company wanted to strengthen its global competitiveness with Taiwanese technology."
+          ],
+          "solution": [
+            "NETIGATE IoT technology built directly into Ruige's thread rolling machines.",
+            "Built-in energy monitoring and carbon-emission tracking.",
+            "Yield assessment based on machining data."
+          ],
+          "results": [
+            "Smarter machines with higher process efficiency and better environmental performance.",
+            "Stronger international competitiveness; the partnership was featured by the Taiwan Automation Intelligence and Robotics Association."
+          ]
+        },
+        "vi": {
+          "title": "Ruige Precision: Máy cán ren tích hợp IoT, nắm rõ năng lượng, carbon và tỷ lệ đạt",
+          "customer": "Ruige Precision (nhà sản xuất máy cán ren)",
+          "industry": "Máy công cụ · Máy cán ren",
+          "summary": "Được ví như “Ferrari của máy cán ren”, Ruige Precision tích hợp công nghệ IoT của NETIGATE vào máy, bổ sung giám sát năng lượng, theo dõi phát thải carbon và đánh giá tỷ lệ đạt.",
+          "challenge": [
+            "Khách hàng quốc tế ngày càng coi trọng thiết bị thông minh và dữ liệu carbon.",
+            "Doanh nghiệp muốn nâng cao năng lực cạnh tranh quốc tế bằng công nghệ Đài Loan."
+          ],
+          "solution": [
+            "Tích hợp trực tiếp công nghệ IoT của NETIGATE vào máy cán ren của Ruige.",
+            "Tích hợp sẵn giám sát năng lượng và theo dõi phát thải carbon.",
+            "Đánh giá tỷ lệ đạt dựa trên dữ liệu gia công."
+          ],
+          "results": [
+            "Máy thông minh hơn, hiệu quả quy trình và hiệu suất môi trường cùng được nâng cao.",
+            "Tăng sức cạnh tranh quốc tế; hợp tác được Hiệp hội Tự động hóa thông minh và Robot Đài Loan đưa tin."
+          ]
+        },
+        "th": {
+          "title": "Ruige Precision: เครื่องรีดเกลียวผสาน IoT ติดตามพลังงาน คาร์บอน และอัตราผลผลิตดี",
+          "customer": "Ruige Precision (ผู้ผลิตเครื่องรีดเกลียว)",
+          "industry": "เครื่องมือกล · เครื่องรีดเกลียว",
+          "summary": "Ruige Precision ที่ได้รับฉายาว่า “เฟอร์รารีแห่งเครื่องรีดเกลียว” ผสานเทคโนโลยี IoT ของ NETIGATE เข้ากับเครื่องจักร เพิ่มการติดตามพลังงาน การติดตามการปล่อยคาร์บอน และการประเมินอัตราผลผลิตดี",
+          "challenge": [
+            "ลูกค้าต่างประเทศให้ความสำคัญกับเครื่องจักรอัจฉริยะและข้อมูลคาร์บอนมากขึ้น",
+            "ต้องการยกระดับความสามารถในการแข่งขันระดับโลกด้วยเทคโนโลยีของไต้หวัน"
+          ],
+          "solution": [
+            "ผสานเทคโนโลยี IoT ของ NETIGATE เข้ากับเครื่องรีดเกลียวของ Ruige โดยตรง",
+            "มีระบบติดตามพลังงานและการปล่อยคาร์บอนในตัว",
+            "ประเมินอัตราผลผลิตดีจากข้อมูลการขึ้นรูป"
+          ],
+          "results": [
+            "เครื่องจักรฉลาดขึ้น ประสิทธิภาพการผลิตและด้านสิ่งแวดล้อมดีขึ้นพร้อมกัน",
+            "เพิ่มความสามารถในการแข่งขันระดับสากล ความร่วมมือได้รับการนำเสนอโดยสมาคมระบบอัตโนมัติอัจฉริยะและหุ่นยนต์ไต้หวัน"
+          ]
+        },
+        "ja": {
+          "title": "鋭格精機：転造盤に IoT を統合し、エネルギー・CO₂・良品率を一括把握",
+          "customer": "鋭格精機（転造盤メーカー）",
+          "industry": "工作機械・転造盤",
+          "summary": "「転造盤のフェラーリ」と称される鋭格精機が網聯の IoT 技術を機械に統合し、エネルギー監視、CO₂ 排出追跡、良品判定を実現しました。",
+          "challenge": [
+            "海外顧客は設備のスマート化と CO₂ 情報をますます重視している。",
+            "台湾発の技術で自社製品の国際競争力を高めたい。"
+          ],
+          "solution": [
+            "網聯の IoT 技術を鋭格の転造盤に直接統合。",
+            "エネルギー監視と CO₂ 排出追跡を機械に内蔵。",
+            "加工データに基づく良品判定。"
+          ],
+          "results": [
+            "機械がよりスマートになり、工程効率と環境性能が同時に向上。",
+            "製品の国際競争力を強化。協業は台湾スマート自動化・ロボット協会でも紹介されました。"
+          ]
+        }
+      }
+    },
+    {
+      "slug": "holdwell-speedwell",
+      "year": "2025",
+      "images": [],
+      "related": ["hardware/tgm-cej0", "hardware/tgm-cme0"],
+      "i18n": {
+        "zh-TW": {
+          "title": "HOLD WELL × TANGRAM：流體驅動刀座與齒輪箱的 AI 智慧監測",
+          "customer": "豪力輝工業（HOLD WELL）",
+          "industry": "工具機配件・刀座與齒輪箱",
+          "summary": "SPEED WELL 流體驅動刀座搭載 AI 模型，結合 APP 模組化功能、便攜式檢測系統與雲端模型存取，於 2025 TIMTOS 台北國際工具機展共同展出。",
+          "challenge": [
+            "刀座與齒輪箱的狀態影響加工精度，但使用端難以即時掌握。",
+            "配件製造商希望讓產品具備智慧化、可診斷的附加價值。"
+          ],
+          "solution": [
+            "SPEED WELL 流體驅動刀座搭載 AI 模型，搭配 APP 模組化功能與便攜式檢測系統。",
+            "感測器數據收集結合雲端 AI 智能診斷，提供智慧齒輪箱監控。",
+            "雲端模型存取，持續更新診斷能力。"
+          ],
+          "results": [
+            "設備狀態一手掌握，提升加工精度與效率。",
+            "於 2025 TIMTOS 台北國際工具機展展出 AI × IoT × Data 機械智慧化成果。"
+          ]
+        },
+        "zh-CN": {
+          "title": "HOLD WELL × TANGRAM：流体驱动刀座与齿轮箱的 AI 智能监测",
+          "customer": "豪力辉工业（HOLD WELL）",
+          "industry": "机床配件・刀座与齿轮箱",
+          "summary": "SPEED WELL 流体驱动刀座搭载 AI 模型，结合 APP 模块化功能、便携式检测系统与云端模型访问，于 2025 TIMTOS 台北国际机床展共同展出。",
+          "challenge": [
+            "刀座与齿轮箱的状态影响加工精度，但使用端难以实时掌握。",
+            "配件制造商希望让产品具备智能化、可诊断的附加价值。"
+          ],
+          "solution": [
+            "SPEED WELL 流体驱动刀座搭载 AI 模型，搭配 APP 模块化功能与便携式检测系统。",
+            "传感器数据采集结合云端 AI 智能诊断，提供智能齿轮箱监控。",
+            "云端模型访问，持续更新诊断能力。"
+          ],
+          "results": [
+            "设备状态一手掌握，提升加工精度与效率。",
+            "于 2025 TIMTOS 台北国际机床展展出 AI × IoT × Data 机械智能化成果。"
+          ]
+        },
+        "en": {
+          "title": "HOLD WELL × TANGRAM: AI Monitoring for Fluid-Driven Tool Holders and Gearboxes",
+          "customer": "Hold Well Industrial",
+          "industry": "Machine-tool accessories · Tool holders & gearboxes",
+          "summary": "The SPEED WELL fluid-driven tool holder carries an AI model, combined with modular app functions, a portable inspection system and cloud model access — jointly exhibited at TIMTOS 2025.",
+          "challenge": [
+            "Tool-holder and gearbox condition affects machining accuracy, but users cannot see it in real time.",
+            "The accessory maker wanted to add smart, diagnosable value to its products."
+          ],
+          "solution": [
+            "SPEED WELL fluid-driven tool holder with an embedded AI model, modular app functions and a portable inspection system.",
+            "Sensor data collection plus cloud AI diagnosis for smart gearbox monitoring.",
+            "Cloud model access keeps diagnostic capability up to date."
+          ],
+          "results": [
+            "Equipment condition at a glance, improving machining accuracy and efficiency.",
+            "AI × IoT × Data machine intelligence showcased at TIMTOS 2025 in Taipei."
+          ]
+        },
+        "vi": {
+          "title": "HOLD WELL × TANGRAM: Giám sát AI cho đầu dao dẫn động bằng chất lỏng và hộp số",
+          "customer": "Hold Well Industrial",
+          "industry": "Phụ kiện máy công cụ · Đầu dao và hộp số",
+          "summary": "Đầu dao dẫn động bằng chất lỏng SPEED WELL tích hợp mô hình AI, kết hợp chức năng ứng dụng dạng mô-đun, hệ thống kiểm tra di động và truy cập mô hình đám mây — cùng trưng bày tại TIMTOS 2025.",
+          "challenge": [
+            "Tình trạng đầu dao và hộp số ảnh hưởng độ chính xác gia công, nhưng người dùng khó nắm bắt tức thời.",
+            "Nhà sản xuất phụ kiện muốn tăng giá trị sản phẩm bằng tính năng thông minh, có thể chẩn đoán."
+          ],
+          "solution": [
+            "Đầu dao SPEED WELL tích hợp mô hình AI, chức năng ứng dụng dạng mô-đun và hệ thống kiểm tra di động.",
+            "Thu thập dữ liệu cảm biến kết hợp chẩn đoán AI trên đám mây để giám sát hộp số thông minh.",
+            "Truy cập mô hình đám mây giúp liên tục cập nhật năng lực chẩn đoán."
+          ],
+          "results": [
+            "Nắm rõ tình trạng thiết bị, nâng cao độ chính xác và hiệu quả gia công.",
+            "Trưng bày thành quả trí tuệ máy AI × IoT × Data tại TIMTOS 2025 ở Đài Bắc."
+          ]
+        },
+        "th": {
+          "title": "HOLD WELL × TANGRAM: การติดตามด้วย AI สำหรับหัวจับเครื่องมือขับเคลื่อนด้วยของไหลและกระปุกเกียร์",
+          "customer": "Hold Well Industrial",
+          "industry": "อุปกรณ์เสริมเครื่องมือกล · หัวจับเครื่องมือและกระปุกเกียร์",
+          "summary": "หัวจับเครื่องมือขับเคลื่อนด้วยของไหล SPEED WELL ติดตั้งโมเดล AI ผสานฟังก์ชันแอปแบบโมดูล ระบบตรวจวัดแบบพกพา และการเข้าถึงโมเดลบนคลาวด์ จัดแสดงร่วมกันในงาน TIMTOS 2025",
+          "challenge": [
+            "สภาพของหัวจับเครื่องมือและกระปุกเกียร์ส่งผลต่อความแม่นยำ แต่ผู้ใช้ไม่สามารถรู้ได้แบบเรียลไทม์",
+            "ผู้ผลิตอุปกรณ์เสริมต้องการเพิ่มมูลค่าด้วยความอัจฉริยะและการวินิจฉัยได้"
+          ],
+          "solution": [
+            "หัวจับ SPEED WELL ติดตั้งโมเดล AI พร้อมฟังก์ชันแอปแบบโมดูลและระบบตรวจวัดแบบพกพา",
+            "เก็บข้อมูลเซนเซอร์ร่วมกับการวินิจฉัยด้วย AI บนคลาวด์ เพื่อติดตามกระปุกเกียร์อัจฉริยะ",
+            "เข้าถึงโมเดลบนคลาวด์เพื่ออัปเดตความสามารถในการวินิจฉัยอย่างต่อเนื่อง"
+          ],
+          "results": [
+            "รู้สถานะเครื่องได้ทันที เพิ่มความแม่นยำและประสิทธิภาพการขึ้นรูป",
+            "จัดแสดงผลงาน AI × IoT × Data ในงาน TIMTOS 2025 ที่ไทเป"
+          ]
+        },
+        "ja": {
+          "title": "HOLD WELL × TANGRAM：流体駆動ツールホルダーとギアボックスの AI 監視",
+          "customer": "豪力輝工業（HOLD WELL）",
+          "industry": "工作機械アクセサリー・ツールホルダー／ギアボックス",
+          "summary": "SPEED WELL 流体駆動ツールホルダーに AI モデルを搭載し、モジュール型アプリ機能、ポータブル検査システム、クラウドモデルアクセスを組み合わせて TIMTOS 2025 で共同展示しました。",
+          "challenge": [
+            "ツールホルダーやギアボックスの状態は加工精度に影響するが、ユーザー側でリアルタイムに把握しにくい。",
+            "アクセサリーメーカーとして、製品にスマートで診断可能な付加価値を持たせたい。"
+          ],
+          "solution": [
+            "SPEED WELL 流体駆動ツールホルダーに AI モデル、モジュール型アプリ機能、ポータブル検査システムを搭載。",
+            "センサーデータ収集とクラウド AI 診断によるスマートギアボックス監視。",
+            "クラウドモデルアクセスで診断能力を継続的に更新。"
+          ],
+          "results": [
+            "設備状態をひと目で把握し、加工精度と効率を向上。",
+            "TIMTOS 2025（台北国際工作機械見本市）で AI × IoT × Data の成果を展示。"
+          ]
+        }
+      }
+    },
+    {
+      "slug": "carbon-tracking-saas",
+      "year": "2023",
+      "images": [],
+      "related": ["solutions/tgm-esg1", "software/sai-ems", "news/tangram-saas"],
+      "i18n": {
+        "zh-TW": {
+          "title": "碳排放自動追蹤 SaaS：塑膠產業標竿案例與近 20 家客戶導入",
+          "customer": "塑膠工業技術發展中心與金屬、塑膠、醫療、熱處理業者",
+          "industry": "塑膠・金屬・醫療・熱處理",
+          "summary": "因應歐盟 CBAM 與台灣 2050 淨零目標，「Tangram 碳排放自動偵測監控 SaaS 解決方案」將 AIoT 技術用於碳排關鍵指標的收集與追蹤，半年內近 20 家客戶導入。",
+          "challenge": [
+            "歐盟 CBAM 碳關稅與供應鏈要求，讓中小製造業必須掌握產品與製程碳排。",
+            "碳盤查資料分散、仰賴人工，難以持續追蹤。"
+          ],
+          "solution": [
+            "以具國家專利的 Tangram 邊緣運算設備收集用電等碳排關鍵指標，即使在無 Wi-Fi 或不穩定環境也能穩定傳輸。",
+            "結合雲端與 APP，自動計算並追蹤碳排放。",
+            "攜手微軟與聯強的技術與服務能量，與塑膠工業技術發展中心合作推動。"
+          ],
+          "results": [
+            "成為塑膠產業中的碳排放自動追蹤標竿案例。",
+            "半年內近 20 家金屬、塑膠、醫療、熱處理業者導入，邁向數位與綠能雙軌轉型。",
+            "獲經濟日報報導。"
+          ]
+        },
+        "zh-CN": {
+          "title": "碳排放自动追踪 SaaS：塑料产业标杆案例与近 20 家客户导入",
+          "customer": "塑料工业技术发展中心与金属、塑料、医疗、热处理企业",
+          "industry": "塑料・金属・医疗・热处理",
+          "summary": "因应欧盟 CBAM 与台湾 2050 净零目标，“Tangram 碳排放自动侦测监控 SaaS 解决方案”将 AIoT 技术用于碳排放关键指标的采集与追踪，半年内近 20 家客户导入。",
+          "challenge": [
+            "欧盟 CBAM 碳关税与供应链要求，让中小制造企业必须掌握产品与制程碳排放。",
+            "碳盘查数据分散、依赖人工，难以持续追踪。"
+          ],
+          "solution": [
+            "以拥有专利的 Tangram 边缘计算设备采集用电等碳排放关键指标，即使在无 Wi-Fi 或不稳定环境下也能稳定传输。",
+            "结合云端与 APP，自动计算并追踪碳排放。",
+            "携手微软与联强的技术与服务能力，与塑料工业技术发展中心合作推动。"
+          ],
+          "results": [
+            "成为塑料产业中的碳排放自动追踪标杆案例。",
+            "半年内近 20 家金属、塑料、医疗、热处理企业导入，迈向数字与绿能双轨转型。",
+            "获经济日报报道。"
+          ]
+        },
+        "en": {
+          "title": "Automatic Carbon Tracking SaaS: A Plastics-Industry Benchmark and Nearly 20 Customers",
+          "customer": "Plastics Industry Development Center and metal, plastics, medical and heat-treatment manufacturers",
+          "industry": "Plastics · Metal · Medical · Heat treatment",
+          "summary": "In response to the EU CBAM and Taiwan's 2050 net-zero goal, the Tangram automatic carbon-emission monitoring SaaS applies AIoT to collecting and tracking key carbon indicators — adopted by nearly 20 customers within six months.",
+          "challenge": [
+            "EU CBAM carbon tariffs and supply-chain demands require small and mid-sized manufacturers to know their product and process emissions.",
+            "Carbon-inventory data was scattered and manual, making ongoing tracking difficult."
+          ],
+          "solution": [
+            "Patented Tangram edge devices collect power and other key carbon indicators, transmitting reliably even without Wi-Fi or on unstable networks.",
+            "Cloud and app software calculate and track emissions automatically.",
+            "Delivered with Microsoft and Synnex technology and services, in partnership with the Plastics Industry Development Center."
+          ],
+          "results": [
+            "Became a benchmark case for automatic carbon tracking in the plastics industry.",
+            "Nearly 20 metal, plastics, medical and heat-treatment companies adopted it within six months, advancing both digital and green transformation.",
+            "Covered by the Economic Daily News."
+          ]
+        },
+        "vi": {
+          "title": "SaaS theo dõi carbon tự động: Điển hình ngành nhựa và gần 20 khách hàng triển khai",
+          "customer": "Trung tâm Phát triển Công nghệ Công nghiệp Nhựa cùng các doanh nghiệp kim loại, nhựa, y tế, nhiệt luyện",
+          "industry": "Nhựa · Kim loại · Y tế · Nhiệt luyện",
+          "summary": "Đáp ứng CBAM của EU và mục tiêu Net Zero 2050 của Đài Loan, giải pháp SaaS giám sát phát thải carbon tự động Tangram ứng dụng AIoT để thu thập và theo dõi các chỉ số carbon chủ chốt — gần 20 khách hàng triển khai trong sáu tháng.",
+          "challenge": [
+            "Thuế carbon CBAM của EU và yêu cầu chuỗi cung ứng buộc doanh nghiệp vừa và nhỏ phải nắm rõ phát thải của sản phẩm và quy trình.",
+            "Dữ liệu kiểm kê carbon phân tán, phụ thuộc thủ công, khó theo dõi liên tục."
+          ],
+          "solution": [
+            "Thiết bị điện toán biên Tangram đã được cấp bằng sáng chế thu thập điện năng và các chỉ số carbon chủ chốt, truyền ổn định ngay cả khi không có Wi-Fi hoặc mạng chập chờn.",
+            "Phần mềm đám mây và ứng dụng tự động tính toán và theo dõi phát thải.",
+            "Hợp tác cùng Microsoft, Synnex và Trung tâm Phát triển Công nghệ Công nghiệp Nhựa."
+          ],
+          "results": [
+            "Trở thành điển hình về theo dõi carbon tự động trong ngành nhựa.",
+            "Gần 20 doanh nghiệp kim loại, nhựa, y tế, nhiệt luyện triển khai trong sáu tháng, tiến tới chuyển đổi kép số hóa và xanh.",
+            "Được báo Economic Daily News đưa tin."
+          ]
+        },
+        "th": {
+          "title": "SaaS ติดตามคาร์บอนอัตโนมัติ: กรณีต้นแบบในอุตสาหกรรมพลาสติกและลูกค้าเกือบ 20 ราย",
+          "customer": "ศูนย์พัฒนาเทคโนโลยีอุตสาหกรรมพลาสติก และผู้ประกอบการโลหะ พลาสติก การแพทย์ และอบชุบ",
+          "industry": "พลาสติก · โลหะ · การแพทย์ · การอบชุบ",
+          "summary": "เพื่อรับมือ CBAM ของสหภาพยุโรปและเป้าหมาย Net Zero 2050 ของไต้หวัน โซลูชัน SaaS ตรวจวัดการปล่อยคาร์บอนอัตโนมัติ Tangram ใช้ AIoT เก็บและติดตามตัวชี้วัดคาร์บอนสำคัญ มีลูกค้านำไปใช้เกือบ 20 รายภายในหกเดือน",
+          "challenge": [
+            "ภาษีคาร์บอน CBAM และข้อกำหนดของซัพพลายเชนทำให้ผู้ผลิตขนาดกลางและเล็กต้องรู้การปล่อยคาร์บอนของสินค้าและกระบวนการ",
+            "ข้อมูลบัญชีคาร์บอนกระจัดกระจายและทำด้วยมือ ติดตามต่อเนื่องได้ยาก"
+          ],
+          "solution": [
+            "อุปกรณ์ Edge Computing ของ Tangram ที่ได้รับสิทธิบัตร เก็บข้อมูลไฟฟ้าและตัวชี้วัดคาร์บอนสำคัญ ส่งข้อมูลได้เสถียรแม้ไม่มี Wi-Fi หรือเครือข่ายไม่เสถียร",
+            "ซอฟต์แวร์คลาวด์และแอปคำนวณและติดตามการปล่อยคาร์บอนอัตโนมัติ",
+            "ร่วมมือกับ Microsoft, Synnex และศูนย์พัฒนาเทคโนโลยีอุตสาหกรรมพลาสติก"
+          ],
+          "results": [
+            "เป็นกรณีต้นแบบด้านการติดตามคาร์บอนอัตโนมัติในอุตสาหกรรมพลาสติก",
+            "ผู้ประกอบการโลหะ พลาสติก การแพทย์ และอบชุบเกือบ 20 รายนำไปใช้ภายในหกเดือน มุ่งสู่การเปลี่ยนผ่านทั้งด้านดิจิทัลและพลังงานสีเขียว",
+            "ได้รับการรายงานโดย Economic Daily News"
+          ]
+        },
+        "ja": {
+          "title": "CO₂ 排出自動追跡 SaaS：プラスチック業界のベンチマーク事例と約 20 社の導入",
+          "customer": "プラスチック工業技術発展センターおよび金属・プラスチック・医療・熱処理メーカー",
+          "industry": "プラスチック・金属・医療・熱処理",
+          "summary": "EU の CBAM と台湾の 2050 ネットゼロ目標に対応し、「Tangram CO₂ 排出自動検知・監視 SaaS」が AIoT で主要な炭素指標を収集・追跡。半年で約 20 社が導入しました。",
+          "challenge": [
+            "EU CBAM の炭素関税やサプライチェーンの要請により、中小製造業も製品・工程の排出量把握が必須に。",
+            "炭素棚卸データが分散し手作業に依存しており、継続的な追跡が困難。"
+          ],
+          "solution": [
+            "特許取得の Tangram エッジデバイスで電力などの主要炭素指標を収集。Wi-Fi がない・不安定な環境でも安定して伝送。",
+            "クラウドとアプリで排出量を自動計算・追跡。",
+            "マイクロソフト、聯強（Synnex）の技術・サービスと連携し、プラスチック工業技術発展センターと協力。"
+          ],
+          "results": [
+            "プラスチック業界における CO₂ 自動追跡のベンチマーク事例に。",
+            "半年で金属・プラスチック・医療・熱処理の約 20 社が導入し、デジタルとグリーンの両輪で転換。",
+            "経済日報で報道されました。"
+          ]
+        }
+      }
+    },
+    {
+      "slug": "smart-parts-box",
+      "year": "2022",
+      "images": ["/cases/partsbox-1.jpg"],
+      "related": ["hardware/tgm-wms-c0001", "software/app"],
+      "i18n": {
+        "zh-TW": {
+          "title": "智慧零件盒：現場倉庫存 IoT 化，找料、補料、盤點不再靠人力",
+          "customer": "製造業現場倉（應用情境）",
+          "industry": "倉儲・物料管理",
+          "summary": "以智慧零件盒將庫存與資產 IoT 化，即時掌握現場倉物料，並可向上整合 ERP 與製令領料系統。",
+          "challenge": [
+            "找料、領料流程繁複，需固定時間盤點。",
+            "盤點極度耗損人力，資料還需再輸入 ERP。",
+            "料帳正確性隨時間遞減。"
+          ],
+          "solution": [
+            "智慧零件盒即時管理現場倉物料，快速找料、補料。",
+            "數位化整合，減少人工登錄錯誤與盤點人力。",
+            "向上整合 ERP 庫存、製令領料與盤點系統，並可結合 TPS 產線應用。"
+          ],
+          "results": [
+            "料帳即時正確，降低庫存。",
+            "釋放盤點人力，讓現場專注生產。"
+          ]
+        },
+        "zh-CN": {
+          "title": "智能零件盒：现场仓库存 IoT 化，找料、补料、盘点不再靠人力",
+          "customer": "制造业现场仓（应用场景）",
+          "industry": "仓储・物料管理",
+          "summary": "以智能零件盒将库存与资产 IoT 化，实时掌握现场仓物料，并可向上整合 ERP 与工单领料系统。",
+          "challenge": [
+            "找料、领料流程繁琐，需固定时间盘点。",
+            "盘点极度耗费人力，数据还需再输入 ERP。",
+            "账实一致性随时间递减。"
+          ],
+          "solution": [
+            "智能零件盒实时管理现场仓物料，快速找料、补料。",
+            "数字化整合，减少人工录入错误与盘点人力。",
+            "向上整合 ERP 库存、工单领料与盘点系统，并可结合 TPS 产线应用。"
+          ],
+          "results": [
+            "账实实时一致，降低库存。",
+            "释放盘点人力，让现场专注生产。"
+          ]
+        },
+        "en": {
+          "title": "Smart Parts Box: IoT Inventory for Shop-Floor Stores — No More Manual Picking and Stocktakes",
+          "customer": "Manufacturing shop-floor stores (application scenario)",
+          "industry": "Warehousing · Materials management",
+          "summary": "Smart parts boxes bring inventory and assets onto IoT, giving real-time visibility of shop-floor materials and integrating upward with ERP and work-order picking systems.",
+          "challenge": [
+            "Finding and issuing parts is cumbersome and requires scheduled stocktakes.",
+            "Stocktakes are labour-intensive, and the data must be re-entered into ERP.",
+            "Inventory accuracy declines over time."
+          ],
+          "solution": [
+            "Smart parts boxes manage shop-floor materials in real time for fast picking and replenishment.",
+            "Digital integration reduces manual entry errors and stocktake labour.",
+            "Integrates with ERP inventory, work-order picking and stocktake systems, and supports TPS production-line use."
+          ],
+          "results": [
+            "Accurate, real-time inventory records with lower stock levels.",
+            "Stocktake labour freed up so the floor can focus on production."
+          ]
+        },
+        "vi": {
+          "title": "Hộp linh kiện thông minh: IoT hóa kho tại xưởng, không còn tìm, bổ sung và kiểm kê thủ công",
+          "customer": "Kho tại xưởng sản xuất (tình huống ứng dụng)",
+          "industry": "Kho bãi · Quản lý vật tư",
+          "summary": "Hộp linh kiện thông minh đưa tồn kho và tài sản lên IoT, nắm bắt vật tư tại xưởng theo thời gian thực và tích hợp với ERP, hệ thống cấp phát theo lệnh sản xuất.",
+          "challenge": [
+            "Quy trình tìm và cấp phát vật tư phức tạp, phải kiểm kê định kỳ.",
+            "Kiểm kê tốn nhiều nhân lực, dữ liệu còn phải nhập lại vào ERP.",
+            "Độ chính xác sổ sách giảm dần theo thời gian."
+          ],
+          "solution": [
+            "Hộp linh kiện thông minh quản lý vật tư tại xưởng theo thời gian thực, tìm và bổ sung nhanh.",
+            "Tích hợp số giúp giảm lỗi nhập liệu và nhân lực kiểm kê.",
+            "Tích hợp với tồn kho ERP, cấp phát theo lệnh sản xuất và hệ thống kiểm kê; hỗ trợ ứng dụng dây chuyền TPS."
+          ],
+          "results": [
+            "Sổ sách tồn kho chính xác theo thời gian thực, giảm tồn kho.",
+            "Giải phóng nhân lực kiểm kê để tập trung sản xuất."
+          ]
+        },
+        "th": {
+          "title": "กล่องชิ้นส่วนอัจฉริยะ: คลังหน้างานแบบ IoT ไม่ต้องหา เติม หรือนับสต็อกด้วยมือ",
+          "customer": "คลังวัสดุหน้างานในโรงงาน (สถานการณ์การใช้งาน)",
+          "industry": "คลังสินค้า · การจัดการวัสดุ",
+          "summary": "กล่องชิ้นส่วนอัจฉริยะนำสต็อกและทรัพย์สินเข้าสู่ IoT รู้สถานะวัสดุหน้างานแบบเรียลไทม์ และเชื่อมต่อกับ ERP และระบบเบิกวัสดุตามใบสั่งผลิต",
+          "challenge": [
+            "การค้นหาและเบิกวัสดุยุ่งยาก ต้องนับสต็อกตามรอบเวลา",
+            "การนับสต็อกใช้แรงงานมาก และยังต้องคีย์ข้อมูลเข้า ERP ซ้ำ",
+            "ความถูกต้องของบัญชีวัสดุลดลงตามเวลา"
+          ],
+          "solution": [
+            "กล่องชิ้นส่วนอัจฉริยะจัดการวัสดุหน้างานแบบเรียลไทม์ ค้นหาและเติมของได้รวดเร็ว",
+            "การเชื่อมต่อแบบดิจิทัลลดข้อผิดพลาดจากการคีย์ข้อมูลและแรงงานในการนับสต็อก",
+            "เชื่อมกับสต็อกใน ERP ระบบเบิกตามใบสั่งผลิต และระบบนับสต็อก รองรับการใช้งานในไลน์ผลิตแบบ TPS"
+          ],
+          "results": [
+            "บัญชีสต็อกถูกต้องแบบเรียลไทม์ ลดปริมาณสต็อก",
+            "ลดแรงงานนับสต็อก ให้หน้างานโฟกัสที่การผลิต"
+          ]
+        },
+        "ja": {
+          "title": "スマート部品ボックス：現場倉庫の在庫を IoT 化し、部品探し・補充・棚卸を省人化",
+          "customer": "製造業の現場倉庫（活用シナリオ）",
+          "industry": "倉庫・資材管理",
+          "summary": "スマート部品ボックスで在庫と資産を IoT 化。現場倉庫の資材をリアルタイムに把握し、ERP や製造指図の出庫システムとも連携できます。",
+          "challenge": [
+            "部品探しや出庫の手順が煩雑で、定期的な棚卸が必要。",
+            "棚卸に多くの人手がかかり、データを ERP に再入力する必要がある。",
+            "帳簿在庫の精度が時間とともに低下する。"
+          ],
+          "solution": [
+            "スマート部品ボックスで現場倉庫の資材をリアルタイム管理し、素早く探して補充。",
+            "デジタル連携で入力ミスと棚卸工数を削減。",
+            "ERP 在庫・製造指図出庫・棚卸システムと連携し、TPS ラインにも対応。"
+          ],
+          "results": [
+            "リアルタイムで正確な在庫記録と在庫削減を実現。",
+            "棚卸の人手を減らし、現場が生産に集中できる。"
+          ]
+        }
+      }
+    }
+  ],
+  "milestones": [
+    {
+      "date": "2026-06",
+      "image": "/cases/ms-computex2026.jpg",
+      "i18n": {
+        "zh-TW": { "title": "COMPUTEX 2026｜智慧載具創業加速器 Demo Day", "text": "於臺塑汽車貨運 × 明志科技大學「智慧載具創業加速器」Demo Day 登台，發表「打造工業設備的 AI 靈魂」，展示 TGM-CME0 邊緣運算裝置、EMS AI 能源大腦與 AI 預知保養。" },
+        "zh-CN": { "title": "COMPUTEX 2026｜智能载具创业加速器 Demo Day", "text": "在台塑汽车货运 × 明志科技大学“智能载具创业加速器”Demo Day 登台，发布“打造工业设备的 AI 灵魂”，展示 TGM-CME0 边缘计算装置、EMS AI 能源大脑与 AI 预测性维护。" },
+        "en": { "title": "COMPUTEX 2026 | Smart Mobility Accelerator Demo Day", "text": "Pitched \"Giving Industrial Equipment an AI Soul\" at the Formosa Plastics Transport × Ming Chi University accelerator Demo Day, showcasing the TGM-CME0 edge device, the EMS AI energy brain and AI predictive maintenance." },
+        "vi": { "title": "COMPUTEX 2026 | Demo Day Chương trình tăng tốc phương tiện thông minh", "text": "Trình bày “Trao linh hồn AI cho thiết bị công nghiệp” tại Demo Day của chương trình tăng tốc do Formosa Plastics Transport và Đại học Ming Chi tổ chức, giới thiệu thiết bị biên TGM-CME0, bộ não năng lượng EMS AI và bảo trì dự đoán AI." },
+        "th": { "title": "COMPUTEX 2026 | Demo Day โครงการเร่งการเติบโตยานยนต์อัจฉริยะ", "text": "ขึ้นเวทีนำเสนอ “เติมจิตวิญญาณ AI ให้เครื่องจักรอุตสาหกรรม” ในงาน Demo Day ของ Formosa Plastics Transport × มหาวิทยาลัย Ming Chi พร้อมสาธิตอุปกรณ์ Edge TGM-CME0, สมองพลังงาน EMS AI และการบำรุงรักษาเชิงพยากรณ์ด้วย AI" },
+        "ja": { "title": "COMPUTEX 2026｜スマートモビリティ・アクセラレーター Demo Day", "text": "台塑汽車貨運 × 明志科技大学のアクセラレーター Demo Day に登壇し「産業設備に AI の魂を」を発表。TGM-CME0 エッジデバイス、EMS AI エネルギーブレイン、AI 予知保全を紹介しました。" }
+      }
+    },
+    {
+      "date": "2024-06",
+      "image": "/cases/ms-nvidia2024.jpg",
+      "i18n": {
+        "zh-TW": { "title": "COMPUTEX / InnoVEX 2024｜NVIDIA 貴賓到訪", "text": "董事長 Angus 與營運長 Derreck 與 NVIDIA 亞太區行銷主管交流，分享以 NVIDIA 晶片架構打造的台灣第一台工業製造專用 AI PC——SAI-A 賽亞，100% 地端運算。" },
+        "zh-CN": { "title": "COMPUTEX / InnoVEX 2024｜NVIDIA 贵宾到访", "text": "董事长 Angus 与首席运营官 Derreck 与 NVIDIA 亚太区营销主管交流，分享以 NVIDIA 芯片架构打造的台湾第一台工业制造专用 AI PC——SAI-A 赛亚，100% 本地运算。" },
+        "en": { "title": "COMPUTEX / InnoVEX 2024 | Visit from NVIDIA", "text": "Chairman Angus and COO Derreck met NVIDIA's APAC marketing lead to present SAI-A, Taiwan's first AI PC built for industrial manufacturing on NVIDIA architecture, running 100% on-premises." },
+        "vi": { "title": "COMPUTEX / InnoVEX 2024 | NVIDIA đến thăm", "text": "Chủ tịch Angus và COO Derreck trao đổi với trưởng bộ phận marketing APAC của NVIDIA, giới thiệu SAI-A — AI PC đầu tiên của Đài Loan dành cho sản xuất công nghiệp, dựa trên kiến trúc NVIDIA, xử lý 100% tại chỗ." },
+        "th": { "title": "COMPUTEX / InnoVEX 2024 | NVIDIA เยี่ยมชมบูธ", "text": "ประธาน Angus และ COO Derreck พูดคุยกับหัวหน้าฝ่ายการตลาด APAC ของ NVIDIA นำเสนอ SAI-A AI PC เครื่องแรกของไต้หวันสำหรับการผลิตในอุตสาหกรรม บนสถาปัตยกรรม NVIDIA ประมวลผลภายในองค์กร 100%" },
+        "ja": { "title": "COMPUTEX / InnoVEX 2024｜NVIDIA が来訪", "text": "会長の Angus と COO の Derreck が NVIDIA アジア太平洋マーケティング責任者と意見交換。NVIDIA アーキテクチャで構築した台湾初の製造業向け AI PC「SAI-A」（100% オンプレミス）を紹介しました。" }
+      }
+    },
+    {
+      "date": "2024-05",
+      "image": "/cases/ms-innovex2024.jpg",
+      "i18n": {
+        "zh-TW": { "title": "InnoVEX 2024 創新競賽 15 強", "text": "從全球 70 多個參賽團隊中脫穎而出，以 TANGRAM AIoT 平台與全地端 AI PC SAI-A 進入決賽 Top 15。" },
+        "zh-CN": { "title": "InnoVEX 2024 创新竞赛 15 强", "text": "从全球 70 多个参赛团队中脱颖而出，以 TANGRAM AIoT 平台与全本地 AI PC SAI-A 进入决赛 Top 15。" },
+        "en": { "title": "InnoVEX 2024 Pitch Contest — Top 15", "text": "Selected from more than 70 teams worldwide as a Top 15 finalist with the TANGRAM AIoT platform and the fully on-premises SAI-A AI PC." },
+        "vi": { "title": "Top 15 cuộc thi đổi mới InnoVEX 2024", "text": "Vượt qua hơn 70 đội trên toàn cầu, lọt vào Top 15 chung kết với nền tảng TANGRAM AIoT và AI PC tại chỗ SAI-A." },
+        "th": { "title": "InnoVEX 2024 Pitch Contest — 15 ทีมสุดท้าย", "text": "ได้รับคัดเลือกจากกว่า 70 ทีมทั่วโลกเข้าสู่รอบชิงชนะเลิศ 15 ทีม ด้วยแพลตฟอร์ม TANGRAM AIoT และ AI PC แบบออนพรีมิส SAI-A" },
+        "ja": { "title": "InnoVEX 2024 イノベーションコンテスト トップ 15", "text": "世界 70 以上のチームから、TANGRAM AIoT プラットフォームと完全オンプレミスの AI PC「SAI-A」で決勝トップ 15 に選出。" }
+      }
+    },
+    {
+      "date": "2024-01",
+      "image": null,
+      "i18n": {
+        "zh-TW": { "title": "CES 2024｜拉斯維加斯 Eureka Park", "text": "於 Venetian Expo Hall G Eureka Park 展出 TANGRAM 平台：從節能、碳排放追蹤到設備狀態預估的 AI 模型。" },
+        "zh-CN": { "title": "CES 2024｜拉斯维加斯 Eureka Park", "text": "在 Venetian Expo Hall G Eureka Park 展出 TANGRAM 平台：从节能、碳排放追踪到设备状态预估的 AI 模型。" },
+        "en": { "title": "CES 2024 | Eureka Park, Las Vegas", "text": "Exhibited the TANGRAM platform at Eureka Park, Venetian Expo Hall G — from energy saving and carbon tracking to AI models that estimate equipment condition." },
+        "vi": { "title": "CES 2024 | Eureka Park, Las Vegas", "text": "Trưng bày nền tảng TANGRAM tại Eureka Park, Venetian Expo Hall G — từ tiết kiệm năng lượng, theo dõi carbon đến mô hình AI dự đoán tình trạng thiết bị." },
+        "th": { "title": "CES 2024 | Eureka Park ลาสเวกัส", "text": "จัดแสดงแพลตฟอร์ม TANGRAM ที่ Eureka Park, Venetian Expo Hall G ตั้งแต่การประหยัดพลังงาน การติดตามคาร์บอน ไปจนถึงโมเดล AI ประเมินสภาพเครื่องจักร" },
+        "ja": { "title": "CES 2024｜ラスベガス Eureka Park", "text": "Venetian Expo Hall G の Eureka Park で TANGRAM プラットフォームを出展。省エネ、CO₂ 追跡から設備状態を推定する AI モデルまでを紹介しました。" }
+      }
+    },
+    {
+      "date": "2020-10",
+      "image": null,
+      "i18n": {
+        "zh-TW": { "title": "入選微軟新創第二期", "text": "入選微軟新創計畫，與微軟攜手推動台灣產業數位轉型。" },
+        "zh-CN": { "title": "入选微软新创第二期", "text": "入选微软新创计划，与微软携手推动台湾产业数字化转型。" },
+        "en": { "title": "Selected for Microsoft's Startup Program (Cohort 2)", "text": "Joined Microsoft's startup program to drive digital transformation of Taiwanese industry together." },
+        "vi": { "title": "Được chọn vào chương trình khởi nghiệp Microsoft (khóa 2)", "text": "Tham gia chương trình khởi nghiệp của Microsoft, cùng thúc đẩy chuyển đổi số cho ngành công nghiệp Đài Loan." },
+        "th": { "title": "ได้รับคัดเลือกเข้าโครงการสตาร์ทอัพของ Microsoft (รุ่นที่ 2)", "text": "เข้าร่วมโครงการสตาร์ทอัพของ Microsoft เพื่อร่วมขับเคลื่อนการเปลี่ยนผ่านสู่ดิจิทัลของอุตสาหกรรมไต้หวัน" },
+        "ja": { "title": "マイクロソフト・スタートアップ第 2 期に選出", "text": "マイクロソフトのスタートアップ支援プログラムに選ばれ、台湾産業のデジタル転換を共に推進。" }
+      }
+    }
+  ]
+}

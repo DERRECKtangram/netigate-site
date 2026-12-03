@@ -8,6 +8,7 @@
 export const PAGES = [
   { slug: '', navKey: 'nav.home' },
   { slug: 'solutions', navKey: 'nav.solutions' },
+  { slug: 'cases', navKey: 'nav.cases' },
   { slug: 'hardware', navKey: 'nav.hardware' },
   { slug: 'software', navKey: 'nav.software' },
   { slug: 'saas', navKey: 'nav.saas' },
@@ -21,6 +22,7 @@ export const PAGES = [
 /** The top navigation bar (order shown left-to-right). */
 export const NAV = [
   { slug: 'solutions', navKey: 'nav.solutions' },
+  { slug: 'cases', navKey: 'nav.cases' },
   { slug: 'hardware', navKey: 'nav.hardware' },
   { slug: 'software', navKey: 'nav.software' },
   { slug: 'saas', navKey: 'nav.saas' },

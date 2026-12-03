@@ -16,7 +16,8 @@
     "about": "Giới thiệu",
     "contact": "Liên hệ",
     "dataQuery": "Tra cứu dữ liệu",
-    "language": "Ngôn ngữ"
+    "language": "Ngôn ngữ",
+    "cases": "Dự án tiêu biểu"
   },
   "buttons": {
     "more": "MORE",
@@ -47,7 +48,9 @@
     "aiTitle": "TANGRAM x AI (Trí tuệ nhân tạo)",
     "aiText": "Hỗ trợ phân tích dữ liệu nhằm nâng cao kiểm soát chất lượng, độ chính xác, bảo trì dự đoán, tuổi thọ và hiệu suất của sản phẩm.",
     "newsTitle": "Trung tâm tin tức",
-    "newsText": "NETIGATE hướng tới hiện thực hóa sản xuất hàng loạt, đồng hành cùng doanh nghiệp trong hành trình chuyển đổi số và IoT. Chúng tôi cung cấp các giải pháp ứng dụng IoT và thúc đẩy công nghệ IoT mới thông qua những sự kiện và liên minh quan trọng."
+    "newsText": "NETIGATE hướng tới hiện thực hóa sản xuất hàng loạt, đồng hành cùng doanh nghiệp trong hành trình chuyển đổi số và IoT. Chúng tôi cung cấp các giải pháp ứng dụng IoT và thúc đẩy công nghệ IoT mới thông qua những sự kiện và liên minh quan trọng.",
+    "casesTitle": "Dự án khách hàng",
+    "casesText": "Xem khách hàng các ngành dùng TANGRAM để giảm năng lượng, giảm dừng máy và theo dõi carbon."
   },
   "news": {
     "items": [
@@ -348,6 +351,10 @@
     "privacy": {
       "title": "Chính sách quyền riêng tư | NETIGATE",
       "description": "Cách NETIGATE thu thập, sử dụng và bảo vệ dữ liệu cá nhân bạn cung cấp qua trang web này."
+    },
+    "cases": {
+      "title": "Dự án tiêu biểu | AIoT cho máy nén khí, cơ khí, nhiệt luyện | NETIGATE",
+      "description": "Dự án khách hàng NETIGATE TANGRAM: trợ lý AI máy nén khí Xuan Xin, Tiangang GENTREX, Fengyuan Heat Treatment giảm 15% điện và phát thải, giám sát chuỗi lạnh Shrimp World và nhiều hơn nữa."
     }
   },
   "detail": {
@@ -395,5 +402,22 @@
         "Chính sách có thể được cập nhật bất kỳ lúc nào và sẽ được công bố trên trang này."
       ]
     ]
+  },
+  "cases": {
+    "title": "Dự án tiêu biểu",
+    "intro": "Từ máy nén khí, cơ khí chính xác đến chuỗi lạnh thủy sản — xem NETIGATE giúp khách hàng đưa kết nối thiết bị, quản lý năng lượng và AI vào thực tế như thế nào.",
+    "customer": "Khách hàng",
+    "industry": "Ngành",
+    "challenge": "Thách thức",
+    "solution": "Giải pháp của NETIGATE",
+    "results": "Kết quả",
+    "related": "Sản phẩm và giải pháp liên quan",
+    "milestones": "Triển lãm và cột mốc",
+    "cta": "Muốn biết nhà máy của bạn có thể làm gì?",
+    "ctaText": "Hãy cho chúng tôi biết thiết bị và nhu cầu của bạn, chuyên gia NETIGATE sẽ lập kế hoạch triển khai phù hợp.",
+    "ctaBtn": "Đặt lịch tư vấn",
+    "viewCase": "Xem dự án",
+    "back": "← Tất cả dự án",
+    "more": "Dự án khác"
   }
 }

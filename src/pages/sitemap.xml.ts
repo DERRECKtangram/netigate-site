@@ -3,6 +3,7 @@ import { PAGES } from '../i18n/routes.js';
 import { LOCALES, HREFLANG, DEFAULT_LOCALE } from '../i18n/config.js';
 import { localizePath } from '../i18n/ui';
 import { allItems } from '../lib/catalog';
+import { allCases } from '../lib/cases';
 import { SITE_URL, withSlash } from '../lib/seo';
 
 export function GET() {
@@ -14,6 +15,7 @@ export function GET() {
       priority: it.section === 'hardware' || it.section === 'solutions' ? '0.7' : '0.5',
       lastmod: it.date ?? undefined,
     })),
+    ...allCases(DEFAULT_LOCALE).map((c) => ({ path: `/cases/${c.slug}`, priority: '0.7' })),
   ];
   const url = (path: string, lang: string) => SITE_URL + withSlash(localizePath(path, lang));
   const body = bases.flatMap((b) => LOCALES.map((lang) => `  <url>

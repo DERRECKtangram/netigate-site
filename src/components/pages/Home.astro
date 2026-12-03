@@ -1,9 +1,11 @@
 ---
 import { getSectionItems } from '../../lib/catalog';
+import { allCases } from '../../lib/cases';
 import { useTranslations, localizePath } from '../../i18n/ui';
 const { lang } = Astro.props;
 const t = useTranslations(lang);
 const news = getSectionItems('news', lang).slice(0, 6);
+const cases = allCases(lang).slice(0, 3);
 const features = [
   { key: 'arch', icon: 'network' },
   { key: 'ar', icon: 'ar' },
@@ -99,6 +101,30 @@ const icons: Record<string, string> = {
           <p>{t('home.' + f.key + 'Text')}</p>
           <a class="feature__link" href={localizePath('/solutions', lang)}>{t('buttons.learnMore')} →</a>
         </article>
+      ))}
+    </div>
+  </div>
+</section>
+
+<!-- Case studies -->
+<section class="section">
+  <div class="container">
+    <div class="news__head">
+      <div>
+        <p class="eyebrow">{t('nav.cases')}</p>
+        <h2 class="section-title">{t('home.casesTitle')}</h2>
+      </div>
+      <a class="btn" href={localizePath('/cases', lang)}>{t('buttons.more')} <span class="arrow">→</span></a>
+    </div>
+    <p class="section-intro">{t('home.casesText')}</p>
+    <div class="grid grid--3" style="margin-top:24px">
+      {cases.map((c) => (
+        <a class="card card--link" href={localizePath(`/cases/${c.slug}`, lang)}>
+          {c.images[0] && <img class="card__thumb" src={c.images[0]} alt={c.title} loading="lazy" />}
+          <h3>{c.title}</h3>
+          <p>{c.summary}</p>
+          <span class="card__more">{t('cases.viewCase')} →</span>
+        </a>
       ))}
     </div>
   </div>

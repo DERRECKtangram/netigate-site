@@ -1,5 +1,5 @@
 ---
-import { useTranslations } from '../../i18n/ui';
+import { useTranslations, localizePath } from '../../i18n/ui';
 import { getCategories, getItem } from '../../lib/catalog';
 import ItemCard from '../ItemCard.astro';
 const { lang } = Astro.props;
@@ -23,6 +23,13 @@ const categories = getCategories('solutions', lang);
         </div>
       </div>
     ))}
+    <div class="sol__cases">
+      <div>
+        <h2>{t('home.casesTitle')}</h2>
+        <p>{t('home.casesText')}</p>
+      </div>
+      <a class="btn btn--solid" href={localizePath('/cases', lang)}>{t('cases.viewCase')} <span class="arrow">→</span></a>
+    </div>
   </div>
 </section>
 
@@ -31,4 +38,7 @@ const categories = getCategories('solutions', lang);
   .sol__block:last-child { border-bottom: 0; }
   .sol__name { font-size: 1.3rem; color: var(--brand-dark); margin: 0 0 18px; display: flex; align-items: center; gap: 12px; }
   .sol__name::before { content:""; width: 8px; height: 22px; background: var(--brand); border-radius: 3px; }
+  .sol__cases { margin-top: 36px; display:flex; align-items:center; justify-content:space-between; gap: 20px; flex-wrap:wrap; padding: 26px 28px; border-radius: var(--radius); background: var(--bg-soft); border:1px solid var(--line); }
+  .sol__cases h2 { margin: 0 0 6px; font-size: 1.25rem; }
+  .sol__cases p { margin: 0; color: var(--ink-soft); }
 </style>
