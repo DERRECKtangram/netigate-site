@@ -1,0 +1,1318 @@
+{
+"電能需量及炭盤查解決方案": {
+"zh-CN": "电能需量及碳盘查解决方案",
+"en": "Power Demand & Carbon Inventory Solution",
+"vi": "Giải pháp nhu cầu điện & kiểm kê carbon",
+"th": "โซลูชันความต้องการไฟฟ้าและบัญชีคาร์บอน",
+"ja": "電力デマンド・CO2 算定ソリューション"
+},
+"提升企業競爭力，輕鬆實現節能減碳的高效管理解決方案！": {
+"zh-CN": "提升企业竞争力，轻松实现节能减碳的高效管理解决方案！",
+"en": "Boost competitiveness with an efficient way to save energy and cut carbon!",
+"vi": "Nâng cao sức cạnh tranh với giải pháp tiết kiệm năng lượng, giảm carbon hiệu quả!",
+"th": "เพิ่มขีดความสามารถในการแข่งขันด้วยการประหยัดพลังงานและลดคาร์บอนอย่างมีประสิทธิภาพ!",
+"ja": "競争力を高め、省エネと脱炭素を手軽に実現する管理ソリューション！"
+},
+"隨著節能減碳成為企業責無旁貸的挑戰，您是否在尋找一套省心、高效且易於管理的電能需求解決方案？我們的系統正是您需要的答案！": {
+"zh-CN": "随着节能减碳成为企业责无旁贷的挑战，您是否在寻找一套省心、高效且易于管理的电能需求解决方案？我们的系统正是您需要的答案！",
+"en": "Energy saving and decarbonisation are now every company's responsibility. Looking for a hassle-free, efficient, easy-to-manage power-demand solution? Our system is the answer.",
+"vi": "Tiết kiệm năng lượng và giảm carbon đã trở thành trách nhiệm của mọi doanh nghiệp. Bạn cần một giải pháp quản lý nhu cầu điện hiệu quả, dễ dùng? Hệ thống của chúng tôi chính là câu trả lời.",
+"th": "การประหยัดพลังงานและลดคาร์บอนเป็นความรับผิดชอบของทุกองค์กร หากคุณกำลังมองหาโซลูชันจัดการความต้องการไฟฟ้าที่ง่าย มีประสิทธิภาพ ระบบของเราคือคำตอบ",
+"ja": "省エネと脱炭素は企業の責務となりました。手間なく効率的で管理しやすい電力デマンド対策をお探しなら、当社のシステムが最適です。"
+},
+"掌握用電，就是掌握競爭優勢！": {
+"zh-CN": "掌握用电，就是掌握竞争优势！",
+"en": "Control your power use, and you control your competitive edge!",
+"vi": "Làm chủ điện năng là làm chủ lợi thế cạnh tranh!",
+"th": "ควบคุมการใช้ไฟ คือการควบคุมความได้เปรียบในการแข่งขัน!",
+"ja": "電力を制する者が競争を制す！"
+},
+"智能NB-IoT無線連接：無需煩惱網路佈建和資安問題，安裝方便，隨裝即用！您將不再因複雜的內網對接而頭疼。": {
+"zh-CN": "智能 NB-IoT 无线连接：无需烦恼网络布建和资安问题，安装方便，随装即用！您将不再因复杂的内网对接而头疼。",
+"en": "Smart NB-IoT wireless: no network build-out or security worries — install and go. No more headaches integrating with your intranet.",
+"vi": "Kết nối không dây NB-IoT: không lo dựng mạng hay bảo mật, lắp là dùng. Không còn đau đầu kết nối mạng nội bộ.",
+"th": "ไร้สาย NB-IoT อัจฉริยะ: ไม่ต้องกังวลเรื่องวางเครือข่ายหรือความปลอดภัย ติดตั้งแล้วใช้ได้ทันที ไม่ต้องปวดหัวกับการเชื่อมอินทราเน็ต",
+"ja": "スマート NB-IoT 無線：ネットワーク構築やセキュリティの心配不要。設置してすぐ使え、社内網との複雑な接続も不要です。"
+},
+"一目了然的中文App：透過全中文化介面，非技術背景也能輕鬆上手，老闆們更能隨時隨地透過手機查看電力狀態，讓用電情況一手掌握！": {
+"zh-CN": "一目了然的中文 App：通过全中文化界面，非技术背景也能轻松上手，老板们更能随时随地通过手机查看电力状态，用电情况一手掌握！",
+"en": "Clear Chinese-language app: anyone can use it, and managers can check power status on their phones anytime, anywhere.",
+"vi": "Ứng dụng tiếng Trung rõ ràng: ai cũng dùng được; quản lý có thể xem tình trạng điện mọi lúc mọi nơi trên điện thoại.",
+"th": "แอปภาษาจีนที่เข้าใจง่าย: ใครก็ใช้ได้ ผู้บริหารดูสถานะไฟฟ้าผ่านมือถือได้ทุกที่ทุกเวลา",
+"ja": "わかりやすい中国語アプリ：専門知識がなくても使え、経営者はいつでもスマホで電力状況を確認できます。"
+},
+"超低故障率 + 極速施工：系統穩定運行，免除繁瑣的佈線施工，導入速度快，零中斷，讓您的日常營運不受影響！": {
+"zh-CN": "超低故障率 + 极速施工：系统稳定运行，免除繁琐的布线施工，导入速度快，零中断，日常营运不受影响！",
+"en": "Ultra-low failure rate + fast installation: stable operation, no tedious cabling, quick rollout with zero disruption to daily operations.",
+"vi": "Tỷ lệ lỗi cực thấp + thi công nhanh: vận hành ổn định, không đi dây phức tạp, triển khai nhanh, không gián đoạn sản xuất.",
+"th": "อัตราขัดข้องต่ำมาก + ติดตั้งเร็ว: ทำงานเสถียร ไม่ต้องเดินสายยุ่งยาก นำไปใช้ได้เร็วโดยไม่กระทบการดำเนินงาน",
+"ja": "超低故障率＋スピード施工：安定稼働、面倒な配線不要、短期間・無停止で導入でき、日常業務に影響しません。"
+},
+"精準時間校正：定時對接台電需量數據，幫助您實時掌控用電需求，節省不必要的超約成本！": {
+"zh-CN": "精准时间校正：定时对接台电需量数据，帮助您实时掌控用电需求，节省不必要的超约成本！",
+"en": "Precise time sync: regular alignment with Taipower demand data keeps you in control in real time and avoids unnecessary over-contract charges.",
+"vi": "Đồng bộ thời gian chính xác: đối chiếu định kỳ với dữ liệu nhu cầu của Taipower, giúp kiểm soát theo thời gian thực và tránh phí vượt hợp đồng.",
+"th": "ปรับเวลาแม่นยำ: ซิงก์กับข้อมูลความต้องการของ Taipower เป็นระยะ ช่วยควบคุมแบบเรียลไทม์และเลี่ยงค่าปรับเกินสัญญา",
+"ja": "正確な時刻補正：台湾電力のデマンドデータと定期的に照合し、リアルタイムで需要を管理、不要な契約超過料金を防ぎます。"
+},
+"全方位電控箱保護：內建電控箱保護設備，大型LED顯示看板即時顯示用電量，三色桿燈隨時提醒用電狀態，更保留三組控制點支援卸載功能，確保您的系統穩定高效。": {
+"zh-CN": "全方位电控箱保护：内建电控箱保护设备，大型 LED 显示看板实时显示用电量，三色灯随时提醒用电状态，并保留三组控制点支持卸载功能，确保系统稳定高效。",
+"en": "All-round cabinet protection: built-in protective control cabinet, large LED board showing live usage, three-colour tower light for status, and three control points for load shedding — stable and efficient.",
+"vi": "Bảo vệ tủ điện toàn diện: tủ điều khiển bảo vệ tích hợp, bảng LED lớn hiển thị điện năng, đèn ba màu báo trạng thái và ba điểm điều khiển để cắt tải.",
+"th": "ป้องกันตู้ควบคุมรอบด้าน: ตู้ควบคุมพร้อมอุปกรณ์ป้องกัน จอ LED ขนาดใหญ่แสดงการใช้ไฟแบบเรียลไทม์ ไฟสามสีบอกสถานะ และจุดควบคุมสามจุดสำหรับตัดโหลด",
+"ja": "制御盤を全面保護：保護機器内蔵の制御盤、使用量を表示する大型 LED ボード、状態を知らせる三色灯、負荷遮断用の制御点 3 点で安定稼働。"
+},
+"產品介紹": {
+"zh-CN": "产品介绍",
+"en": "Product overview",
+"vi": "Giới thiệu sản phẩm",
+"th": "ภาพรวมผลิตภัณฑ์",
+"ja": "製品紹介"
+},
+"購買": {
+"zh-CN": "购买",
+"en": "Buy",
+"vi": "Mua",
+"th": "ซื้อ",
+"ja": "購入"
+},
+"113年度雲市集工業館數位點數補助計畫": {
+"zh-CN": "113 年度云市集工业馆数字点数补助计划",
+"en": "2024 Cloud Marketplace (Industrial) Digital Points Subsidy",
+"vi": "Chương trình trợ cấp điểm số Chợ đám mây công nghiệp 2024",
+"th": "โครงการอุดหนุนคะแนนดิจิทัล ตลาดคลาวด์อุตสาหกรรม ปี 2024",
+"ja": "2024 年度 クラウドマーケット工業館 デジタルポイント補助"
+},
+"申請期間：即日起至點數額度 止。": {
+"zh-CN": "申请期间：即日起至点数额度用完为止。",
+"en": "Application period: from now until the points budget runs out.",
+"vi": "Thời gian: từ nay đến khi hết ngân sách điểm.",
+"th": "ระยะเวลา: ตั้งแต่บัดนี้จนกว่าโควตาคะแนนจะหมด",
+"ja": "申請期間：本日よりポイント枠がなくなり次第終了。"
+},
+"對象：中小型製造業者。": {
+"zh-CN": "对象：中小型制造业者。",
+"en": "Eligible: small and medium manufacturers.",
+"vi": "Đối tượng: doanh nghiệp sản xuất vừa và nhỏ.",
+"th": "ผู้มีสิทธิ์: ผู้ผลิตขนาดกลางและขนาดเล็ก",
+"ja": "対象：中小製造業。"
+},
+"補助內容： 申請通過後，可獲得 雲市集工業館數位點數 10萬點（相當於10萬元）。": {
+"zh-CN": "补助内容：申请通过后，可获得云市集工业馆数字点数 10 万点（相当于 10 万元）。",
+"en": "Benefit: approved applicants receive 100,000 Cloud Marketplace points (worth NT$100,000).",
+"vi": "Quyền lợi: được duyệt sẽ nhận 100.000 điểm (tương đương 100.000 TWD).",
+"th": "สิทธิประโยชน์: ผู้ผ่านการอนุมัติได้รับ 100,000 คะแนน (เทียบเท่า 100,000 TWD)",
+"ja": "補助内容：承認されるとクラウドマーケットのポイント 10 万点（10 万台湾ドル相当）を受給。"
+},
+"自籌比例： 廠商自付費用 不得低於總費用的二分之一（50%）。": {
+"zh-CN": "自筹比例：厂商自付费用不得低于总费用的二分之一（50%）。",
+"en": "Co-payment: the company must pay at least half (50%) of the total cost.",
+"vi": "Tự chi trả: doanh nghiệp trả ít nhất 50% tổng chi phí.",
+"th": "ส่วนที่ต้องจ่ายเอง: บริษัทต้องจ่ายไม่น้อยกว่าครึ่งหนึ่ง (50%) ของค่าใช้จ่ายทั้งหมด",
+"ja": "自己負担：総費用の 2 分の 1（50%）以上。"
+},
+"申請方式： 於本計畫 線上系統填寫申請表，經資格審查通過後即可獲補助。": {
+"zh-CN": "申请方式：于本计划线上系统填写申请表，经资格审查通过后即可获补助。",
+"en": "How to apply: submit the online application; once eligibility is approved, the subsidy is granted.",
+"vi": "Cách đăng ký: nộp đơn trực tuyến; được duyệt điều kiện sẽ nhận trợ cấp.",
+"th": "วิธีสมัคร: กรอกใบสมัครออนไลน์ เมื่อผ่านการตรวจคุณสมบัติจะได้รับเงินอุดหนุน",
+"ja": "申請方法：オンラインで申請書を提出し、審査通過後に補助を受給。"
+},
+"藍牙5.1的無線傳輸介面，具低耗電與遠距傳輸的特性。": {
+"zh-CN": "蓝牙 5.1 无线传输接口，具低耗电与远距传输的特性。",
+"en": "Bluetooth 5.1 wireless interface with low power and long range.",
+"vi": "Giao tiếp không dây Bluetooth 5.1, tiêu thụ thấp, truyền xa.",
+"th": "อินเทอร์เฟซไร้สาย Bluetooth 5.1 ใช้พลังงานต่ำและส่งได้ไกล",
+"ja": "Bluetooth 5.1 無線インターフェース、低消費電力かつ長距離通信。"
+},
+"內建感測器：振動、溫度、噪音、轉速常用感測器": {
+"zh-CN": "内建传感器：振动、温度、噪音、转速常用传感器",
+"en": "Built-in sensors: vibration, temperature, noise and speed",
+"vi": "Cảm biến tích hợp: rung, nhiệt độ, tiếng ồn, tốc độ",
+"th": "เซ็นเซอร์ในตัว: การสั่น อุณหภูมิ เสียง และความเร็วรอบ",
+"ja": "内蔵センサー：振動・温度・騒音・回転数"
+},
+"防水防塵：整機防水, 支持IP54": {
+"zh-CN": "防水防尘：整机防水，支持 IP54",
+"en": "Water/dust protection: IP54 sealed",
+"vi": "Chống nước, bụi: IP54",
+"th": "กันน้ำกันฝุ่น: IP54",
+"ja": "防水防塵：IP54"
+},
+"異常紀錄：Flash 紀錄異常資(256K空間)": {
+"zh-CN": "异常记录：Flash 记录异常信息（256K 空间）",
+"en": "Event log: anomalies stored in flash (256 KB)",
+"vi": "Ghi bất thường: lưu vào flash (256 KB)",
+"th": "บันทึกความผิดปกติ: เก็บในแฟลช (256 KB)",
+"ja": "異常記録：フラッシュに記録（256 KB）"
+},
+"快速安装：內置一次性3V鋰離子電池，輕巧免接線, 安裝簡易": {
+"zh-CN": "快速安装：内置一次性 3V 锂电池，轻巧免接线，安装简易",
+"en": "Quick install: built-in 3 V lithium battery, wire-free and lightweight",
+"vi": "Lắp nhanh: pin lithium 3 V tích hợp, không dây, nhẹ",
+"th": "ติดตั้งเร็ว: แบตเตอรี่ลิเทียม 3V ในตัว ไม่ต้องเดินสาย น้ำหนักเบา",
+"ja": "簡単設置：3V リチウム電池内蔵、配線不要で軽量"
+},
+"時間異常監測：可定時或由感應器喚醒做異常資料擷取": {
+"zh-CN": "时间异常监测：可定时或由传感器唤醒进行异常数据采集",
+"en": "Event monitoring: captures data on schedule or when woken by a sensor",
+"vi": "Giám sát theo thời gian: thu dữ liệu định kỳ hoặc khi cảm biến kích hoạt",
+"th": "ตรวจจับตามเวลา: เก็บข้อมูลตามรอบหรือเมื่อเซ็นเซอร์ปลุก",
+"ja": "時間・異常監視：定時またはセンサーのウェイクアップでデータ取得"
+},
+"體積小：體積小(35.8*38.8*19.4 mm)，包含感應器、電路板、電池可嵌入在有空間限制的物體上": {
+"zh-CN": "体积小（35.8×38.8×19.4 mm），含传感器、电路板与电池，可嵌入空间受限的物体",
+"en": "Compact (35.8 × 38.8 × 19.4 mm) with sensors, board and battery — fits in tight spaces",
+"vi": "Nhỏ gọn (35,8 × 38,8 × 19,4 mm), gồm cảm biến, bo mạch, pin — lắp được nơi chật hẹp",
+"th": "ขนาดเล็ก (35.8 × 38.8 × 19.4 มม.) รวมเซ็นเซอร์ บอร์ด และแบตเตอรี่ ติดตั้งในที่แคบได้",
+"ja": "小型（35.8×38.8×19.4 mm）、センサー・基板・電池一体で狭い場所にも組込み可能"
+},
+"內建感測器": {
+"zh-CN": "内建传感器",
+"en": "Built-in sensors",
+"vi": "Cảm biến tích hợp",
+"th": "เซ็นเซอร์ในตัว",
+"ja": "内蔵センサー"
+},
+"振動、溫度、噪音、轉速常用感測器.": {
+"zh-CN": "振动、温度、噪音、转速常用传感器。",
+"en": "Vibration, temperature, noise and speed sensors.",
+"vi": "Cảm biến rung, nhiệt độ, tiếng ồn, tốc độ.",
+"th": "เซ็นเซอร์การสั่น อุณหภูมิ เสียง และความเร็วรอบ",
+"ja": "振動・温度・騒音・回転数センサー。"
+},
+"防水防塵": {
+"zh-CN": "防水防尘",
+"en": "Water & dust proof",
+"vi": "Chống nước, bụi",
+"th": "กันน้ำกันฝุ่น",
+"ja": "防水防塵"
+},
+"整機防水, 支持IP54": {
+"zh-CN": "整机防水，支持 IP54",
+"en": "Fully sealed, IP54",
+"vi": "Kín nước, IP54",
+"th": "กันน้ำทั้งเครื่อง IP54",
+"ja": "本体防水、IP54 対応"
+},
+"異常紀錄": {
+"zh-CN": "异常记录",
+"en": "Event logging",
+"vi": "Ghi bất thường",
+"th": "บันทึกความผิดปกติ",
+"ja": "異常記録"
+},
+"Flash 紀錄異常資訊(256K空間)": {
+"zh-CN": "Flash 记录异常信息（256K 空间）",
+"en": "Anomalies stored in flash (256 KB)",
+"vi": "Lưu bất thường vào flash (256 KB)",
+"th": "เก็บข้อมูลผิดปกติในแฟลช (256 KB)",
+"ja": "フラッシュに異常を記録（256 KB）"
+},
+"快速安装": {
+"zh-CN": "快速安装",
+"en": "Quick installation",
+"vi": "Lắp đặt nhanh",
+"th": "ติดตั้งเร็ว",
+"ja": "簡単設置"
+},
+"時間異常監測": {
+"zh-CN": "时间异常监测",
+"en": "Event monitoring",
+"vi": "Giám sát bất thường",
+"th": "ตรวจจับความผิดปกติ",
+"ja": "時間・異常監視"
+},
+"可定時或由感應器喚醒做異常資料擷取": {
+"zh-CN": "可定时或由传感器唤醒进行异常数据采集",
+"en": "Captures data on schedule or when woken by a sensor",
+"vi": "Thu dữ liệu định kỳ hoặc khi cảm biến kích hoạt",
+"th": "เก็บข้อมูลตามรอบหรือเมื่อเซ็นเซอร์ปลุก",
+"ja": "定時またはセンサーのウェイクアップでデータ取得"
+},
+"體積小": {
+"zh-CN": "体积小",
+"en": "Compact",
+"vi": "Nhỏ gọn",
+"th": "ขนาดเล็ก",
+"ja": "小型"
+},
+"體積小(35.8*38.8*19.4 mm)，包含感應器、電路板、電池可嵌入在有空間限制的物體上": {
+"zh-CN": "体积小（35.8×38.8×19.4 mm），含传感器、电路板与电池，可嵌入空间受限的物体",
+"en": "35.8 × 38.8 × 19.4 mm including sensors, board and battery — fits in tight spaces",
+"vi": "35,8 × 38,8 × 19,4 mm gồm cảm biến, bo mạch, pin — lắp được nơi chật hẹp",
+"th": "35.8 × 38.8 × 19.4 มม. รวมเซ็นเซอร์ บอร์ด และแบตเตอรี่ ติดตั้งในที่แคบได้",
+"ja": "35.8×38.8×19.4 mm、センサー・基板・電池一体で狭い場所にも組込み可能"
+},
+"內建工業使用高規格感應器，包含溫度、振動、噪音、轉速，涵蓋客戶實際應用需求": {
+"zh-CN": "内建工业级高规格传感器，包含温度、振动、噪音、转速，满足客户实际应用需求",
+"en": "Industrial-grade built-in sensors for temperature, vibration, noise and speed cover real-world needs",
+"vi": "Cảm biến công nghiệp tích hợp đo nhiệt độ, rung, tiếng ồn, tốc độ, đáp ứng nhu cầu thực tế",
+"th": "เซ็นเซอร์เกรดอุตสาหกรรมในตัว วัดอุณหภูมิ การสั่น เสียง และความเร็วรอบ ตอบโจทย์การใช้งานจริง",
+"ja": "産業用の高性能センサー（温度・振動・騒音・回転数）を内蔵し、実際の用途に対応"
+},
+"藍牙5.1的無線傳輸介面，具低耗電與遠距傳輸的特性": {
+"zh-CN": "蓝牙 5.1 无线传输接口，具低耗电与远距传输的特性",
+"en": "Bluetooth 5.1 wireless with low power and long range",
+"vi": "Bluetooth 5.1 tiêu thụ thấp, truyền xa",
+"th": "Bluetooth 5.1 ใช้พลังงานต่ำและส่งได้ไกล",
+"ja": "Bluetooth 5.1、低消費電力・長距離通信"
+},
+"產品體積小，且具有高規格品質特性，適用於空間限制與環境嚴苛的場域": {
+"zh-CN": "产品体积小且品质规格高，适用于空间受限与环境严苛的场域",
+"en": "Small yet high-spec, suited to tight spaces and harsh environments",
+"vi": "Nhỏ gọn nhưng thông số cao, phù hợp nơi chật hẹp, môi trường khắc nghiệt",
+"th": "ขนาดเล็กแต่สเปกสูง เหมาะกับพื้นที่จำกัดและสภาพแวดล้อมรุนแรง",
+"ja": "小型ながら高品質で、狭小・過酷な環境に最適"
+},
+"豐富的無線介面，支援BT與WiFi, 增加使用上的擴充性，支援NB-IoT和CAT-M(升級), 具備戶外移動性": {
+"zh-CN": "丰富的无线接口，支持 BT 与 WiFi，提高扩充性；支持 NB-IoT 和 CAT-M（升级），具备户外移动性",
+"en": "Rich wireless options: BT and Wi-Fi for expansion, NB-IoT and CAT-M (upgrade) for outdoor mobility",
+"vi": "Nhiều giao tiếp không dây: BT, Wi-Fi; hỗ trợ NB-IoT và CAT-M (nâng cấp) cho di động ngoài trời",
+"th": "อินเทอร์เฟซไร้สายหลากหลาย: BT และ Wi-Fi รองรับ NB-IoT และ CAT-M (อัปเกรด) ใช้งานกลางแจ้งได้",
+"ja": "豊富な無線：BT・Wi-Fi で拡張性、NB-IoT・CAT-M（アップグレード）で屋外移動にも対応"
+},
+"內建感測器：振動、溫度、噪音常用感測器": {
+"zh-CN": "内建传感器：振动、温度、噪音常用传感器",
+"en": "Built-in sensors: vibration, temperature, noise",
+"vi": "Cảm biến tích hợp: rung, nhiệt độ, tiếng ồn",
+"th": "เซ็นเซอร์ในตัว: การสั่น อุณหภูมิ เสียง",
+"ja": "内蔵センサー：振動・温度・騒音"
+},
+"異常紀錄：內有Micro SD card 紀錄異常資訊": {
+"zh-CN": "异常记录：内有 Micro SD 卡记录异常信息",
+"en": "Event log: Micro SD card stores anomalies",
+"vi": "Ghi bất thường: thẻ Micro SD",
+"th": "บันทึกความผิดปกติ: การ์ด Micro SD",
+"ja": "異常記録：Micro SD カードに記録"
+},
+"快速安装：內建備用電池, 可做緊急狀態使用, 且提供外部裝置電源，安裝簡易，上電即可使用": {
+"zh-CN": "快速安装：内建备用电池，可紧急使用，并提供外部设备电源，安装简易，通电即用",
+"en": "Quick install: backup battery for emergencies, powers external devices, works on power-up",
+"vi": "Lắp nhanh: pin dự phòng khẩn cấp, cấp nguồn thiết bị ngoài, cắm điện là chạy",
+"th": "ติดตั้งเร็ว: แบตเตอรี่สำรองฉุกเฉิน จ่ายไฟให้อุปกรณ์ภายนอก เสียบไฟใช้ได้ทันที",
+"ja": "簡単設置：予備電池内蔵、外部機器へ給電、電源投入ですぐ使用可能"
+},
+"振動、溫度、噪音常用感測器": {
+"zh-CN": "振动、温度、噪音常用传感器",
+"en": "Vibration, temperature and noise sensors",
+"vi": "Cảm biến rung, nhiệt độ, tiếng ồn",
+"th": "เซ็นเซอร์การสั่น อุณหภูมิ เสียง",
+"ja": "振動・温度・騒音センサー"
+},
+"內有Micro SD card 紀錄異常資訊": {
+"zh-CN": "内有 Micro SD 卡记录异常信息",
+"en": "Micro SD card stores anomalies",
+"vi": "Thẻ Micro SD lưu bất thường",
+"th": "การ์ด Micro SD เก็บข้อมูลผิดปกติ",
+"ja": "Micro SD カードに異常を記録"
+},
+"內建備用電池, 可做緊急狀態使用, 且提供外部裝置電源，安裝簡易，上電即可使用": {
+"zh-CN": "内建备用电池，可紧急使用，并提供外部设备电源，安装简易，通电即用",
+"en": "Backup battery for emergencies, powers external devices, works on power-up",
+"vi": "Pin dự phòng khẩn cấp, cấp nguồn thiết bị ngoài, cắm điện là chạy",
+"th": "แบตเตอรี่สำรองฉุกเฉิน จ่ายไฟให้อุปกรณ์ภายนอก เสียบไฟใช้ได้ทันที",
+"ja": "予備電池内蔵、外部機器へ給電、電源投入ですぐ使用可能"
+},
+"豐富的無線介面，包含WiFi、BT、CAT-NB1/M1可以提供不同距離的資料傳輸與應用彈性": {
+"zh-CN": "丰富的无线接口，包含 WiFi、BT、CAT-NB1/M1，提供不同距离的数据传输与应用弹性",
+"en": "Wi-Fi, BT and CAT-NB1/M1 give flexible data transmission over any distance",
+"vi": "Wi-Fi, BT, CAT-NB1/M1 cho truyền dữ liệu linh hoạt ở mọi khoảng cách",
+"th": "Wi-Fi, BT และ CAT-NB1/M1 ส่งข้อมูลได้ยืดหยุ่นทุกระยะ",
+"ja": "Wi-Fi・BT・CAT-NB1/M1 により距離に応じた柔軟なデータ伝送"
+},
+"提供廣域CAT-NB1/M1無線通訊界面，不會受限於中繼器達到隨插即用的功能": {
+"zh-CN": "提供广域 CAT-NB1/M1 无线通讯接口，不受中继器限制，实现即插即用",
+"en": "Wide-area CAT-NB1/M1 means plug-and-play with no repeaters needed",
+"vi": "CAT-NB1/M1 diện rộng, cắm là chạy, không cần bộ lặp",
+"th": "CAT-NB1/M1 แบบพื้นที่กว้าง เสียบแล้วใช้ได้ ไม่ต้องใช้รีพีตเตอร์",
+"ja": "広域 CAT-NB1/M1 でリピーター不要のプラグアンドプレイ"
+},
+"實體RS-485連線介面搭配Modbus協定，可滿足客戶既有應用需求Tangram協定簡化應用安裝時的複雜度，自動偵測外接感應器並分配ID加快應用場域的佈建": {
+"zh-CN": "实体 RS-485 接口搭配 Modbus 协议，满足客户既有应用需求；Tangram 协议简化安装复杂度，自动侦测外接传感器并分配 ID，加快场域布建",
+"en": "Physical RS-485 with Modbus fits existing setups; the Tangram protocol simplifies installation by auto-detecting external sensors and assigning IDs",
+"vi": "RS-485 với Modbus phù hợp hệ thống sẵn có; giao thức Tangram tự nhận cảm biến ngoài và gán ID, rút ngắn triển khai",
+"th": "RS-485 พร้อม Modbus เข้ากับระบบเดิม โปรโตคอล Tangram ตรวจจับเซ็นเซอร์ภายนอกและกำหนด ID อัตโนมัติ ติดตั้งเร็วขึ้น",
+"ja": "RS-485・Modbus で既存環境に対応。Tangram プロトコルが外部センサーを自動検出し ID を割当て、導入を迅速化"
+},
+"基本的核心系統規格搭配外部應用的擴充能力，進而具備高度的彈性可滿足多數客戶的需求": {
+"zh-CN": "基本核心系统规格搭配外部扩充能力，具备高度弹性，满足多数客户需求",
+"en": "A solid core spec plus external expansion gives the flexibility most customers need",
+"vi": "Cấu hình lõi vững chắc cùng khả năng mở rộng, linh hoạt cho đa số khách hàng",
+"th": "สเปกหลักที่แข็งแรงพร้อมการขยายภายนอก ยืดหยุ่นตอบโจทย์ลูกค้าส่วนใหญ่",
+"ja": "基本仕様と外部拡張により、多くのお客様のニーズに柔軟に対応"
+},
+"智能產線設備": {
+"zh-CN": "智能产线设备",
+"en": "Smart production equipment",
+"vi": "Thiết bị dây chuyền thông minh",
+"th": "เครื่องจักรสายการผลิตอัจฉริยะ",
+"ja": "スマート生産設備"
+},
+"智慧零組件": {
+"zh-CN": "智能零组件",
+"en": "Smart components",
+"vi": "Linh kiện thông minh",
+"th": "ชิ้นส่วนอัจฉริยะ",
+"ja": "スマート部品"
+},
+"智慧工廠": {
+"zh-CN": "智能工厂",
+"en": "Smart factory",
+"vi": "Nhà máy thông minh",
+"th": "โรงงานอัจฉริยะ",
+"ja": "スマート工場"
+},
+"i-Shuter智能零件盒物聯網方案": {
+"zh-CN": "i-Shuter 智能零件盒物联网方案",
+"en": "i-Shuter smart parts-bin IoT solution",
+"vi": "Giải pháp IoT tủ linh kiện thông minh i-Shuter",
+"th": "โซลูชัน IoT กล่องชิ้นส่วนอัจฉริยะ i-Shuter",
+"ja": "i-Shuter スマート部品ボックス IoT ソリューション"
+},
+"「i-Shuter智能零件盒物聯網方案」提供一站式的物聯網解決方案，充分利用公有雲架構，無需自建雲端系統，實現低成本、高效能的物料管理。我們的產品不僅滿足了您的基本物料資訊維護需求，同時也透過尖端的荷重感測器資訊進行存取數量運算和顯示，讓您隨時掌握物件資訊狀況。": {
+"zh-CN": "「i-Shuter 智能零件盒物联网方案」提供一站式物联网解决方案，充分利用公有云架构，无需自建云端系统，实现低成本、高效能的物料管理。产品不仅满足基本物料信息维护需求，也通过荷重传感器信息进行存取数量运算与显示，让您随时掌握物件状况。",
+"en": "The i-Shuter smart parts-bin solution is a one-stop IoT offering on public cloud — no servers to build — for low-cost, high-efficiency materials management. Beyond basic item records, load-cell data calculates and displays quantities so you always know your stock.",
+"vi": "Giải pháp tủ linh kiện thông minh i-Shuter là giải pháp IoT trọn gói trên đám mây công cộng, không cần tự dựng máy chủ, giúp quản lý vật tư chi phí thấp, hiệu quả cao. Dữ liệu cảm biến tải tính và hiển thị số lượng, giúp bạn luôn nắm tồn kho.",
+"th": "โซลูชันกล่องชิ้นส่วนอัจฉริยะ i-Shuter เป็น IoT ครบวงจรบนคลาวด์สาธารณะ ไม่ต้องสร้างเซิร์ฟเวอร์เอง จัดการวัสดุต้นทุนต่ำและมีประสิทธิภาพ ข้อมูลจากโหลดเซลล์คำนวณและแสดงจำนวน ให้คุณรู้สต็อกตลอดเวลา",
+"ja": "i-Shuter スマート部品ボックスは、パブリッククラウドを活用したワンストップ IoT ソリューション。自前のクラウド不要で低コスト・高効率な資材管理を実現し、ロードセルで数量を算出・表示して在庫を常に把握できます。"
+},
+"透過我們的方案，一個主機就能進行對25個零件盒的數量監控。您可以通過APP或IOT裝置，隨時瞭解零件盒的運作狀況，包含商品資訊、數量資料和設備狀態資料，同時可查詢雲端歷史資料，以有效追蹤交易取料紀錄。此外，我們的解決方案還能整合ERP倉管資材系統，當庫存量低於告警值時，會自動補充通知，有效提升原物料的周轉率。": {
+"zh-CN": "通过本方案，一台主机即可监控 25 个零件盒的数量。您可通过 APP 或 IoT 装置随时了解零件盒运作状况，包括商品信息、数量与设备状态，并可查询云端历史数据，有效追踪取料记录。方案还能整合 ERP 仓管系统，库存低于告警值时自动发送补货通知，提升原物料周转率。",
+"en": "One controller monitors the quantities in 25 bins. Use the app or IoT devices to see item, quantity and device status anytime, query cloud history and trace every pick. ERP integration sends restock alerts when stock falls below threshold, improving material turnover.",
+"vi": "Một bộ điều khiển giám sát số lượng 25 ngăn. Dùng app hoặc thiết bị IoT để xem thông tin, số lượng, trạng thái bất cứ lúc nào, tra cứu lịch sử và truy vết lấy hàng. Tích hợp ERP gửi cảnh báo bổ sung khi tồn kho thấp.",
+"th": "ตัวควบคุมหนึ่งเครื่องติดตามจำนวนใน 25 กล่อง ดูข้อมูลสินค้า จำนวน และสถานะอุปกรณ์ผ่านแอปหรืออุปกรณ์ IoT ได้ตลอด ค้นประวัติบนคลาวด์และติดตามการเบิก การเชื่อม ERP ส่งแจ้งเตือนเมื่อสต็อกต่ำ",
+"ja": "1 台のコントローラーで 25 ボックスの数量を監視。アプリや IoT 端末で品目・数量・機器状態をいつでも確認し、クラウド履歴で取出し記録を追跡できます。ERP と連携し、在庫が閾値を下回ると補充を通知します。"
+},
+"此外，我們的智能零件盒物聯網方案可完美搭配廠內的精實生產組裝線，透過引導APP，實現現場倉的物料即時管理、快速找料、補料和看板管理應用。物料資訊可串連ERP庫存系統、製令領料和盤點系統，實現IT與OT資產管理的有效連接。": {
+"zh-CN": "此外，方案可完美搭配厂内精实生产组装线，通过引导 APP 实现现场仓物料实时管理、快速找料、补料与看板应用。物料信息可串联 ERP 库存、制令领料与盘点系统，有效连接 IT 与 OT 资产管理。",
+"en": "It also fits lean assembly lines: the guidance app enables real-time line-side stock control, fast picking, restocking and dashboards, linking ERP inventory, work-order picking and stocktaking for true IT/OT integration.",
+"vi": "Giải pháp phù hợp dây chuyền lắp ráp tinh gọn: app hướng dẫn quản lý kho tại chỗ theo thời gian thực, tìm và bổ sung nhanh, kết nối ERP, xuất kho theo lệnh và kiểm kê.",
+"th": "ยังเข้ากับสายการประกอบแบบลีน: แอปนำทางช่วยจัดการคลังข้างไลน์แบบเรียลไทม์ หยิบและเติมได้เร็ว เชื่อม ERP การเบิกตามใบสั่งผลิต และการตรวจนับ",
+"ja": "さらにリーン生産ラインと連携し、誘導アプリでライン側在庫のリアルタイム管理・迅速なピッキングと補充・看板表示を実現。ERP・製造指示・棚卸と連携し IT と OT をつなぎます。"
+},
+"我們的方案也為未來下一階段的設備租賃商模提供了基礎架構，有助於建立高資材無人店商的新商模，並開創“採購電商服務平台”的第一哩路。選擇i-Shuter智能零件盒物聯網方案，讓您的工業管理更加智能化，更具效率。": {
+"zh-CN": "方案也为未来设备租赁商业模式奠定基础，有助于建立高价值物料无人商店的新商模，开创“采购电商服务平台”的第一步。选择 i-Shuter，让工业管理更智能、更高效。",
+"en": "It also lays the groundwork for equipment-leasing and unmanned high-value stores — the first step toward a procurement e-commerce platform. Choose i-Shuter for smarter, more efficient industrial management.",
+"vi": "Đây cũng là nền tảng cho mô hình cho thuê thiết bị và cửa hàng không người bán, bước đầu tới nền tảng thương mại điện tử mua sắm. Chọn i-Shuter để quản lý công nghiệp thông minh hơn.",
+"th": "ยังเป็นรากฐานสู่โมเดลเช่าอุปกรณ์และร้านไร้พนักงาน ก้าวแรกสู่แพลตฟอร์มอีคอมเมิร์ซจัดซื้อ เลือก i-Shuter เพื่อการจัดการอุตสาหกรรมที่ชาญฉลาดยิ่งขึ้น",
+"ja": "将来の設備リースや無人店舗モデルの基盤にもなり、調達 EC プラットフォームへの第一歩となります。i-Shuter で、よりスマートで効率的な工業管理を。"
+},
+"以下是我們的「i-Shuter智能零件盒物聯網方案」的主要特點和功能：": {
+"zh-CN": "以下是「i-Shuter 智能零件盒物联网方案」的主要特点与功能：",
+"en": "Key features of the i-Shuter smart parts-bin solution:",
+"vi": "Tính năng chính của giải pháp i-Shuter:",
+"th": "คุณสมบัติหลักของโซลูชัน i-Shuter:",
+"ja": "i-Shuter スマート部品ボックスの主な特長と機能："
+},
+"基本資訊維護": {
+"zh-CN": "基本信息维护",
+"en": "Master data",
+"vi": "Thông tin cơ bản",
+"th": "ข้อมูลพื้นฐาน",
+"ja": "基本情報管理"
+},
+"：系統具有維護物料基本資訊的能力。": {
+"zh-CN": "：系统可维护物料基本信息。",
+"en": ": maintain basic material information.",
+"vi": ": quản lý thông tin vật tư cơ bản.",
+"th": ": จัดการข้อมูลวัสดุพื้นฐาน",
+"ja": "：資材の基本情報を管理。"
+},
+"公有雲架構": {
+"zh-CN": "公有云架构",
+"en": "Public cloud",
+"vi": "Đám mây công cộng",
+"th": "คลาวด์สาธารณะ",
+"ja": "パブリッククラウド"
+},
+"：利用公有雲，避免自行架設雲端系統，實現低成本整合零件盒上雲方案。": {
+"zh-CN": "：利用公有云，避免自建云端系统，以低成本将零件盒上云。",
+"en": "Uses public cloud instead of self-hosted servers to bring bins online at low cost.",
+"vi": ": dùng đám mây công cộng, không tự dựng máy chủ, chi phí thấp.",
+"th": ": ใช้คลาวด์สาธารณะแทนเซิร์ฟเวอร์ของตนเอง ต้นทุนต่ำ",
+"ja": "：自前サーバー不要、低コストで部品ボックスをクラウド化。"
+},
+"荷重感測器應用": {
+"zh-CN": "荷重传感器应用",
+"en": "Load cells",
+"vi": "Cảm biến tải",
+"th": "โหลดเซลล์",
+"ja": "ロードセル"
+},
+"：軟體可以搭接荷重元感測器資訊，進行存取數量運算與顯示。": {
+"zh-CN": "：软件连接荷重元传感器信息，进行存取数量运算与显示。",
+"en": ": software reads load cells to calculate and display quantities.",
+"vi": ": phần mềm đọc cảm biến tải để tính và hiển thị số lượng.",
+"th": ": ซอฟต์แวร์อ่านโหลดเซลล์เพื่อคำนวณและแสดงจำนวน",
+"ja": "：ロードセルの値から数量を算出・表示。"
+},
+"實時監控": {
+"zh-CN": "实时监控",
+"en": "Real-time monitoring",
+"vi": "Giám sát thời gian thực",
+"th": "ตรวจสอบแบบเรียลไทม์",
+"ja": "リアルタイム監視"
+},
+"：一個主機可監控25個零件盒的數量，透過APP與IOT裝置接收零件盒運作情形。": {
+"zh-CN": "：一台主机可监控 25 个零件盒的数量，通过 APP 与 IoT 装置接收运作状况。",
+"en": ": one controller monitors 25 bins; status reaches the app and IoT devices.",
+"vi": ": một bộ điều khiển giám sát 25 ngăn, trạng thái gửi tới app và thiết bị IoT.",
+"th": ": ตัวควบคุมเดียวดูแล 25 กล่อง ส่งสถานะไปยังแอปและอุปกรณ์ IoT",
+"ja": "：1 台で 25 ボックスを監視し、状態をアプリと IoT 端末へ。"
+},
+"資訊管理": {
+"zh-CN": "信息管理",
+"en": "Data management",
+"vi": "Quản lý thông tin",
+"th": "การจัดการข้อมูล",
+"ja": "情報管理"
+},
+"：提供商品資訊、數量資料、設備狀態資料，可查詢雲端歷史資料，有效追蹤交易取料紀錄。": {
+"zh-CN": "：提供商品信息、数量与设备状态，可查询云端历史数据，有效追踪取料记录。",
+"en": ": item, quantity and device status with cloud history to trace every pick.",
+"vi": ": thông tin hàng, số lượng, trạng thái và lịch sử đám mây để truy vết.",
+"th": ": ข้อมูลสินค้า จำนวน สถานะ และประวัติบนคลาวด์เพื่อติดตามการเบิก",
+"ja": "：品目・数量・機器状態とクラウド履歴で取出しを追跡。"
+},
+"ERP整合": {
+"zh-CN": "ERP 整合",
+"en": "ERP integration",
+"vi": "Tích hợp ERP",
+"th": "เชื่อมต่อ ERP",
+"ja": "ERP 連携"
+},
+"：整合ERP倉管資材系統，庫存量告警後會有補充通知，提升原物料周轉率。": {
+"zh-CN": "：整合 ERP 仓管系统，库存告警后发送补货通知，提升原物料周转率。",
+"en": ": connects to ERP warehouse systems and sends restock alerts to improve turnover.",
+"vi": ": kết nối ERP kho, gửi thông báo bổ sung để tăng vòng quay vật tư.",
+"th": ": เชื่อมระบบคลัง ERP ส่งแจ้งเตือนเติมสต็อกเพื่อเพิ่มการหมุนเวียน",
+"ja": "：ERP 倉庫管理と連携し、補充通知で回転率を向上。"
+},
+"生產線應用": {
+"zh-CN": "生产线应用",
+"en": "Production lines",
+"vi": "Ứng dụng dây chuyền",
+"th": "สายการผลิต",
+"ja": "生産ライン"
+},
+"：可搭配廠內精實生產組裝線，引導APP進行現場倉的物料即時管理、快速找料、補料、看板管理應用。": {
+"zh-CN": "：搭配厂内精实生产组装线，引导 APP 进行现场仓物料实时管理、快速找料、补料与看板应用。",
+"en": ": works with lean assembly lines — the app guides real-time stock control, fast picking, restocking and dashboards.",
+"vi": ": kết hợp dây chuyền tinh gọn, app hướng dẫn quản lý tại chỗ, tìm và bổ sung nhanh.",
+"th": ": ใช้กับสายประกอบแบบลีน แอปนำทางการจัดการคลัง หยิบและเติมได้เร็ว",
+"ja": "：リーン生産ラインと連携し、アプリで在庫管理・ピッキング・補充を誘導。"
+},
+"資產管理": {
+"zh-CN": "资产管理",
+"en": "Asset management",
+"vi": "Quản lý tài sản",
+"th": "การจัดการสินทรัพย์",
+"ja": "資産管理"
+},
+"：物料資訊可串連ERP庫存系統、製令領料、盤點系統，有效進行IT與OT資產管理。": {
+"zh-CN": "：物料信息串联 ERP 库存、制令领料与盘点系统，有效进行 IT 与 OT 资产管理。",
+"en": ": links ERP inventory, work-order picking and stocktaking for IT/OT asset management.",
+"vi": ": nối ERP, xuất kho theo lệnh và kiểm kê để quản lý tài sản IT/OT.",
+"th": ": เชื่อม ERP การเบิก และการตรวจนับ เพื่อจัดการสินทรัพย์ IT/OT",
+"ja": "：ERP 在庫・出庫・棚卸と連携し IT/OT 資産を管理。"
+},
+"未來商業模式": {
+"zh-CN": "未来商业模式",
+"en": "Future business models",
+"vi": "Mô hình kinh doanh tương lai",
+"th": "โมเดลธุรกิจในอนาคต",
+"ja": "将来のビジネスモデル"
+},
+"：具備未來設備租賃商模的基礎架構，建立高資材無人店商新商模，開創“採購電商服務平台”的先鋒。": {
+"zh-CN": "：具备未来设备租赁商模的基础架构，建立高价值物料无人商店新模式，开创“采购电商服务平台”。",
+"en": ": groundwork for equipment leasing and unmanned stores — pioneering a procurement e-commerce platform.",
+"vi": ": nền tảng cho cho thuê thiết bị và cửa hàng tự động, tiên phong thương mại điện tử mua sắm.",
+"th": ": รากฐานสู่การเช่าอุปกรณ์และร้านไร้พนักงาน บุกเบิกแพลตฟอร์มจัดซื้อออนไลน์",
+"ja": "：設備リースや無人店舗の基盤となり、調達 EC プラットフォームを開拓。"
+},
+"結合ESG與 WMS (warehouse management system) 痛點轉化為創新思維，帶來顯著的節能減碳效益": {
+"zh-CN": "结合 ESG 与 WMS（仓储管理系统），将痛点转化为创新思维，带来显著节能减碳效益",
+"en": "Combining ESG and WMS (warehouse management) to turn pain points into innovation with real energy and carbon savings",
+"vi": "Kết hợp ESG và WMS để biến điểm đau thành đổi mới, tiết kiệm năng lượng và giảm carbon rõ rệt",
+"th": "ผสาน ESG กับ WMS เปลี่ยนปัญหาเป็นนวัตกรรม ประหยัดพลังงานและลดคาร์บอนอย่างชัดเจน",
+"ja": "ESG と WMS（倉庫管理）を組み合わせ、課題を革新に変えて大きな省エネ・脱炭素効果を実現"
+},
+"客戶痛點": {
+"zh-CN": "客户痛点",
+"en": "Customer challenge",
+"vi": "Vấn đề của khách hàng",
+"th": "ปัญหาของลูกค้า",
+"ja": "お客様の課題"
+},
+"：隨著客戶需求的日漸增長，傳統的收納櫃、工具櫃、料件盒等已無法滿足客戶的需求。然而，將傳統收納解決方案升級為智能零件盒方案的技術挑戰，以及如何創新增加客戶數位服務層面的價值，一直是業者的難題。": {
+"zh-CN": "：随着客户需求日益增长，传统收纳柜、工具柜、料件盒已无法满足需求；而将传统收纳升级为智能零件盒的技术挑战，以及如何为客户增加数字服务价值，一直是业者的难题。",
+"en": ": growing demand outstripped traditional cabinets and bins, yet upgrading to smart bins — and adding digital-service value for customers — was a technical challenge.",
+"vi": ": nhu cầu tăng vượt khả năng của tủ truyền thống; nâng cấp lên tủ thông minh và tạo giá trị dịch vụ số là thách thức kỹ thuật.",
+"th": ": ความต้องการที่เพิ่มขึ้นเกินกว่าตู้แบบเดิม การอัปเกรดเป็นกล่องอัจฉริยะและเพิ่มบริการดิจิทัลเป็นความท้าทายทางเทคนิค",
+"ja": "：需要の増加に従来の収納棚・部品箱では対応できず、スマート化とデジタルサービスの付加価値づくりが技術的課題でした。"
+},
+"創新思維與解決方案": {
+"zh-CN": "创新思维与解决方案",
+"en": "Innovation & solution",
+"vi": "Đổi mới & giải pháp",
+"th": "นวัตกรรมและโซลูชัน",
+"ja": "革新と解決策"
+},
+"：網聯科技引進了物聯網(IoT)技術，將普通的零件盒升級為具有即時監控和預測料件數量功能的智能零件盒。除了解決料件與現場倉庫即時庫存調配問題，此一方案還利用異質系統API串接MES製造執行系統、ERP企業資源規劃系統等上位系統，實現設備資材低於庫存量的預測性告警通知加值服務。": {
+"zh-CN": "：网联科技引进物联网技术，将普通零件盒升级为可实时监控并预测数量的智能零件盒。除解决料件与现场仓实时库存调配问题，还通过 API 串接 MES、ERP 等上位系统，提供库存低于安全量的预测性告警加值服务。",
+"en": ": NETIGATE added IoT to turn ordinary bins into smart bins with real-time monitoring and quantity forecasting. Beyond line-side stock balancing, APIs to MES and ERP deliver predictive low-stock alerts as a value-added service.",
+"vi": ": NETIGATE đưa IoT vào để biến ngăn thường thành ngăn thông minh, giám sát và dự báo số lượng; API nối MES, ERP để cảnh báo tồn kho thấp dự đoán.",
+"th": ": NETIGATE นำ IoT มาเปลี่ยนกล่องธรรมดาเป็นกล่องอัจฉริยะที่ตรวจสอบและพยากรณ์จำนวนได้ เชื่อม MES และ ERP ผ่าน API เพื่อแจ้งเตือนสต็อกต่ำล่วงหน้า",
+"ja": "：網聯科技は IoT で通常の部品箱をリアルタイム監視・数量予測が可能なスマートボックスに。MES・ERP と API 連携し、在庫不足の予測アラートを付加価値サービスとして提供。"
+},
+"成果與預期效益": {
+"zh-CN": "成果与预期效益",
+"en": "Results & expected benefits",
+"vi": "Kết quả & lợi ích",
+"th": "ผลลัพธ์และประโยชน์",
+"ja": "成果と期待効果"
+},
+"：網聯科技的解決方案為業者帶來了顯著的效益。預估一年可以減少國內外出差派遣成本達184萬，同時提高與客戶的溝通效率，節省28.8萬的人事成本。": {
+"zh-CN": "：方案为业者带来显著效益，预估每年可减少国内外出差派遣成本 184 万，并提高与客户的沟通效率，节省 28.8 万人事成本。",
+"en": ": an estimated NT$1.84 million a year saved in domestic and overseas travel, plus NT$288,000 in staff costs through better customer communication.",
+"vi": ": ước tính tiết kiệm 1,84 triệu TWD/năm chi phí công tác và 288.000 TWD chi phí nhân sự.",
+"th": ": คาดว่าประหยัดค่าเดินทางปีละ 1.84 ล้าน TWD และค่าบุคลากร 288,000 TWD",
+"ja": "：年間の国内外出張費を約 184 万台湾ドル、人件費を 28.8 万台湾ドル削減見込み。"
+},
+"更重要的是，此解決方案還將減少年碳排量約4.95噸，達到明顯的節能減碳效果。網聯科技協助業者成功地將傳統產品進行數位化轉型，並預計將年營收提高1500萬。": {
+"zh-CN": "更重要的是，方案每年可减少约 4.95 吨碳排放，节能减碳效果明显。网联科技协助业者完成传统产品数字化转型，预计年营收提升 1,500 万。",
+"en": "Even more important, it cuts about 4.95 tonnes of CO2 a year. NETIGATE helped the company digitalise a traditional product line, with revenue expected to rise by NT$15 million a year.",
+"vi": "Quan trọng hơn, giảm khoảng 4,95 tấn CO2 mỗi năm; doanh thu dự kiến tăng 15 triệu TWD/năm.",
+"th": "ที่สำคัญยิ่งกว่านั้น ลด CO2 ได้ราว 4.95 ตันต่อปี และคาดว่ารายได้เพิ่มขึ้น 15 ล้าน TWD ต่อปี",
+"ja": "さらに年間約 4.95 トンの CO2 を削減。従来製品のデジタル化により年商 1,500 万台湾ドルの増加を見込みます。"
+},
+"水質分析感測器": {
+"zh-CN": "水质分析传感器",
+"en": "Water-quality sensor",
+"vi": "Cảm biến chất lượng nước",
+"th": "เซ็นเซอร์คุณภาพน้ำ",
+"ja": "水質分析センサー"
+},
+"種類：水質分析": {
+"zh-CN": "种类：水质分析",
+"en": "Type: water quality",
+"vi": "Loại: chất lượng nước",
+"th": "ประเภท: คุณภาพน้ำ",
+"ja": "種類：水質分析"
+},
+"形式：PH(A)": {
+"zh-CN": "形式：PH(A)",
+"en": "Form: pH (A)",
+"vi": "Dạng: pH (A)",
+"th": "รูปแบบ: pH (A)",
+"ja": "形式：pH (A)"
+},
+"0 ~ 14PH精度： ±0.1PH溫度量測範圍： 0 ~ 60℃液接面： 聚四氟㇠烯工作電壓： DC12V~24V": {
+"zh-CN": "0 ~ 14PH，精度：±0.1PH，温度量测范围：0 ~ 60℃，液接面：聚四氟乙烯，工作电压：DC12V~24V",
+"en": "0–14 pH, accuracy ±0.1 pH, temperature 0–60 °C, PTFE junction, DC 12–24 V",
+"vi": "0–14 pH, độ chính xác ±0,1 pH, nhiệt độ 0–60 °C, màng PTFE, DC 12–24 V",
+"th": "0–14 pH ความแม่นยำ ±0.1 pH อุณหภูมิ 0–60 °C จุดสัมผัส PTFE ไฟ DC 12–24 V",
+"ja": "0～14 pH、精度 ±0.1 pH、温度 0～60 ℃、液絡部 PTFE、DC12～24V"
+},
+"編號": {
+"zh-CN": "编号",
+"en": "Model",
+"vi": "Mã",
+"th": "รหัส",
+"ja": "型番"
+},
+"種類": {
+"zh-CN": "种类",
+"en": "Type",
+"vi": "Loại",
+"th": "ประเภท",
+"ja": "種類"
+},
+"水質分析": {
+"zh-CN": "水质分析",
+"en": "Water quality",
+"vi": "Chất lượng nước",
+"th": "คุณภาพน้ำ",
+"ja": "水質分析"
+},
+"形式": {
+"zh-CN": "形式",
+"en": "Form",
+"vi": "Dạng",
+"th": "รูปแบบ",
+"ja": "形式"
+},
+"一般規格": {
+"zh-CN": "一般规格",
+"en": "Specifications",
+"vi": "Thông số",
+"th": "ข้อมูลจำเพาะ",
+"ja": "一般仕様"
+},
+"精度：±0.1PH": {
+"zh-CN": "精度：±0.1PH",
+"en": "Accuracy: ±0.1 pH",
+"vi": "Độ chính xác: ±0,1 pH",
+"th": "ความแม่นยำ: ±0.1 pH",
+"ja": "精度：±0.1 pH"
+},
+"溫度量測範圍：0 ~ 60℃": {
+"zh-CN": "温度量测范围：0 ~ 60℃",
+"en": "Temperature range: 0–60 °C",
+"vi": "Dải nhiệt độ: 0–60 °C",
+"th": "ช่วงอุณหภูมิ: 0–60 °C",
+"ja": "温度測定範囲：0～60 ℃"
+},
+"液接面：聚四氟㇠烯": {
+"zh-CN": "液接面：聚四氟乙烯",
+"en": "Junction: PTFE",
+"vi": "Màng tiếp xúc: PTFE",
+"th": "จุดสัมผัส: PTFE",
+"ja": "液絡部：PTFE"
+},
+"工作電壓：DC12V~24V": {
+"zh-CN": "工作电压：DC12V~24V",
+"en": "Supply: DC 12–24 V",
+"vi": "Điện áp: DC 12–24 V",
+"th": "แรงดันไฟ: DC 12–24 V",
+"ja": "動作電圧：DC12～24V"
+},
+"通訊協議": {
+"zh-CN": "通讯协议",
+"en": "Protocol",
+"vi": "Giao thức",
+"th": "โปรโตคอล",
+"ja": "通信プロトコル"
+},
+"適用性參考說明": {
+"zh-CN": "适用参考说明",
+"en": "Typical use",
+"vi": "Ứng dụng tham khảo",
+"th": "การใช้งานอ้างอิง",
+"ja": "適用例"
+},
+"工具機零組件使用": {
+"zh-CN": "工具机零组件使用",
+"en": "Machine-tool components",
+"vi": "Linh kiện máy công cụ",
+"th": "ชิ้นส่วนเครื่องมือกล",
+"ja": "工作機械部品"
+},
+"備註": {
+"zh-CN": "备注",
+"en": "Notes",
+"vi": "Ghi chú",
+"th": "หมายเหตุ",
+"ja": "備考"
+},
+"感測器 + 轉換器": {
+"zh-CN": "传感器 + 转换器",
+"en": "Sensor + converter",
+"vi": "Cảm biến + bộ chuyển đổi",
+"th": "เซ็นเซอร์ + ตัวแปลง",
+"ja": "センサー＋変換器"
+},
+"形式：PH(B)": {
+"zh-CN": "形式：PH(B)",
+"en": "Form: pH (B)",
+"vi": "Dạng: pH (B)",
+"th": "รูปแบบ: pH (B)",
+"ja": "形式：pH (B)"
+},
+"0 ~ 14PH精度： ±0.1PH溫度量測範圍： 0 ~ 60℃接面： 聚四氟㇠烯作電壓： DC9V~30V": {
+"zh-CN": "0 ~ 14PH，精度：±0.1PH，温度量测范围：0 ~ 60℃，接面：聚四氟乙烯，工作电压：DC9V~30V",
+"en": "0–14 pH, accuracy ±0.1 pH, temperature 0–60 °C, PTFE junction, DC 9–30 V",
+"vi": "0–14 pH, ±0,1 pH, 0–60 °C, màng PTFE, DC 9–30 V",
+"th": "0–14 pH ±0.1 pH 0–60 °C จุดสัมผัส PTFE ไฟ DC 9–30 V",
+"ja": "0～14 pH、精度 ±0.1 pH、温度 0～60 ℃、液絡部 PTFE、DC9～30V"
+},
+"精度: ±0.1PH": {
+"zh-CN": "精度：±0.1PH",
+"en": "Accuracy: ±0.1 pH",
+"vi": "Độ chính xác: ±0,1 pH",
+"th": "ความแม่นยำ: ±0.1 pH",
+"ja": "精度：±0.1 pH"
+},
+"溫度量測範圍: 0 ~ 60℃": {
+"zh-CN": "温度量测范围：0 ~ 60℃",
+"en": "Temperature range: 0–60 °C",
+"vi": "Dải nhiệt độ: 0–60 °C",
+"th": "ช่วงอุณหภูมิ: 0–60 °C",
+"ja": "温度測定範囲：0～60 ℃"
+},
+"接面: 聚四氟㇠烯": {
+"zh-CN": "接面：聚四氟乙烯",
+"en": "Junction: PTFE",
+"vi": "Màng tiếp xúc: PTFE",
+"th": "จุดสัมผัส: PTFE",
+"ja": "液絡部：PTFE"
+},
+"作電壓: DC9V~30V": {
+"zh-CN": "工作电压：DC9V~30V",
+"en": "Supply: DC 9–30 V",
+"vi": "Điện áp: DC 9–30 V",
+"th": "แรงดันไฟ: DC 9–30 V",
+"ja": "動作電圧：DC9～30V"
+},
+"引腳定義": {
+"zh-CN": "引脚定义",
+"en": "Wiring",
+"vi": "Định nghĩa chân",
+"th": "การต่อสาย",
+"ja": "配線"
+},
+"棕線：DC9V~30V": {
+"zh-CN": "棕线：DC9V~30V",
+"en": "Brown: DC 9–30 V",
+"vi": "Nâu: DC 9–30 V",
+"th": "น้ำตาล: DC 9–30 V",
+"ja": "茶：DC9～30V"
+},
+"藍線： DC0V(I-)": {
+"zh-CN": "蓝线：DC0V(I-)",
+"en": "Blue: DC 0 V (I−)",
+"vi": "Xanh dương: DC 0 V (I−)",
+"th": "น้ำเงิน: DC 0 V (I−)",
+"ja": "青：DC0V（I−）"
+},
+"灰線：4mA~20mA(I+)": {
+"zh-CN": "灰线：4mA~20mA(I+)",
+"en": "Grey: 4–20 mA (I+)",
+"vi": "Xám: 4–20 mA (I+)",
+"th": "เทา: 4–20 mA (I+)",
+"ja": "灰：4～20 mA（I+）"
+},
+"白線：RS485A": {
+"zh-CN": "白线：RS485A",
+"en": "White: RS485 A",
+"vi": "Trắng: RS485 A",
+"th": "ขาว: RS485 A",
+"ja": "白：RS485A"
+},
+"黑線：RS485B": {
+"zh-CN": "黑线：RS485B",
+"en": "Black: RS485 B",
+"vi": "Đen: RS485 B",
+"th": "ดำ: RS485 B",
+"ja": "黒：RS485B"
+},
+"綠色：屏蔽線": {
+"zh-CN": "绿色：屏蔽线",
+"en": "Green: shield",
+"vi": "Xanh lá: dây chống nhiễu",
+"th": "เขียว: สายชีลด์",
+"ja": "緑：シールド"
+},
+"雙規格都有提供": {
+"zh-CN": "双规格都有提供",
+"en": "Both outputs available",
+"vi": "Có cả hai chuẩn",
+"th": "มีให้ทั้งสองแบบ",
+"ja": "両方式に対応"
+},
+"養殖業使用": {
+"zh-CN": "养殖业使用",
+"en": "Aquaculture",
+"vi": "Nuôi trồng thủy sản",
+"th": "ฟาร์มเพาะเลี้ยงสัตว์น้ำ",
+"ja": "養殖業向け"
+},
+"(感測器 + 轉換器)㇐體": {
+"zh-CN": "（传感器 + 转换器）一体",
+"en": "Integrated sensor + converter",
+"vi": "Cảm biến + bộ chuyển đổi liền khối",
+"th": "เซ็นเซอร์ + ตัวแปลงในตัว",
+"ja": "センサー＋変換器一体型"
+},
+"形式：ORP": {
+"zh-CN": "形式：ORP",
+"en": "Form: ORP",
+"vi": "Dạng: ORP",
+"th": "รูปแบบ: ORP",
+"ja": "形式：ORP"
+},
+"量測範圍： -2000mV ~ 2000mV溫度量測範圍： 0 ~ 70℃液接面： 聚四氟㇠烯工作電壓： DC9V~30V": {
+"zh-CN": "量测范围：-2000mV ~ 2000mV，温度量测范围：0 ~ 70℃，液接面：聚四氟乙烯，工作电压：DC9V~30V",
+"en": "Range −2000 to 2000 mV, temperature 0–70 °C, PTFE junction, DC 9–30 V",
+"vi": "Dải −2000 đến 2000 mV, 0–70 °C, màng PTFE, DC 9–30 V",
+"th": "ช่วง −2000 ถึง 2000 mV อุณหภูมิ 0–70 °C จุดสัมผัส PTFE ไฟ DC 9–30 V",
+"ja": "測定範囲 −2000～2000 mV、温度 0～70 ℃、液絡部 PTFE、DC9～30V"
+},
+"量測範圍：-2000mV ~ 2000mV": {
+"zh-CN": "量测范围：-2000mV ~ 2000mV",
+"en": "Range: −2000 to 2000 mV",
+"vi": "Dải đo: −2000 đến 2000 mV",
+"th": "ช่วงวัด: −2000 ถึง 2000 mV",
+"ja": "測定範囲：−2000～2000 mV"
+},
+"溫度量測範圍：0 ~ 70℃": {
+"zh-CN": "温度量测范围：0 ~ 70℃",
+"en": "Temperature range: 0–70 °C",
+"vi": "Dải nhiệt độ: 0–70 °C",
+"th": "ช่วงอุณหภูมิ: 0–70 °C",
+"ja": "温度測定範囲：0～70 ℃"
+},
+"工作電壓：DC9V~30V": {
+"zh-CN": "工作电压：DC9V~30V",
+"en": "Supply: DC 9–30 V",
+"vi": "Điện áp: DC 9–30 V",
+"th": "แรงดันไฟ: DC 9–30 V",
+"ja": "動作電圧：DC9～30V"
+},
+"藍線：DC0V(I-)": {
+"zh-CN": "蓝线：DC0V(I-)",
+"en": "Blue: DC 0 V (I−)",
+"vi": "Xanh dương: DC 0 V (I−)",
+"th": "น้ำเงิน: DC 0 V (I−)",
+"ja": "青：DC0V（I−）"
+},
+"ORP(氧化還原電位)：": {
+"zh-CN": "ORP（氧化还原电位）：",
+"en": "ORP (oxidation-reduction potential):",
+"vi": "ORP (thế oxy hóa khử):",
+"th": "ORP (ศักย์ออกซิเดชัน-รีดักชัน):",
+"ja": "ORP（酸化還元電位）："
+},
+"電位越高，氧化性越強，": {
+"zh-CN": "电位越高，氧化性越强；",
+"en": "Higher potential = stronger oxidising;",
+"vi": "Thế càng cao, tính oxy hóa càng mạnh;",
+"th": "ศักย์สูง = ออกซิไดซ์แรง",
+"ja": "電位が高いほど酸化性が強く、"
+},
+"電位越低，氧化性越低": {
+"zh-CN": "电位越低，氧化性越弱",
+"en": "lower potential = weaker oxidising",
+"vi": "thế càng thấp, tính oxy hóa càng yếu",
+"th": "ศักย์ต่ำ = ออกซิไดซ์อ่อน",
+"ja": "電位が低いほど酸化性が弱い"
+},
+"形式：溶解氧": {
+"zh-CN": "形式：溶解氧",
+"en": "Form: dissolved oxygen",
+"vi": "Dạng: oxy hòa tan",
+"th": "รูปแบบ: ออกซิเจนละลาย",
+"ja": "形式：溶存酸素"
+},
+"0.00 ~ 20.00mg/L精度： 2%溫度量測範圍： 0 ~ 60℃靈敏度： 量程的±0.05%介質流速： 15 ~ 30L/h工作電壓： DC9V~30V": {
+"zh-CN": "0.00 ~ 20.00mg/L，精度：2%，温度量测范围：0 ~ 60℃，灵敏度：量程的 ±0.05%，介质流速：15 ~ 30L/h，工作电压：DC9V~30V",
+"en": "0.00–20.00 mg/L, accuracy 2%, temperature 0–60 °C, sensitivity ±0.05% FS, flow 15–30 L/h, DC 9–30 V",
+"vi": "0,00–20,00 mg/L, độ chính xác 2%, 0–60 °C, độ nhạy ±0,05% FS, lưu lượng 15–30 L/h, DC 9–30 V",
+"th": "0.00–20.00 mg/L ความแม่นยำ 2% อุณหภูมิ 0–60 °C ความไว ±0.05% FS อัตราไหล 15–30 L/h ไฟ DC 9–30 V",
+"ja": "0.00～20.00 mg/L、精度 2%、温度 0～60 ℃、感度 ±0.05% FS、流速 15～30 L/h、DC9～30V"
+},
+"溶解氧": {
+"zh-CN": "溶解氧",
+"en": "Dissolved oxygen",
+"vi": "Oxy hòa tan",
+"th": "ออกซิเจนละลาย",
+"ja": "溶存酸素"
+},
+"精度：2%": {
+"zh-CN": "精度：2%",
+"en": "Accuracy: 2%",
+"vi": "Độ chính xác: 2%",
+"th": "ความแม่นยำ: 2%",
+"ja": "精度：2%"
+},
+"靈敏度: 量程的±0.05%": {
+"zh-CN": "灵敏度：量程的 ±0.05%",
+"en": "Sensitivity: ±0.05% FS",
+"vi": "Độ nhạy: ±0,05% FS",
+"th": "ความไว: ±0.05% FS",
+"ja": "感度：±0.05% FS"
+},
+"介質流速：15 ~ 30L/h": {
+"zh-CN": "介质流速：15 ~ 30L/h",
+"en": "Flow: 15–30 L/h",
+"vi": "Lưu lượng: 15–30 L/h",
+"th": "อัตราไหล: 15–30 L/h",
+"ja": "流速：15～30 L/h"
+},
+"棕線: DC9V~30V": {
+"zh-CN": "棕线：DC9V~30V",
+"en": "Brown: DC 9–30 V",
+"vi": "Nâu: DC 9–30 V",
+"th": "น้ำตาล: DC 9–30 V",
+"ja": "茶：DC9～30V"
+},
+"藍線: DC0V(I-)": {
+"zh-CN": "蓝线：DC0V(I-)",
+"en": "Blue: DC 0 V (I−)",
+"vi": "Xanh dương: DC 0 V (I−)",
+"th": "น้ำเงิน: DC 0 V (I−)",
+"ja": "青：DC0V（I−）"
+},
+"灰線: 4mA~20mA(I+)": {
+"zh-CN": "灰线：4mA~20mA(I+)",
+"en": "Grey: 4–20 mA (I+)",
+"vi": "Xám: 4–20 mA (I+)",
+"th": "เทา: 4–20 mA (I+)",
+"ja": "灰：4～20 mA（I+）"
+},
+"白線: RS485A": {
+"zh-CN": "白线：RS485A",
+"en": "White: RS485 A",
+"vi": "Trắng: RS485 A",
+"th": "ขาว: RS485 A",
+"ja": "白：RS485A"
+},
+"黑線: RS485B": {
+"zh-CN": "黑线：RS485B",
+"en": "Black: RS485 B",
+"vi": "Đen: RS485 B",
+"th": "ดำ: RS485 B",
+"ja": "黒：RS485B"
+},
+"綠色: 屏蔽線": {
+"zh-CN": "绿色：屏蔽线",
+"en": "Green: shield",
+"vi": "Xanh lá: dây chống nhiễu",
+"th": "เขียว: สายชีลด์",
+"ja": "緑：シールド"
+},
+"備註：(感測器 + 轉換器)㇐體": {
+"zh-CN": "备注：（传感器 + 转换器）一体",
+"en": "Note: integrated sensor + converter",
+"vi": "Ghi chú: cảm biến + bộ chuyển đổi liền khối",
+"th": "หมายเหตุ: เซ็นเซอร์ + ตัวแปลงในตัว",
+"ja": "備考：センサー＋変換器一体型"
+},
+"液位分析感測器": {
+"zh-CN": "液位分析传感器",
+"en": "Liquid-level sensor",
+"vi": "Cảm biến mức chất lỏng",
+"th": "เซ็นเซอร์ระดับของเหลว",
+"ja": "液位センサー"
+},
+"種類：液位": {
+"zh-CN": "种类：液位",
+"en": "Type: liquid level",
+"vi": "Loại: mức chất lỏng",
+"th": "ประเภท: ระดับของเหลว",
+"ja": "種類：液位"
+},
+"形式：超音波(A)": {
+"zh-CN": "形式：超声波(A)",
+"en": "Form: ultrasonic (A)",
+"vi": "Dạng: siêu âm (A)",
+"th": "รูปแบบ: อัลตราโซนิก (A)",
+"ja": "形式：超音波 (A)"
+},
+"偵測介質： 空氣偵測範圍： 1cm ~ 150cm角度： 60度偵測精度： ±2cm工作電壓： DC3-5.5V": {
+"zh-CN": "侦测介质：空气，侦测范围：1cm ~ 150cm，角度：60 度，侦测精度：±2cm，工作电压：DC3-5.5V",
+"en": "Medium: air, range 1–150 cm, angle 60°, accuracy ±2 cm, DC 3–5.5 V",
+"vi": "Môi trường: không khí, 1–150 cm, góc 60°, ±2 cm, DC 3–5,5 V",
+"th": "ตัวกลาง: อากาศ ช่วง 1–150 ซม. มุม 60° ความแม่นยำ ±2 ซม. ไฟ DC 3–5.5 V",
+"ja": "検出媒体：空気、範囲 1～150 cm、角度 60°、精度 ±2 cm、DC3～5.5V"
+},
+"液位": {
+"zh-CN": "液位",
+"en": "Liquid level",
+"vi": "Mức chất lỏng",
+"th": "ระดับของเหลว",
+"ja": "液位"
+},
+"超音波(A)": {
+"zh-CN": "超声波(A)",
+"en": "Ultrasonic (A)",
+"vi": "Siêu âm (A)",
+"th": "อัลตราโซนิก (A)",
+"ja": "超音波 (A)"
+},
+"1. 偵測介質: 空氣": {
+"zh-CN": "1. 侦测介质：空气",
+"en": "1. Medium: air",
+"vi": "1. Môi trường: không khí",
+"th": "1. ตัวกลาง: อากาศ",
+"ja": "1. 検出媒体：空気"
+},
+"2. 偵測範圍: 1cm ~ 150cm": {
+"zh-CN": "2. 侦测范围：1cm ~ 150cm",
+"en": "2. Range: 1–150 cm",
+"vi": "2. Phạm vi: 1–150 cm",
+"th": "2. ช่วง: 1–150 ซม.",
+"ja": "2. 検出範囲：1～150 cm"
+},
+"3. 角度: 60度": {
+"zh-CN": "3. 角度：60 度",
+"en": "3. Angle: 60°",
+"vi": "3. Góc: 60°",
+"th": "3. มุม: 60°",
+"ja": "3. 角度：60°"
+},
+"4. 偵測精度: ±2cm": {
+"zh-CN": "4. 侦测精度：±2cm",
+"en": "4. Accuracy: ±2 cm",
+"vi": "4. Độ chính xác: ±2 cm",
+"th": "4. ความแม่นยำ: ±2 ซม.",
+"ja": "4. 精度：±2 cm"
+},
+"5. 工作電壓: DC3-5.5V": {
+"zh-CN": "5. 工作电压：DC3-5.5V",
+"en": "5. Supply: DC 3–5.5 V",
+"vi": "5. Điện áp: DC 3–5,5 V",
+"th": "5. แรงดันไฟ: DC 3–5.5 V",
+"ja": "5. 動作電圧：DC3～5.5V"
+},
+"頂部安裝": {
+"zh-CN": "顶部安装",
+"en": "Top mount",
+"vi": "Lắp phía trên",
+"th": "ติดตั้งด้านบน",
+"ja": "上部取付"
+},
+"形式：超音波(B)": {
+"zh-CN": "形式：超声波(B)",
+"en": "Form: ultrasonic (B)",
+"vi": "Dạng: siêu âm (B)",
+"th": "รูปแบบ: อัลตราโซนิก (B)",
+"ja": "形式：超音波 (B)"
+},
+"偵測介質： 水偵測範圍： 5cm ~ 200cm盲區： ≦ 5cm偵測精度： ±2cm工作電壓： DC10V~36V": {
+"zh-CN": "侦测介质：水，侦测范围：5cm ~ 200cm，盲区：≦ 5cm，侦测精度：±2cm，工作电压：DC10V~36V",
+"en": "Medium: water, range 5–200 cm, blind zone ≤ 5 cm, accuracy ±2 cm, DC 10–36 V",
+"vi": "Môi trường: nước, 5–200 cm, vùng mù ≤ 5 cm, ±2 cm, DC 10–36 V",
+"th": "ตัวกลาง: น้ำ ช่วง 5–200 ซม. จุดบอด ≤ 5 ซม. ความแม่นยำ ±2 ซม. ไฟ DC 10–36 V",
+"ja": "検出媒体：水、範囲 5～200 cm、不感帯 ≤5 cm、精度 ±2 cm、DC10～36V"
+},
+"超音波(B)": {
+"zh-CN": "超声波(B)",
+"en": "Ultrasonic (B)",
+"vi": "Siêu âm (B)",
+"th": "อัลตราโซนิก (B)",
+"ja": "超音波 (B)"
+},
+"1. 偵測介質: 水": {
+"zh-CN": "1. 侦测介质：水",
+"en": "1. Medium: water",
+"vi": "1. Môi trường: nước",
+"th": "1. ตัวกลาง: น้ำ",
+"ja": "1. 検出媒体：水"
+},
+"2. 偵測範圍: 5cm ~ 200cm": {
+"zh-CN": "2. 侦测范围：5cm ~ 200cm",
+"en": "2. Range: 5–200 cm",
+"vi": "2. Phạm vi: 5–200 cm",
+"th": "2. ช่วง: 5–200 ซม.",
+"ja": "2. 検出範囲：5～200 cm"
+},
+"3. 盲區: ≦ 5cm": {
+"zh-CN": "3. 盲区：≦ 5cm",
+"en": "3. Blind zone: ≤ 5 cm",
+"vi": "3. Vùng mù: ≤ 5 cm",
+"th": "3. จุดบอด: ≤ 5 ซม.",
+"ja": "3. 不感帯：≤5 cm"
+},
+"5. 工作電壓: DC10V~36V": {
+"zh-CN": "5. 工作电压：DC10V~36V",
+"en": "5. Supply: DC 10–36 V",
+"vi": "5. Điện áp: DC 10–36 V",
+"th": "5. แรงดันไฟ: DC 10–36 V",
+"ja": "5. 動作電圧：DC10～36V"
+},
+"紅線: DC10V~36V": {
+"zh-CN": "红线：DC10V~36V",
+"en": "Red: DC 10–36 V",
+"vi": "Đỏ: DC 10–36 V",
+"th": "แดง: DC 10–36 V",
+"ja": "赤：DC10～36V"
+},
+"黑線: GND": {
+"zh-CN": "黑线：GND",
+"en": "Black: GND",
+"vi": "Đen: GND",
+"th": "ดำ: GND",
+"ja": "黒：GND"
+},
+"黃線: RS485A": {
+"zh-CN": "黄线：RS485A",
+"en": "Yellow: RS485 A",
+"vi": "Vàng: RS485 A",
+"th": "เหลือง: RS485 A",
+"ja": "黄：RS485A"
+},
+"白線: RS485B": {
+"zh-CN": "白线：RS485B",
+"en": "White: RS485 B",
+"vi": "Trắng: RS485 B",
+"th": "ขาว: RS485 B",
+"ja": "白：RS485B"
+},
+"底部安裝": {
+"zh-CN": "底部安装",
+"en": "Bottom mount",
+"vi": "Lắp phía dưới",
+"th": "ติดตั้งด้านล่าง",
+"ja": "底部取付"
+},
+"板子帶殼": {
+"zh-CN": "板子带壳",
+"en": "Board with housing",
+"vi": "Bo mạch có vỏ",
+"th": "บอร์ดพร้อมกล่อง",
+"ja": "基板ケース付き"
+},
+"溫度感測器": {
+"zh-CN": "温度传感器",
+"en": "Temperature sensor",
+"vi": "Cảm biến nhiệt độ",
+"th": "เซ็นเซอร์อุณหภูมิ",
+"ja": "温度センサー"
+},
+"種類：溫度": {
+"zh-CN": "种类：温度",
+"en": "Type: temperature",
+"vi": "Loại: nhiệt độ",
+"th": "ประเภท: อุณหภูมิ",
+"ja": "種類：温度"
+},
+"形式：白金電阻100Ω或1000Ω": {
+"zh-CN": "形式：铂电阻 100Ω 或 1000Ω",
+"en": "Form: Pt100 or Pt1000 RTD",
+"vi": "Dạng: RTD Pt100 hoặc Pt1000",
+"th": "รูปแบบ: RTD Pt100 หรือ Pt1000",
+"ja": "形式：白金測温抵抗体 100Ω または 1000Ω"
+},
+"範圍： -199.9℃ ~ 600.0℃精度： < ±0.5℃(全量程)分辨率： 0.1℃工作電壓： DC10V~30V": {
+"zh-CN": "范围：-199.9℃ ~ 600.0℃，精度：< ±0.5℃（全量程），分辨率：0.1℃，工作电压：DC10V~30V",
+"en": "Range −199.9 to 600.0 °C, accuracy < ±0.5 °C (full scale), resolution 0.1 °C, DC 10–30 V",
+"vi": "−199,9 đến 600,0 °C, < ±0,5 °C, độ phân giải 0,1 °C, DC 10–30 V",
+"th": "ช่วง −199.9 ถึง 600.0 °C ความแม่นยำ < ±0.5 °C ความละเอียด 0.1 °C ไฟ DC 10–30 V",
+"ja": "範囲 −199.9～600.0 ℃、精度 < ±0.5 ℃（全範囲）、分解能 0.1 ℃、DC10～30V"
+},
+"溫度": {
+"zh-CN": "温度",
+"en": "Temperature",
+"vi": "Nhiệt độ",
+"th": "อุณหภูมิ",
+"ja": "温度"
+},
+"白金電阻100Ω或1000Ω": {
+"zh-CN": "铂电阻 100Ω 或 1000Ω",
+"en": "Pt100 or Pt1000 RTD",
+"vi": "RTD Pt100 hoặc Pt1000",
+"th": "RTD Pt100 หรือ Pt1000",
+"ja": "白金測温抵抗体 100Ω／1000Ω"
+},
+"範圍：-199.9℃ ~ 600.0℃": {
+"zh-CN": "范围：-199.9℃ ~ 600.0℃",
+"en": "Range: −199.9 to 600.0 °C",
+"vi": "Dải: −199,9 đến 600,0 °C",
+"th": "ช่วง: −199.9 ถึง 600.0 °C",
+"ja": "範囲：−199.9～600.0 ℃"
+},
+"精度：< ±0.5℃(全量程)": {
+"zh-CN": "精度：< ±0.5℃（全量程）",
+"en": "Accuracy: < ±0.5 °C (full scale)",
+"vi": "Độ chính xác: < ±0,5 °C",
+"th": "ความแม่นยำ: < ±0.5 °C (เต็มสเกล)",
+"ja": "精度：< ±0.5 ℃（全範囲）"
+},
+"分辨率：0.1℃": {
+"zh-CN": "分辨率：0.1℃",
+"en": "Resolution: 0.1 °C",
+"vi": "Độ phân giải: 0,1 °C",
+"th": "ความละเอียด: 0.1 °C",
+"ja": "分解能：0.1 ℃"
+},
+"工作電壓：DC10V~30V": {
+"zh-CN": "工作电压：DC10V~30V",
+"en": "Supply: DC 10–30 V",
+"vi": "Điện áp: DC 10–30 V",
+"th": "แรงดันไฟ: DC 10–30 V",
+"ja": "動作電圧：DC10～30V"
+},
+"PT100感測器頭": {
+"zh-CN": "PT100 传感器头",
+"en": "PT100 probe",
+"vi": "Đầu dò PT100",
+"th": "หัววัด PT100",
+"ja": "PT100 センサーヘッド"
+},
+"㇐般客戶自行提供": {
+"zh-CN": "一般由客户自行提供",
+"en": "Usually supplied by the customer",
+"vi": "Thường do khách hàng cung cấp",
+"th": "โดยทั่วไปลูกค้าจัดหาเอง",
+"ja": "通常はお客様にてご用意"
+},
+"形式：": {
+"zh-CN": "形式：",
+"en": "Form:",
+"vi": "Dạng:",
+"th": "รูปแบบ:",
+"ja": "形式："
+},
+"半導體數位溫度IC": {
+"zh-CN": "半导体数字温度 IC",
+"en": "Semiconductor digital temperature IC",
+"vi": "IC nhiệt độ số bán dẫn",
+"th": "ไอซีวัดอุณหภูมิดิจิทัลแบบเซมิคอนดักเตอร์",
+"ja": "半導体デジタル温度 IC"
+},
+"範圍： -50℃ ~ 120℃精度： ±0.2℃ ~ ±0.5℃工作電壓： DC4.5V~5.2V": {
+"zh-CN": "范围：-50℃ ~ 120℃，精度：±0.2℃ ~ ±0.5℃，工作电压：DC4.5V~5.2V",
+"en": "Range −50 to 120 °C, accuracy ±0.2–0.5 °C, DC 4.5–5.2 V",
+"vi": "−50 đến 120 °C, ±0,2–0,5 °C, DC 4,5–5,2 V",
+"th": "ช่วง −50 ถึง 120 °C ความแม่นยำ ±0.2–0.5 °C ไฟ DC 4.5–5.2 V",
+"ja": "範囲 −50～120 ℃、精度 ±0.2～±0.5 ℃、DC4.5～5.2V"
+},
+"範圍: -50℃ ~ 120℃": {
+"zh-CN": "范围：-50℃ ~ 120℃",
+"en": "Range: −50 to 120 °C",
+"vi": "Dải: −50 đến 120 °C",
+"th": "ช่วง: −50 ถึง 120 °C",
+"ja": "範囲：−50～120 ℃"
+},
+"精度: ±0.2℃ ~ ±0.5℃": {
+"zh-CN": "精度：±0.2℃ ~ ±0.5℃",
+"en": "Accuracy: ±0.2–0.5 °C",
+"vi": "Độ chính xác: ±0,2–0,5 °C",
+"th": "ความแม่นยำ: ±0.2–0.5 °C",
+"ja": "精度：±0.2～±0.5 ℃"
+},
+"工作電壓: DC4.5V~5.2V": {
+"zh-CN": "工作电压：DC4.5V~5.2V",
+"en": "Supply: DC 4.5–5.2 V",
+"vi": "Điện áp: DC 4,5–5,2 V",
+"th": "แรงดันไฟ: DC 4.5–5.2 V",
+"ja": "動作電圧：DC4.5～5.2V"
+},
+"紅線:DC4.5V~5.2V": {
+"zh-CN": "红线：DC4.5V~5.2V",
+"en": "Red: DC 4.5–5.2 V",
+"vi": "Đỏ: DC 4,5–5,2 V",
+"th": "แดง: DC 4.5–5.2 V",
+"ja": "赤：DC4.5～5.2V"
+},
+"綠線: GND": {
+"zh-CN": "绿线：GND",
+"en": "Green: GND",
+"vi": "Xanh lá: GND",
+"th": "เขียว: GND",
+"ja": "緑：GND"
+},
+"RSDS5：感測器頭": {
+"zh-CN": "RSDS5：传感器头",
+"en": "RSDS5: probe",
+"vi": "RSDS5: đầu dò",
+"th": "RSDS5: หัววัด",
+"ja": "RSDS5：センサーヘッド"
+},
+"分兩種型式可選": {
+"zh-CN": "有两种型式可选",
+"en": "Two styles available",
+"vi": "Có hai kiểu để chọn",
+"th": "มีให้เลือกสองแบบ",
+"ja": "2 タイプから選択可能"
+},
+"1.1. 圓頭棒形": {
+"zh-CN": "1.1. 圆头棒形",
+"en": "1.1. Round-tip rod",
+"vi": "1.1. Dạng que đầu tròn",
+"th": "1.1. แบบแท่งหัวกลม",
+"ja": "1.1. 丸頭棒型"
+}
+}

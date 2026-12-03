@@ -13,6 +13,7 @@
 import catalog from '../data/catalog.json';
 import imageL10n from '../data/image-l10n.json';
 import tabNames from '../data/tab-names.json';
+import textL10n from '../data/text-l10n.json';
 import zhCN from '../data/catalog-i18n/zh-CN.json';
 import en from '../data/catalog-i18n/en.json';
 import vi from '../data/catalog-i18n/vi.json';
@@ -54,12 +55,13 @@ export function getItem(key: string, lang: string): Item | undefined {
   const merged = { ...base, ...loc, title: o.title || loc.title || base.title, teaser, bodyLang };
   if (lang === 'zh-TW') return merged;
   const out = localizeImages(merged, lang);
-  // Body is fully localized when no Chinese text is left outside the (swapped) images.
-  if (lang !== 'zh-CN' && hasLocalizedImages(base)) {
-    const text = [out.summary, out.html, ...(out.tabs ?? []).map((t) => t.html)].join(' ').replace(/<[^>]+>/g, '');
-    if (!/[\u4e00-\u9fff]/.test(text)) out.bodyLang = lang;
+  // Body counts as localized when every Chinese text node of the page has a translation.
+  if (out.bodyLang !== lang) {
+    const blob = [merged.summary, merged.html, ...(merged.tabs ?? []).map((t) => t.html)].join('');
+    const missing = [...blob.matchAll(/>([^<]+)</g)].map((m) => decode(m[1]).trim())
+      .filter((t) => /[\u4e00-\u9fff]/.test(t) && !TXT[t]?.[lang]);
+    if (missing.length === 0) out.bodyLang = lang;
   }
-  if (lang === 'zh-CN' && out.bodyLang === 'zh-TW' && hasLocalizedImages(base)) out.bodyLang = lang;
   return out;
 }
 
@@ -73,12 +75,27 @@ function swap(html: string | undefined, lang: string) {
   if (!html) return html;
   return html.replace(/\/legacy\/[^"'\s)]+/g, (src) => IMG[src]?.[lang] ?? src);
 }
+/** Translate text nodes of imported HTML using the segment dictionary (src/data/text-l10n.json). */
+const TXT = textL10n as Record<string, Record<string, string>>;
+const decode = (s: string) => s.replace(/&nbsp;/g, '\u00a0').replace(/&amp;/g, '&').replace(/&lt;/g, '<').replace(/&gt;/g, '>').replace(/&quot;/g, '"').replace(/&#39;/g, "'");
+const encode = (s: string) => s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
+function translateHtml(html: string | undefined, lang: string) {
+  if (!html) return html;
+  return html.replace(/>([^<]+)</g, (whole, raw) => {
+    const text = decode(raw).trim();
+    const tr = text && TXT[text]?.[lang];
+    if (!tr) return whole;
+    const lead = raw.match(/^\s*/)![0], trail = raw.match(/\s*$/)![0];
+    return '>' + lead + encode(tr) + trail + '<';
+  });
+}
+const both = (html: string | undefined, lang: string) => translateHtml(swap(html, lang), lang);
 function localizeImages(it: Item, lang: string): Item {
   return {
     ...it,
-    summary: swap(it.summary, lang),
-    html: swap(it.html, lang),
-    tabs: it.tabs?.map((t) => ({ ...t, name: (tabNames as any)[lang]?.[t.name] ?? t.name, html: swap(t.html, lang)! })),
+    summary: both(it.summary, lang),
+    html: both(it.html, lang),
+    tabs: it.tabs?.map((t) => ({ ...t, name: (tabNames as any)[lang]?.[t.name] ?? t.name, html: both(t.html, lang)! })),
     images: it.images?.map((src) => IMG[src]?.[lang] ?? src),
     thumb: it.thumb ? (IMG[it.thumb]?.[lang] ?? it.thumb) : it.thumb,
   };
