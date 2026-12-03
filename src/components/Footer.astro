@@ -1,6 +1,8 @@
 ---
 import { useTranslations, localizePath } from '../i18n/ui';
 import { NAV } from '../i18n/routes.js';
+import SocialIcon from './SocialIcon.astro';
+import social from '../data/social.json';
 
 const { lang } = Astro.props;
 const t = useTranslations(lang);
@@ -13,6 +15,11 @@ const copyright = t('footer.copyright').replace('{year}', String(year));
       <img src="/images/logo_w.png" alt={t('site.companyName')} width="180" height="47" />
       <p>{t('footer.description')}</p>
       <a href={`mailto:${t('site.email')}`} class="site-footer__mail">{t('site.email')}</a>
+      <div class="site-footer__social">
+        <a href={social.whatsapp.url} target="_blank" rel="noopener" aria-label="WhatsApp"><SocialIcon name="whatsapp" /></a>
+        <a href={social.line.url} target="_blank" rel="noopener" aria-label="LINE"><SocialIcon name="line" /></a>
+        <a href={social.facebook.url} target="_blank" rel="noopener" aria-label="Facebook"><SocialIcon name="facebook" /></a>
+      </div>
     </div>
     <nav class="site-footer__nav" aria-label="Footer">
       {NAV.map((item) => (
@@ -33,6 +40,9 @@ const copyright = t('footer.copyright').replace('{year}', String(year));
   .site-footer__brand img { height: 42px; width: auto; margin-bottom: 18px; }
   .site-footer__brand p { max-width: 460px; font-size: .95rem; line-height: 1.8; margin: 0 0 16px; }
   .site-footer__mail { color: var(--brand); font-weight: 600; }
+  .site-footer__social { display:flex; gap:12px; margin-top:16px; }
+  .site-footer__social a { width:40px; height:40px; border-radius:50%; display:grid; place-items:center; background: rgba(255,255,255,.08); color:#fff; transition: background .15s; }
+  .site-footer__social a:hover { background: var(--brand); }
   .site-footer__nav { display: flex; flex-direction: column; gap: 10px; }
   .site-footer__nav a { color: rgba(255,255,255,.78); font-size: .95rem; }
   .site-footer__nav a:hover { color: #fff; }

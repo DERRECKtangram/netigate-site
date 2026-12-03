@@ -1,10 +1,18 @@
 ---
-import { useTranslations, localizePath } from '../../i18n/ui';
+import { useTranslations } from '../../i18n/ui';
+import SocialIcon from '../SocialIcon.astro';
+import social from '../../data/social.json';
 const { lang } = Astro.props;
 const t = useTranslations(lang);
 const offices = t('contact.offices') ?? [];
-const f = t('contact.form');
 const email = t('contact.email');
+const ch = t('contact.channels');
+const channels = [
+  { key: 'whatsapp', label: 'WhatsApp', id: social.whatsapp.id, url: social.whatsapp.url, cta: ch.whatsapp, color: '#25d366' },
+  { key: 'line', label: 'LINE', id: `ID: ${social.line.id}`, url: social.line.url, cta: ch.line, color: '#06c755' },
+  { key: 'facebook', label: 'Facebook', id: social.facebook.id, url: social.facebook.url, cta: ch.facebook, color: '#1877f2' },
+  { key: 'mail', label: 'Email', id: email, url: `mailto:${email}`, cta: ch.email, color: '#0083ab' },
+];
 ---
 <section class="page-hero">
   <div class="container">
@@ -15,7 +23,6 @@ const email = t('contact.email');
 
 <section class="section">
   <div class="container grid grid--2 contact">
-    <!-- Offices -->
     <div class="contact__info">
       {offices.map((o) => (
         <div class="office">
@@ -25,104 +32,38 @@ const email = t('contact.email');
           {o.fax && <p class="office__line">FAX {o.fax}</p>}
         </div>
       ))}
-      <a class="contact__mail" href={`mailto:${email}`}>✉ {email}</a>
     </div>
 
-    <!-- Inquiry form: posted via FormSubmit (AJAX) to the company inbox -->
-    <form class="contact__form" method="post" action={`https://formsubmit.co/${email}`} novalidate
-      data-contact-form data-endpoint={`https://formsubmit.co/ajax/${email}`}
-      data-msg-sending={f.sending} data-msg-success={f.success} data-msg-error={f.error} data-msg-invalid={f.invalid}
-      data-subject={`[官網詢問 ${lang}] `}>
-      <input type="text" name="_honey" tabindex="-1" autocomplete="off" class="contact__hp" aria-hidden="true" />
-      <h3 class="contact__form-title">{f.title}</h3>
-      <label>{f.category}<input type="text" name="category" maxlength="120" /></label>
-      <label>{f.company}<input type="text" name="company" maxlength="120" /></label>
-      <label>{f.name}<input type="text" name="name" maxlength="80" required /></label>
-      <fieldset class="contact__gender">
-        <legend>{f.gender}</legend>
-        <label class="radio"><input type="radio" name="gender" value="m" /> {f.male}</label>
-        <label class="radio"><input type="radio" name="gender" value="f" /> {f.female}</label>
-      </fieldset>
-      <label>{f.email}<input type="email" name="email" maxlength="120" required /></label>
-      <label>{f.phone}<input type="tel" name="phone" maxlength="40" /></label>
-      <label>{f.address}<input type="text" name="address" maxlength="200" /></label>
-      <label class="full">{f.content}<textarea name="content" maxlength="3000" rows="4"></textarea></label>
-      <label class="checkbox"><input type="checkbox" name="privacy" required /> <span>{f.privacy}（<a href={localizePath('/privacy', lang)} target="_blank" rel="noopener">{t('privacy.link')}</a>）</span></label>
-      <button class="btn btn--solid" type="submit">{f.submit}</button>
-      <p class="contact__status" data-contact-status role="status" aria-live="polite" hidden></p>
-    </form>
+    <div class="chan">
+      <h3 class="chan__title">{ch.title}</h3>
+      <p class="chan__intro">{ch.intro}</p>
+      <div class="chan__list">
+        {channels.map((c) => (
+          <a class="chan__item" href={c.url} target={c.key === 'mail' ? undefined : '_blank'} rel="noopener" style={`--c:${c.color}`}>
+            <span class="chan__icon"><SocialIcon name={c.key} size={26} /></span>
+            <span class="chan__text"><strong>{c.label}</strong><span>{c.id}</span></span>
+            <span class="chan__cta">{c.cta} →</span>
+          </a>
+        ))}
+      </div>
+    </div>
   </div>
 </section>
 
-<script>
-  const form = document.querySelector<HTMLFormElement>('[data-contact-form]');
-  const subject = new URLSearchParams(location.search).get('subject');
-  if (form && subject) {
-    (form.elements.namedItem('category') as HTMLInputElement).value = subject;
-  }
-  const loadedAt = Date.now();
-  if (form) {
-    const status = form.querySelector<HTMLElement>('[data-contact-status]')!;
-    const btn = form.querySelector<HTMLButtonElement>('button[type="submit"]')!;
-    const show = (msg: string, kind: 'ok' | 'err' | 'info') => {
-      status.hidden = false; status.textContent = msg; status.dataset.kind = kind;
-    };
-    form.addEventListener('submit', async (e) => {
-      e.preventDefault();
-      if (!form.checkValidity()) { show(form.dataset.msgInvalid!, 'err'); return; }
-      const fd = new FormData(form);
-      if (fd.get('_honey')) return; // bot (hidden field filled)
-      if (Date.now() - loadedAt < 3000) { show(form.dataset.msgSuccess!, 'ok'); return; } // bot (submitted instantly)
-      const data: Record<string, string> = {};
-      fd.forEach((v, k) => { data[k] = String(v); });
-      const payload = {
-        _subject: (form.dataset.subject || '') + (data.company || data.name || ''),
-        _replyto: data.email,
-        _template: 'table',
-        _captcha: 'false',
-        頁面語言: document.documentElement.lang,
-        詢問類別: data.category || '', 公司名稱: data.company || '', 聯絡人: data.name || '',
-        性別: data.gender === 'm' ? '男' : data.gender === 'f' ? '女' : '',
-        email: data.email || '', 電話: data.phone || '', 地址: data.address || '',
-        詢問內容: data.content || '', 同意隱私權: data.privacy ? '是' : '否',
-      };
-      btn.disabled = true; show(form.dataset.msgSending!, 'info');
-      try {
-        const res = await fetch(form.dataset.endpoint!, {
-          method: 'POST',
-          headers: { 'Content-Type': 'application/json', Accept: 'application/json' },
-          body: JSON.stringify(payload),
-        });
-        const json = await res.json().catch(() => ({}));
-        if (!res.ok || String(json.success) === 'false') throw new Error(json.message || res.status);
-        form.reset(); show(form.dataset.msgSuccess!, 'ok');
-      } catch (err) {
-        console.error('[contact]', err); show(form.dataset.msgError!, 'err');
-      } finally { btn.disabled = false; }
-    });
-  }
-</script>
-
 <style>
-  .contact__hp { position:absolute !important; left:-9999px; width:1px; height:1px; opacity:0; }
-  .contact__status { grid-column: 1 / -1; margin:0; padding:12px 14px; border-radius:9px; font-size:.92rem; }
-  .contact__status[hidden] { display:none; }
-  .contact__status[data-kind="ok"] { background:#e7f7ee; color:#13653a; }
-  .contact__status[data-kind="err"] { background:#fdecec; color:#a12626; }
-  .contact__status[data-kind="info"] { background:var(--bg-soft); color:var(--ink-soft); }
   .office { padding: 0 0 22px; border-bottom: 1px solid var(--line); margin-bottom: 22px; }
   .office h3 { margin: 0 0 8px; color: var(--brand-dark); }
   .office__addr { margin: 0 0 6px; color: var(--ink); }
   .office__line { margin: 2px 0; color: var(--ink-soft); font-size: .95rem; }
-  .contact__mail { display:inline-block; color: var(--brand); font-weight: 700; margin-top: 4px; }
-  .contact__form { background:#fff; border:1px solid var(--line); border-radius: var(--radius); padding: 28px; box-shadow: var(--shadow-sm); display:grid; grid-template-columns: 1fr 1fr; gap: 16px; }
-  .contact__form-title, .contact__form .full, .contact__gender, .checkbox, .contact__form > button { grid-column: 1 / -1; }
-  .contact__form-title { margin: 0; }
-  .contact__form label { display:flex; flex-direction:column; gap:6px; font-size:.9rem; font-weight:600; color:#1c2b38; }
-  .contact__form input, .contact__form textarea { font: inherit; padding:10px 12px; border:1px solid var(--line); border-radius:9px; background:var(--bg-soft); }
-  .contact__form input:focus, .contact__form textarea:focus { outline:none; border-color: var(--brand); background:#fff; }
-  .contact__gender { border:0; padding:0; margin:0; display:flex; gap:20px; align-items:center; }
-  .contact__gender legend { font-weight:600; font-size:.9rem; padding:0; }
-  .radio, .checkbox { flex-direction:row !important; align-items:center; gap:8px; font-weight:500 !important; }
-  @media (max-width: 760px){ .contact__form { grid-template-columns: 1fr; } }
+  .chan { background:#fff; border:1px solid var(--line); border-radius: var(--radius); padding: 28px; box-shadow: var(--shadow-sm); }
+  .chan__title { margin: 0 0 6px; }
+  .chan__intro { margin: 0 0 20px; color: var(--ink-soft); }
+  .chan__list { display:grid; gap: 12px; }
+  .chan__item { display:grid; grid-template-columns: 48px 1fr auto; align-items:center; gap: 14px; padding: 14px 16px; border:1px solid var(--line); border-radius: 12px; transition: border-color .15s, transform .15s, box-shadow .15s; }
+  .chan__item:hover { border-color: var(--c); transform: translateY(-2px); box-shadow: 0 8px 20px rgba(0,0,0,.06); }
+  .chan__icon { width:48px; height:48px; border-radius: 50%; display:grid; place-items:center; background: var(--c); color:#fff; }
+  .chan__text { display:flex; flex-direction:column; min-width:0; }
+  .chan__text span { color: var(--ink-soft); font-size: .92rem; overflow-wrap:anywhere; }
+  .chan__cta { color: var(--c); font-weight: 700; font-size: .9rem; white-space: nowrap; }
+  @media (max-width: 520px){ .chan__item { grid-template-columns: 44px 1fr; } .chan__cta { grid-column: 2; } }
 </style>

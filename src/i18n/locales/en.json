@@ -283,26 +283,13 @@
         "phone2": "+86-186-1678-8437"
       }
     ],
-    "form": {
-      "title": "Inquiry Form",
-      "category": "Inquiry Type",
-      "company": "Company Name",
-      "name": "Contact Name",
-      "gender": "Gender",
-      "male": "Male",
-      "female": "Female",
-      "email": "Email",
-      "phone": "Phone",
-      "fax": "Fax",
-      "address": "Address",
-      "content": "Message",
-      "privacy": "I agree to the Privacy Policy",
-      "captcha": "Verification Code",
-      "submit": "Submit",
-      "sending": "Sending…",
-      "success": "Thank you — we have received your inquiry and will get back to you soon.",
-      "error": "Sending failed. Please try again later or email service@tangram.tw.",
-      "invalid": "Please enter your name, a valid email, and accept the privacy statement."
+    "channels": {
+      "title": "Talk to us directly",
+      "intro": "Pick the channel you prefer to reach a NETIGATE consultant — we will reply as soon as we can.",
+      "whatsapp": "Chat on WhatsApp",
+      "line": "Add on LINE",
+      "facebook": "Visit our page",
+      "email": "Send an email"
     }
   },
   "footer": {
@@ -379,11 +366,11 @@
       ],
       [
         "Data we collect and why",
-        "When you use the inquiry form we collect your company name, contact name, gender, email, phone, address and message. We use them only to answer your inquiry, provide product and service information and support you as a customer."
+        "When you contact us by email, phone, WhatsApp, LINE or Facebook, we receive the name, company, contact details and message you choose to share. We use them only to answer your inquiry, provide product and service information and support you as a customer."
       ],
       [
         "How data is processed",
-        "The inquiry form is sent over an encrypted (HTTPS) connection through the third-party form service FormSubmit to our mailbox, service@tangram.tw. The site is hosted and protected by Cloudflare, which may process connection data such as your IP address for security purposes."
+        "Messages sent via WhatsApp, LINE or Facebook are also subject to each platform's own privacy policy. The site is hosted and protected by Cloudflare, which may process connection data such as your IP address for security purposes."
       ],
       [
         "Cookies",

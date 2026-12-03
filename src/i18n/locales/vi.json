@@ -283,26 +283,13 @@
         "phone2": "+86-186-1678-8437"
       }
     ],
-    "form": {
-      "title": "Mẫu yêu cầu",
-      "category": "Loại yêu cầu",
-      "company": "Tên công ty",
-      "name": "Người liên hệ",
-      "gender": "Giới tính",
-      "male": "Nam",
-      "female": "Nữ",
-      "email": "Email",
-      "phone": "Điện thoại",
-      "fax": "Số fax",
-      "address": "Địa chỉ",
-      "content": "Nội dung",
-      "privacy": "Tôi đồng ý với Chính sách bảo mật",
-      "captcha": "Mã xác minh",
-      "submit": "Gửi",
-      "sending": "Đang gửi…",
-      "success": "Chúng tôi đã nhận được yêu cầu của bạn và sẽ liên hệ lại sớm nhất.",
-      "error": "Gửi thất bại. Vui lòng thử lại sau hoặc gửi email tới service@tangram.tw.",
-      "invalid": "Vui lòng nhập họ tên, email hợp lệ và đồng ý với chính sách bảo mật."
+    "channels": {
+      "title": "Liên hệ trực tiếp",
+      "intro": "Chọn kênh bạn quen dùng để liên hệ chuyên gia NETIGATE, chúng tôi sẽ phản hồi sớm nhất.",
+      "whatsapp": "Nhắn qua WhatsApp",
+      "line": "Kết bạn LINE",
+      "facebook": "Xem fanpage",
+      "email": "Gửi email"
     }
   },
   "footer": {
@@ -379,11 +366,11 @@
       ],
       [
         "Dữ liệu thu thập và mục đích",
-        "Khi bạn dùng biểu mẫu liên hệ, chúng tôi thu thập tên công ty, tên người liên hệ, giới tính, email, điện thoại, địa chỉ và nội dung, chỉ để trả lời yêu cầu, cung cấp thông tin sản phẩm, dịch vụ và hỗ trợ khách hàng."
+        "Khi bạn liên hệ qua email, điện thoại, WhatsApp, LINE hoặc Facebook, chúng tôi nhận được tên, công ty, thông tin liên hệ và nội dung bạn chủ động cung cấp, chỉ dùng để trả lời yêu cầu, cung cấp thông tin sản phẩm, dịch vụ và hỗ trợ khách hàng."
       ],
       [
         "Cách xử lý dữ liệu",
-        "Biểu mẫu được gửi qua kết nối mã hóa (HTTPS) thông qua dịch vụ FormSubmit tới hộp thư service@tangram.tw. Trang web được Cloudflare lưu trữ và bảo vệ; Cloudflare có thể xử lý địa chỉ IP vì mục đích bảo mật."
+        "Tin nhắn gửi qua WhatsApp, LINE hoặc Facebook còn chịu sự điều chỉnh của chính sách quyền riêng tư của từng nền tảng. Trang web được Cloudflare lưu trữ và bảo vệ; Cloudflare có thể xử lý dữ liệu kết nối như địa chỉ IP vì mục đích bảo mật."
       ],
       [
         "Cookie",
