@@ -10,6 +10,9 @@ import en from './locales/en.json';
 import vi from './locales/vi.json';
 import th from './locales/th.json';
 import ja from './locales/ja.json';
+import de from './locales/de.json';
+import ms from './locales/ms.json';
+import id from './locales/id.json';
 
 export type Locale = (typeof LOCALES)[number];
 
@@ -20,6 +23,9 @@ const DICTS: Record<string, any> = {
   vi,
   th,
   ja,
+  de,
+  ms,
+  id,
 };
 
 function getDeep(obj: any, path: string): any {
