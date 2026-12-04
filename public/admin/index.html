@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>網站流量後台｜網聯科技</title>
+<link rel="stylesheet" href="/admin/app.css">
+</head>
+<body>
+<header class="top">
+  <div class="wrap top__in">
+    <strong>網聯科技｜網站流量後台</strong>
+    <div class="range" id="range">
+      <button data-d="1">今天</button><button data-d="7" class="on">7 天</button><button data-d="30">30 天</button><button data-d="90">90 天</button>
+    </div>
+  </div>
+</header>
+<main class="wrap">
+  <section class="kpis" id="kpis"></section>
+  <section class="card"><h2>每日訪客與瀏覽</h2><div id="chart" class="chart"></div></section>
+  <div class="grid2">
+    <section class="card"><h2>轉換（聯絡點擊）</h2><div id="kinds"></div><p class="note">轉換＝點擊 WhatsApp、LINE、Facebook、Email、電話或「預約諮詢」按鈕。</p></section>
+    <section class="card"><h2>流量來源</h2><div id="refs"></div></section>
+  </div>
+  <section class="card"><h2>熱門頁面</h2><div id="pages"></div></section>
+  <div class="grid2">
+    <section class="card"><h2>訪客地區</h2><div id="places"></div></section>
+    <section class="card"><h2>裝置與瀏覽器</h2><div id="devices"></div><h2 style="margin-top:18px">瀏覽語言</h2><div id="langs"></div></section>
+  </div>
+  <section class="card"><h2>最近的訪客（每一次造訪）</h2><p class="note">訪客以匿名編號區分，不記錄姓名或 IP；地區由 Cloudflare 依連線推估。</p><div id="sessions"></div></section>
+  <section class="card"><h2>轉換明細</h2><div id="convs"></div></section>
+</main>
+<script src="/admin/app.js"></script>
+</body>
+</html>
