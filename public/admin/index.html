@@ -11,8 +11,11 @@
 <header class="top">
   <div class="wrap top__in">
     <strong>網聯科技｜網站流量後台</strong>
-    <div class="range" id="range">
-      <button data-d="1">今天</button><button data-d="7" class="on">7 天</button><button data-d="30">30 天</button><button data-d="90">90 天</button>
+    <div class="topright">
+      <div class="range" id="range">
+        <button data-d="1">今天</button><button data-d="7" class="on">7 天</button><button data-d="30">30 天</button><button data-d="90">90 天</button>
+      </div>
+      <a class="toplink" href="/admin/password.html">修改密碼</a>
     </div>
   </div>
 </header>
@@ -28,7 +31,13 @@
     <section class="card"><h2>訪客地區</h2><div id="places"></div></section>
     <section class="card"><h2>裝置與瀏覽器</h2><div id="devices"></div><h2 style="margin-top:18px">瀏覽語言</h2><div id="langs"></div></section>
   </div>
-  <section class="card"><h2>最近的訪客（每一次造訪）</h2><p class="note">訪客以匿名編號區分，不記錄姓名或 IP；地區由 Cloudflare 依連線推估。</p><div id="sessions"></div></section>
+  <section class="card"><h2>訪客名單（依不同人區分）</h2>
+    <p class="note" style="margin:0 0 10px">同一個人用同一台電腦／手機的同一個瀏覽器再來，會算同一人；換裝置或清除瀏覽器資料則會算成新的人。可以幫訪客取名稱，或把自己、同事排除在統計之外。</p>
+    <div class="me" id="me"></div>
+    <div id="people"></div>
+    <div id="excluded"></div>
+  </section>
+  <section class="card"><h2 id="sessTitle">最近的訪客（每一次造訪）</h2><div id="sessFilter"></div><p class="note">訪客以匿名編號區分，不記錄姓名或 IP；地區由 Cloudflare 依連線推估。</p><div id="sessions"></div></section>
   <section class="card"><h2>轉換明細</h2><div id="convs"></div></section>
 </main>
 <script src="/admin/app.js"></script>

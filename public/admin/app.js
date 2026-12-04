@@ -21,27 +21,24 @@
       <div class="legend"><i style="background:#0083ab"></i>訪客<i style="background:#9cc9dc"></i>瀏覽量<i style="background:#2e9e5b"></i>轉換</div>`;
   }
 
-  async function load(days) {
-    document.querySelectorAll('#range button').forEach((b) => b.classList.toggle('on', +b.dataset.d === days));
-    const r = await fetch('/admin/api/stats?days=' + days, { cache: 'no-store' });
-    const d = await r.json(); const t = d.totals;
-    $('kpis').innerHTML = [
-      ['訪客數', t.visitors || 0], ['造訪次數', t.sessions || 0], ['瀏覽頁數', t.pv || 0], ['平均每頁停留', fmtDur(t.avgdur)],
-      ['回訪訪客', t.returning || 0], ['轉換次數', t.conversions || 0], ['轉換率', pct(t.convVisitors, t.visitors), 'hl'],
-    ].map(([k, v, c]) => `<div class="kpi ${c || ''}"><span>${k}</span><b>${v}</b></div>`).join('');
-    chart(d.daily, d.dailyCv, days);
-    $('kinds').innerHTML = table(['方式', '次數', '人數'], barRows(d.kinds, (x) => KIND[x.kind] || x.kind, (x) => x.n, (x) => `<td class="n">${x.v}</td>`));
-    $('refs').innerHTML = table(['來源', '造訪次數'], barRows(d.refs, (x) => esc(x.ref), (x) => x.s));
-    $('pages').innerHTML = table(['頁面', '瀏覽', '訪客', '平均停留'], d.pages.map((p) => `<tr><td><a href="${esc(p.path)}" target="_blank" rel="noopener">${esc(p.title || p.path)}</a><div class="note" style="margin:2px 0 0">${esc(p.path)}</div></td><td class="n">${p.pv}</td><td class="n">${p.v}</td><td class="n">${fmtDur(p.avgdur)}</td></tr>`));
-    $('places').innerHTML = table(['國家／城市', '訪客'], barRows(d.places, (x) => `${COUNTRY[x.country] || x.country}${x.city ? '・' + esc(x.city) : ''}`, (x) => x.v));
-    $('devices').innerHTML = table(['裝置', '訪客'], barRows(d.devices, (x) => `${esc(x.device)}・${esc(x.browser)}`, (x) => x.v));
-    $('langs').innerHTML = table(['語言', '瀏覽'], barRows(d.langs, (x) => LANG[x.lang] || esc(x.lang), (x) => x.pv));
-    $('sessions').innerHTML = table(['時間', '訪客', '地區・裝置', '來源', '瀏覽路徑（停留）', '總停留'], d.sessions.map((s) => {
-      const steps = (s.trail || '').split('¦').filter(Boolean).map((x) => x.split('|'));
-      const ref = steps[0]?.[2] || '直接進站';
-      return `<tr><td class="n">${fmtTime(s.start)}</td><td>#${esc(s.vid.slice(0, 6))}${s.converted ? ' <span class="tag">已轉換</span>' : ''}</td><td>${COUNTRY[s.country] || esc(s.country || '?')}${s.city ? '・' + esc(s.city) : ''}<div class="note" style="margin:2px 0 0">${esc(s.device)}・${esc(s.browser)}</div></td><td>${esc(ref)}</td><td class="trail">${steps.map(([p, ms]) => `<code>${esc(p)}</code> ${fmtDur(+ms)}`).join(' → ')}</td><td class="n">${fmtDur(s.dur)}</td></tr>`;
-    }));
-    $('convs').innerHTML = table(['時間', '方式', '在哪一頁點的', '連到'], d.convs.map((c) => `<tr><td class="n">${fmtTime(c.ts)}</td><td>${KIND[c.kind] || esc(c.kind)}</td><td>${esc(c.path)}</td><td class="note" style="margin:0">${esc(c.target)}</td></tr>`));
+  let DATA = null, DAYS = 7, FILTER = null;
+  const myVid = (() => { try { return localStorage.getItem('ng_vid'); } catch { return null; } })();
+  const nameOf = (vid, label) => label ? `${esc(label)} <span class="note">#${esc(vid.slice(0, 6))}</span>` : `#${esc(vid.slice(0, 6))}`;
+  const labels = () => Object.fromEntries((DATA?.notes || []).map((n) => [n.vid, n.label]));
+
+  async function saveVisitor(vid, label, excluded) {
+    const r = await fetch('/admin/api/visitor', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ vid, label, excluded }) });
+    if (!r.ok) { const j = await r.json().catch(() => ({})); alert(j.error || '儲存失敗'); return; }
+    load(DAYS);
+  }
+
+  function renderSessions() {
+    const L = labels();
+    const list = DATA.sessions.filter((s) => !FILTER || s.vid === FILTER);
+    $('sessTitle').textContent = FILTER ? '這位訪客的每一次造訪' : '最近的訪客（每一次造訪）';
+    $('sessFilter').innerHTML = FILTER ? `<p class="note" style="margin:0 0 10px">只顯示 ${nameOf(FILTER, L[FILTER])} 的紀錄　<button class="lnk" data-act="clear">顯示全部</button></p>` : '';
+    renderPeople(); renderSessions();
+    $('convs').innerHTML = table(['時間', '訪客', '方式', '在哪一頁點的', '連到'], d.convs.map((c) => `<tr><td class="n">${fmtTime(c.ts)}</td><td><button class="lnk" data-act="filter" data-vid="${esc(c.vid)}">${nameOf(c.vid, labels()[c.vid])}</button></td><td>${KIND[c.kind] || esc(c.kind)}</td><td>${esc(c.path)}</td><td class="note" style="margin:0">${esc(c.target)}</td></tr>`));
   }
   document.querySelectorAll('#range button').forEach((b) => b.addEventListener('click', () => load(+b.dataset.d)));
   load(7);
