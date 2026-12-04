@@ -66,6 +66,12 @@ const currentBase = Astro.url.pathname;
     .nav ul { flex-direction: column; padding: 10px 16px; gap: 2px; }
     .nav a { padding: 12px 10px; display: block; }
   }
+  @media (max-width: 480px) {
+    .site-header__inner { gap: 10px; }
+    .brand { min-width: 0; flex-shrink: 1; }
+    .brand img { height: 32px; max-width: 100%; }
+    .site-header__right { gap: 8px; flex-shrink: 0; }
+  }
 </style>
 
 <script>
