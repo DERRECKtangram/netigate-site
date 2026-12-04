@@ -4,6 +4,11 @@ import { getSectionItems } from '../../lib/catalog';
 const { lang } = Astro.props;
 const t = useTranslations(lang);
 const items = getSectionItems('news', lang);
+// Cover photos for news items whose legacy page had none.
+const COVERS: Record<string, string> = {
+  '38': '/media/photos/2026-taichung-ai-expo-xuanxin-booth.jpg',
+  'tangram-saas': '/cases/carbon-press.jpg',
+};
 ---
 <section class="page-hero">
   <div class="container">
@@ -16,7 +21,9 @@ const items = getSectionItems('news', lang);
   <div class="container news-list">
     {items.map((n) => (
       <a class="news-card" href={n.external ?? localizePath(`/news/${n.slug}`, lang)} target={n.external ? '_blank' : undefined} rel={n.external ? 'noopener' : undefined}>
-        {n.thumb && <img src={n.thumb} alt={n.title} loading="lazy" />}
+        {(n.thumb || COVERS[n.slug])
+          ? <img src={n.thumb || COVERS[n.slug]} alt={n.title} loading="lazy" />
+          : <span class="news-card__ph" aria-hidden="true"><img src="/images/logo_w.png" alt="" /></span>}
         <div>
           <time>{n.date}</time>
           <h2>{n.title}</h2>
@@ -33,6 +40,8 @@ const items = getSectionItems('news', lang);
   .news-card { display:grid; grid-template-columns: 280px 1fr; gap: 26px; align-items:start; padding: 22px; border:1px solid var(--line); border-radius: var(--radius); background:#fff; transition: border-color .15s, transform .15s; }
   .news-card:hover { border-color: var(--brand); transform: translateY(-2px); }
   .news-card img { width:100%; aspect-ratio: 16/10; object-fit: cover; border-radius: 10px; background: var(--bg-soft); }
+  .news-card__ph { display:grid; place-items:center; width:100%; aspect-ratio:16/10; border-radius:10px; background: linear-gradient(120deg,#0b1b29 0%,#123a52 60%,#0083ab 100%); }
+  .news-card .news-card__ph img { width: 55%; aspect-ratio:auto; background:none; object-fit:contain; opacity:.9; }
   .news-card time { color: var(--brand); font-weight:600; font-size:.9rem; }
   .news-card h2 { font-size: 1.2rem; margin: 6px 0 8px; }
   .news-card p { margin:0; color: var(--ink-soft); display:-webkit-box; -webkit-line-clamp:3; -webkit-box-orient:vertical; overflow:hidden; }
