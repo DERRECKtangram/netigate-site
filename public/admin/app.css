@@ -22,3 +22,5 @@ table{width:100%;border-collapse:collapse;font-size:.9rem}th,td{text-align:left;
 .me{background:#f5f9fc;border:1px dashed #b9d3e3;border-radius:10px;padding:10px 12px;margin-bottom:12px;font-size:.9rem}
 .btn2{margin-left:8px;background:#0083ab;color:#fff;border:0;border-radius:999px;padding:5px 12px;font:inherit;font-size:.85rem;cursor:pointer}
 h3.sub{font-size:.92rem;margin:16px 0 8px;color:#41576a}.chip{display:inline-block;background:#f1f5f8;border-radius:999px;padding:4px 10px;margin:0 6px 6px 0;font-size:.85rem}
+.ev{display:inline-block;border-radius:999px;padding:1px 8px;font-size:.78rem;font-weight:700;background:#eceff2;color:#41576a}.ev.warn{background:#fff4e0;color:#a35b00}.ev.bad{background:#fde8e6;color:#b42318}.ev.good{background:#e6f6ec;color:#1f7a45}
+@media(max-width:640px){.top__in{padding:12px 14px}.range button{margin:4px 4px 0 0;padding:5px 10px}.topright{width:100%}main{padding:16px 12px 40px}.kpi b{font-size:1.4rem}.card{padding:14px}}

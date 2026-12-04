@@ -26,8 +26,9 @@ export async function onRequestPost({ request, env }) {
   if (!env.DB || BOT.test(ua)) return ok;
   const origin = request.headers.get('origin');
   if (origin && !/neti-gate\.com$|pages\.dev$|localhost/.test(new URL(origin).hostname)) return ok;
+  if (Number(request.headers.get('content-length') || 0) > 4096) return ok;
   let e;
-  try { e = await request.json(); } catch { return ok; }
+  try { e = JSON.parse((await request.text()).slice(0, 4096)); } catch { return ok; }
   if (!e || !ID.test(e.vid || '') || !ID.test(e.sid || '') || !ID.test(e.pvid || '')) return ok;
   const now = Date.now();
   const cf = request.cf || {};
@@ -47,5 +48,17 @@ export async function onRequestPost({ request, env }) {
         .bind(now, e.vid, e.sid, e.pvid, clip(e.path, 300), clip(e.kind, 20), clip(e.target, 300)).run();
     }
   } catch (err) { /* never break the page */ }
+  // Data retention: about once per 200 events, delete statistics older than 13 months and old security records.
+  if (Math.random() < 0.005) {
+    const cut = now - 395 * 86400000;
+    try {
+      await env.DB.batch([
+        env.DB.prepare('DELETE FROM pageviews WHERE ts < ?').bind(cut),
+        env.DB.prepare('DELETE FROM conversions WHERE ts < ?').bind(cut),
+      ]);
+      await env.DB.prepare('DELETE FROM sec_log WHERE ts < ?').bind(cut).run().catch(() => {});
+      await env.DB.prepare('DELETE FROM login_fail WHERE first < ?').bind(now - 86400000).run().catch(() => {});
+    } catch {}
+  }
   return ok;
 }
