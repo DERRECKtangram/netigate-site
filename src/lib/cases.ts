@@ -12,7 +12,7 @@ export type Case = {
 const pick = <T,>(m: Record<string, T>, lang: string) => m[lang] ?? m[DEFAULT_LOCALE];
 
 export function allCases(lang: string): Case[] {
-  return (data as any).cases.map((c: any) => {
+  return (data as any).cases.filter((c: any) => !c.hidden).map((c: any) => {
     const images = c.images.length ? c.images : c.related.map((k: string) => getItem(k, lang)?.thumb).filter(Boolean).slice(0, 1);
     return { slug: c.slug, year: c.year, related: c.related, images, ...pick(c.i18n, lang) } as Case;
   });

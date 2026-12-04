@@ -697,7 +697,8 @@
             "Dari penjualan produk ke layanan diagnostik cerdas — model langganan perangkat keras + lunak + layanan."
           ]
         }
-      }
+      },
+      "hidden": true
     },
     {
       "slug": "shuanghe-hospital-ems",
