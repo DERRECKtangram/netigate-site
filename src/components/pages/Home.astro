@@ -171,7 +171,8 @@ const icons: Record<string, string> = {
   .digital p { color: var(--ink-soft); margin:0 0 14px; }
   .feature__icon { display:inline-flex; width:52px; height:52px; align-items:center; justify-content:center; border-radius:12px; background: rgba(0,169,218,.1); color: var(--brand); margin-bottom:14px; }
   .feature__link { color: var(--brand); font-weight:600; display:inline-block; margin-top:12px; }
-  .news__head { display:flex; justify-content:space-between; align-items:flex-end; gap:20px; }
+  .news__head { display:flex; justify-content:space-between; align-items:flex-end; gap:12px 20px; flex-wrap:wrap; }
+  .news__head > * { min-width:0; }
   .news { list-style:none; margin:16px 0 0; padding:0; border-top:1px solid var(--line); }
   .news__item { display:grid; grid-template-columns: 110px 1fr auto; gap:18px; align-items:center; padding:18px 4px; border-bottom:1px solid var(--line); }
   .news__item:hover > span:nth-child(2) { color: var(--brand-dark); }

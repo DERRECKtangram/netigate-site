@@ -118,7 +118,7 @@ h1, h2, h3, h4 { font-family: var(--font-head); color: #1c2b38; line-height: 1.3
 h1, h2, h3, h4, p, li, .card, .btn { overflow-wrap: break-word; }
 :lang(de) h1, :lang(de) h2, :lang(de) h3, :lang(de) .card { hyphens: auto; }
 .btn { max-width: 100%; }
-.grid > *, [class*="grid"] > * { min-width: 0; }
+.grid > *, [class*="grid"] > *, [class*="__inner"] > * { min-width: 0; }
 @media (max-width: 480px) {
   .btn { white-space: normal; text-align: center; justify-content: center; padding: .7em 1.2em; }
   .card { padding: 20px; }

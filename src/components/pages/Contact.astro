@@ -13,6 +13,8 @@ const channels = [
   { key: 'facebook', label: 'Facebook', id: social.facebook.id, url: social.facebook.url, cta: ch.facebook, color: '#1877f2' },
   { key: 'mail', label: 'Email', id: email, url: `mailto:${email}`, cta: ch.email, color: '#0083ab' },
 ];
+// (04) 2565-1872 → tel:+886425651872 ; +86-21-… kept as international
+const tel = (p: string) => 'tel:' + (p.trim().startsWith('+') ? '+' + p.replace(/\D/g, '') : '+886' + p.replace(/\D/g, '').replace(/^0/, ''));
 ---
 <section class="page-hero">
   <div class="container">
@@ -28,7 +30,7 @@ const channels = [
         <div class="office">
           <h3>{o.city}</h3>
           <p class="office__addr">{o.address}</p>
-          <p class="office__line">☎ {o.phone}{o.phone2 ? ` · ${o.phone2}` : ''}</p>
+          <p class="office__line">☎ <a class="office__tel" href={tel(o.phone)}>{o.phone}</a>{o.phone2 && <> · <a class="office__tel" href={tel(o.phone2)}>{o.phone2}</a></>}</p>
           {o.fax && <p class="office__line">FAX {o.fax}</p>}
         </div>
       ))}
@@ -66,4 +68,6 @@ const channels = [
   .chan__text span { color: var(--ink-soft); font-size: .92rem; overflow-wrap:anywhere; }
   .chan__cta { color: var(--c); font-weight: 700; font-size: .9rem; white-space: nowrap; }
   @media (max-width: 520px){ .chan__item { grid-template-columns: 44px 1fr; } .chan__cta { grid-column: 2; } }
+  .office__tel { color: inherit; border-bottom: 1px dotted currentColor; padding: 4px 0; }
+  .office__tel:hover { color: var(--brand); }
 </style>
