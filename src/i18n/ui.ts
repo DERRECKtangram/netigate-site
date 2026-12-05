@@ -73,9 +73,17 @@ export function getLangFromUrl(url: URL): string {
  *   localizePath('/solutions', 'en')    -> '/en/solutions'
  *   localizePath('/', 'ja')             -> '/ja/'
  */
+// Pages are served as folders (/cases/), so links end with "/" to avoid a redirect on every click.
+function withTrailingSlash(p: string): string {
+  const m = p.match(/^([^?#]*)(.*)$/)!;
+  const [, pathPart, rest] = m;
+  if (pathPart.endsWith('/') || /\.[a-z0-9]{2,5}$/i.test(pathPart)) return p;
+  return pathPart + '/' + rest;
+}
+
 export function localizePath(path: string, lang: string): string {
-  const clean = '/' + path.replace(/^\/+/, '');
-  if (lang === DEFAULT_LOCALE) return clean === '/' ? '/' : clean;
+  const clean = withTrailingSlash('/' + path.replace(/^\/+/, ''));
+  if (lang === DEFAULT_LOCALE) return clean;
   if (clean === '/') return `/${lang}/`;
   return `/${lang}${clean}`;
 }
