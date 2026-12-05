@@ -101,7 +101,7 @@
     DAYS = days;
     document.querySelectorAll('#range button').forEach((b) => b.classList.toggle('on', +b.dataset.d === days));
     const r = await fetch('/admin/api/stats?days=' + days, { cache: 'no-store' });
-    if (r.status === 401) { location.reload(); return; }
+    if (r.status === 401) { location.replace('/admin/login'); return; }
     let d;
     try { d = await r.json(); } catch { $('kpis').innerHTML = `<div class="kpi"><span>讀取失敗</span><b>${r.status}</b></div>`; return; }
     if (d.error) { $('kpis').innerHTML = `<div class="kpi"><span>讀取失敗</span><b>${esc(d.error)}</b></div>`; return; }

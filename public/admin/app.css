@@ -29,3 +29,12 @@ h3.sub{font-size:.92rem;margin:16px 0 8px;color:#41576a}.chip{display:inline-blo
 .pwcard .ghostbtn{background:#fff;color:#0083ab;border:1.5px solid #0083ab;margin-left:8px}
 .rplist{margin:-4px 0 14px}.rprow{display:flex;flex-wrap:wrap;align-items:center;gap:6px;padding:6px 0;border-bottom:1px solid #eef2f5;font-size:.9rem}
 .lnkbtn{background:none!important;border:0!important;color:#0074a0!important;padding:4px 0!important;font:inherit;font-size:.85rem!important;font-weight:600;cursor:pointer;text-decoration:underline;margin:0 0 0 4px!important}
+button.toplink{background:transparent;font:inherit;cursor:pointer}
+body{padding-top:env(safe-area-inset-top)}.top{padding-top:env(safe-area-inset-top);margin-top:calc(-1 * env(safe-area-inset-top))}
+.loginpage{min-height:100vh;display:flex;align-items:center;justify-content:center;background:#0b1b29;padding:24px}
+.loginbox{background:#fff;border-radius:16px;padding:32px 26px;width:100%;max-width:360px;text-align:center;box-shadow:0 20px 60px rgba(0,0,0,.35)}
+.loginbox img{border-radius:16px;margin:0 auto 12px}.loginbox h1{font-size:1.15rem;margin:0 0 20px;line-height:1.5}
+.loginbox label{display:block;text-align:left;font-size:.9rem;color:#41576a}
+.loginbox input[type=password]{display:block;width:100%;margin:6px 0 14px;padding:12px;border:1px solid #cdd8e0;border-radius:10px;font:inherit;font-size:16px}
+.loginbox button{width:100%;background:#0083ab;color:#fff;border:0;border-radius:10px;padding:12px;font:inherit;font-weight:700;font-size:1rem;cursor:pointer}.loginbox button:disabled{opacity:.6}
+.loginbox .note{text-align:left}

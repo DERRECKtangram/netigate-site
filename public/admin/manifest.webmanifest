@@ -1,0 +1,15 @@
+{
+  "name": "網聯科技 網站流量後台",
+  "short_name": "網聯後台",
+  "description": "neti-gate.com 訪客、轉換與每日報表",
+  "lang": "zh-TW",
+  "start_url": "/admin/",
+  "scope": "/admin/",
+  "display": "standalone",
+  "background_color": "#0b1b29",
+  "theme_color": "#0b1b29",
+  "icons": [
+    { "src": "/admin/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any maskable" },
+    { "src": "/admin/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable" }
+  ]
+}

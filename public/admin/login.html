@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#0b1b29">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="網聯後台">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<link rel="manifest" href="/admin/manifest.webmanifest">
+<link rel="apple-touch-icon" href="/admin/apple-touch-icon.png">
+<title>登入｜網聯科技 網站流量後台</title>
+<link rel="stylesheet" href="/admin/app.css">
+</head>
+<body class="loginpage">
+<main class="loginbox">
+  <img src="/admin/icon-192.png" alt="" width="72" height="72">
+  <h1>網聯科技<br>網站流量後台</h1>
+  <form id="lf">
+    <input type="text" name="username" value="admin" autocomplete="username" hidden>
+    <label>密碼<input type="password" id="pw" autocomplete="current-password" required autofocus></label>
+    <button type="submit" id="go">登入</button>
+    <p id="msg" class="msg err" role="status"></p>
+  </form>
+  <p class="note">登入後這台裝置會保持登入 30 天。修改密碼後，所有裝置都需要重新登入。</p>
+</main>
+<script src="/admin/login.js"></script>
+</body>
+</html>

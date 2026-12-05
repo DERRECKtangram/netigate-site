@@ -2,7 +2,7 @@
   const $ = (id) => document.getElementById(id);
   const msg = (t, ok) => { $('msg').textContent = t; $('msg').className = 'msg ' + (ok ? 'ok' : 'err'); };
   const esc = (x) => String(x ?? '').replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
-  const EV = { login: ['登入', ''], login_fail: ['密碼錯誤', 'warn'], lockout: ['暫停登入', 'bad'], pw_change: ['修改密碼', 'good'], pw_fail: ['改密碼失敗', 'warn'], visitor_exclude: ['排除訪客', ''], visitor_note: ['訪客備註', ''], report_verify: ['寄驗證信', ''], report: ['寄出日報', 'good'], report_test: ['測試日報', ''], report_settings: ['日報設定', ''] };
+  const EV = { login: ['登入', ''], login_fail: ['密碼錯誤', 'warn'], lockout: ['暫停登入', 'bad'], pw_change: ['修改密碼', 'good'], pw_fail: ['改密碼失敗', 'warn'], visitor_exclude: ['排除訪客', ''], visitor_note: ['訪客備註', ''], report_verify: ['寄驗證信', ''], logout: ['登出', ''], report: ['寄出日報', 'good'], report_test: ['測試日報', ''], report_settings: ['日報設定', ''] };
   fetch('/admin/api/seclog', { cache: 'no-store' }).then((r) => r.json()).then(({ rows }) => {
     if (!rows.length) { $('seclog').innerHTML = '<div class="empty">目前沒有紀錄</div>'; return; }
     $('seclog').innerHTML = '<table><thead><tr><th>時間</th><th>事件</th><th>說明</th><th>國家</th><th>來源代號</th></tr></thead><tbody>' + rows.map((x) => {
@@ -64,10 +64,10 @@
       const j = await r.json().catch(() => ({}));
       if (r.ok && j.ok) {
         $('pwform').reset();
-        msg('密碼已更新！3 秒後會要求您用新密碼重新登入。', true);
-        setTimeout(() => { location.href = '/admin/'; }, 3000);
+        msg('密碼已更新！3 秒後請用新密碼重新登入。', true);
+        setTimeout(() => { location.replace('/admin/login'); }, 3000);
       } else if (r.status === 401) {
-        msg('登入已失效，請重新整理頁面後再試', false);
+        location.replace('/admin/login');
       } else {
         msg(j.error || '儲存失敗，請稍後再試', false);
       }
