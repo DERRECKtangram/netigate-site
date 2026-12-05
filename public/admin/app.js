@@ -21,6 +21,29 @@
       <div class="legend"><i style="background:#0083ab"></i>訪客<i style="background:#9cc9dc"></i>瀏覽量<i style="background:#2e9e5b"></i>轉換</div>`;
   }
 
+  // Network operator / organisation of the connection (from Cloudflare). Telecoms and clouds are flagged so real company networks stand out.
+  const NETS = [
+    [/chunghwa|hinet/i, '中華電信', 'isp'], [/taiwan mobile|twm/i, '台灣大哥大', 'isp'], [/far ?eastone|fetnet/i, '遠傳電信', 'isp'],
+    [/asia pacific telecom|aptg/i, '亞太電信', 'isp'], [/taiwan star|t star/i, '台灣之星', 'isp'], [/seednet|digital united/i, 'Seednet 數位聯合', 'isp'],
+    [/so-?net/i, 'So-net', 'isp'], [/kbro|kbt/i, '凱擘大寬頻', 'isp'], [/taiwan fixed network|tfn/i, '台灣固網', 'isp'], [/new century infocomm|ncic/i, '新世紀資通', 'isp'],
+    [/homeplus|tbc|taiwan broadband/i, '台灣寬頻', 'isp'], [/china telecom|chinanet/i, '中國電信', 'isp'], [/china unicom/i, '中國聯通', 'isp'], [/china mobile/i, '中國移動', 'isp'],
+    [/tanet|ministry of education/i, '台灣學術網路（學校）', 'edu'],
+    [/google/i, 'Google', 'cloud'], [/amazon|aws/i, 'Amazon 雲端', 'cloud'], [/microsoft|azure/i, 'Microsoft 雲端', 'cloud'], [/cloudflare/i, 'Cloudflare', 'cloud'],
+    [/apple/i, 'Apple（iCloud 私密轉送）', 'cloud'], [/akamai|linode|digitalocean|ovh|hetzner|alibaba|tencent|oracle/i, '雲端主機／VPN', 'cloud'],
+    [/telecom|telekom|mobile|broadband|cable|wireless|communications|internet|vodafone|viettel|vnpt|true |ais|maxis|celcom|digi|telkom|indosat|ntt|kddi|softbank/i, '', 'isp'],
+  ];
+  const netInfo = (org) => {
+    if (!org) return null;
+    for (const [re, name, kind] of NETS) if (re.test(org)) return { name: name || org, kind };
+    return { name: org, kind: 'org' };
+  };
+  const netCell = (org) => {
+    const n = netInfo(org); if (!n) return '<span class="note">—</span>';
+    if (n.kind === 'org') return `<span class="tag orgtag">可能是公司／機構</span><div>${esc(n.name)}</div>`;
+    if (n.kind === 'edu') return `<span class="tag blue">學校</span><div>${esc(n.name)}</div>`;
+    return `<span class="note" style="margin:0">${esc(n.name)}${n.kind === 'cloud' ? '（雲端／VPN）' : '（一般網路業者）'}</span>`;
+  };
+
   let DATA = null, DAYS = 7, FILTER = null;
   const myVid = (() => { try { return localStorage.getItem('ng_vid'); } catch { return null; } })();
   const nameOf = (vid, label) => label ? `${esc(label)} <span class="note">#${esc(vid.slice(0, 6))}</span>` : `#${esc(vid.slice(0, 6))}`;
@@ -38,10 +61,10 @@
     const list = DATA.sessions.filter((s) => !FILTER || s.vid === FILTER);
     $('sessTitle').textContent = FILTER ? '這位訪客的每一次造訪' : '最近的訪客（每一次造訪）';
     $('sessFilter').innerHTML = FILTER ? `<p class="note" style="margin:0 0 10px">只顯示 ${nameOf(FILTER, L[FILTER])} 的紀錄　<button class="lnk" data-act="clear">顯示全部</button></p>` : '';
-    $('sessions').innerHTML = table(['時間', '訪客', '地區・裝置', '來源', '瀏覽路徑（停留）', '總停留'], list.map((s) => {
+    $('sessions').innerHTML = table(['時間', '訪客', '網路／機構', '地區・裝置', '來源', '瀏覽路徑（停留）', '總停留'], list.map((s) => {
       const steps = (s.trail || '').split('¦').filter(Boolean).map((x) => x.split('|'));
       const ref = steps[0]?.[2] || '直接進站';
-      return `<tr><td class="n">${fmtTime(s.start)}</td><td><button class="lnk" data-act="filter" data-vid="${esc(s.vid)}">${nameOf(s.vid, L[s.vid])}</button>${s.converted ? ' <span class="tag">已轉換</span>' : ''}</td><td>${place(s)}</td><td>${esc(ref)}</td><td class="trail">${steps.map(([p, ms]) => `<code>${esc(p)}</code> ${fmtDur(+ms)}`).join(' → ')}</td><td class="n">${fmtDur(s.dur)}</td></tr>`;
+      return `<tr><td class="n">${fmtTime(s.start)}</td><td><button class="lnk" data-act="filter" data-vid="${esc(s.vid)}">${nameOf(s.vid, L[s.vid])}</button>${s.converted ? ' <span class="tag">已轉換</span>' : ''}</td><td class="net">${netCell(s.org)}</td><td>${place(s)}</td><td>${esc(ref)}</td><td class="trail">${steps.map(([p, ms]) => `<code>${esc(p)}</code> ${fmtDur(+ms)}`).join(' → ')}</td><td class="n">${fmtDur(s.dur)}</td></tr>`;
     }));
   }
 
@@ -52,10 +75,10 @@
     $('me').innerHTML = myVid
       ? `這台裝置的訪客編號是 <b>#${esc(myVid.slice(0, 6))}</b>${L[myVid] ? `（${esc(L[myVid])}）` : ''}。${meEx ? '已排除，您自己瀏覽官網不會算進統計。' : `<button class="btn2" data-act="exme">這是我，排除我自己的瀏覽</button>`}`
       : '這台裝置還沒瀏覽過官網，先打開官網任一頁，回來就能把自己排除。';
-    $('people').innerHTML = table(['訪客', '第一次來', '最近一次', '造訪次數', '瀏覽頁數', '總停留', '地區・裝置', '轉換', ''], d.people.map((p) => {
+    $('people').innerHTML = table(['訪客', '網路／機構', '第一次來', '最近一次', '造訪次數', '瀏覽頁數', '總停留', '地區・裝置', '轉換', ''], d.people.map((p) => {
       const isNew = p.first_ever >= p.first_in_range && p.visits === 1;
       return `<tr><td><button class="lnk" data-act="filter" data-vid="${esc(p.vid)}">${nameOf(p.vid, p.label)}</button>${p.vid === myVid ? ' <span class="tag gray">我</span>' : ''}${isNew ? ' <span class="tag blue">新訪客</span>' : ''}</td>
-        <td class="n">${fmtTime(p.first_ever)}</td><td class="n">${fmtTime(p.last)}</td><td class="n">${p.visits}</td><td class="n">${p.pv}</td><td class="n">${fmtDur(p.dur)}</td>
+        <td class="net">${netCell(p.org)}</td><td class="n">${fmtTime(p.first_ever)}</td><td class="n">${fmtTime(p.last)}</td><td class="n">${p.visits}</td><td class="n">${p.pv}</td><td class="n">${fmtDur(p.dur)}</td>
         <td>${place(p)}</td>
         <td>${p.kinds ? p.kinds.split(',').map((k) => `<span class="tag">${KIND[k] || esc(k)}</span>`).join(' ') : ''}</td>
         <td class="acts"><button class="lnk" data-act="name" data-vid="${esc(p.vid)}" data-label="${esc(p.label || '')}">命名</button> <button class="lnk" data-act="ex" data-vid="${esc(p.vid)}" data-label="${esc(p.label || '')}">排除</button></td></tr>`;
@@ -95,6 +118,8 @@
     $('devices').innerHTML = table(['裝置', '訪客'], barRows(d.devices, (x) => `${esc(x.device)}・${esc(x.browser)}`, (x) => x.v));
     $('langs').innerHTML = table(['語言', '瀏覽'], barRows(d.langs, (x) => LANG[x.lang] || esc(x.lang), (x) => x.pv));
     renderPeople(); renderSessions();
+    const orgs = (d.orgs || []).map((o) => ({ ...o, n: netInfo(o.org) })).sort((a, b) => (b.n.kind === 'org') - (a.n.kind === 'org') || b.v - a.v);
+    $('orgs').innerHTML = table(['網路／機構', '類型', '訪客', '瀏覽'], orgs.map((o) => `<tr><td>${esc(o.n.name)}${o.n.name !== o.org ? `<div class="note" style="margin:2px 0 0">${esc(o.org)}</div>` : ''}</td><td>${o.n.kind === 'org' ? '<span class="tag orgtag">可能是公司／機構</span>' : o.n.kind === 'edu' ? '<span class="tag blue">學校</span>' : o.n.kind === 'cloud' ? '雲端／VPN' : '一般網路業者'}</td><td class="n">${o.v}</td><td class="n">${o.pv}</td></tr>`));
     $('convs').innerHTML = table(['時間', '訪客', '方式', '在哪一頁點的', '連到'], d.convs.map((c) => `<tr><td class="n">${fmtTime(c.ts)}</td><td><button class="lnk" data-act="filter" data-vid="${esc(c.vid)}">${nameOf(c.vid, labels()[c.vid])}</button></td><td>${KIND[c.kind] || esc(c.kind)}</td><td>${esc(c.path)}</td><td class="note" style="margin:0">${esc(c.target)}</td></tr>`));
   }
   document.querySelectorAll('#range button').forEach((b) => b.addEventListener('click', () => load(+b.dataset.d)));

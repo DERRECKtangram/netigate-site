@@ -1,5 +1,5 @@
 // Collects anonymous page-view, time-on-page and conversion events into D1.
-// No IP addresses or personal data are stored; visitor ids are random browser tokens.
+// No IP addresses or personal data are stored (only the network operator / organisation name from Cloudflare); visitor ids are random browser tokens.
 const BOT = /bot|crawl|spider|slurp|headless|lighthouse|preview|facebookexternalhit|curl|wget|python|axios|monitor/i;
 const clip = (s, n) => (typeof s === 'string' ? s.slice(0, n) : null);
 const ID = /^[a-z0-9]{8,32}$/;
@@ -37,9 +37,9 @@ export async function onRequestPost({ request, env }) {
       let ref = clip(e.ref, 300) || '';
       try { const h = new URL(ref).hostname; ref = /neti-gate\.com$/.test(h) ? '' : h.replace(/^www\./, ''); } catch { ref = ''; }
       await env.DB.prepare(
-        'INSERT OR IGNORE INTO pageviews (pvid, ts, vid, sid, path, lang, title, ref, country, city, device, browser, dur) VALUES (?,?,?,?,?,?,?,?,?,?,?,?,0)'
+        'INSERT OR IGNORE INTO pageviews (pvid, ts, vid, sid, path, lang, title, ref, country, city, device, browser, dur, org, asn) VALUES (?,?,?,?,?,?,?,?,?,?,?,?,0,?,?)'
       ).bind(e.pvid, now, e.vid, e.sid, clip(e.path, 300), clip(e.lang, 8), clip(e.title, 200), ref,
-        clip(cf.country, 4), clip(cf.city, 60), device(ua), browser(ua)).run();
+        clip(cf.country, 4), clip(cf.city, 60), device(ua), browser(ua), clip(cf.asOrganization, 100), Number(cf.asn) || null).run();
     } else if (e.t === 'dur') {
       const ms = Math.max(0, Math.min(Number(e.ms) || 0, 30 * 60 * 1000));
       if (ms) await env.DB.prepare('UPDATE pageviews SET dur = dur + ? WHERE pvid = ? AND vid = ?').bind(ms, e.pvid, e.vid).run();

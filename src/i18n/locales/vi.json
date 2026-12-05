@@ -377,7 +377,7 @@
       ],
       [
         "Cookie và thống kê ẩn danh",
-        "Chúng tôi dùng hệ thống thống kê ẩn danh tự xây dựng: một mã ngẫu nhiên lưu trong trình duyệt để đếm lượt truy cập, thời gian xem từng trang và số lần nhấp vào kênh liên hệ. Chúng tôi không ghi tên, địa chỉ IP hay dữ liệu nhận dạng cá nhân nào, không chia sẻ với bên thứ ba và không dùng cookie quảng cáo hay theo dõi chéo trang. Xóa dữ liệu trình duyệt sẽ xóa mã này."
+        "Chúng tôi dùng hệ thống thống kê ẩn danh tự xây dựng: một mã ngẫu nhiên lưu trong trình duyệt để đếm lượt truy cập, thời gian xem từng trang và số lần nhấp vào kênh liên hệ. Chúng tôi không ghi tên, địa chỉ IP hay dữ liệu nhận dạng cá nhân nào, không chia sẻ với bên thứ ba và không dùng cookie quảng cáo hay theo dõi chéo trang. Xóa dữ liệu trình duyệt sẽ xóa mã này. Chúng tôi cũng ghi lại tên nhà mạng hoặc tổ chức sở hữu kết nối (ví dụ công ty viễn thông), nhưng không ghi địa chỉ IP."
       ],
       [
         "Lưu trữ và bảo mật",

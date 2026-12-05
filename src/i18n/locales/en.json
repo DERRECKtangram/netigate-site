@@ -377,7 +377,7 @@
       ],
       [
         "Cookies and anonymous statistics",
-        "We use our own anonymous visitor statistics: a random ID is stored in your browser to count visits, time spent on each page and clicks on our contact options. We do not record names, IP addresses or anything else that identifies you, and we share nothing with third parties; we use no advertising or cross-site tracking cookies. Clearing your browser data removes the ID."
+        "We use our own anonymous visitor statistics: a random ID is stored in your browser to count visits, time spent on each page and clicks on our contact options. We do not record names, IP addresses or anything else that identifies you, and we share nothing with third parties; we use no advertising or cross-site tracking cookies. Clearing your browser data removes the ID. We also record the name of the network operator or organisation the connection belongs to (for example a telecom provider), but not the IP address itself."
       ],
       [
         "Retention and security",
