@@ -19,6 +19,8 @@ export const PAGES = [
   { slug: 'privacy', navKey: 'privacy.title' },
   { slug: 'air-compressor-ai', navKey: 'home.newTitle' },
   { slug: 'ai-workforce', navKey: 'home.newTitle' },
+  { slug: 'energy-monitoring', navKey: 'home.newTitle' },
+  { slug: 'cbam', navKey: 'home.newTitle' },
 ];
 
 /** The top navigation bar (order shown left-to-right). */

@@ -2318,5 +2318,1658 @@
     ]
    }
   }
+ },
+ "energy-monitoring": {
+  "image": null,
+  "videos": [],
+  "cta2": "/cases/fengyuan-heat-treatment",
+  "related": [
+   "solutions/tangram-tcloud-solution",
+   "solutions/tgm-esg1",
+   "hardware/tgm-cme0"
+  ],
+  "i18n": {
+   "zh-TW": {
+    "metaTitle": "能源管理系統 EMS｜用電可視化、需量控制、契約容量超約警報｜網聯科技 TANGRAM",
+    "metaDesc": "網聯科技工廠能源管理系統：每分鐘蒐集各設備用電，提供需量預測與超約警報、尖離峰用電分析、碳排自動換算與 ISO 50001／CBAM 報表。豐源熱處理導入後用電與碳排降低約 15%。",
+    "eyebrow": "能源管理系統 EMS",
+    "title": "工廠能源管理系統：看見每一度電花在哪裡",
+    "lead": "從總電表到每台設備，網聯 TANGRAM 每分鐘蒐集用電與需量數據，在契約容量快要超約前提早警告，找出尖峰時段的耗電大戶，並自動換算碳排放。安裝不需停機，也不必改動既有設備。",
+    "cta": "預約免費用電評估",
+    "cta2": "看豐源熱處理案例",
+    "videosTitle": "",
+    "videos": [],
+    "sections": [
+     {
+      "title": "你可以看到什麼",
+      "style": "grid",
+      "cards": [
+       [
+        "⚡",
+        "用電即時可視化",
+        "總用電與各設備用電每分鐘更新，手機和電腦都能看。"
+       ],
+       [
+        "📈",
+        "需量預測與超約警報",
+        "預測本期最高需量，快超過契約容量時立刻推播，避免超約附加費。"
+       ],
+       [
+        "🕒",
+        "尖峰／離峰用電分析",
+        "看清楚尖峰、半尖峰、離峰的用電占比，把可移動的負載排到電價較低的時段。"
+       ],
+       [
+        "🏭",
+        "設備用電排名",
+        "哪台設備最耗電一目了然，也能直接用對話問 AI 能源顧問。"
+       ],
+       [
+        "🌱",
+        "碳排自動換算",
+        "依用電自動計算碳排放，整理 ISO 50001 與 CBAM 所需的報表資料。"
+       ],
+       [
+        "🔔",
+        "異常推播",
+        "用電異常、設備空轉或通訊中斷，第一時間通知負責人。"
+       ]
+      ]
+     },
+     {
+      "title": "導入只要三步",
+      "style": "steps",
+      "cards": [
+       [
+        "1",
+        "現場評估與安裝",
+        "評估配電盤後扣接電流感測器，安裝過程不需停機。"
+       ],
+       [
+        "2",
+        "閘道器回傳數據",
+        "TANGRAM 邊緣閘道器支援 Modbus RTU／TCP、RS485、4G 與 NB-IoT；斷線時先存在本機，恢復後自動補傳。"
+       ],
+       [
+        "3",
+        "儀錶板與報表上線",
+        "雲端儀錶板、App 與定期報表上線，馬上開始找節電機會。"
+       ]
+      ]
+     },
+     {
+      "title": "實際成效：豐源熱處理",
+      "style": "grid",
+      "cards": [
+       [
+        "📉",
+        "用電與碳排降低約 15%",
+        "用實際用電數據找出浪費，持續改善。"
+       ],
+       [
+        "💰",
+        "每年省下約 NT$51 萬",
+        "電費與維護成本一起下降。"
+       ],
+       [
+        "🌍",
+        "每年減碳約 83 噸",
+        "碳排自動計算，符合供應鏈揭露要求。"
+       ]
+      ],
+      "intro": "台中的熱處理廠導入網聯電能需量與碳盤查方案後："
+     }
+    ],
+    "closing": [
+     "先看懂用電，才知道從哪裡省",
+     "我們可以先到廠評估配電與主要耗電設備，說明哪些地方值得監測，以及可以從哪裡開始節電。"
+    ]
+   },
+   "zh-CN": {
+    "metaTitle": "能源管理系统 EMS｜能耗监测、需量控制、超需量预警｜网联科技 TANGRAM",
+    "metaDesc": "网联科技工厂能源管理系统：每分钟采集各设备用电，提供需量预测与超需量预警、峰谷用电分析、碳排放自动换算及 ISO 50001／CBAM 报表。丰源热处理导入后用电与碳排降低约 15%。",
+    "eyebrow": "能源管理系统 EMS",
+    "title": "工厂能源管理系统：看清每一度电花在哪里",
+    "lead": "从总电表到每台设备，网联 TANGRAM 每分钟采集用电与需量数据，在即将超出契约容量前提前预警，找出高峰时段的耗电大户，并自动换算碳排放。安装无需停机，也不必改动现有设备。",
+    "cta": "预约免费用电评估",
+    "cta2": "查看丰源热处理案例",
+    "videosTitle": "",
+    "videos": [],
+    "sections": [
+     {
+      "title": "你能看到什么",
+      "style": "grid",
+      "cards": [
+       [
+        "⚡",
+        "用电实时可视化",
+        "总用电与各设备用电每分钟更新，手机和电脑都能查看。"
+       ],
+       [
+        "📈",
+        "需量预测与超需量预警",
+        "预测本期最大需量，接近契约容量时立即推送，避免超需量罚款。"
+       ],
+       [
+        "🕒",
+        "峰谷用电分析",
+        "看清峰、平、谷各时段的用电占比，把可调整的负载移到电价较低的时段。"
+       ],
+       [
+        "🏭",
+        "设备用电排名",
+        "哪台设备最耗电一目了然，也可以直接用对话询问 AI 能源顾问。"
+       ],
+       [
+        "🌱",
+        "碳排放自动换算",
+        "根据用电自动计算碳排放，整理 ISO 50001 与 CBAM 所需的报表数据。"
+       ],
+       [
+        "🔔",
+        "异常推送",
+        "用电异常、设备空转或通信中断，第一时间通知负责人。"
+       ]
+      ]
+     },
+     {
+      "title": "导入只需三步",
+      "style": "steps",
+      "cards": [
+       [
+        "1",
+        "现场评估与安装",
+        "评估配电柜后卡接电流传感器，安装过程无需停机。"
+       ],
+       [
+        "2",
+        "网关回传数据",
+        "TANGRAM 边缘网关支持 Modbus RTU／TCP、RS485、4G 与 NB-IoT；断网时先在本地存储，恢复后自动补传。"
+       ],
+       [
+        "3",
+        "仪表板与报表上线",
+        "云端仪表板、App 与定期报表上线，立即开始寻找节电机会。"
+       ]
+      ]
+     },
+     {
+      "title": "实际成效：丰源热处理",
+      "style": "grid",
+      "cards": [
+       [
+        "📉",
+        "用电与碳排降低约 15%",
+        "用实际用电数据找出浪费，持续改善。"
+       ],
+       [
+        "💰",
+        "每年节省约 51 万新台币",
+        "电费与维护成本一起下降。"
+       ],
+       [
+        "🌍",
+        "每年减碳约 83 吨",
+        "碳排放自动计算，满足供应链披露要求。"
+       ]
+      ],
+      "intro": "台中一家热处理厂导入网联电能需量与碳盘查方案后："
+     }
+    ],
+    "closing": [
+     "先看懂用电，才知道从哪里省",
+     "我们可以先到厂评估配电与主要耗电设备，说明哪些地方值得监测，以及可以从哪里开始节电。"
+    ]
+   },
+   "en": {
+    "metaTitle": "Energy Monitoring & Management System for Factories | Maximum Demand Control | NETIGATE TANGRAM",
+    "metaDesc": "NETIGATE's factory energy management system logs every machine's power use each minute, forecasts maximum demand and alerts before you exceed it, analyses peak and off-peak use, and converts power data into carbon figures for ISO 50001 and CBAM reports.",
+    "eyebrow": "Energy Management System (EMS)",
+    "title": "Factory energy monitoring: see where every kilowatt-hour goes",
+    "lead": "From the main meter down to each machine, TANGRAM records power and demand every minute, warns you before maximum demand goes over your limit, shows which machines draw the most at peak hours, and converts usage into carbon emissions. Installation needs no shutdown and no changes to existing equipment.",
+    "cta": "Book a free energy assessment",
+    "cta2": "Read the Fengyuan case",
+    "videosTitle": "",
+    "videos": [],
+    "sections": [
+     {
+      "title": "What you can see",
+      "style": "grid",
+      "cards": [
+       [
+        "⚡",
+        "Real-time power monitoring",
+        "Total and per-machine consumption updated every minute, on phone or desktop."
+       ],
+       [
+        "📈",
+        "Maximum demand forecast and alerts",
+        "Forecasts this period's peak demand and alerts you before it exceeds the contracted level."
+       ],
+       [
+        "🕒",
+        "Peak / off-peak analysis",
+        "See how much power you use in each tariff period and move flexible loads to cheaper hours."
+       ],
+       [
+        "🏭",
+        "Machine energy ranking",
+        "Spot the biggest consumers at a glance, or simply ask the AI energy advisor."
+       ],
+       [
+        "🌱",
+        "Automatic carbon calculation",
+        "Turns electricity use into emissions and prepares data for ISO 50001 and CBAM reports."
+       ],
+       [
+        "🔔",
+        "Instant alerts",
+        "Abnormal consumption, idling machines or lost connections are pushed to the right person right away."
+       ]
+      ]
+     },
+     {
+      "title": "Up and running in three steps",
+      "style": "steps",
+      "cards": [
+       [
+        "1",
+        "On-site survey and installation",
+        "We survey your switchboards and clamp on current sensors, with no downtime."
+       ],
+       [
+        "2",
+        "Gateway sends the data",
+        "The TANGRAM edge gateway supports Modbus RTU/TCP, RS485, 4G and NB-IoT, and stores data locally during outages before uploading it."
+       ],
+       [
+        "3",
+        "Dashboards and reports go live",
+        "Cloud dashboard, app and scheduled reports, so you can start finding savings immediately."
+       ]
+      ]
+     },
+     {
+      "title": "Results: Fengyuan Heat Treatment",
+      "style": "grid",
+      "cards": [
+       [
+        "📉",
+        "About 15% less power and carbon",
+        "Real usage data shows where energy is wasted, so improvements keep coming."
+       ],
+       [
+        "💰",
+        "About NT$510,000 saved per year",
+        "Lower electricity and maintenance costs."
+       ],
+       [
+        "🌍",
+        "About 83 tonnes CO₂ avoided per year",
+        "Emissions are calculated automatically to meet supply-chain disclosure requests."
+       ]
+      ],
+      "intro": "A heat-treatment plant in Taichung, Taiwan, after adopting NETIGATE's power demand and carbon inventory solution:"
+     }
+    ],
+    "closing": [
+     "Know your power use before you try to cut it",
+     "We can survey your switchboards and main loads, show you what is worth monitoring, and where to start saving."
+    ]
+   },
+   "vi": {
+    "metaTitle": "Hệ thống quản lý năng lượng cho nhà máy | Giám sát điện năng, giảm giá điện giờ cao điểm | NETIGATE TANGRAM",
+    "metaDesc": "Hệ thống quản lý năng lượng của NETIGATE ghi nhận điện năng từng máy mỗi phút, dự báo công suất đỉnh, phân tích điện giờ cao điểm và thấp điểm, tự động quy đổi phát thải carbon cho báo cáo ISO 50001 và CBAM.",
+    "eyebrow": "Hệ thống quản lý năng lượng (EMS)",
+    "title": "Quản lý năng lượng nhà máy: biết rõ từng kWh đi đâu",
+    "lead": "Từ công tơ tổng đến từng máy, TANGRAM ghi nhận điện năng và công suất mỗi phút, cảnh báo trước khi công suất đỉnh vượt mức, chỉ ra máy nào tiêu thụ nhiều điện vào giờ cao điểm và tự động quy đổi ra phát thải carbon. Lắp đặt không cần dừng máy, không phải thay đổi thiết bị hiện có.",
+    "cta": "Đặt lịch đánh giá điện năng miễn phí",
+    "cta2": "Xem dự án Fengyuan",
+    "videosTitle": "",
+    "videos": [],
+    "sections": [
+     {
+      "title": "Bạn sẽ thấy được gì",
+      "style": "grid",
+      "cards": [
+       [
+        "⚡",
+        "Giám sát điện năng theo thời gian thực",
+        "Điện năng tổng và từng máy cập nhật mỗi phút, xem trên điện thoại hoặc máy tính."
+       ],
+       [
+        "📈",
+        "Dự báo và cảnh báo công suất đỉnh",
+        "Dự báo công suất đỉnh trong kỳ và cảnh báo ngay khi sắp vượt mức đăng ký."
+       ],
+       [
+        "🕒",
+        "Phân tích giờ cao điểm / thấp điểm",
+        "Thấy rõ tỷ lệ điện dùng ở từng khung giờ, chuyển phụ tải linh hoạt sang giờ giá rẻ."
+       ],
+       [
+        "🏭",
+        "Xếp hạng điện năng theo máy",
+        "Biết ngay máy nào tốn điện nhất, hoặc hỏi trực tiếp trợ lý AI về năng lượng."
+       ],
+       [
+        "🌱",
+        "Tự động tính phát thải carbon",
+        "Quy đổi điện năng ra phát thải, chuẩn bị dữ liệu cho báo cáo ISO 50001 và CBAM."
+       ],
+       [
+        "🔔",
+        "Cảnh báo tức thì",
+        "Điện năng bất thường, máy chạy không tải hoặc mất kết nối được báo ngay cho người phụ trách."
+       ]
+      ]
+     },
+     {
+      "title": "Triển khai trong ba bước",
+      "style": "steps",
+      "cards": [
+       [
+        "1",
+        "Khảo sát và lắp đặt",
+        "Khảo sát tủ điện và kẹp cảm biến dòng, không cần dừng sản xuất."
+       ],
+       [
+        "2",
+        "Gateway truyền dữ liệu",
+        "Gateway biên TANGRAM hỗ trợ Modbus RTU/TCP, RS485, 4G và NB-IoT; khi mất mạng sẽ lưu tại chỗ và tự gửi lại khi có kết nối."
+       ],
+       [
+        "3",
+        "Bảng điều khiển và báo cáo",
+        "Dashboard trên cloud, ứng dụng và báo cáo định kỳ giúp bạn tìm cơ hội tiết kiệm điện ngay."
+       ]
+      ]
+     },
+     {
+      "title": "Kết quả thực tế: Fengyuan Heat Treatment",
+      "style": "grid",
+      "cards": [
+       [
+        "📉",
+        "Giảm khoảng 15% điện năng và carbon",
+        "Dữ liệu thực tế chỉ ra chỗ lãng phí để cải tiến liên tục."
+       ],
+       [
+        "💰",
+        "Tiết kiệm khoảng 510.000 Đài tệ mỗi năm",
+        "Chi phí điện và bảo trì đều giảm."
+       ],
+       [
+        "🌍",
+        "Giảm khoảng 83 tấn CO₂ mỗi năm",
+        "Phát thải được tính tự động, đáp ứng yêu cầu công bố của chuỗi cung ứng."
+       ]
+      ],
+      "intro": "Một nhà máy nhiệt luyện tại Đài Trung (Đài Loan) sau khi áp dụng giải pháp giám sát điện năng và kiểm kê carbon của NETIGATE:"
+     }
+    ],
+    "closing": [
+     "Hiểu rõ cách dùng điện trước khi cắt giảm",
+     "Chúng tôi có thể khảo sát tủ điện và các phụ tải chính, tư vấn điểm nào nên giám sát và nên bắt đầu tiết kiệm từ đâu."
+    ]
+   },
+   "th": {
+    "metaTitle": "ระบบจัดการพลังงานสำหรับโรงงาน | ลดค่าไฟ TOU และติดตามการใช้ไฟแบบเรียลไทม์ | NETIGATE TANGRAM",
+    "metaDesc": "ระบบจัดการพลังงานของ NETIGATE บันทึกการใช้ไฟของเครื่องจักรทุกเครื่องทุกนาที พยากรณ์ความต้องการไฟฟ้าสูงสุด วิเคราะห์การใช้ไฟช่วง On-Peak / Off-Peak และคำนวณคาร์บอนอัตโนมัติสำหรับรายงาน ISO 50001 และ CBAM",
+    "eyebrow": "ระบบจัดการพลังงาน (EMS)",
+    "title": "ระบบจัดการพลังงานในโรงงาน: รู้ว่าไฟทุกหน่วยถูกใช้ไปที่ไหน",
+    "lead": "ตั้งแต่มิเตอร์หลักไปจนถึงเครื่องจักรแต่ละเครื่อง TANGRAM เก็บข้อมูลการใช้ไฟและความต้องการไฟฟ้าทุกนาที แจ้งเตือนก่อนความต้องการไฟฟ้าสูงสุดเกินเกณฑ์ ชี้ว่าเครื่องไหนกินไฟมากในช่วง On-Peak และคำนวณการปล่อยคาร์บอนให้อัตโนมัติ ติดตั้งได้โดยไม่ต้องหยุดเครื่องและไม่ต้องดัดแปลงอุปกรณ์เดิม",
+    "cta": "นัดประเมินการใช้ไฟฟรี",
+    "cta2": "ดูกรณีศึกษา Fengyuan",
+    "videosTitle": "",
+    "videos": [],
+    "sections": [
+     {
+      "title": "สิ่งที่คุณจะเห็น",
+      "style": "grid",
+      "cards": [
+       [
+        "⚡",
+        "ติดตามการใช้ไฟแบบเรียลไทม์",
+        "การใช้ไฟรวมและรายเครื่องอัปเดตทุกนาที ดูได้ทั้งบนมือถือและคอมพิวเตอร์"
+       ],
+       [
+        "📈",
+        "พยากรณ์และแจ้งเตือนความต้องการไฟฟ้าสูงสุด",
+        "พยากรณ์ค่าความต้องการไฟฟ้าสูงสุดของรอบบิล และแจ้งเตือนทันทีเมื่อใกล้เกินเกณฑ์"
+       ],
+       [
+        "🕒",
+        "วิเคราะห์ค่าไฟ TOU",
+        "เห็นสัดส่วนการใช้ไฟช่วง On-Peak และ Off-Peak แล้วย้ายโหลดที่ปรับได้ไปช่วงที่ค่าไฟถูกกว่า"
+       ],
+       [
+        "🏭",
+        "จัดอันดับการใช้ไฟรายเครื่อง",
+        "รู้ทันทีว่าเครื่องไหนกินไฟที่สุด หรือถามผู้ช่วย AI ด้านพลังงานได้โดยตรง"
+       ],
+       [
+        "🌱",
+        "คำนวณคาร์บอนอัตโนมัติ",
+        "แปลงการใช้ไฟเป็นการปล่อยคาร์บอน และเตรียมข้อมูลสำหรับรายงาน ISO 50001 และ CBAM"
+       ],
+       [
+        "🔔",
+        "แจ้งเตือนทันที",
+        "การใช้ไฟผิดปกติ เครื่องเดินตัวเปล่า หรือการเชื่อมต่อขาดหาย จะแจ้งผู้รับผิดชอบทันที"
+       ]
+      ]
+     },
+     {
+      "title": "เริ่มใช้งานใน 3 ขั้นตอน",
+      "style": "steps",
+      "cards": [
+       [
+        "1",
+        "สำรวจหน้างานและติดตั้ง",
+        "ตรวจตู้ไฟแล้วติดตั้งเซนเซอร์วัดกระแสแบบแคลมป์ ไม่ต้องหยุดการผลิต"
+       ],
+       [
+        "2",
+        "เกตเวย์ส่งข้อมูล",
+        "เกตเวย์ TANGRAM รองรับ Modbus RTU/TCP, RS485, 4G และ NB-IoT เมื่อเน็ตหลุดจะเก็บข้อมูลไว้ในเครื่องแล้วส่งต่อเมื่อกลับมาเชื่อมต่อ"
+       ],
+       [
+        "3",
+        "แดชบอร์ดและรายงานพร้อมใช้",
+        "แดชบอร์ดบนคลาวด์ แอป และรายงานตามรอบ ช่วยให้เริ่มหาจุดประหยัดไฟได้ทันที"
+       ]
+      ]
+     },
+     {
+      "title": "ผลลัพธ์จริง: Fengyuan Heat Treatment",
+      "style": "grid",
+      "cards": [
+       [
+        "📉",
+        "ลดการใช้ไฟและคาร์บอนราว 15%",
+        "ใช้ข้อมูลการใช้ไฟจริงหาจุดสูญเปล่าและปรับปรุงต่อเนื่อง"
+       ],
+       [
+        "💰",
+        "ประหยัดได้ราว 510,000 ดอลลาร์ไต้หวันต่อปี",
+        "ทั้งค่าไฟและค่าบำรุงรักษาลดลง"
+       ],
+       [
+        "🌍",
+        "ลดคาร์บอนราว 83 ตันต่อปี",
+        "คำนวณการปล่อยคาร์บอนอัตโนมัติ ตอบโจทย์การเปิดเผยข้อมูลในซัพพลายเชน"
+       ]
+      ],
+      "intro": "โรงงานชุบแข็งในไถจง ไต้หวัน หลังใช้โซลูชันติดตามความต้องการไฟฟ้าและบัญชีคาร์บอนของ NETIGATE:"
+     }
+    ],
+    "closing": [
+     "เข้าใจการใช้ไฟก่อน แล้วจึงรู้ว่าจะประหยัดตรงไหน",
+     "เราสามารถเข้าไปสำรวจตู้ไฟและโหลดหลักของโรงงาน แนะนำจุดที่ควรติดตาม และจุดที่ควรเริ่มประหยัดไฟก่อน"
+    ]
+   },
+   "ja": {
+    "metaTitle": "電力見える化・デマンド監視システム｜工場のエネルギーマネジメント（EMS）｜網聯科技 TANGRAM",
+    "metaDesc": "網聯科技の工場向けエネルギー管理システム。設備ごとの電力を1分間隔で見える化し、デマンド予測と超過アラーム、時間帯別の使用分析、CO2排出量の自動算定、ISO 50001・CBAM 向けレポートに対応。導入工場では電力・CO2 を約15%削減。",
+    "eyebrow": "エネルギーマネジメントシステム（EMS）",
+    "title": "工場の電力見える化：どの設備がどれだけ電気を使っているか、ひと目で",
+    "lead": "受電点から設備1台ごとまで、TANGRAM が電力とデマンドを1分間隔で収集。契約電力を超えそうになると事前に警告し、ピーク時間帯の大口負荷を特定、CO2 排出量も自動で算定します。設置は停電不要、既存設備の改造もいりません。",
+    "cta": "無料の電力診断を予約",
+    "cta2": "豊源熱処理の事例を見る",
+    "videosTitle": "",
+    "videos": [],
+    "sections": [
+     {
+      "title": "見えるようになること",
+      "style": "grid",
+      "cards": [
+       [
+        "⚡",
+        "電力のリアルタイム見える化",
+        "全体と設備ごとの使用電力を1分ごとに更新。スマホでも PC でも確認できます。"
+       ],
+       [
+        "📈",
+        "デマンド予測と超過アラーム",
+        "今期の最大デマンドを予測し、契約電力に近づくとすぐに通知します。"
+       ],
+       [
+        "🕒",
+        "時間帯別の使用分析",
+        "ピーク・ミドル・オフピークの使用比率を把握し、動かせる負荷を安い時間帯へ。"
+       ],
+       [
+        "🏭",
+        "設備別の電力ランキング",
+        "どの設備が一番電気を使っているかが一目瞭然。AI エネルギーアドバイザーに話しかけて確認もできます。"
+       ],
+       [
+        "🌱",
+        "CO2 排出量の自動算定",
+        "電力量から CO2 を自動算定し、ISO 50001 や CBAM 対応に必要なデータを整理します。"
+       ],
+       [
+        "🔔",
+        "異常のプッシュ通知",
+        "電力の異常、設備の空運転、通信の途絶をすぐに担当者へ通知します。"
+       ]
+      ]
+     },
+     {
+      "title": "導入は3ステップ",
+      "style": "steps",
+      "cards": [
+       [
+        "1",
+        "現地調査と設置",
+        "分電盤を確認し、クランプ式電流センサーを取り付けます。停電は不要です。"
+       ],
+       [
+        "2",
+        "ゲートウェイでデータ送信",
+        "TANGRAM エッジゲートウェイは Modbus RTU/TCP、RS485、4G、NB-IoT に対応。通信が切れても本体に保存し、復旧後に自動で再送します。"
+       ],
+       [
+        "3",
+        "ダッシュボードとレポート",
+        "クラウドのダッシュボード、アプリ、定期レポートで、すぐに省エネのポイントを探せます。"
+       ]
+      ]
+     },
+     {
+      "title": "導入効果：豊源熱処理",
+      "style": "grid",
+      "cards": [
+       [
+        "📉",
+        "電力・CO2 を約15%削減",
+        "実際の使用データからムダを見つけ、改善を続けています。"
+       ],
+       [
+        "💰",
+        "年間約 NT$51 万のコスト削減",
+        "電気代と保全コストがともに下がりました。"
+       ],
+       [
+        "🌍",
+        "年間約83トンの CO2 削減",
+        "排出量を自動で算定し、サプライチェーンからの開示要請に対応。"
+       ]
+      ],
+      "intro": "台湾・台中の熱処理工場が網聯の電力デマンド・カーボン管理ソリューションを導入した結果："
+     }
+    ],
+    "closing": [
+     "まずは電気の使い方を見える化",
+     "分電盤と主要な負荷設備を現地で確認し、どこを計測すべきか、どこから省エネを始められるかをご提案します。"
+    ]
+   },
+   "de": {
+    "metaTitle": "Energiemanagementsystem für Fabriken | Energiemonitoring & Lastspitzenmanagement | NETIGATE TANGRAM",
+    "metaDesc": "Das Energiemanagementsystem von NETIGATE erfasst den Stromverbrauch jeder Maschine minütlich, prognostiziert Lastspitzen, analysiert Hoch- und Niedertarifzeiten und rechnet Verbrauch automatisch in CO₂ für ISO-50001- und CBAM-Berichte um.",
+    "eyebrow": "Energiemanagementsystem (EMS)",
+    "title": "Energiemonitoring in der Fabrik: sehen, wohin jede Kilowattstunde geht",
+    "lead": "Vom Hauptzähler bis zur einzelnen Maschine erfasst TANGRAM Verbrauch und Leistung jede Minute, warnt vor dem Überschreiten der Lastspitze, zeigt die größten Verbraucher in Spitzenzeiten und rechnet den Verbrauch automatisch in CO₂-Emissionen um. Die Installation erfolgt ohne Stillstand und ohne Eingriff in bestehende Anlagen.",
+    "cta": "Kostenlose Energieanalyse vereinbaren",
+    "cta2": "Fallstudie Fengyuan lesen",
+    "videosTitle": "",
+    "videos": [],
+    "sections": [
+     {
+      "title": "Was Sie sehen",
+      "style": "grid",
+      "cards": [
+       [
+        "⚡",
+        "Stromverbrauch in Echtzeit",
+        "Gesamt- und Maschinenverbrauch werden minütlich aktualisiert, auf Smartphone und PC."
+       ],
+       [
+        "📈",
+        "Lastspitzenprognose und Alarm",
+        "Prognostiziert die Lastspitze der Abrechnungsperiode und warnt, bevor die vereinbarte Leistung überschritten wird."
+       ],
+       [
+        "🕒",
+        "Hoch- und Niedertarifanalyse",
+        "Zeigt den Verbrauch je Tarifzeit, damit verschiebbare Lasten in günstigere Stunden wandern."
+       ],
+       [
+        "🏭",
+        "Verbrauchsranking der Maschinen",
+        "Die größten Verbraucher auf einen Blick – oder einfach den KI-Energieberater fragen."
+       ],
+       [
+        "🌱",
+        "Automatische CO₂-Berechnung",
+        "Rechnet Strom in Emissionen um und bereitet Daten für ISO 50001 und CBAM auf."
+       ],
+       [
+        "🔔",
+        "Sofortige Warnungen",
+        "Auffälliger Verbrauch, Leerlauf oder Verbindungsabbruch werden sofort gemeldet."
+       ]
+      ]
+     },
+     {
+      "title": "In drei Schritten startklar",
+      "style": "steps",
+      "cards": [
+       [
+        "1",
+        "Vor-Ort-Analyse und Installation",
+        "Wir prüfen die Verteilungen und setzen Stromzangen ein – ohne Stillstand."
+       ],
+       [
+        "2",
+        "Gateway überträgt die Daten",
+        "Das TANGRAM-Edge-Gateway unterstützt Modbus RTU/TCP, RS485, 4G und NB-IoT und puffert Daten bei Verbindungsausfall lokal."
+       ],
+       [
+        "3",
+        "Dashboard und Berichte",
+        "Cloud-Dashboard, App und regelmäßige Berichte – so finden Sie sofort Einsparpotenziale."
+       ]
+      ]
+     },
+     {
+      "title": "Ergebnisse: Fengyuan Heat Treatment",
+      "style": "grid",
+      "cards": [
+       [
+        "📉",
+        "Rund 15 % weniger Strom und CO₂",
+        "Echte Verbrauchsdaten zeigen, wo Energie verschwendet wird."
+       ],
+       [
+        "💰",
+        "Rund 510.000 NT$ Einsparung pro Jahr",
+        "Geringere Strom- und Wartungskosten."
+       ],
+       [
+        "🌍",
+        "Rund 83 t CO₂ weniger pro Jahr",
+        "Emissionen werden automatisch berechnet und erfüllen Offenlegungspflichten in der Lieferkette."
+       ]
+      ],
+      "intro": "Ein Härtereibetrieb in Taichung (Taiwan) nach Einführung der Lösung von NETIGATE für Leistungsmessung und CO₂-Bilanz:"
+     }
+    ],
+    "closing": [
+     "Erst verstehen, dann einsparen",
+     "Wir analysieren vor Ort Ihre Verteilungen und Hauptverbraucher und zeigen, was sich zu messen lohnt und wo Sie mit dem Sparen beginnen."
+    ]
+   },
+   "ms": {
+    "metaTitle": "Sistem Pengurusan Tenaga (Energy Management System) untuk Kilang | Kawalan Maximum Demand | NETIGATE TANGRAM",
+    "metaDesc": "Sistem pengurusan tenaga NETIGATE merekod penggunaan elektrik setiap mesin setiap minit, meramal maximum demand dan memberi amaran sebelum melebihi had, menganalisis waktu puncak dan luar puncak, serta mengira pelepasan karbon untuk laporan ISO 50001 dan CBAM.",
+    "eyebrow": "Sistem Pengurusan Tenaga (EMS)",
+    "title": "Pemantauan tenaga kilang: tahu ke mana setiap kWh digunakan",
+    "lead": "Dari meter utama hingga setiap mesin, TANGRAM merekod penggunaan elektrik dan permintaan setiap minit, memberi amaran sebelum maximum demand melebihi had, menunjukkan mesin yang paling banyak menggunakan elektrik pada waktu puncak, dan mengira pelepasan karbon secara automatik. Pemasangan tanpa henti operasi dan tanpa mengubah peralatan sedia ada.",
+    "cta": "Tempah penilaian tenaga percuma",
+    "cta2": "Lihat kes Fengyuan",
+    "videosTitle": "",
+    "videos": [],
+    "sections": [
+     {
+      "title": "Apa yang anda boleh lihat",
+      "style": "grid",
+      "cards": [
+       [
+        "⚡",
+        "Pemantauan elektrik masa nyata",
+        "Penggunaan keseluruhan dan setiap mesin dikemas kini setiap minit, di telefon atau komputer."
+       ],
+       [
+        "📈",
+        "Ramalan dan amaran maximum demand",
+        "Meramal maximum demand bagi tempoh bil dan memberi amaran sebelum melebihi had."
+       ],
+       [
+        "🕒",
+        "Analisis waktu puncak / luar puncak",
+        "Lihat penggunaan mengikut waktu tarif dan alihkan beban fleksibel ke waktu yang lebih murah."
+       ],
+       [
+        "🏭",
+        "Kedudukan penggunaan mengikut mesin",
+        "Kenal pasti pengguna terbesar dengan sekali pandang, atau tanya penasihat tenaga AI."
+       ],
+       [
+        "🌱",
+        "Pengiraan karbon automatik",
+        "Menukar penggunaan elektrik kepada pelepasan karbon dan menyediakan data untuk ISO 50001 dan CBAM."
+       ],
+       [
+        "🔔",
+        "Amaran segera",
+        "Penggunaan luar biasa, mesin berjalan tanpa beban atau sambungan terputus dimaklumkan serta-merta."
+       ]
+      ]
+     },
+     {
+      "title": "Mula dalam tiga langkah",
+      "style": "steps",
+      "cards": [
+       [
+        "1",
+        "Tinjauan tapak dan pemasangan",
+        "Kami meninjau papan suis dan memasang sensor arus jenis pengapit, tanpa henti operasi."
+       ],
+       [
+        "2",
+        "Gateway menghantar data",
+        "Gateway TANGRAM menyokong Modbus RTU/TCP, RS485, 4G dan NB-IoT, serta menyimpan data secara setempat ketika talian terputus."
+       ],
+       [
+        "3",
+        "Papan pemuka dan laporan",
+        "Papan pemuka awan, aplikasi dan laporan berkala untuk terus mencari peluang penjimatan."
+       ]
+      ]
+     },
+     {
+      "title": "Hasil sebenar: Fengyuan Heat Treatment",
+      "style": "grid",
+      "cards": [
+       [
+        "📉",
+        "Kira-kira 15% kurang elektrik dan karbon",
+        "Data penggunaan sebenar menunjukkan di mana tenaga dibazirkan."
+       ],
+       [
+        "💰",
+        "Jimat kira-kira NT$510,000 setahun",
+        "Kos elektrik dan penyelenggaraan menurun."
+       ],
+       [
+        "🌍",
+        "Kira-kira 83 tan CO₂ dikurangkan setahun",
+        "Pelepasan dikira secara automatik untuk memenuhi keperluan pendedahan rantaian bekalan."
+       ]
+      ],
+      "intro": "Sebuah kilang rawatan haba di Taichung, Taiwan selepas menggunakan penyelesaian pemantauan permintaan elektrik dan inventori karbon NETIGATE:"
+     }
+    ],
+    "closing": [
+     "Fahami penggunaan elektrik sebelum menjimatkan",
+     "Kami boleh meninjau papan suis dan beban utama kilang anda, dan mencadangkan apa yang wajar dipantau serta di mana untuk mula berjimat."
+    ]
+   },
+   "id": {
+    "metaTitle": "Sistem Manajemen Energi untuk Pabrik | Monitoring Listrik & Audit Energi | NETIGATE TANGRAM",
+    "metaDesc": "Sistem manajemen energi NETIGATE mencatat pemakaian listrik setiap mesin tiap menit, memprediksi beban puncak, menganalisis pemakaian waktu beban puncak dan luar beban puncak, serta menghitung emisi karbon otomatis untuk laporan ISO 50001 dan CBAM.",
+    "eyebrow": "Sistem Manajemen Energi (EMS)",
+    "title": "Manajemen energi pabrik: tahu ke mana setiap kWh terpakai",
+    "lead": "Dari meter utama sampai tiap mesin, TANGRAM mencatat pemakaian listrik dan beban setiap menit, memberi peringatan sebelum beban puncak melewati batas, menunjukkan mesin paling boros di jam beban puncak, dan menghitung emisi karbon secara otomatis. Pemasangan tanpa menghentikan produksi dan tanpa mengubah peralatan yang ada.",
+    "cta": "Jadwalkan audit energi gratis",
+    "cta2": "Lihat studi kasus Fengyuan",
+    "videosTitle": "",
+    "videos": [],
+    "sections": [
+     {
+      "title": "Apa yang bisa Anda lihat",
+      "style": "grid",
+      "cards": [
+       [
+        "⚡",
+        "Monitoring listrik real-time",
+        "Pemakaian total dan per mesin diperbarui setiap menit, bisa dilihat di ponsel atau komputer."
+       ],
+       [
+        "📈",
+        "Prediksi dan peringatan beban puncak",
+        "Memprediksi beban puncak periode tagihan dan memberi peringatan sebelum melewati daya kontrak."
+       ],
+       [
+        "🕒",
+        "Analisis WBP / LWBP",
+        "Lihat porsi pemakaian di waktu beban puncak dan luar beban puncak, lalu geser beban yang fleksibel ke jam lebih murah."
+       ],
+       [
+        "🏭",
+        "Peringkat pemakaian per mesin",
+        "Mesin paling boros langsung terlihat, atau tanyakan langsung ke asisten energi AI."
+       ],
+       [
+        "🌱",
+        "Perhitungan karbon otomatis",
+        "Mengubah pemakaian listrik menjadi emisi karbon dan menyiapkan data untuk ISO 50001 dan CBAM."
+       ],
+       [
+        "🔔",
+        "Peringatan instan",
+        "Pemakaian tidak normal, mesin jalan tanpa beban, atau koneksi terputus langsung diberitahukan."
+       ]
+      ]
+     },
+     {
+      "title": "Mulai dalam tiga langkah",
+      "style": "steps",
+      "cards": [
+       [
+        "1",
+        "Survei lokasi dan pemasangan",
+        "Kami memeriksa panel listrik dan memasang sensor arus tipe jepit, tanpa menghentikan produksi."
+       ],
+       [
+        "2",
+        "Gateway mengirim data",
+        "Gateway TANGRAM mendukung Modbus RTU/TCP, RS485, 4G, dan NB-IoT, serta menyimpan data di perangkat saat koneksi terputus."
+       ],
+       [
+        "3",
+        "Dashboard dan laporan siap",
+        "Dashboard cloud, aplikasi, dan laporan berkala untuk langsung menemukan peluang penghematan."
+       ]
+      ]
+     },
+     {
+      "title": "Hasil nyata: Fengyuan Heat Treatment",
+      "style": "grid",
+      "cards": [
+       [
+        "📉",
+        "Listrik dan karbon turun sekitar 15%",
+        "Data pemakaian nyata menunjukkan di mana energi terbuang."
+       ],
+       [
+        "💰",
+        "Hemat sekitar NT$510.000 per tahun",
+        "Biaya listrik dan perawatan sama-sama turun."
+       ],
+       [
+        "🌍",
+        "Emisi berkurang sekitar 83 ton CO₂ per tahun",
+        "Emisi dihitung otomatis untuk memenuhi permintaan pengungkapan rantai pasok."
+       ]
+      ],
+      "intro": "Sebuah pabrik perlakuan panas di Taichung, Taiwan setelah menerapkan solusi pemantauan beban listrik dan inventarisasi karbon NETIGATE:"
+     }
+    ],
+    "closing": [
+     "Pahami pemakaian listrik sebelum berhemat",
+     "Kami dapat mensurvei panel listrik dan beban utama pabrik Anda, lalu menyarankan apa yang perlu dipantau dan dari mana mulai berhemat."
+    ]
+   }
+  }
+ },
+ "cbam": {
+  "image": null,
+  "videos": [],
+  "cta2": "/cases/carbon-tracking-saas",
+  "related": [
+   "solutions/tgm-esg1",
+   "solutions/tangram-tcloud-solution",
+   "news/tangram-saas"
+  ],
+  "i18n": {
+   "zh-TW": {
+    "metaTitle": "CBAM 是什麼？歐盟碳邊境調整機制時程與出口商準備指南｜網聯科技",
+    "metaDesc": "CBAM（碳邊境調整機制）2026 年起進入正式期，鋼鐵、鋁、水泥、肥料、電力、氫出口歐盟都受影響。一次看懂時程、誰申報、出口商要準備哪些碳排數據，以及網聯如何自動蒐集與計算。",
+    "eyebrow": "CBAM 碳邊境調整機制",
+    "title": "CBAM 是什麼？出口歐盟的企業現在該準備什麼",
+    "lead": "歐盟 CBAM 自 2026 年 1 月 1 日進入正式期，進口商要依產品的內含碳排放購買 CBAM 憑證。出口商雖然不是申報人，但歐盟客戶會向你要產品的碳排數據；數據越完整、越能查核，客戶的成本就越低、越可預期。",
+    "cta": "諮詢碳排數據方案",
+    "cta2": "看碳排自動追蹤案例",
+    "videosTitle": "",
+    "videos": [],
+    "sections": [
+     {
+      "title": "CBAM 重點一次看懂",
+      "style": "grid",
+      "cards": [
+       [
+        "🏗",
+        "涵蓋哪些產品",
+        "鋼鐵、鋁、水泥、肥料、電力、氫六大類。每年進口量低於 50 公噸的進口商可豁免。"
+       ],
+       [
+        "📅",
+        "重要時程",
+        "2026/1/1 正式期開始；CBAM 憑證 2027/2/1 開始販售；2026 年進口的貨品須在 2027/9/30 前完成年度申報。"
+       ],
+       [
+        "🧾",
+        "誰申報、誰付費",
+        "由歐盟的授權 CBAM 申報人申報並繳交憑證，憑證價格跟著歐盟碳交易（EU ETS）價格走。"
+       ],
+       [
+        "📦",
+        "出口商的角色",
+        "你要提供產品的內含排放數據。拿不出可查核的數據，客戶只能用預設值，成本通常更高。"
+       ]
+      ]
+     },
+     {
+      "title": "出口商現在該準備什麼",
+      "style": "steps",
+      "cards": [
+       [
+        "1",
+        "盤點受影響的產品",
+        "對照 CN 稅則號列，確認哪些產品在 CBAM 範圍內、出貨給哪些歐盟客戶。"
+       ],
+       [
+        "2",
+        "建立可查核的排放數據",
+        "蒐集產線用電、燃料與原料數據，用實際量測取代估算。"
+       ],
+       [
+        "3",
+        "計算產品碳排並交給客戶",
+        "依產品分配排放量，整理成客戶與查證機構需要的格式。"
+       ]
+      ]
+     },
+     {
+      "title": "網聯怎麼幫你",
+      "style": "grid",
+      "cards": [
+       [
+        "📡",
+        "自動蒐集用電數據",
+        "專利邊緣運算設備自動擷取各設備用電，沒有 Wi-Fi 或網路不穩也能穩定回傳。"
+       ],
+       [
+        "🧮",
+        "自動計算與追蹤碳排",
+        "雲端平台與 App 依用電自動換算碳排，隨時可查、可匯出。"
+       ],
+       [
+        "🤝",
+        "已有實際案例",
+        "碳排放自動追蹤方案半年內有近 20 家金屬、塑膠、醫療、熱處理業者導入。"
+       ]
+      ]
+     }
+    ],
+    "closing": [
+     "CBAM 的成本，取決於你的數據",
+     "越早建立可查核的碳排數據，越能在歐盟客戶詢問時快速回應。本頁為一般說明，申報細節請以歐盟執委會公告為準。"
+    ]
+   },
+   "zh-CN": {
+    "metaTitle": "CBAM 是什么？欧盟碳边境调节机制时间表与出口企业准备指南｜网联科技",
+    "metaDesc": "CBAM（碳边境调节机制）自 2026 年起进入正式期，钢铁、铝、水泥、化肥、电力、氢出口欧盟均受影响。一次看懂时间表、由谁申报、出口企业要准备哪些碳排放数据，以及网联如何自动采集与计算。",
+    "eyebrow": "CBAM 碳边境调节机制",
+    "title": "CBAM 是什么？出口欧盟的企业现在该准备什么",
+    "lead": "欧盟 CBAM 自 2026 年 1 月 1 日进入正式期，进口商需按产品的隐含碳排放购买 CBAM 证书。出口企业虽然不是申报人，但欧盟客户会向你索取产品碳排放数据；数据越完整、越可核查，客户的成本就越低、越可预期。",
+    "cta": "咨询碳排放数据方案",
+    "cta2": "查看碳排放自动追踪案例",
+    "videosTitle": "",
+    "videos": [],
+    "sections": [
+     {
+      "title": "CBAM 要点一次看懂",
+      "style": "grid",
+      "cards": [
+       [
+        "🏗",
+        "涵盖哪些产品",
+        "钢铁、铝、水泥、化肥、电力、氢六大类。年进口量低于 50 吨的进口商可豁免。"
+       ],
+       [
+        "📅",
+        "重要时间节点",
+        "2026/1/1 正式期开始；CBAM 证书 2027/2/1 开始出售；2026 年进口的货物须在 2027/9/30 前完成年度申报。"
+       ],
+       [
+        "🧾",
+        "谁申报、谁付费",
+        "由欧盟授权 CBAM 申报人申报并缴纳证书，证书价格跟随欧盟碳交易（EU ETS）价格。"
+       ],
+       [
+        "📦",
+        "出口企业的角色",
+        "你需要提供产品的隐含排放数据。拿不出可核查的数据，客户只能使用默认值，成本通常更高。"
+       ]
+      ]
+     },
+     {
+      "title": "出口企业现在该准备什么",
+      "style": "steps",
+      "cards": [
+       [
+        "1",
+        "梳理受影响的产品",
+        "对照 CN 税则号，确认哪些产品属于 CBAM 范围、出货给哪些欧盟客户。"
+       ],
+       [
+        "2",
+        "建立可核查的排放数据",
+        "采集产线用电、燃料与原料数据，用实际计量取代估算。"
+       ],
+       [
+        "3",
+        "计算产品碳排放并交给客户",
+        "按产品分配排放量，整理成客户与核查机构需要的格式。"
+       ]
+      ]
+     },
+     {
+      "title": "网联如何帮你",
+      "style": "grid",
+      "cards": [
+       [
+        "📡",
+        "自动采集用电数据",
+        "专利边缘计算设备自动采集各设备用电，没有 Wi-Fi 或网络不稳定也能稳定回传。"
+       ],
+       [
+        "🧮",
+        "自动计算与追踪碳排放",
+        "云端平台与 App 根据用电自动换算碳排放，随时可查、可导出。"
+       ],
+       [
+        "🤝",
+        "已有实际案例",
+        "碳排放自动追踪方案半年内已有近 20 家金属、塑料、医疗、热处理企业导入。"
+       ]
+      ]
+     }
+    ],
+    "closing": [
+     "CBAM 的成本，取决于你的数据",
+     "越早建立可核查的碳排放数据，越能在欧盟客户询问时快速响应。本页为一般说明，申报细节请以欧盟委员会公告为准。"
+    ]
+   },
+   "en": {
+    "metaTitle": "What is CBAM? EU Carbon Border Adjustment Mechanism Timeline and Exporter Guide | NETIGATE",
+    "metaDesc": "CBAM entered its definitive period in 2026 and covers steel, aluminium, cement, fertilisers, electricity and hydrogen exported to the EU. Key dates, who declares and pays, what emissions data exporters must provide, and how NETIGATE collects and calculates it automatically.",
+    "eyebrow": "CBAM – Carbon Border Adjustment Mechanism",
+    "title": "What is CBAM, and what should EU exporters prepare now?",
+    "lead": "The EU's CBAM entered its definitive period on 1 January 2026: importers must buy CBAM certificates for the carbon embedded in the goods they bring in. Exporters do not file the declaration, but your EU customers will ask for your products' emissions data – and the more complete and verifiable it is, the lower and more predictable their cost.",
+    "cta": "Talk to us about emissions data",
+    "cta2": "See the carbon tracking case",
+    "videosTitle": "",
+    "videos": [],
+    "sections": [
+     {
+      "title": "CBAM at a glance",
+      "style": "grid",
+      "cards": [
+       [
+        "🏗",
+        "Which goods",
+        "Iron and steel, aluminium, cement, fertilisers, electricity and hydrogen. Importers bringing in less than 50 tonnes a year are exempt."
+       ],
+       [
+        "📅",
+        "Key dates",
+        "Definitive period from 1 Jan 2026; certificate sales start 1 Feb 2027; goods imported in 2026 must be declared by 30 Sep 2027."
+       ],
+       [
+        "🧾",
+        "Who declares and pays",
+        "Authorised CBAM declarants in the EU file and surrender certificates, priced in line with the EU ETS carbon price."
+       ],
+       [
+        "📦",
+        "The exporter's role",
+        "You supply the embedded emissions of your products. Without verifiable data, customers must use default values, which usually cost more."
+       ]
+      ]
+     },
+     {
+      "title": "What exporters should prepare now",
+      "style": "steps",
+      "cards": [
+       [
+        "1",
+        "List the affected products",
+        "Check your CN codes to see which products fall under CBAM and which EU customers buy them."
+       ],
+       [
+        "2",
+        "Build verifiable emissions data",
+        "Collect electricity, fuel and material data from production, using real measurements instead of estimates."
+       ],
+       [
+        "3",
+        "Calculate product emissions and share them",
+        "Allocate emissions per product in the format your customers and verifiers need."
+       ]
+      ]
+     },
+     {
+      "title": "How NETIGATE helps",
+      "style": "grid",
+      "cards": [
+       [
+        "📡",
+        "Automatic power data collection",
+        "Patented edge devices capture each machine's electricity use and transmit reliably even without Wi-Fi or on unstable networks."
+       ],
+       [
+        "🧮",
+        "Automatic carbon calculation and tracking",
+        "The cloud platform and app convert power use into emissions, ready to check or export at any time."
+       ],
+       [
+        "🤝",
+        "Proven in the field",
+        "Nearly 20 metal, plastics, medical and heat-treatment companies adopted our automatic carbon tracking within six months."
+       ]
+      ]
+     }
+    ],
+    "closing": [
+     "Your CBAM cost depends on your data",
+     "The sooner you have verifiable emissions data, the faster you can answer EU customers. This page is a general overview; for filing details, follow the European Commission's official guidance."
+    ]
+   },
+   "vi": {
+    "metaTitle": "CBAM là gì? Lộ trình cơ chế điều chỉnh biên giới carbon và hướng dẫn cho doanh nghiệp xuất khẩu | NETIGATE",
+    "metaDesc": "CBAM là gì? Từ năm 2026, CBAM bước vào giai đoạn chính thức, áp dụng cho sắt thép, nhôm, xi măng, phân bón, điện và hydro xuất khẩu sang EU. Tìm hiểu các mốc thời gian, ai kê khai và trả phí, doanh nghiệp xuất khẩu cần chuẩn bị dữ liệu phát thải nào.",
+    "eyebrow": "CBAM – Cơ chế điều chỉnh biên giới carbon",
+    "title": "CBAM là gì? Doanh nghiệp xuất khẩu sang EU cần chuẩn bị gì ngay bây giờ",
+    "lead": "CBAM của EU bước vào giai đoạn chính thức từ ngày 1/1/2026: nhà nhập khẩu phải mua chứng chỉ CBAM theo lượng phát thải carbon có trong hàng hóa. Doanh nghiệp xuất khẩu không trực tiếp kê khai, nhưng khách hàng EU sẽ yêu cầu bạn cung cấp dữ liệu phát thải của sản phẩm. Dữ liệu càng đầy đủ và kiểm chứng được, chi phí của khách hàng càng thấp và dễ dự đoán.",
+    "cta": "Tư vấn giải pháp dữ liệu phát thải",
+    "cta2": "Xem dự án theo dõi carbon",
+    "videosTitle": "",
+    "videos": [],
+    "sections": [
+     {
+      "title": "Những điểm chính về CBAM",
+      "style": "grid",
+      "cards": [
+       [
+        "🏗",
+        "Áp dụng cho sản phẩm nào",
+        "Sắt thép, nhôm, xi măng, phân bón, điện và hydro. Nhà nhập khẩu dưới 50 tấn mỗi năm được miễn."
+       ],
+       [
+        "📅",
+        "Các mốc thời gian",
+        "Giai đoạn chính thức từ 1/1/2026; chứng chỉ CBAM bắt đầu bán từ 1/2/2027; hàng nhập năm 2026 phải kê khai trước 30/9/2027."
+       ],
+       [
+        "🧾",
+        "Ai kê khai, ai trả phí",
+        "Người kê khai CBAM được cấp phép tại EU nộp tờ khai và chứng chỉ; giá chứng chỉ theo giá carbon của EU ETS."
+       ],
+       [
+        "📦",
+        "Vai trò của doanh nghiệp xuất khẩu",
+        "Bạn cung cấp lượng phát thải gắn với sản phẩm. Nếu không có dữ liệu kiểm chứng được, khách hàng phải dùng giá trị mặc định, thường tốn kém hơn."
+       ]
+      ]
+     },
+     {
+      "title": "Doanh nghiệp xuất khẩu cần chuẩn bị gì",
+      "style": "steps",
+      "cards": [
+       [
+        "1",
+        "Rà soát sản phẩm bị ảnh hưởng",
+        "Đối chiếu mã CN để xác định sản phẩm nào thuộc phạm vi CBAM và đang bán cho khách hàng EU nào."
+       ],
+       [
+        "2",
+        "Xây dựng dữ liệu phát thải kiểm chứng được",
+        "Thu thập dữ liệu điện, nhiên liệu và nguyên liệu của dây chuyền bằng đo đạc thực tế thay vì ước tính."
+       ],
+       [
+        "3",
+        "Tính phát thải theo sản phẩm và gửi khách hàng",
+        "Phân bổ phát thải cho từng sản phẩm theo định dạng khách hàng và đơn vị thẩm định yêu cầu."
+       ]
+      ]
+     },
+     {
+      "title": "NETIGATE hỗ trợ bạn như thế nào",
+      "style": "grid",
+      "cards": [
+       [
+        "📡",
+        "Tự động thu thập dữ liệu điện",
+        "Thiết bị biên đã được cấp bằng sáng chế tự động ghi nhận điện năng từng máy, truyền ổn định cả khi không có Wi-Fi hoặc mạng chập chờn."
+       ],
+       [
+        "🧮",
+        "Tự động tính và theo dõi phát thải",
+        "Nền tảng cloud và ứng dụng quy đổi điện năng ra phát thải, có thể xem và xuất dữ liệu bất cứ lúc nào."
+       ],
+       [
+        "🤝",
+        "Đã triển khai thực tế",
+        "Trong sáu tháng, gần 20 doanh nghiệp kim loại, nhựa, y tế và nhiệt luyện đã áp dụng giải pháp theo dõi carbon tự động."
+       ]
+      ]
+     }
+    ],
+    "closing": [
+     "Chi phí CBAM phụ thuộc vào dữ liệu của bạn",
+     "Có dữ liệu phát thải kiểm chứng được càng sớm, bạn càng phản hồi khách hàng EU nhanh hơn. Trang này chỉ mang tính giới thiệu chung; chi tiết kê khai vui lòng theo hướng dẫn chính thức của Ủy ban châu Âu."
+    ]
+   },
+   "th": {
+    "metaTitle": "CBAM คืออะไร? กำหนดเวลาและคู่มือสำหรับผู้ส่งออกไปสหภาพยุโรป | NETIGATE",
+    "metaDesc": "CBAM คืออะไร? ตั้งแต่ปี 2026 CBAM เข้าสู่ระยะบังคับใช้จริง ครอบคลุมเหล็กและเหล็กกล้า อะลูมิเนียม ซีเมนต์ ปุ๋ย ไฟฟ้า และไฮโดรเจนที่ส่งออกไป EU สรุปกำหนดเวลา ใครต้องรายงานและจ่าย และข้อมูลคาร์บอนฟุตพริ้นท์ที่ผู้ส่งออกต้องเตรียม",
+    "eyebrow": "CBAM – มาตรการปรับคาร์บอนก่อนข้ามพรมแดน",
+    "title": "CBAM คืออะไร? ผู้ส่งออกไป EU ต้องเตรียมอะไรตอนนี้",
+    "lead": "CBAM ของสหภาพยุโรปเข้าสู่ระยะบังคับใช้จริงตั้งแต่วันที่ 1 มกราคม 2026 ผู้นำเข้าต้องซื้อใบรับรอง CBAM ตามปริมาณคาร์บอนที่แฝงอยู่ในสินค้า ผู้ส่งออกไม่ได้เป็นผู้ยื่นรายงานเอง แต่ลูกค้าใน EU จะขอข้อมูลการปล่อยคาร์บอนของสินค้าจากคุณ ยิ่งข้อมูลครบถ้วนและตรวจสอบได้ ต้นทุนของลูกค้ายิ่งต่ำและคาดการณ์ได้",
+    "cta": "ปรึกษาเรื่องข้อมูลคาร์บอน",
+    "cta2": "ดูกรณีศึกษาการติดตามคาร์บอน",
+    "videosTitle": "",
+    "videos": [],
+    "sections": [
+     {
+      "title": "สรุปสาระสำคัญของ CBAM",
+      "style": "grid",
+      "cards": [
+       [
+        "🏗",
+        "สินค้าที่ครอบคลุม",
+        "เหล็กและเหล็กกล้า อะลูมิเนียม ซีเมนต์ ปุ๋ย ไฟฟ้า และไฮโดรเจน ผู้นำเข้าที่นำเข้าน้อยกว่า 50 ตันต่อปีได้รับยกเว้น"
+       ],
+       [
+        "📅",
+        "กำหนดเวลาสำคัญ",
+        "เริ่มระยะบังคับใช้จริง 1 ม.ค. 2026 เริ่มขายใบรับรอง CBAM 1 ก.พ. 2027 และสินค้าที่นำเข้าในปี 2026 ต้องยื่นรายงานประจำปีภายใน 30 ก.ย. 2027"
+       ],
+       [
+        "🧾",
+        "ใครยื่นรายงาน ใครจ่าย",
+        "ผู้ยื่น CBAM ที่ได้รับอนุญาตใน EU เป็นผู้ยื่นรายงานและส่งมอบใบรับรอง ราคาใบรับรองอิงราคาคาร์บอนของ EU ETS"
+       ],
+       [
+        "📦",
+        "บทบาทของผู้ส่งออก",
+        "คุณต้องให้ข้อมูลการปล่อยคาร์บอนที่แฝงในสินค้า หากไม่มีข้อมูลที่ตรวจสอบได้ ลูกค้าต้องใช้ค่าตั้งต้น ซึ่งมักมีต้นทุนสูงกว่า"
+       ]
+      ]
+     },
+     {
+      "title": "ผู้ส่งออกควรเตรียมอะไร",
+      "style": "steps",
+      "cards": [
+       [
+        "1",
+        "สำรวจสินค้าที่ได้รับผลกระทบ",
+        "ตรวจสอบรหัส CN ว่าสินค้าใดอยู่ในขอบเขต CBAM และส่งให้ลูกค้ารายใดใน EU"
+       ],
+       [
+        "2",
+        "สร้างข้อมูลการปล่อยคาร์บอนที่ตรวจสอบได้",
+        "เก็บข้อมูลการใช้ไฟ เชื้อเพลิง และวัตถุดิบของสายการผลิต ด้วยการวัดจริงแทนการประมาณ"
+       ],
+       [
+        "3",
+        "คำนวณคาร์บอนฟุตพริ้นท์ผลิตภัณฑ์แล้วส่งให้ลูกค้า",
+        "ปันส่วนการปล่อยคาร์บอนตามผลิตภัณฑ์ ในรูปแบบที่ลูกค้าและผู้ทวนสอบต้องการ"
+       ]
+      ]
+     },
+     {
+      "title": "NETIGATE ช่วยคุณอย่างไร",
+      "style": "grid",
+      "cards": [
+       [
+        "📡",
+        "เก็บข้อมูลการใช้ไฟอัตโนมัติ",
+        "อุปกรณ์ Edge ที่ได้รับสิทธิบัตรเก็บข้อมูลการใช้ไฟของแต่ละเครื่องอัตโนมัติ ส่งข้อมูลได้เสถียรแม้ไม่มี Wi-Fi หรือเครือข่ายไม่เสถียร"
+       ],
+       [
+        "🧮",
+        "คำนวณและติดตามคาร์บอนอัตโนมัติ",
+        "แพลตฟอร์มคลาวด์และแอปแปลงการใช้ไฟเป็นการปล่อยคาร์บอน ดูและส่งออกข้อมูลได้ตลอดเวลา"
+       ],
+       [
+        "🤝",
+        "มีการใช้งานจริงแล้ว",
+        "ภายในหกเดือน มีผู้ประกอบการด้านโลหะ พลาสติก การแพทย์ และการชุบแข็งเกือบ 20 รายนำโซลูชันติดตามคาร์บอนอัตโนมัติไปใช้"
+       ]
+      ]
+     }
+    ],
+    "closing": [
+     "ต้นทุน CBAM ขึ้นอยู่กับข้อมูลของคุณ",
+     "ยิ่งมีข้อมูลคาร์บอนที่ตรวจสอบได้เร็วเท่าไร ก็ยิ่งตอบลูกค้าใน EU ได้เร็วเท่านั้น หน้านี้เป็นข้อมูลทั่วไป รายละเอียดการยื่นรายงานโปรดยึดตามประกาศของคณะกรรมาธิการยุโรป"
+    ]
+   },
+   "ja": {
+    "metaTitle": "CBAM（炭素国境調整措置）とは？スケジュールと輸出企業の対応ガイド｜網聯科技",
+    "metaDesc": "CBAM（炭素国境調整措置）は2026年に本格適用期間へ移行し、鉄鋼・アルミニウム・セメント・肥料・電力・水素の EU 向け輸出が対象です。スケジュール、申告と支払いの主体、輸出企業が準備すべき排出量データ、網聯による自動収集・算定を解説します。",
+    "eyebrow": "CBAM 炭素国境調整措置",
+    "title": "CBAM とは？EU へ輸出する企業がいま準備すべきこと",
+    "lead": "EU の CBAM は2026年1月1日から本格適用期間に入り、輸入者は製品に含まれる排出量に応じて CBAM 証書を購入する必要があります。輸出企業は申告者ではありませんが、EU の顧客から製品の排出量データを求められます。データが正確で検証可能なほど、顧客のコストは下がり、見通しも立てやすくなります。",
+    "cta": "排出量データについて相談",
+    "cta2": "CO2 自動追跡の事例を見る",
+    "videosTitle": "",
+    "videos": [],
+    "sections": [
+     {
+      "title": "CBAM のポイント",
+      "style": "grid",
+      "cards": [
+       [
+        "🏗",
+        "対象製品",
+        "鉄鋼、アルミニウム、セメント、肥料、電力、水素の6分野。年間輸入量が50トン未満の輸入者は免除されます。"
+       ],
+       [
+        "📅",
+        "主なスケジュール",
+        "2026年1月1日に本格適用開始、CBAM 証書の販売は2027年2月1日から、2026年の輸入分は2027年9月30日までに年次申告。"
+       ],
+       [
+        "🧾",
+        "申告と支払いの主体",
+        "EU の認定 CBAM 申告者が申告し証書を納付。証書価格は EU 排出量取引制度（EU ETS）の価格に連動します。"
+       ],
+       [
+        "📦",
+        "輸出企業の役割",
+        "製品の内包排出量データを提供します。検証可能なデータがないと顧客はデフォルト値を使うことになり、通常はコストが高くなります。"
+       ]
+      ]
+     },
+     {
+      "title": "輸出企業がいま準備すべきこと",
+      "style": "steps",
+      "cards": [
+       [
+        "1",
+        "対象製品の洗い出し",
+        "CN コードを確認し、どの製品が CBAM の対象か、どの EU 顧客へ出荷しているかを整理します。"
+       ],
+       [
+        "2",
+        "検証可能な排出量データの整備",
+        "生産ラインの電力・燃料・原材料のデータを、推計ではなく実測で集めます。"
+       ],
+       [
+        "3",
+        "製品別の排出量を算定して提供",
+        "製品ごとに排出量を配分し、顧客や検証機関が求める形式にまとめます。"
+       ]
+      ]
+     },
+     {
+      "title": "網聯がお手伝いできること",
+      "style": "grid",
+      "cards": [
+       [
+        "📡",
+        "電力データの自動収集",
+        "特許取得のエッジデバイスが設備ごとの電力を自動で取得。Wi-Fi がない、または通信が不安定な環境でも安定して送信します。"
+       ],
+       [
+        "🧮",
+        "CO2 の自動算定と追跡",
+        "クラウドとアプリが電力量から排出量を自動算定。いつでも確認・出力できます。"
+       ],
+       [
+        "🤝",
+        "導入実績",
+        "CO2 自動追跡ソリューションは半年で金属・プラスチック・医療・熱処理の約20社に導入されました。"
+       ]
+      ]
+     }
+    ],
+    "closing": [
+     "CBAM のコストはデータで決まる",
+     "検証可能な排出量データを早く整えるほど、EU 顧客からの問い合わせにすぐ対応できます。本ページは一般的な説明です。申告の詳細は欧州委員会の公式情報をご確認ください。"
+    ]
+   },
+   "de": {
+    "metaTitle": "Was ist CBAM? Zeitplan des CO₂-Grenzausgleichssystems und Leitfaden für Lieferanten | NETIGATE",
+    "metaDesc": "CBAM ist seit 2026 in der endgültigen Phase und betrifft Eisen und Stahl, Aluminium, Zement, Düngemittel, Strom und Wasserstoff. Wichtige Termine, wer anmeldet und zahlt, welche Emissionsdaten Lieferanten liefern müssen und wie NETIGATE sie automatisch erfasst.",
+    "eyebrow": "CBAM – CO₂-Grenzausgleichssystem",
+    "title": "Was ist CBAM – und was müssen Lieferanten in die EU jetzt vorbereiten?",
+    "lead": "Das CBAM der EU ist am 1. Januar 2026 in die endgültige Phase gestartet: Importeure müssen CBAM-Zertifikate für die in ihren Waren enthaltenen Emissionen erwerben. Lieferanten außerhalb der EU melden nicht selbst an, doch ihre EU-Kunden verlangen die Emissionsdaten der Produkte – je vollständiger und überprüfbarer, desto niedriger und planbarer die Kosten.",
+    "cta": "Beratung zu Emissionsdaten",
+    "cta2": "Fallstudie CO₂-Tracking ansehen",
+    "videosTitle": "",
+    "videos": [],
+    "sections": [
+     {
+      "title": "CBAM auf einen Blick",
+      "style": "grid",
+      "cards": [
+       [
+        "🏗",
+        "Betroffene Waren",
+        "Eisen und Stahl, Aluminium, Zement, Düngemittel, Strom und Wasserstoff. Importeure unter 50 Tonnen pro Jahr sind befreit."
+       ],
+       [
+        "📅",
+        "Wichtige Termine",
+        "Endgültige Phase ab 1.1.2026; Zertifikatsverkauf ab 1.2.2027; Einfuhren aus 2026 sind bis 30.9.2027 anzumelden."
+       ],
+       [
+        "🧾",
+        "Wer meldet an und zahlt",
+        "Zugelassene CBAM-Anmelder in der EU melden an und geben Zertifikate ab; deren Preis folgt dem EU-ETS-CO₂-Preis."
+       ],
+       [
+        "📦",
+        "Rolle des Lieferanten",
+        "Sie liefern die grauen Emissionen Ihrer Produkte. Ohne überprüfbare Daten müssen Kunden Standardwerte nutzen, was meist teurer ist."
+       ]
+      ]
+     },
+     {
+      "title": "Was Lieferanten jetzt vorbereiten sollten",
+      "style": "steps",
+      "cards": [
+       [
+        "1",
+        "Betroffene Produkte erfassen",
+        "Anhand der KN-Codes prüfen, welche Produkte unter CBAM fallen und an welche EU-Kunden sie gehen."
+       ],
+       [
+        "2",
+        "Überprüfbare Emissionsdaten aufbauen",
+        "Strom-, Brennstoff- und Materialdaten der Produktion messen statt schätzen."
+       ],
+       [
+        "3",
+        "Produktemissionen berechnen und teilen",
+        "Emissionen je Produkt zuordnen und im Format für Kunden und Prüfstellen bereitstellen."
+       ]
+      ]
+     },
+     {
+      "title": "Wie NETIGATE unterstützt",
+      "style": "grid",
+      "cards": [
+       [
+        "📡",
+        "Automatische Stromdatenerfassung",
+        "Patentierte Edge-Geräte erfassen den Verbrauch jeder Maschine und übertragen auch ohne WLAN oder bei instabilem Netz zuverlässig."
+       ],
+       [
+        "🧮",
+        "Automatische CO₂-Berechnung",
+        "Cloud-Plattform und App rechnen Strom in Emissionen um – jederzeit abrufbar und exportierbar."
+       ],
+       [
+        "🤝",
+        "In der Praxis bewährt",
+        "Fast 20 Unternehmen aus Metall, Kunststoff, Medizintechnik und Wärmebehandlung haben unser CO₂-Tracking innerhalb von sechs Monaten eingeführt."
+       ]
+      ]
+     }
+    ],
+    "closing": [
+     "Ihre CBAM-Kosten hängen von Ihren Daten ab",
+     "Je früher überprüfbare Emissionsdaten vorliegen, desto schneller können Sie EU-Kunden antworten. Diese Seite ist eine allgemeine Übersicht; maßgeblich sind die offiziellen Vorgaben der Europäischen Kommission."
+    ]
+   },
+   "ms": {
+    "metaTitle": "Apa itu CBAM? Jadual Mekanisme Pelarasan Sempadan Karbon EU dan Panduan Pengeksport | NETIGATE",
+    "metaDesc": "Apa itu CBAM? Sejak 2026, CBAM memasuki tempoh muktamad dan meliputi besi dan keluli, aluminium, simen, baja, elektrik dan hidrogen yang dieksport ke EU. Tarikh penting, siapa yang mengisytihar dan membayar, serta data jejak karbon yang perlu disediakan pengeksport.",
+    "eyebrow": "CBAM – Mekanisme Pelarasan Sempadan Karbon",
+    "title": "Apa itu CBAM, dan apa yang perlu disediakan pengeksport ke EU sekarang?",
+    "lead": "CBAM EU memasuki tempoh muktamad pada 1 Januari 2026: pengimport perlu membeli sijil CBAM mengikut karbon yang terkandung dalam barangan. Pengeksport tidak membuat pengisytiharan sendiri, tetapi pelanggan EU akan meminta data pelepasan produk anda. Lebih lengkap dan boleh disahkan data itu, lebih rendah dan lebih mudah dijangka kos pelanggan.",
+    "cta": "Bincang tentang data pelepasan",
+    "cta2": "Lihat kes penjejakan karbon",
+    "videosTitle": "",
+    "videos": [],
+    "sections": [
+     {
+      "title": "CBAM secara ringkas",
+      "style": "grid",
+      "cards": [
+       [
+        "🏗",
+        "Barangan yang terlibat",
+        "Besi dan keluli, aluminium, simen, baja, elektrik dan hidrogen. Pengimport di bawah 50 tan setahun dikecualikan."
+       ],
+       [
+        "📅",
+        "Tarikh penting",
+        "Tempoh muktamad bermula 1 Jan 2026; jualan sijil bermula 1 Feb 2027; import tahun 2026 perlu diisytihar sebelum 30 Sep 2027."
+       ],
+       [
+        "🧾",
+        "Siapa mengisytihar dan membayar",
+        "Pengisytihar CBAM yang diberi kuasa di EU membuat pengisytiharan dan menyerahkan sijil; harga sijil mengikut harga karbon EU ETS."
+       ],
+       [
+        "📦",
+        "Peranan pengeksport",
+        "Anda membekalkan data pelepasan terkandung produk. Tanpa data yang boleh disahkan, pelanggan perlu guna nilai lalai yang biasanya lebih mahal."
+       ]
+      ]
+     },
+     {
+      "title": "Apa yang perlu disediakan pengeksport",
+      "style": "steps",
+      "cards": [
+       [
+        "1",
+        "Senaraikan produk yang terlibat",
+        "Semak kod CN untuk mengenal pasti produk dalam skop CBAM dan pelanggan EU yang membelinya."
+       ],
+       [
+        "2",
+        "Bina data pelepasan yang boleh disahkan",
+        "Kumpul data elektrik, bahan api dan bahan mentah pengeluaran melalui pengukuran sebenar, bukan anggaran."
+       ],
+       [
+        "3",
+        "Kira jejak karbon produk dan kongsikan",
+        "Agihkan pelepasan mengikut produk dalam format yang diperlukan pelanggan dan pengesah."
+       ]
+      ]
+     },
+     {
+      "title": "Bagaimana NETIGATE membantu",
+      "style": "grid",
+      "cards": [
+       [
+        "📡",
+        "Pengumpulan data elektrik automatik",
+        "Peranti edge berpaten merekod penggunaan elektrik setiap mesin dan menghantar data dengan stabil walaupun tanpa Wi-Fi."
+       ],
+       [
+        "🧮",
+        "Pengiraan dan penjejakan karbon automatik",
+        "Platform awan dan aplikasi menukar penggunaan elektrik kepada pelepasan, boleh disemak dan dieksport bila-bila masa."
+       ],
+       [
+        "🤝",
+        "Terbukti di lapangan",
+        "Dalam enam bulan, hampir 20 syarikat logam, plastik, perubatan dan rawatan haba menggunakan penyelesaian penjejakan karbon automatik kami."
+       ]
+      ]
+     }
+    ],
+    "closing": [
+     "Kos CBAM anda bergantung pada data anda",
+     "Lebih awal anda mempunyai data pelepasan yang boleh disahkan, lebih cepat anda dapat menjawab pelanggan EU. Halaman ini ialah penerangan umum; untuk butiran pengisytiharan, rujuk panduan rasmi Suruhanjaya Eropah."
+    ]
+   },
+   "id": {
+    "metaTitle": "Apa itu CBAM? Jadwal Mekanisme Penyesuaian Karbon di Perbatasan Uni Eropa dan Panduan Eksportir | NETIGATE",
+    "metaDesc": "Apa itu CBAM? Sejak 2026, CBAM memasuki periode definitif untuk besi dan baja, aluminium, semen, pupuk, listrik, dan hidrogen yang diekspor ke Uni Eropa. Jadwal penting, siapa yang melapor dan membayar, serta data jejak karbon yang perlu disiapkan eksportir.",
+    "eyebrow": "CBAM – Mekanisme Penyesuaian Karbon di Perbatasan",
+    "title": "Apa itu CBAM, dan apa yang perlu disiapkan eksportir ke Uni Eropa sekarang?",
+    "lead": "CBAM Uni Eropa memasuki periode definitif sejak 1 Januari 2026: importir wajib membeli sertifikat CBAM sesuai emisi karbon yang terkandung dalam barang. Eksportir tidak melapor sendiri, tetapi pelanggan di Uni Eropa akan meminta data emisi produk Anda. Semakin lengkap dan dapat diverifikasi datanya, semakin rendah dan terprediksi biaya pelanggan.",
+    "cta": "Konsultasi solusi data emisi",
+    "cta2": "Lihat studi kasus pelacakan karbon",
+    "videosTitle": "",
+    "videos": [],
+    "sections": [
+     {
+      "title": "Poin penting CBAM",
+      "style": "grid",
+      "cards": [
+       [
+        "🏗",
+        "Produk yang terdampak",
+        "Besi dan baja, aluminium, semen, pupuk, listrik, dan hidrogen. Importir dengan impor di bawah 50 ton per tahun dikecualikan."
+       ],
+       [
+        "📅",
+        "Jadwal penting",
+        "Periode definitif mulai 1 Jan 2026; penjualan sertifikat mulai 1 Feb 2027; impor tahun 2026 wajib dilaporkan paling lambat 30 Sep 2027."
+       ],
+       [
+        "🧾",
+        "Siapa melapor dan membayar",
+        "Deklaran CBAM resmi di Uni Eropa melapor dan menyerahkan sertifikat; harganya mengikuti harga karbon EU ETS."
+       ],
+       [
+        "📦",
+        "Peran eksportir",
+        "Anda menyediakan data emisi yang terkandung dalam produk. Tanpa data yang dapat diverifikasi, pelanggan harus memakai nilai default yang biasanya lebih mahal."
+       ]
+      ]
+     },
+     {
+      "title": "Yang perlu disiapkan eksportir",
+      "style": "steps",
+      "cards": [
+       [
+        "1",
+        "Petakan produk yang terdampak",
+        "Cek kode CN untuk mengetahui produk mana yang masuk cakupan CBAM dan dibeli pelanggan Uni Eropa mana."
+       ],
+       [
+        "2",
+        "Bangun data emisi yang dapat diverifikasi",
+        "Kumpulkan data listrik, bahan bakar, dan bahan baku produksi dari pengukuran nyata, bukan perkiraan."
+       ],
+       [
+        "3",
+        "Hitung emisi produk dan bagikan",
+        "Alokasikan emisi per produk dalam format yang dibutuhkan pelanggan dan verifikator."
+       ]
+      ]
+     },
+     {
+      "title": "Bagaimana NETIGATE membantu",
+      "style": "grid",
+      "cards": [
+       [
+        "📡",
+        "Pengumpulan data listrik otomatis",
+        "Perangkat edge berpaten mencatat pemakaian listrik tiap mesin dan mengirim data dengan stabil meski tanpa Wi-Fi."
+       ],
+       [
+        "🧮",
+        "Perhitungan dan pelacakan emisi otomatis",
+        "Platform cloud dan aplikasi mengubah pemakaian listrik menjadi emisi karbon, bisa dicek dan diekspor kapan saja."
+       ],
+       [
+        "🤝",
+        "Sudah terbukti",
+        "Dalam enam bulan, hampir 20 perusahaan logam, plastik, medis, dan perlakuan panas menerapkan solusi pelacakan karbon otomatis kami."
+       ]
+      ]
+     }
+    ],
+    "closing": [
+     "Biaya CBAM ditentukan oleh data Anda",
+     "Semakin cepat Anda memiliki data emisi yang dapat diverifikasi, semakin cepat Anda menjawab pelanggan Uni Eropa. Halaman ini bersifat umum; untuk detail pelaporan, ikuti panduan resmi Komisi Eropa."
+    ]
+   }
+  }
  }
 }

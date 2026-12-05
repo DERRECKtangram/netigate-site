@@ -3,10 +3,13 @@ import { useTranslations, localizePath } from '../i18n/ui';
 import { NAV } from '../i18n/routes.js';
 import SocialIcon from './SocialIcon.astro';
 import social from '../data/social.json';
+import { getPromo } from '../lib/promos';
 
 const { lang } = Astro.props;
 const t = useTranslations(lang);
 const year = new Date().getFullYear();
+// Topic landing pages (SEO): linked from every page so search engines find them.
+const topics = ['energy-monitoring', 'cbam'].map((slug) => ({ href: localizePath('/' + slug, lang), label: getPromo(slug, lang).eyebrow }));
 const copyright = t('footer.copyright').replace('{year}', String(year));
 ---
 <footer class="site-footer">
@@ -25,6 +28,7 @@ const copyright = t('footer.copyright').replace('{year}', String(year));
       {NAV.map((item) => (
         <a href={localizePath('/' + item.slug, lang)}>{t(item.navKey)}</a>
       ))}
+      {topics.map((item) => <a href={item.href}>{item.label}</a>)}
     </nav>
   </div>
   <div class="site-footer__bar">
