@@ -27,3 +27,5 @@ h3.sub{font-size:.92rem;margin:16px 0 8px;color:#41576a}.chip{display:inline-blo
 .tag.orgtag{background:#fff1d6;color:#8a5300}td.net{font-size:.86rem;min-width:130px}td.net div{margin-top:3px}
 .pwcard label.chk{display:flex;align-items:center;gap:8px}.pwcard label.chk input{width:auto;margin:0}
 .pwcard .ghostbtn{background:#fff;color:#0083ab;border:1.5px solid #0083ab;margin-left:8px}
+.rplist{margin:-4px 0 14px}.rprow{display:flex;flex-wrap:wrap;align-items:center;gap:6px;padding:6px 0;border-bottom:1px solid #eef2f5;font-size:.9rem}
+.lnkbtn{background:none!important;border:0!important;color:#0074a0!important;padding:4px 0!important;font:inherit;font-size:.85rem!important;font-weight:600;cursor:pointer;text-decoration:underline;margin:0 0 0 4px!important}
