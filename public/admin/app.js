@@ -25,6 +25,7 @@
   const myVid = (() => { try { return localStorage.getItem('ng_vid'); } catch { return null; } })();
   const nameOf = (vid, label) => label ? `${esc(label)} <span class="note">#${esc(vid.slice(0, 6))}</span>` : `#${esc(vid.slice(0, 6))}`;
   const labels = () => Object.fromEntries((DATA?.notes || []).map((n) => [n.vid, n.label]));
+  const place = (x) => `${COUNTRY[x.country] || esc(x.country || '?')}${x.city ? '・' + esc(x.city) : ''}<div class="note" style="margin:2px 0 0">${esc(x.device)}・${esc(x.browser)}</div>`;
 
   async function saveVisitor(vid, label, excluded) {
     const r = await fetch('/admin/api/visitor', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ vid, label, excluded }) });
@@ -37,6 +38,62 @@
     const list = DATA.sessions.filter((s) => !FILTER || s.vid === FILTER);
     $('sessTitle').textContent = FILTER ? '這位訪客的每一次造訪' : '最近的訪客（每一次造訪）';
     $('sessFilter').innerHTML = FILTER ? `<p class="note" style="margin:0 0 10px">只顯示 ${nameOf(FILTER, L[FILTER])} 的紀錄　<button class="lnk" data-act="clear">顯示全部</button></p>` : '';
+    $('sessions').innerHTML = table(['時間', '訪客', '地區・裝置', '來源', '瀏覽路徑（停留）', '總停留'], list.map((s) => {
+      const steps = (s.trail || '').split('¦').filter(Boolean).map((x) => x.split('|'));
+      const ref = steps[0]?.[2] || '直接進站';
+      return `<tr><td class="n">${fmtTime(s.start)}</td><td><button class="lnk" data-act="filter" data-vid="${esc(s.vid)}">${nameOf(s.vid, L[s.vid])}</button>${s.converted ? ' <span class="tag">已轉換</span>' : ''}</td><td>${place(s)}</td><td>${esc(ref)}</td><td class="trail">${steps.map(([p, ms]) => `<code>${esc(p)}</code> ${fmtDur(+ms)}`).join(' → ')}</td><td class="n">${fmtDur(s.dur)}</td></tr>`;
+    }));
+  }
+
+  function renderPeople() {
+    const d = DATA, L = labels();
+    const ex = d.notes.filter((n) => n.excluded);
+    const meEx = myVid && ex.some((n) => n.vid === myVid);
+    $('me').innerHTML = myVid
+      ? `這台裝置的訪客編號是 <b>#${esc(myVid.slice(0, 6))}</b>${L[myVid] ? `（${esc(L[myVid])}）` : ''}。${meEx ? '已排除，您自己瀏覽官網不會算進統計。' : `<button class="btn2" data-act="exme">這是我，排除我自己的瀏覽</button>`}`
+      : '這台裝置還沒瀏覽過官網，先打開官網任一頁，回來就能把自己排除。';
+    $('people').innerHTML = table(['訪客', '第一次來', '最近一次', '造訪次數', '瀏覽頁數', '總停留', '地區・裝置', '轉換', ''], d.people.map((p) => {
+      const isNew = p.first_ever >= p.first_in_range && p.visits === 1;
+      return `<tr><td><button class="lnk" data-act="filter" data-vid="${esc(p.vid)}">${nameOf(p.vid, p.label)}</button>${p.vid === myVid ? ' <span class="tag gray">我</span>' : ''}${isNew ? ' <span class="tag blue">新訪客</span>' : ''}</td>
+        <td class="n">${fmtTime(p.first_ever)}</td><td class="n">${fmtTime(p.last)}</td><td class="n">${p.visits}</td><td class="n">${p.pv}</td><td class="n">${fmtDur(p.dur)}</td>
+        <td>${place(p)}</td>
+        <td>${p.kinds ? p.kinds.split(',').map((k) => `<span class="tag">${KIND[k] || esc(k)}</span>`).join(' ') : ''}</td>
+        <td class="acts"><button class="lnk" data-act="name" data-vid="${esc(p.vid)}" data-label="${esc(p.label || '')}">命名</button> <button class="lnk" data-act="ex" data-vid="${esc(p.vid)}" data-label="${esc(p.label || '')}">排除</button></td></tr>`;
+    }));
+    $('excluded').innerHTML = ex.length ? `<h3 class="sub">已排除、不列入統計的訪客</h3>` + ex.map((n) => `<span class="chip">${nameOf(n.vid, n.label)} <button class="lnk" data-act="unex" data-vid="${esc(n.vid)}" data-label="${esc(n.label || '')}">恢復</button></span>`).join(' ') : '';
+  }
+
+  document.addEventListener('click', (e) => {
+    const b = e.target.closest('[data-act]'); if (!b) return;
+    const { act, vid, label } = b.dataset;
+    if (act === 'filter') { FILTER = vid; renderSessions(); $('sessTitle').scrollIntoView({ behavior: 'smooth' }); }
+    else if (act === 'clear') { FILTER = null; renderSessions(); }
+    else if (act === 'name') { const v = prompt('幫這位訪客取個名稱（例如：OO公司、老客戶王先生）。留空＝清除名稱', label || ''); if (v !== null) saveVisitor(vid, v, false); }
+    else if (act === 'ex') { if (confirm('排除後，這位訪客的所有瀏覽都不會算進統計（可隨時恢復）。確定？')) saveVisitor(vid, label || '', true); }
+    else if (act === 'unex') saveVisitor(vid, label || '', false);
+    else if (act === 'exme') { const L = labels(); saveVisitor(myVid, L[myVid] || '我自己', true); }
+  });
+
+  async function load(days) {
+    DAYS = days;
+    document.querySelectorAll('#range button').forEach((b) => b.classList.toggle('on', +b.dataset.d === days));
+    const r = await fetch('/admin/api/stats?days=' + days, { cache: 'no-store' });
+    if (r.status === 401) { location.reload(); return; }
+    let d;
+    try { d = await r.json(); } catch { $('kpis').innerHTML = `<div class="kpi"><span>讀取失敗</span><b>${r.status}</b></div>`; return; }
+    if (d.error) { $('kpis').innerHTML = `<div class="kpi"><span>讀取失敗</span><b>${esc(d.error)}</b></div>`; return; }
+    DATA = d; const t = d.totals;
+    $('kpis').innerHTML = [
+      ['訪客數', t.visitors || 0], ['造訪次數', t.sessions || 0], ['瀏覽頁數', t.pv || 0], ['平均每頁停留', fmtDur(t.avgdur)],
+      ['回訪訪客', t.returning || 0], ['轉換次數', t.conversions || 0], ['轉換率', pct(t.convVisitors, t.visitors), 'hl'],
+    ].map(([k, v, c]) => `<div class="kpi ${c || ''}"><span>${k}</span><b>${v}</b></div>`).join('');
+    chart(d.daily, d.dailyCv, days);
+    $('kinds').innerHTML = table(['方式', '次數', '人數'], barRows(d.kinds, (x) => KIND[x.kind] || x.kind, (x) => x.n, (x) => `<td class="n">${x.v}</td>`));
+    $('refs').innerHTML = table(['來源', '造訪次數'], barRows(d.refs, (x) => esc(x.ref), (x) => x.s));
+    $('pages').innerHTML = table(['頁面', '瀏覽', '訪客', '平均停留'], d.pages.map((p) => `<tr><td><a href="${esc(p.path)}" target="_blank" rel="noopener">${esc(p.title || p.path)}</a><div class="note" style="margin:2px 0 0">${esc(p.path)}</div></td><td class="n">${p.pv}</td><td class="n">${p.v}</td><td class="n">${fmtDur(p.avgdur)}</td></tr>`));
+    $('places').innerHTML = table(['國家／城市', '訪客'], barRows(d.places, (x) => `${COUNTRY[x.country] || x.country}${x.city ? '・' + esc(x.city) : ''}`, (x) => x.v));
+    $('devices').innerHTML = table(['裝置', '訪客'], barRows(d.devices, (x) => `${esc(x.device)}・${esc(x.browser)}`, (x) => x.v));
+    $('langs').innerHTML = table(['語言', '瀏覽'], barRows(d.langs, (x) => LANG[x.lang] || esc(x.lang), (x) => x.pv));
     renderPeople(); renderSessions();
     $('convs').innerHTML = table(['時間', '訪客', '方式', '在哪一頁點的', '連到'], d.convs.map((c) => `<tr><td class="n">${fmtTime(c.ts)}</td><td><button class="lnk" data-act="filter" data-vid="${esc(c.vid)}">${nameOf(c.vid, labels()[c.vid])}</button></td><td>${KIND[c.kind] || esc(c.kind)}</td><td>${esc(c.path)}</td><td class="note" style="margin:0">${esc(c.target)}</td></tr>`));
   }
