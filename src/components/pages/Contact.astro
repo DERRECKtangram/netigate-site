@@ -28,6 +28,29 @@ const tel = (p: string) => 'tel:' + (p.trim().startsWith('+') ? '+' + p.replace(
   </div>
 </section>
 
+{hasForm && (
+  <section class="section" id="inquiry">
+    <div class="container inq-wrap">
+      <form class="inq" method="post" action="/api/inquiry">
+        <h2>お問い合わせフォーム</h2>
+        <p class="inq__intro">内容を確認のうえ、2営業日以内に担当者よりメールでご連絡します。電気料金の明細などファイルを添付したい場合は、<a href={`mailto:${email}`}>{email}</a> へお送りください。</p>
+        <p class="inq__msg inq__msg--ok" data-msg="sent" hidden>送信が完了しました。2営業日以内にご連絡いたします。</p>
+        <p class="inq__msg inq__msg--err" data-msg="err" hidden>送信できませんでした。必須項目をご確認のうえ、もう一度お試しいただくか、メールでご連絡ください。</p>
+        <input type="hidden" name="lang" value={lang} />
+        <input type="hidden" name="subject" value="" />
+        <label>会社名 <span>*</span><input name="company" required maxlength="120" autocomplete="organization" /></label>
+        <label>お名前 <span>*</span><input name="name" required maxlength="80" autocomplete="name" /></label>
+        <label>メールアドレス <span>*</span><input type="email" name="email" required maxlength="160" autocomplete="email" /></label>
+        <label>電話番号<input type="tel" name="phone" maxlength="40" autocomplete="tel" /></label>
+        <label>お問い合わせ内容 <span>*</span><textarea name="message" required maxlength="3000" rows="6"></textarea></label>
+        <label class="inq__hp" aria-hidden="true">Website<input name="website" tabindex="-1" autocomplete="off" /></label>
+        <label class="inq__agree"><input type="checkbox" name="agree" value="1" required /> <span><a href="/ja/privacy/" target="_blank">プライバシーポリシー</a>に同意します</span></label>
+        <button class="btn btn--solid" type="submit">送信する</button>
+      </form>
+    </div>
+  </section>
+)}
+
 <section class="section">
   <div class="container grid grid--2 contact">
     <div class="contact__info">
@@ -57,28 +80,6 @@ const tel = (p: string) => 'tel:' + (p.trim().startsWith('+') ? '+' + p.replace(
   </div>
 </section>
 
-{hasForm && (
-  <section class="section section--soft" id="inquiry">
-    <div class="container inq-wrap">
-      <form class="inq" method="post" action="/api/inquiry">
-        <h2>お問い合わせフォーム</h2>
-        <p class="inq__intro">内容を確認のうえ、2営業日以内に担当者よりメールでご連絡します。電気料金の明細などファイルを添付したい場合は、<a href={`mailto:${email}`}>{email}</a> へお送りください。</p>
-        <p class="inq__msg inq__msg--ok" data-msg="sent" hidden>送信が完了しました。2営業日以内にご連絡いたします。</p>
-        <p class="inq__msg inq__msg--err" data-msg="err" hidden>送信できませんでした。必須項目をご確認のうえ、もう一度お試しいただくか、メールでご連絡ください。</p>
-        <input type="hidden" name="lang" value={lang} />
-        <input type="hidden" name="subject" value="" />
-        <label>会社名 <span>*</span><input name="company" required maxlength="120" autocomplete="organization" /></label>
-        <label>お名前 <span>*</span><input name="name" required maxlength="80" autocomplete="name" /></label>
-        <label>メールアドレス <span>*</span><input type="email" name="email" required maxlength="160" autocomplete="email" /></label>
-        <label>電話番号<input type="tel" name="phone" maxlength="40" autocomplete="tel" /></label>
-        <label>お問い合わせ内容 <span>*</span><textarea name="message" required maxlength="3000" rows="6"></textarea></label>
-        <label class="inq__hp" aria-hidden="true">Website<input name="website" tabindex="-1" autocomplete="off" /></label>
-        <label class="inq__agree"><input type="checkbox" name="agree" value="1" required /> <span><a href="/ja/privacy/" target="_blank">プライバシーポリシー</a>に同意します</span></label>
-        <button class="btn btn--solid" type="submit">送信する</button>
-      </form>
-    </div>
-  </section>
-)}
 
 <script>
   // Inquiry form (Japanese contact page): prefill the subject, show the result after the redirect back.
