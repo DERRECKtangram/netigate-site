@@ -4,7 +4,7 @@
   const fmtDur = (ms) => { ms = Math.round((ms || 0) / 1000); if (!ms) return '—'; const m = Math.floor(ms / 60), s = ms % 60; return m ? `${m} 分 ${s} 秒` : `${s} 秒`; };
   const fmtTime = (ts) => new Date(ts).toLocaleString('zh-TW', { timeZone: 'Asia/Taipei', month: '2-digit', day: '2-digit', hour: '2-digit', minute: '2-digit', hour12: false });
   const pct = (a, b) => (b ? (a / b * 100).toFixed(1) + '%' : '0%');
-  const KIND = { whatsapp: 'WhatsApp', line: 'LINE', facebook: 'Facebook', email: 'Email', phone: '電話', contact: '預約諮詢／聯絡我們' };
+  const KIND = { whatsapp: 'WhatsApp', line: 'LINE', zalo: 'Zalo', form: '詢問表單', facebook: 'Facebook', email: 'Email', phone: '電話', contact: '預約諮詢／聯絡我們' };
   const LANG = { 'zh-TW': '繁中', 'zh-CN': '簡中', en: '英文', de: '德文', vi: '越南文', th: '泰文', ms: '馬來文', id: '印尼文', ja: '日文' };
   const COUNTRY = { TW: '台灣', CN: '中國', HK: '香港', MO: '澳門', JP: '日本', KR: '韓國', US: '美國', VN: '越南', TH: '泰國', MY: '馬來西亞', ID: '印尼', SG: '新加坡', PH: '菲律賓', DE: '德國', AT: '奧地利', CH: '瑞士', GB: '英國', FR: '法國', NL: '荷蘭', IT: '義大利', ES: '西班牙', IN: '印度', AU: '澳洲', CA: '加拿大' };
   const table = (head, rows) => rows.length ? `<table><thead><tr>${head.map((h) => `<th>${h}</th>`).join('')}</tr></thead><tbody>${rows.join('')}</tbody></table>` : '<div class="empty">目前還沒有資料</div>';

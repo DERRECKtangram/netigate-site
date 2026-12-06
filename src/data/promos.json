@@ -2423,6 +2423,10 @@
     "closing": [
      "先看懂用電，才知道從哪裡省",
      "我們可以先到廠評估配電與主要耗電設備，說明哪些地方值得監測，以及可以從哪裡開始節電。"
+    ],
+    "offer": [
+     "免費電費單健檢",
+     "拍一張電費單傳給我們，2 個工作天內告訴你有沒有超約、尖峰用電占比多少，以及可以先從哪裡節電。"
     ]
    },
    "zh-CN": {
@@ -2519,6 +2523,10 @@
     "closing": [
      "先看懂用电，才知道从哪里省",
      "我们可以先到厂评估配电与主要耗电设备，说明哪些地方值得监测，以及可以从哪里开始节电。"
+    ],
+    "offer": [
+     "免费电费单体检",
+     "拍一张电费单发给我们，2 个工作日内告诉你是否超需量、高峰用电占比多少，以及可以先从哪里节电。"
     ]
    },
    "en": {
@@ -2615,6 +2623,10 @@
     "closing": [
      "Know your power use before you try to cut it",
      "We can survey your switchboards and main loads, show you what is worth monitoring, and where to start saving."
+    ],
+    "offer": [
+     "Free electricity bill review",
+     "Send us a photo of your electricity bill. Within 2 working days we'll point out demand overruns, your peak-hour share and where to start saving."
     ]
    },
    "vi": {
@@ -2711,6 +2723,10 @@
     "closing": [
      "Hiểu rõ cách dùng điện trước khi cắt giảm",
      "Chúng tôi có thể khảo sát tủ điện và các phụ tải chính, tư vấn điểm nào nên giám sát và nên bắt đầu tiết kiệm từ đâu."
+    ],
+    "offer": [
+     "Kiểm tra hóa đơn tiền điện miễn phí",
+     "Chụp hóa đơn tiền điện và gửi cho chúng tôi. Trong 2 ngày làm việc, chúng tôi sẽ chỉ ra tỷ lệ điện giờ cao điểm, công suất vượt mức và nên bắt đầu tiết kiệm từ đâu."
     ]
    },
    "th": {
@@ -2807,6 +2823,10 @@
     "closing": [
      "เข้าใจการใช้ไฟก่อน แล้วจึงรู้ว่าจะประหยัดตรงไหน",
      "เราสามารถเข้าไปสำรวจตู้ไฟและโหลดหลักของโรงงาน แนะนำจุดที่ควรติดตาม และจุดที่ควรเริ่มประหยัดไฟก่อน"
+    ],
+    "offer": [
+     "ตรวจบิลค่าไฟฟรี",
+     "ถ่ายรูปบิลค่าไฟส่งมาให้เรา ภายใน 2 วันทำการ เราจะบอกสัดส่วนการใช้ไฟช่วง On-Peak ความต้องการไฟฟ้าสูงสุด และจุดที่ควรเริ่มประหยัดก่อน"
     ]
    },
    "ja": {
@@ -2903,6 +2923,10 @@
     "closing": [
      "まずは電気の使い方を見える化",
      "分電盤と主要な負荷設備を現地で確認し、どこを計測すべきか、どこから省エネを始められるかをご提案します。"
+    ],
+    "offer": [
+     "電気料金明細の無料診断",
+     "契約電力と使用量がわかる電気料金の明細をお送りください。2営業日以内に、デマンド超過の有無、ピーク時間帯の使用比率、省エネの着手ポイントをお伝えします。"
     ]
    },
    "de": {
@@ -2999,6 +3023,10 @@
     "closing": [
      "Erst verstehen, dann einsparen",
      "Wir analysieren vor Ort Ihre Verteilungen und Hauptverbraucher und zeigen, was sich zu messen lohnt und wo Sie mit dem Sparen beginnen."
+    ],
+    "offer": [
+     "Kostenloser Stromrechnungs-Check",
+     "Schicken Sie uns ein Foto Ihrer Stromrechnung. Innerhalb von 2 Werktagen zeigen wir Lastspitzen, den Anteil in Hochtarifzeiten und wo Sie mit dem Sparen beginnen."
     ]
    },
    "ms": {
@@ -3095,6 +3123,10 @@
     "closing": [
      "Fahami penggunaan elektrik sebelum menjimatkan",
      "Kami boleh meninjau papan suis dan beban utama kilang anda, dan mencadangkan apa yang wajar dipantau serta di mana untuk mula berjimat."
+    ],
+    "offer": [
+     "Semakan bil elektrik percuma",
+     "Hantar gambar bil elektrik anda kepada kami. Dalam 2 hari bekerja, kami akan tunjukkan caj maximum demand, bahagian penggunaan waktu puncak dan di mana untuk mula berjimat."
     ]
    },
    "id": {
@@ -3191,6 +3223,10 @@
     "closing": [
      "Pahami pemakaian listrik sebelum berhemat",
      "Kami dapat mensurvei panel listrik dan beban utama pabrik Anda, lalu menyarankan apa yang perlu dipantau dan dari mana mulai berhemat."
+    ],
+    "offer": [
+     "Cek tagihan listrik gratis",
+     "Kirim foto tagihan listrik Anda. Dalam 2 hari kerja, kami tunjukkan beban puncak, porsi pemakaian di waktu beban puncak, dan dari mana mulai berhemat."
     ]
    }
   }
@@ -3288,6 +3324,10 @@
     "closing": [
      "CBAM 的成本，取決於你的數據",
      "越早建立可查核的碳排數據，越能在歐盟客戶詢問時快速回應。本頁為一般說明，申報細節請以歐盟執委會公告為準。"
+    ],
+    "offer": [
+     "免費 CBAM 初步判斷",
+     "把產品名稱或 CN 稅則號列傳給我們，2 個工作天內回覆是否在 CBAM 範圍內，以及要準備哪些排放數據。"
     ]
    },
    "zh-CN": {
@@ -3373,6 +3413,10 @@
     "closing": [
      "CBAM 的成本，取决于你的数据",
      "越早建立可核查的碳排放数据，越能在欧盟客户询问时快速响应。本页为一般说明，申报细节请以欧盟委员会公告为准。"
+    ],
+    "offer": [
+     "免费 CBAM 初步判断",
+     "把产品名称或 CN 税则号发给我们，2 个工作日内回复是否属于 CBAM 范围，以及需要准备哪些排放数据。"
     ]
    },
    "en": {
@@ -3458,6 +3502,10 @@
     "closing": [
      "Your CBAM cost depends on your data",
      "The sooner you have verifiable emissions data, the faster you can answer EU customers. This page is a general overview; for filing details, follow the European Commission's official guidance."
+    ],
+    "offer": [
+     "Free CBAM check",
+     "Send us your product name or CN code. Within 2 working days we'll tell you whether it falls under CBAM and what emissions data you need to prepare."
     ]
    },
    "vi": {
@@ -3543,6 +3591,10 @@
     "closing": [
      "Chi phí CBAM phụ thuộc vào dữ liệu của bạn",
      "Có dữ liệu phát thải kiểm chứng được càng sớm, bạn càng phản hồi khách hàng EU nhanh hơn. Trang này chỉ mang tính giới thiệu chung; chi tiết kê khai vui lòng theo hướng dẫn chính thức của Ủy ban châu Âu."
+    ],
+    "offer": [
+     "Kiểm tra CBAM miễn phí",
+     "Gửi tên sản phẩm hoặc mã CN cho chúng tôi. Trong 2 ngày làm việc, chúng tôi sẽ cho bạn biết sản phẩm có thuộc phạm vi CBAM không và cần chuẩn bị dữ liệu phát thải nào."
     ]
    },
    "th": {
@@ -3628,6 +3680,10 @@
     "closing": [
      "ต้นทุน CBAM ขึ้นอยู่กับข้อมูลของคุณ",
      "ยิ่งมีข้อมูลคาร์บอนที่ตรวจสอบได้เร็วเท่าไร ก็ยิ่งตอบลูกค้าใน EU ได้เร็วเท่านั้น หน้านี้เป็นข้อมูลทั่วไป รายละเอียดการยื่นรายงานโปรดยึดตามประกาศของคณะกรรมาธิการยุโรป"
+    ],
+    "offer": [
+     "ตรวจสอบ CBAM เบื้องต้นฟรี",
+     "ส่งชื่อสินค้าหรือรหัส CN มาให้เรา ภายใน 2 วันทำการ เราจะแจ้งว่าสินค้าอยู่ในขอบเขต CBAM หรือไม่ และต้องเตรียมข้อมูลการปล่อยคาร์บอนอะไรบ้าง"
     ]
    },
    "ja": {
@@ -3713,6 +3769,10 @@
     "closing": [
      "CBAM のコストはデータで決まる",
      "検証可能な排出量データを早く整えるほど、EU 顧客からの問い合わせにすぐ対応できます。本ページは一般的な説明です。申告の詳細は欧州委員会の公式情報をご確認ください。"
+    ],
+    "offer": [
+     "CBAM 無料簡易チェック",
+     "製品名または CN コードをお送りください。2営業日以内に、CBAM の対象かどうかと、準備すべき排出量データをご回答します。"
     ]
    },
    "de": {
@@ -3798,6 +3858,10 @@
     "closing": [
      "Ihre CBAM-Kosten hängen von Ihren Daten ab",
      "Je früher überprüfbare Emissionsdaten vorliegen, desto schneller können Sie EU-Kunden antworten. Diese Seite ist eine allgemeine Übersicht; maßgeblich sind die offiziellen Vorgaben der Europäischen Kommission."
+    ],
+    "offer": [
+     "Kostenloser CBAM-Check",
+     "Senden Sie uns Produktname oder KN-Code. Innerhalb von 2 Werktagen sagen wir Ihnen, ob das Produkt unter CBAM fällt und welche Emissionsdaten Sie brauchen."
     ]
    },
    "ms": {
@@ -3883,6 +3947,10 @@
     "closing": [
      "Kos CBAM anda bergantung pada data anda",
      "Lebih awal anda mempunyai data pelepasan yang boleh disahkan, lebih cepat anda dapat menjawab pelanggan EU. Halaman ini ialah penerangan umum; untuk butiran pengisytiharan, rujuk panduan rasmi Suruhanjaya Eropah."
+    ],
+    "offer": [
+     "Semakan CBAM percuma",
+     "Hantar nama produk atau kod CN kepada kami. Dalam 2 hari bekerja, kami akan memaklumkan sama ada produk itu dalam skop CBAM dan data pelepasan yang perlu disediakan."
     ]
    },
    "id": {
@@ -3968,6 +4036,10 @@
     "closing": [
      "Biaya CBAM ditentukan oleh data Anda",
      "Semakin cepat Anda memiliki data emisi yang dapat diverifikasi, semakin cepat Anda menjawab pelanggan Uni Eropa. Halaman ini bersifat umum; untuk detail pelaporan, ikuti panduan resmi Komisi Eropa."
+    ],
+    "offer": [
+     "Cek CBAM gratis",
+     "Kirim nama produk atau kode CN kepada kami. Dalam 2 hari kerja, kami akan memberi tahu apakah produk termasuk cakupan CBAM dan data emisi apa yang perlu disiapkan."
     ]
    }
   }

@@ -11,5 +11,6 @@ export function getPromo(slug: string, lang: string) {
     cta2Href: p.cta2 as string | null, cta2Label: c.cta2 as string | null,
     eyebrow: c.eyebrow, title: c.title, lead: c.lead, cta: c.cta, videosTitle: c.videosTitle,
     sections: c.sections, closing: c.closing, metaTitle: c.metaTitle, metaDesc: c.metaDesc,
+    offer: (c.offer ?? null) as [string, string] | null,
   };
 }

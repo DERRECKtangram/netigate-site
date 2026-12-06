@@ -24,6 +24,7 @@ if (!/^\/admin/.test(location.pathname) && !navigator.webdriver) {
     const h = a.href;
     if (/wa\.me|whatsapp\.com/i.test(h)) return 'whatsapp';
     if (/line\.me|lin\.ee/i.test(h)) return 'line';
+    if (/zalo\.me/i.test(h)) return 'zalo';
     if (/facebook\.com|fb\.me/i.test(h)) return 'facebook';
     if (h.startsWith('mailto:')) return 'email';
     if (h.startsWith('tel:')) return 'phone';
@@ -35,5 +36,10 @@ if (!/^\/admin/.test(location.pathname) && !navigator.webdriver) {
     if (!a) return;
     const kind = kindOf(a);
     if (kind) send({ t: 'cv', kind, target: a.href.slice(0, 300), path: location.pathname }, true);
+  }, { capture: true });
+  // Inquiry form sent (the browser leaves the page right after, so use a beacon).
+  document.addEventListener('submit', (ev) => {
+    const f = ev.target as HTMLFormElement;
+    if (f?.classList?.contains('inq') && f.checkValidity()) send({ t: 'cv', kind: 'form', target: '/api/inquiry', path: location.pathname }, true);
   }, { capture: true });
 }

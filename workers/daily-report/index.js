@@ -9,7 +9,7 @@ const ADMIN = 'https://neti-gate.com/admin/';
 const EX = '(SELECT vid FROM visitor_notes WHERE excluded = 1)';
 const PV = `(SELECT * FROM pageviews WHERE vid NOT IN ${EX})`;
 const CV = `(SELECT * FROM conversions WHERE vid NOT IN ${EX})`;
-const KIND = { whatsapp: 'WhatsApp', line: 'LINE', facebook: 'Facebook', email: 'Email', phone: '電話', contact: '聯絡我們' };
+const KIND = { whatsapp: 'WhatsApp', line: 'LINE', zalo: 'Zalo', facebook: 'Facebook', email: 'Email', phone: '電話', contact: '聯絡我們', form: '詢問表單' };
 const COUNTRY = { TW: '台灣', CN: '中國', HK: '香港', MO: '澳門', JP: '日本', KR: '韓國', US: '美國', VN: '越南', TH: '泰國', MY: '馬來西亞', ID: '印尼', SG: '新加坡', PH: '菲律賓', DE: '德國', AT: '奧地利', CH: '瑞士', GB: '英國', FR: '法國', NL: '荷蘭', IT: '義大利', IN: '印度', AU: '澳洲', CA: '加拿大' };
 const NETS = [
   [/chunghwa|hinet/i, '中華電信', 'isp'], [/taiwan mobile/i, '台灣大哥大', 'isp'], [/far ?eastone/i, '遠傳電信', 'isp'],
@@ -131,6 +131,29 @@ async function run(env, { test = false, to: override } = {}) {
   return { ok: results.every((r) => r.ok), results, label: y.label };
 }
 
+// A message sent through the website's inquiry form (functions/api/inquiry.js): email it right away
+// to the same recipients as the daily report.
+const LANG_NAME = { 'zh-TW': '繁中', 'zh-CN': '簡中', en: '英文', de: '德文', vi: '越南文', th: '泰文', ms: '馬來文', id: '印尼文', ja: '日文' };
+async function sendInquiry(env, q) {
+  const { to } = await settings(env.DB);
+  if (!to.length) return { sent: 0, error: 'no recipients' };
+  const when = new Date((q.ts || Date.now()) + TZ).toISOString().slice(0, 16).replace('T', ' ');
+  const rows = [['公司', q.company], ['姓名', q.name], ['Email', q.email], ['電話', q.phone], ['主旨', q.subject],
+    ['語言', LANG_NAME[q.lang] || q.lang], ['國家', COUNTRY[q.country] || q.country], ['時間', when + '（台灣時間）']].filter((r) => r[1]);
+  const td = 'padding:6px 10px;border-bottom:1px solid #eef2f5;font-size:14px;vertical-align:top';
+  const html = `<div style="font-family:sans-serif;color:#1b2a36"><h2 style="margin:0 0 12px">官網詢問表單</h2>
+<table style="border-collapse:collapse">${rows.map(([k, v]) => `<tr><td style="${td};color:#5d7181;white-space:nowrap">${k}</td><td style="${td}">${k === 'Email' ? `<a href="mailto:${esc(v)}">${esc(v)}</a>` : esc(v)}</td></tr>`).join('')}</table>
+<h3 style="margin:18px 0 6px">內容</h3><div style="white-space:pre-wrap;font-size:14px;line-height:1.7;border-left:3px solid #0083ab;padding-left:12px">${esc(q.message)}</div>
+<p style="color:#5d7181;font-size:12px;margin-top:20px">直接回覆客戶請寄到 ${esc(q.email)}。表單資料也存在網站資料庫（inquiries）。</p></div>`;
+  const text = `官網詢問表單\n${rows.map(([k, v]) => `${k}：${v}`).join('\n')}\n\n內容：\n${q.message}`;
+  const subject = `【官網詢問】${q.company}｜${q.name}（${LANG_NAME[q.lang] || q.lang}）`;
+  let sent = 0;
+  for (const addr of to) {
+    try { await env.EMAIL.send({ from: FROM, to: addr, subject, html, text }); sent++; } catch {}
+  }
+  return { sent };
+}
+
 export default {
   async scheduled(event, env, ctx) {
     ctx.waitUntil(run(env));
@@ -143,6 +166,12 @@ export default {
       try { body = await request.json(); } catch {}
       const to = Array.isArray(body.to) ? body.to.filter((e) => EMAIL_RE.test(e)).slice(0, 5) : undefined;
       return Response.json(await run(env, { test: true, to }));
+    }
+    if (request.method === 'POST' && url.pathname === '/inquiry') {
+      let q = {};
+      try { q = await request.json(); } catch {}
+      if (!q.email || !q.message) return Response.json({ sent: 0, error: 'bad request' }, { status: 400 });
+      return Response.json(await sendInquiry(env, q));
     }
     return new Response('Not found', { status: 404 });
   },

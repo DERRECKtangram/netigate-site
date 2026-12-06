@@ -2,6 +2,7 @@
 import { useTranslations } from '../../i18n/ui';
 import SocialIcon from '../SocialIcon.astro';
 import social from '../../data/social.json';
+import { FORM_LANGS } from '../../lib/chat';
 const { lang } = Astro.props;
 const t = useTranslations(lang);
 const offices = t('contact.offices') ?? [];
@@ -13,6 +14,10 @@ const channels = [
   { key: 'facebook', label: 'Facebook', id: social.facebook.id, url: social.facebook.url, cta: ch.facebook, color: '#1877f2' },
   { key: 'mail', label: 'Email', id: email, url: `mailto:${email}`, cta: ch.email, color: '#0083ab' },
 ];
+// Zalo (Vietnam's main chat app): listed once a number is set in social.json, first on the Vietnamese page.
+const zalo = (social as any).zalo;
+if (zalo?.url) channels.splice(lang === 'vi' ? 0 : 3, 0, { key: 'zalo', label: 'Zalo', id: zalo.id, url: zalo.url, cta: lang === 'vi' ? 'Nhắn qua Zalo' : 'Zalo', color: '#0068ff' });
+const hasForm = FORM_LANGS.includes(lang);
 // (04) 2565-1872 → tel:+886425651872 ; +86-21-… kept as international
 const tel = (p: string) => 'tel:' + (p.trim().startsWith('+') ? '+' + p.replace(/\D/g, '') : '+886' + p.replace(/\D/g, '').replace(/^0/, ''));
 ---
@@ -52,6 +57,41 @@ const tel = (p: string) => 'tel:' + (p.trim().startsWith('+') ? '+' + p.replace(
   </div>
 </section>
 
+{hasForm && (
+  <section class="section section--soft" id="inquiry">
+    <div class="container inq-wrap">
+      <form class="inq" method="post" action="/api/inquiry">
+        <h2>お問い合わせフォーム</h2>
+        <p class="inq__intro">内容を確認のうえ、2営業日以内に担当者よりメールでご連絡します。電気料金の明細などファイルを添付したい場合は、<a href={`mailto:${email}`}>{email}</a> へお送りください。</p>
+        <p class="inq__msg inq__msg--ok" data-msg="sent" hidden>送信が完了しました。2営業日以内にご連絡いたします。</p>
+        <p class="inq__msg inq__msg--err" data-msg="err" hidden>送信できませんでした。必須項目をご確認のうえ、もう一度お試しいただくか、メールでご連絡ください。</p>
+        <input type="hidden" name="lang" value={lang} />
+        <input type="hidden" name="subject" value="" />
+        <label>会社名 <span>*</span><input name="company" required maxlength="120" autocomplete="organization" /></label>
+        <label>お名前 <span>*</span><input name="name" required maxlength="80" autocomplete="name" /></label>
+        <label>メールアドレス <span>*</span><input type="email" name="email" required maxlength="160" autocomplete="email" /></label>
+        <label>電話番号<input type="tel" name="phone" maxlength="40" autocomplete="tel" /></label>
+        <label>お問い合わせ内容 <span>*</span><textarea name="message" required maxlength="3000" rows="6"></textarea></label>
+        <label class="inq__hp" aria-hidden="true">Website<input name="website" tabindex="-1" autocomplete="off" /></label>
+        <label class="inq__agree"><input type="checkbox" name="agree" value="1" required /> <span><a href="/ja/privacy/" target="_blank">プライバシーポリシー</a>に同意します</span></label>
+        <button class="btn btn--solid" type="submit">送信する</button>
+      </form>
+    </div>
+  </section>
+)}
+
+<script>
+  // Inquiry form (Japanese contact page): prefill the subject, show the result after the redirect back.
+  const f = document.querySelector<HTMLFormElement>('form.inq');
+  if (f) {
+    const q = new URLSearchParams(location.search);
+    const subj = q.get('subject');
+    if (subj) { (f.elements.namedItem('subject') as HTMLInputElement).value = subj.slice(0, 200); const m = f.elements.namedItem('message') as HTMLTextAreaElement; if (!m.value) m.value = `【${subj.slice(0, 200)}】\n`; }
+    const st = q.get('sent') ? 'sent' : q.get('err') ? 'err' : '';
+    if (st) { const el = f.querySelector<HTMLElement>(`[data-msg="${st}"]`); if (el) el.hidden = false; f.scrollIntoView({ block: 'start' }); }
+  }
+</script>
+
 <style>
   .office { padding: 0 0 22px; border-bottom: 1px solid var(--line); margin-bottom: 22px; }
   .office h3 { margin: 0 0 8px; color: var(--brand-dark); }
@@ -70,4 +110,19 @@ const tel = (p: string) => 'tel:' + (p.trim().startsWith('+') ? '+' + p.replace(
   @media (max-width: 520px){ .chan__item { grid-template-columns: 44px 1fr; } .chan__cta { grid-column: 2; } }
   .office__tel { color: inherit; border-bottom: 1px dotted currentColor; padding: 4px 0; }
   .office__tel:hover { color: var(--brand); }
+  .inq-wrap { max-width: 720px; }
+  .inq { background:#fff; border:1px solid var(--line); border-radius: var(--radius); padding: 28px; box-shadow: var(--shadow-sm); display:grid; gap: 14px; }
+  .inq h2 { margin: 0; }
+  .inq__intro { margin: 0; color: var(--ink-soft); }
+  .inq label { display:grid; gap: 6px; font-weight: 600; }
+  .inq label span { color: #d33; }
+  .inq input, .inq textarea { font: inherit; padding: 10px 12px; border:1px solid var(--line); border-radius: 8px; font-weight: 400; }
+  .inq input:focus, .inq textarea:focus { outline: 2px solid var(--brand); border-color: var(--brand); }
+  .inq__agree { display:flex !important; align-items:center; gap: 8px; font-weight: 400 !important; }
+  .inq__agree span { color: inherit !important; }
+  .inq__hp { position:absolute; left:-9999px; width:1px; height:1px; overflow:hidden; }
+  .inq__msg { margin: 0; padding: 12px 14px; border-radius: 8px; }
+  .inq__msg--ok { background: #e8f7ee; color: #1b6b3a; }
+  .inq__msg--err { background: #fdecec; color: #a32020; }
+  .inq button { justify-self: start; }
 </style>

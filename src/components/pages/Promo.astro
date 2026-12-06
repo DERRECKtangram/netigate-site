@@ -3,11 +3,15 @@ import { useTranslations, localizePath } from '../../i18n/ui';
 import { getPromo } from '../../lib/promos';
 import { getItem } from '../../lib/catalog';
 import ItemCard from '../ItemCard.astro';
+import SocialIcon from '../SocialIcon.astro';
+import { chatChannels } from '../../lib/chat';
 const { lang, slug } = Astro.props;
 const t = useTranslations(lang);
 const p = getPromo(slug, lang);
 const related = p.related.map((k: string) => getItem(k, lang)).filter(Boolean);
 const contact = localizePath('/contact', lang) + '?subject=' + encodeURIComponent(p.title);
+// Pages with an offer lead with chat buttons in the visitor's usual app instead of the contact page.
+const chans = p.offer ? chatChannels(lang).map((c) => (c.key === 'form' ? { ...c, url: localizePath('/contact', lang) + '?subject=' + encodeURIComponent(p.offer![0]) + '#inquiry' } : c)) : [];
 ---
 <section class="promo-hero">
   <div class="container promo-hero__in">
@@ -15,10 +19,25 @@ const contact = localizePath('/contact', lang) + '?subject=' + encodeURIComponen
       <p class="promo-hero__eyebrow">{p.eyebrow}</p>
       <h1>{p.title}</h1>
       <p class="promo-hero__lead">{p.lead}</p>
-      <div class="promo-hero__cta">
-        <a class="btn btn--solid" href={contact}>{p.cta} <span class="arrow">→</span></a>
-        {p.cta2Href && p.cta2Label && <a class="btn btn--ghost" href={localizePath(p.cta2Href, lang)}>{p.cta2Label}</a>}
-      </div>
+      {p.offer ? (
+        <div class="promo-offer">
+          <p class="promo-offer__title">🎁 {p.offer[0]}</p>
+          <p class="promo-offer__text">{p.offer[1]}</p>
+          <div class="promo-hero__cta">
+            {chans.map((c) => (
+              <a class="btn btn--solid promo-chat" href={c.url} target={c.external ? '_blank' : undefined} rel="noopener" style={`--c:${c.color}`}>
+                {c.key !== 'form' && <SocialIcon name={c.key} size={20} />}{c.cta}
+              </a>
+            ))}
+            {p.cta2Href && p.cta2Label && <a class="btn btn--ghost" href={localizePath(p.cta2Href, lang)}>{p.cta2Label}</a>}
+          </div>
+        </div>
+      ) : (
+        <div class="promo-hero__cta">
+          <a class="btn btn--solid" href={contact}>{p.cta} <span class="arrow">→</span></a>
+          {p.cta2Href && p.cta2Label && <a class="btn btn--ghost" href={localizePath(p.cta2Href, lang)}>{p.cta2Label}</a>}
+        </div>
+      )}
     </div>
     {p.files.length > 0 && (
       <a class="promo-hero__video" href="#videos" aria-label={p.videosTitle}>
@@ -76,7 +95,18 @@ const contact = localizePath('/contact', lang) + '?subject=' + encodeURIComponen
   <div class="container">
     <h2>{p.closing[0]}</h2>
     <p>{p.closing[1]}</p>
-    <a class="btn btn--solid" href={contact}>{p.cta} <span class="arrow">→</span></a>
+    {p.offer ? (
+      <div class="promo-close__chat">
+        <p class="promo-close__offer">🎁 {p.offer[0]}{['zh-TW', 'zh-CN', 'ja'].includes(lang) ? '：' : ': '}{p.offer[1]}</p>
+        {chans.map((c) => (
+          <a class="btn btn--solid promo-chat" href={c.url} target={c.external ? '_blank' : undefined} rel="noopener" style={`--c:${c.color}`}>
+            {c.key !== 'form' && <SocialIcon name={c.key} size={20} />}{c.cta}
+          </a>
+        ))}
+      </div>
+    ) : (
+      <a class="btn btn--solid" href={contact}>{p.cta} <span class="arrow">→</span></a>
+    )}
   </div>
 </section>
 
@@ -102,6 +132,13 @@ const contact = localizePath('/contact', lang) + '?subject=' + encodeURIComponen
   .promo-card__num { display:inline-grid; place-items:center; width: 36px; height: 36px; border-radius: 50%; background: var(--brand); color:#fff; font-weight: 800; margin-bottom: 10px; }
   .promo-card h3 { margin: 0 0 8px; font-size: 1.08rem; }
   .promo-card p { margin: 0; color: var(--ink-soft); }
+  .promo-offer { background: rgba(255,255,255,.08); border: 1px solid rgba(255,255,255,.22); border-radius: 14px; padding: 18px 20px; max-width: 640px; }
+  .promo-offer__title { color:#fff; font-weight: 800; font-size: 1.12rem; margin: 0 0 6px; }
+  .promo-offer__text { color: rgba(255,255,255,.88); margin: 0 0 16px; }
+  .promo-chat { background: var(--c); border-color: var(--c); color:#fff; display:inline-flex; align-items:center; gap: 8px; }
+  .promo-chat:hover { background: var(--c); border-color: var(--c); filter: brightness(1.08); }
+  .promo-close__chat { display:flex; flex-wrap:wrap; gap: 12px; justify-content:center; }
+  .promo-close__offer { flex-basis: 100%; margin: 0 0 6px; font-weight: 600; color: var(--ink); }
   .promo-close { text-align:center; }
   .promo-close .container { max-width: 760px; }
   .promo-close h2 { margin: 0 0 10px; }
