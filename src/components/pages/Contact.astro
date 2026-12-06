@@ -38,11 +38,11 @@ const tel = (p: string) => 'tel:' + (p.trim().startsWith('+') ? '+' + p.replace(
         <p class="inq__msg inq__msg--err" data-msg="err" hidden>送信できませんでした。必須項目をご確認のうえ、もう一度お試しいただくか、メールでご連絡ください。</p>
         <input type="hidden" name="lang" value={lang} />
         <input type="hidden" name="subject" value="" />
-        <label>会社名 <span>*</span><input name="company" required maxlength="120" autocomplete="organization" /></label>
-        <label>お名前 <span>*</span><input name="name" required maxlength="80" autocomplete="name" /></label>
-        <label>メールアドレス <span>*</span><input type="email" name="email" required maxlength="160" autocomplete="email" /></label>
-        <label>電話番号<input type="tel" name="phone" maxlength="40" autocomplete="tel" /></label>
-        <label>お問い合わせ内容 <span>*</span><textarea name="message" required maxlength="3000" rows="6"></textarea></label>
+        <label><span class="inq__l">会社名 <em>*</em></span><input name="company" required maxlength="120" autocomplete="organization" /></label>
+        <label><span class="inq__l">お名前 <em>*</em></span><input name="name" required maxlength="80" autocomplete="name" /></label>
+        <label><span class="inq__l">メールアドレス <em>*</em></span><input type="email" name="email" required maxlength="160" autocomplete="email" /></label>
+        <label><span class="inq__l">電話番号</span><input type="tel" name="phone" maxlength="40" autocomplete="tel" /></label>
+        <label><span class="inq__l">お問い合わせ内容 <em>*</em></span><textarea name="message" required maxlength="3000" rows="6"></textarea></label>
         <label class="inq__hp" aria-hidden="true">Website<input name="website" tabindex="-1" autocomplete="off" /></label>
         <label class="inq__agree"><input type="checkbox" name="agree" value="1" required /> <span><a href="/ja/privacy/" target="_blank">プライバシーポリシー</a>に同意します</span></label>
         <button class="btn btn--solid" type="submit">送信する</button>
@@ -116,11 +116,10 @@ const tel = (p: string) => 'tel:' + (p.trim().startsWith('+') ? '+' + p.replace(
   .inq h2 { margin: 0; }
   .inq__intro { margin: 0; color: var(--ink-soft); }
   .inq label { display:grid; gap: 6px; font-weight: 600; }
-  .inq label span { color: #d33; }
+  .inq__l em { color: #d33; font-style: normal; }
   .inq input, .inq textarea { font: inherit; padding: 10px 12px; border:1px solid var(--line); border-radius: 8px; font-weight: 400; }
   .inq input:focus, .inq textarea:focus { outline: 2px solid var(--brand); border-color: var(--brand); }
   .inq__agree { display:flex !important; align-items:center; gap: 8px; font-weight: 400 !important; }
-  .inq__agree span { color: inherit !important; }
   .inq__hp { position:absolute; left:-9999px; width:1px; height:1px; overflow:hidden; }
   .inq__msg { margin: 0; padding: 12px 14px; border-radius: 8px; }
   .inq__msg--ok { background: #e8f7ee; color: #1b6b3a; }
