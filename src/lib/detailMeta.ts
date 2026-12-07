@@ -29,13 +29,20 @@ export function detailMeta(itemKey: string, lang: string, t: (k: string) => any)
   const inLanguage = LOCALE_HTML_LANG[lang as keyof typeof LOCALE_HTML_LANG] ?? lang;
   let main: any;
   if (it.section === 'hardware' || it.section === 'solutions') {
+    // B2B hardware/solutions have no public price or reviews, so they are described as a product
+    // page (ItemPage) rather than schema.org Product: Google requires offers/review/aggregateRating
+    // on Product and reports it as a critical "product snippet" error otherwise.
     main = {
-      '@type': 'Product', '@id': url + '#product', name: it.title, url, description,
-      ...(it.code ? { sku: it.code, mpn: it.code } : {}),
-      ...(image ? { image: [abs(image)] } : {}),
-      brand: { '@type': 'Brand', name: 'TANGRAM' },
-      manufacturer: { '@id': SITE_URL + '/#org' },
-      ...(cat ? { category: cat.name } : {}),
+      '@type': 'ItemPage', '@id': url + '#page', name: it.title, url, description, inLanguage,
+      ...(image ? { primaryImageOfPage: { '@type': 'ImageObject', url: abs(image) }, image: [abs(image)] } : {}),
+      isPartOf: { '@id': SITE_URL + '/#website' },
+      publisher: { '@id': SITE_URL + '/#org' },
+      about: {
+        '@type': 'Thing', name: it.title, description,
+        ...(it.code ? { identifier: it.code } : {}),
+        ...(image ? { image: abs(image) } : {}),
+      },
+      ...(cat ? { keywords: cat.name } : {}),
     };
   } else {
     main = {
@@ -49,7 +56,7 @@ export function detailMeta(itemKey: string, lang: string, t: (k: string) => any)
   }
   return {
     title, description, image,
-    type: main['@type'] === 'Product' ? 'product' : 'article',
+    type: main['@type'] === 'ItemPage' ? 'website' : 'article',
     jsonLd: [main, breadcrumbs(crumbs)],
   };
 }
