@@ -25,7 +25,7 @@ const chans = p.offer ? chatChannels(lang).map((c) => (c.key === 'form' ? { ...c
           <p class="promo-offer__text">{p.offer[1]}</p>
           <div class="promo-hero__cta">
             {chans.map((c) => (
-              <a class="btn btn--solid promo-chat" href={c.url} target={c.external ? '_blank' : undefined} rel="noopener" style={`--c:${c.color}`}>
+              <a class="btn btn--solid promo-chat" href={c.url} target={c.external ? '_blank' : undefined} rel={c.key === 'form' ? 'nofollow' : 'noopener'} style={`--c:${c.color}`}>
                 {c.key !== 'form' && <SocialIcon name={c.key} size={20} />}{c.cta}
               </a>
             ))}
@@ -34,7 +34,7 @@ const chans = p.offer ? chatChannels(lang).map((c) => (c.key === 'form' ? { ...c
         </div>
       ) : (
         <div class="promo-hero__cta">
-          <a class="btn btn--solid" href={contact}>{p.cta} <span class="arrow">→</span></a>
+          <a class="btn btn--solid" rel="nofollow" href={contact}>{p.cta} <span class="arrow">→</span></a>
           {p.cta2Href && p.cta2Label && <a class="btn btn--ghost" href={localizePath(p.cta2Href, lang)}>{p.cta2Label}</a>}
         </div>
       )}
@@ -99,13 +99,13 @@ const chans = p.offer ? chatChannels(lang).map((c) => (c.key === 'form' ? { ...c
       <div class="promo-close__chat">
         <p class="promo-close__offer">🎁 {p.offer[0]}{['zh-TW', 'zh-CN', 'ja'].includes(lang) ? '：' : ': '}{p.offer[1]}</p>
         {chans.map((c) => (
-          <a class="btn btn--solid promo-chat" href={c.url} target={c.external ? '_blank' : undefined} rel="noopener" style={`--c:${c.color}`}>
+          <a class="btn btn--solid promo-chat" href={c.url} target={c.external ? '_blank' : undefined} rel={c.key === 'form' ? 'nofollow' : 'noopener'} style={`--c:${c.color}`}>
             {c.key !== 'form' && <SocialIcon name={c.key} size={20} />}{c.cta}
           </a>
         ))}
       </div>
     ) : (
-      <a class="btn btn--solid" href={contact}>{p.cta} <span class="arrow">→</span></a>
+      <a class="btn btn--solid" rel="nofollow" href={contact}>{p.cta} <span class="arrow">→</span></a>
     )}
   </div>
 </section>

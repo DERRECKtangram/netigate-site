@@ -50,7 +50,7 @@ const withAlt = (html?: string, label?: string) =>
         )}
         <div class="detail__summary">
           {it.summary && <div class="rich" set:html={withAlt(it.summary)} />}
-          <a class="btn btn--solid" href={localizePath('/contact', lang) + '?subject=' + encodeURIComponent(it.title)}>
+          <a class="btn btn--solid" rel="nofollow" href={localizePath('/contact', lang) + '?subject=' + encodeURIComponent(it.title)}>
             {t('detail.inquire')} <span class="arrow">→</span>
           </a>
         </div>

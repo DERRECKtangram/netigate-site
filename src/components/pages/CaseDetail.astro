@@ -47,7 +47,7 @@ const blocks = [
           <div><dt>{t('cases.industry')}</dt><dd>{c.industry}</dd></div>
         </dl>
         <p class="case-lead">{c.summary}</p>
-        <a class="btn btn--solid" href={localizePath('/contact', lang) + '?subject=' + encodeURIComponent(c.title)}>{t('cases.ctaBtn')} <span class="arrow">→</span></a>
+        <a class="btn btn--solid" rel="nofollow" href={localizePath('/contact', lang) + '?subject=' + encodeURIComponent(c.title)}>{t('cases.ctaBtn')} <span class="arrow">→</span></a>
       </div>
     </div>
 

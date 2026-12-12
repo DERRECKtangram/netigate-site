@@ -11,6 +11,7 @@
 // Missing translations fall back to zh-TW, like the rest of the site.
 // ---------------------------------------------------------------------------
 import catalog from '../data/catalog.json';
+import solutionText from '../data/solution-text.json';
 import imageL10n from '../data/image-l10n.json';
 import tabNames from '../data/tab-names.json';
 import textL10n from '../data/text-l10n.json';
@@ -42,7 +43,21 @@ function overlay(lang: string, key: string) {
   return (I18N[lang] ?? {})[key] ?? {};
 }
 
+/** Text versions of pages whose explanation is only in images (src/data/solution-text.json). */
+const SOL = solutionText as unknown as Record<string, Record<string, { teaser?: string; summary?: string }>>;
+function withText(it: Item, key: string, lang: string): Item {
+  const x = SOL[key]?.[lang] ?? (lang === 'zh-TW' ? undefined : SOL[key]?.en);
+  if (!x) return it;
+  const ownLang = Boolean(SOL[key]?.[lang]);
+  return { ...it, summary: x.summary ?? it.summary, teaser: x.teaser ?? it.teaser, ...(ownLang ? { bodyLang: lang } : {}) };
+}
+
 export function getItem(key: string, lang: string): Item | undefined {
+  const r = getItemRaw(key, lang);
+  return r ? withText(r, key, lang) : r;
+}
+
+function getItemRaw(key: string, lang: string): Item | undefined {
   const base = (catalog as any).items[key] as Item | undefined;
   if (!base) return undefined;
   const o = overlay(lang, key);
