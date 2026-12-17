@@ -1,12 +1,13 @@
 ---
 import { getSectionItems } from '../../lib/catalog';
 import ItemCard from '../ItemCard.astro';
-import { useTranslations } from '../../i18n/ui';
+import { useTranslations, localizePath } from '../../i18n/ui';
 const { lang } = Astro.props;
 const t = useTranslations(lang);
 const subpages = getSectionItems('about', lang).filter((it) => it.slug !== 'about-tangram');
 const values = t('about.values') ?? [];
 const milestones = t('about.milestones') ?? [];
+const media = t('about.media') as { title: string; items: { outlet: string; title: string; date: string; href: string }[] } | undefined;
 ---
 <section class="page-hero">
   <div class="container">
@@ -54,8 +55,28 @@ const milestones = t('about.milestones') ?? [];
   </div>
 </section>
 
-{subpages.length > 0 && (
+{media && media.items && media.items.length > 0 && (
   <section class="section section--soft">
+    <div class="container">
+      <h2 class="section-title">{media.title}</h2>
+      <div class="grid grid--3" style="margin-top:28px">
+        {media.items.map((m) => (
+          <a class="card media-card" href={localizePath(m.href, lang)}>
+            <p class="media-card__outlet">{m.outlet}</p>
+            <h3>{m.title}</h3>
+            <div class="media-card__foot">
+              <span class="media-card__date">{m.date}</span>
+              <span class="media-card__more">{t('buttons.readMore')} →</span>
+            </div>
+          </a>
+        ))}
+      </div>
+    </div>
+  </section>
+)}
+
+{subpages.length > 0 && (
+  <section class="section">
     <div class="container">
       <h2 class="section-title">{t('detail.subpages')}</h2>
       <div class="grid grid--3" style="margin-top:28px">
@@ -80,4 +101,11 @@ const milestones = t('about.milestones') ?? [];
   @media (max-width: 760px){
     .timeline__item { grid-template-columns: 1fr; gap: 6px; }
   }
+  .media-card { display:flex; flex-direction:column; text-decoration:none; color:inherit; }
+  .media-card:hover { border-color: var(--brand); }
+  .media-card__outlet { color: var(--brand); font-weight: 700; font-size: .85rem; margin: 0 0 8px; }
+  .media-card h3 { margin: 0 0 14px; font-size: 1.05rem; line-height: 1.5; flex: 1; }
+  .media-card__foot { display:flex; justify-content: space-between; align-items:center; gap: 12px; }
+  .media-card__date { color: var(--ink-soft); font-size: .88rem; }
+  .media-card__more { color: var(--brand); font-weight: 600; font-size: .9rem; white-space: nowrap; }
 </style>

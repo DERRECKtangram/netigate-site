@@ -267,7 +267,18 @@
         "title": "Pameran TIMTOS",
         "desc": "Memamerkan produk baru bersama 13 perusahaan dalam 18 jenis aplikasi komponen — tonggak pertama NETIGATE."
       }
-    ]
+    ],
+    "media": {
+      "title": "Liputan Media",
+      "items": [
+        {
+          "outlet": "ITRI — “40 Perusahaan Tolok Ukur”",
+          "title": "NETIGATE ditampilkan dalam kasus tolok ukur ITRI",
+          "date": "2026.10",
+          "href": "/news/itri-benchmark-2026"
+        }
+      ]
+    }
   },
   "contact": {
     "title": "Hubungi Kami",

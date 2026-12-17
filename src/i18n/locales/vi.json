@@ -267,7 +267,18 @@
         "title": "Triển lãm TIMTOS",
         "desc": "Trình diễn sản phẩm mới cùng 13 công ty, nhúng trong 18 loại ứng dụng linh kiện — cột mốc đầu tiên của NETIGATE."
       }
-    ]
+    ],
+    "media": {
+      "title": "Truyền thông",
+      "items": [
+        {
+          "outlet": "ITRI — “40 Doanh nghiệp điển hình”",
+          "title": "NETIGATE được chọn vào tuyển tập doanh nghiệp điển hình của ITRI",
+          "date": "2026.10",
+          "href": "/news/itri-benchmark-2026"
+        }
+      ]
+    }
   },
   "contact": {
     "title": "Liên hệ",

@@ -225,5 +225,9 @@
  "about/patent": {
   "title": "Patente",
   "teaser": "Patente rund um die TANGRAM-IoT-Technologie."
+ },
+ "news/itri-benchmark-2026": {
+  "title": "NETIGATE in ITRIs \"40 Benchmark-Unternehmen\" ausgewählt | AIoT für intelligente Energieeinsparung",
+  "teaser": "NETIGATE wurde in ITRIs \"40 Benchmark-Unternehmen\" vorgestellt und nutzt nicht-invasives AIoT und generative KI, um jede kWh zu erfassen — rund 10% Einsparung bei HOLD WELL, über 40% weniger Stillstand bei Kompressoren."
  }
 }

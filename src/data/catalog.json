@@ -136,6 +136,7 @@
   },
   "news": {
    "items": [
+    "news/itri-benchmark-2026",
     "news/38",
     "news/tangram-saas",
     "news/news",
@@ -1450,6 +1451,22 @@
      "html": "<div class=\"row\"><div class=\"col\"><figure><img loading=\"lazy\" alt=\"\" src=\"/legacy/about-html/13/9F1EF90E5A794DF2A0DF899F9F77FB71.jpeg\"></figure></div><div class=\"row\"><h2>2020經濟部能量登錄</h2><div class=\"col\"><h4>AU3 自動化生產製造</h4><p>302.自動監控系統建立（含工程網路）<br>305.生產技術資料庫之建立</p></div><div class=\"col\"><h4>AU4 自動化系統整合規劃</h4><p>405.物聯網系統應用在自動化系統整合規劃</p></div></div></div><div class=\"row\"><div class=\"col\"><figure><img loading=\"lazy\" alt=\"\" src=\"/legacy/about-html/13/75858DF42545409AA5CC9C264928A807.jpeg\"></figure></div><div class=\"col\"><figure><img loading=\"lazy\" alt=\"\" src=\"/legacy/about-html/13/1E81473149C5490A980DA62D17BC29B3.jpeg\"></figure></div></div>"
     }
    }
+  },
+  "news/itri-benchmark-2026": {
+   "section": "news",
+   "slug": "itri-benchmark-2026",
+   "title": "網聯科技入選工研院《40 間企業標竿案例專刊》｜AIoT 助攻傳產智慧節能",
+   "date": "2026-10-19",
+   "thumb": null,
+   "teaser": "網聯科技獲選工研院《40 間企業標竿案例專刊》，以非侵入式 AIoT 與生成式 AI 助傳產精算每度電：豪力輝節電約 10%、空壓機停機率降逾 40%。",
+   "html": "<p>網聯科技（TANGRAM）獲選工研院《40 間企業標竿案例專刊》，以「數位轉型：把小企業的流程變成可管理能力」為題，介紹網聯如何運用工業物聯網（AIoT）與生成式 AI，協助傳統產業把老舊設備變聰明、精算每一度電。</p><p>網聯由一群中臺灣精密機械二代創立，起初希望把老師傅「聽聲音、摸震動、憑經驗」的領域知識轉成科學數據。走進製造現場後發現，多數中小企業沒有資訊部門，有再多數據也難以解讀，因此將戰略聚焦在傳產老闆最在意的「電費與能耗管理」——讓管理者不必看懂複雜頻譜，也能一眼掌握設備效率與保養時機。</p><p>關鍵是「低門檻、無感導入」：採非侵入式磁扣設計的 AIoT 智慧模組，無須變動既有機械結構、不中斷產線，數分鐘即可在電控箱完成安裝，即時將用電數據上傳雲端。軟體端結合機器學習與生成式 AI 的雙軌模型——機器學習自動學習設備用電波形、偏離習慣即時告警；生成式 AI 化身節能助理，人員直接提問「最近哪台設備比較耗能？」就能自動生成智慧用電報告與建議，並算出每度電的碳足跡。這套能量也來自與逢甲大學的產學共研，以及經濟部中小及新創企業署「新創賦能中小企業升級轉型計畫」與「次世代產業新創淬鍊計畫」雙計畫的支持。</p><p>專刊也點出三個跨領域落地實證：</p><ul><li><strong>精密機械｜豪力輝工業：</strong>在生產現場佈署節點監控，AI 精準揪出電容器夜間空轉耗電，實證降低約 <strong>10%</strong> 用電成本。</li><li><strong>醫療｜雙和醫院：</strong>經工研院引薦跨入醫療場域，監測電腦斷層（CT）、磁振造影（MRI）等高耗能設備，把複雜電力數據即時轉為單次檢測的碳足跡報告，作為精準減碳依據。</li><li><strong>工廠公用設備｜空壓機系統：</strong>以溫度、震動、能耗、流量健康評估搭配 PLC 智慧並機調度，讓售後維修時間減少逾 <strong>50%</strong>、無預警停機率下降逾 <strong>40%</strong>、設備壽命平均延長逾 <strong>15%</strong>。</li></ul><p>網聯科技營運長黃士航表示，單純收集資料無法為客戶創造價值；把數據轉成決策依據、從老闆最在意的電費與能耗著手，轉型才有意義。在臺灣穩紮穩打後，網聯也準備將這套方案輸出東南亞市場，帶領臺灣精密製造業在淨零戰局中，證明綠色轉型的永續競爭力。</p><p style=\"color:#6c757d;font-size:.9rem\">資料來源：工研院《40 間企業標竿案例專刊》。</p>",
+   "files": [],
+   "l10n": {
+    "en": {
+     "html": "<p>NETIGATE (TANGRAM) has been selected for ITRI's \"40 Enterprise Benchmark Cases\", featured under the theme \"Digital transformation: turning a small company's processes into manageable capability.\" The profile shows how NETIGATE uses industrial IoT (AIoT) and generative AI to make ageing equipment smart and help manufacturers account for every kilowatt-hour.</p><p>Founded by a group of second-generation precision-machinery makers in central Taiwan, NETIGATE set out to turn veteran technicians' know-how — listening, feeling vibration, judging by experience — into scientific data. On the shop floor they found most SMEs have no IT department and cannot interpret data, so they focused on what owners care about most: electricity cost and energy management, letting managers grasp equipment efficiency and maintenance timing at a glance.</p><p>The key is low-barrier, non-intrusive adoption: a magnetic-clip AIoT module installs in the control cabinet in minutes without changing machinery or stopping the line, streaming power data to the cloud in real time. On the software side, machine learning and generative AI work together — ML learns each machine's power signature and alerts instantly on deviation, while a generative-AI energy assistant answers questions like \"which machine used the most power lately?\" and auto-generates smart-usage reports and the carbon footprint per kilowatt-hour. This capability also draws on joint research with Feng Chia University and two SMEA start-up programmes.</p><p>The publication highlights three cross-sector deployments:</p><ul><li><strong>Precision machinery — HOLD WELL:</strong> node monitoring on the shop floor; AI pinpointed capacitors idling and wasting power at night, cutting energy cost by about <strong>10%</strong>.</li><li><strong>Healthcare — Shuang Ho Hospital:</strong> introduced via ITRI into healthcare, monitoring high-consumption CT and MRI equipment and turning complex power data into a carbon-footprint report per scan.</li><li><strong>Factory utilities — air compressors:</strong> health assessment of temperature, vibration, energy and flow plus PLC-based smart load sharing cut after-sales maintenance time by over <strong>50%</strong>, unplanned downtime by over <strong>40%</strong>, and extended equipment life by over <strong>15%</strong> on average.</li></ul><p>COO Derreck Huang notes that simply collecting data creates no value; transformation becomes meaningful only when data turns into decisions, starting from the electricity and energy costs owners care about most. After a solid foundation in Taiwan, NETIGATE is preparing to export the solution to Southeast Asia.</p><p style=\"color:#6c757d;font-size:.9rem\">Source: ITRI, \"40 Enterprise Benchmark Cases\".</p>"
+    }
+   },
+   "key": "news/itri-benchmark-2026"
   }
  }
 }

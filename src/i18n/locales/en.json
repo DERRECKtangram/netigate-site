@@ -267,7 +267,18 @@
         "title": "TIMTOS Exhibition",
         "desc": "Showcased new products with 13 companies, embedded in 18 types of component applications — NETIGATE's first milestone."
       }
-    ]
+    ],
+    "media": {
+      "title": "Media Coverage",
+      "items": [
+        {
+          "outlet": "ITRI — “40 Enterprise Benchmark Cases”",
+          "title": "NETIGATE featured in ITRI’s enterprise benchmark cases",
+          "date": "2026.10",
+          "href": "/news/itri-benchmark-2026"
+        }
+      ]
+    }
   },
   "contact": {
     "title": "Contact Us",

@@ -267,7 +267,18 @@
         "title": "Messe TIMTOS",
         "desc": "Neue Produkte mit 13 Unternehmen in 18 Komponentenanwendungen – der erste Meilenstein von NETIGATE."
       }
-    ]
+    ],
+    "media": {
+      "title": "Medienberichte",
+      "items": [
+        {
+          "outlet": "ITRI — „40 Benchmark-Unternehmen“",
+          "title": "NETIGATE in ITRIs Benchmark-Unternehmensfällen vorgestellt",
+          "date": "2026.10",
+          "href": "/news/itri-benchmark-2026"
+        }
+      ]
+    }
   },
   "contact": {
     "title": "Kontakt",

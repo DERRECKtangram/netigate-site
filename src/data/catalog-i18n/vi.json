@@ -224,5 +224,9 @@
  "about/patent": {
   "title": "Bằng sáng chế",
   "teaser": "Các bằng sáng chế liên quan đến công nghệ IoT TANGRAM."
+ },
+ "news/itri-benchmark-2026": {
+  "title": "NETIGATE được chọn vào \"40 Doanh nghiệp điển hình\" của ITRI | AIoT thúc đẩy tiết kiệm năng lượng thông minh",
+  "teaser": "NETIGATE được giới thiệu trong tuyển tập \"40 Doanh nghiệp điển hình\" của ITRI, dùng AIoT không xâm lấn và AI tạo sinh để tính từng kWh — HOLD WELL tiết kiệm ~10%, máy nén khí giảm hơn 40% thời gian dừng."
  }
 }

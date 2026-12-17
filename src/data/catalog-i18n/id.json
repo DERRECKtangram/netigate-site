@@ -225,5 +225,9 @@
  "about/patent": {
   "title": "Paten",
   "teaser": "Paten terkait teknologi IoT TANGRAM."
+ },
+ "news/itri-benchmark-2026": {
+  "title": "NETIGATE Terpilih dalam \"40 Perusahaan Tolok Ukur\" ITRI | AIoT Mendorong Penghematan Energi Cerdas",
+  "teaser": "NETIGATE ditampilkan dalam \"40 Perusahaan Tolok Ukur\" ITRI, memakai AIoT non-invasif dan AI generatif untuk menghitung setiap kWh — HOLD WELL hemat ~10%, kompresor pangkas waktu henti lebih dari 40%."
  }
 }

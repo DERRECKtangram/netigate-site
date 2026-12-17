@@ -267,7 +267,18 @@
         "title": "Pameran TIMTOS",
         "desc": "Mempamerkan produk baharu bersama 13 syarikat dalam 18 jenis aplikasi komponen — pencapaian pertama NETIGATE."
       }
-    ]
+    ],
+    "media": {
+      "title": "Liputan Media",
+      "items": [
+        {
+          "outlet": "ITRI — “40 Syarikat Penanda Aras”",
+          "title": "NETIGATE dipaparkan dalam kes penanda aras ITRI",
+          "date": "2026.10",
+          "href": "/news/itri-benchmark-2026"
+        }
+      ]
+    }
   },
   "contact": {
     "title": "Hubungi Kami",

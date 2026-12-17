@@ -224,5 +224,9 @@
  "about/patent": {
   "title": "特許",
   "teaser": "TANGRAM IoT 技術に関する特許。"
+ },
+ "news/itri-benchmark-2026": {
+  "title": "網聯科技が工研院「40 社ベンチマーク事例集」に選出｜AIoT で伝統産業の省エネを支援",
+  "teaser": "網聯科技が工研院（ITRI）の「40 社ベンチマーク事例集」に選出。非侵襲 AIoT と生成 AI で 1 kWh 単位を可視化——HOLD WELL で約 10% 削減、エアコンプレッサーは停止時間を 40% 超削減。"
  }
 }
