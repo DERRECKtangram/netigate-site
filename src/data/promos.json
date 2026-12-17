@@ -905,8 +905,8 @@
     ],
     "i18n": {
       "zh-TW": {
-        "metaTitle": "AI 數位勞動力導入服務｜AI 員工・AI 客服・行銷自動化一條龍｜網聯科技",
-        "metaDesc": "網聯科技協助企業導入 AI 數位勞動力：以溝通雲整合 AI 客服、派工、行銷自動化與數據洞察，從診斷、PoC、建置到上線一條龍，讓 24 小時上班的 AI 員工（數位員工）接手重複工作，人專注決策。",
+        "metaTitle": "AI 數位勞動力導入與陪跑服務｜AI 員工・AI 客服・行銷自動化一條龍｜網聯科技",
+        "metaDesc": "網聯科技協助企業導入 AI 數位勞動力並提供長期陪跑：以溝通雲整合 AI 客服、派工、行銷自動化與數據洞察，從診斷、PoC、建置、上線到顧問陪跑一條龍，讓 24 小時上班的 AI 員工接手重複工作，人專注決策。",
         "eyebrow": "最新服務 ・ AI 數位勞動力",
         "title": "AI 數位勞動力：幫企業「僱用」一批 24 小時上班的 AI 員工",
         "lead": "我們不只賣軟體授權。網聯以「溝通雲」AI 商業溝通中樞，進駐你現有的 LINE 與工作流程，從診斷、提案、建置到上線一條龍——AI 接手重複的溝通與協調，人專注把關品質與決策。",
@@ -1025,6 +1025,43 @@
             ]
           },
           {
+            "title": "AI 陪跑服務：不是交付完就走，而是一起把 AI 用起來",
+            "intro": "企業導入 AI 最大的坑，往往不是建置，而是「買了不會用」。我們以長期夥伴的角色陪你走——定期顧問、共同 KPI、持續迭代，把 AI 真正變成公司的生產力。",
+            "style": "grid",
+            "cards": [
+              [
+                "🤝",
+                "專屬 AI 顧問",
+                "指派熟悉你產業的顧問，定期駐點或線上，與你的團隊併肩作戰。"
+              ],
+              [
+                "🎯",
+                "共同 KPI 當責",
+                "一起訂出可量測的目標——回應時間、轉換率、節能率——對結果負責。"
+              ],
+              [
+                "📆",
+                "季度營運回顧",
+                "每季檢視數據與成效，滾動調整策略與 AI 員工的工作內容。"
+              ],
+              [
+                "🎓",
+                "團隊培訓賦能",
+                "手把手帶你的同仁會用、敢用，把 know-how 留在公司。"
+              ],
+              [
+                "⚡",
+                "以「天」為單位迭代",
+                "上線後持續補功能，不必再等下一期專案。"
+              ],
+              [
+                "🏛",
+                "補助與資源協力",
+                "協助 AI／數位轉型補助申請與查核文件，降低投入門檻。"
+              ]
+            ]
+          },
+          {
             "title": "安心與合作模式",
             "style": "grid",
             "cards": [
@@ -1080,12 +1117,34 @@
           {
             "q": "把公司資料交給 AI，資安如何保障？",
             "a": "採五級角色權限與對話可見性隔離、API 限流與異常偵測、稽核日誌全程留軌、資料庫時間點還原（PITR）；客戶的產業資料與知識庫歸客戶，提供移轉文件、不綁架式鎖定，並可協助政府 AI／數位轉型補助計畫申請。"
+          },
+          {
+            "q": "我們擔心「導入 AI 後不會用」，你們會長期輔導嗎？",
+            "a": "會。這正是網聯「AI 陪跑服務」的核心：上線後我們指派專屬顧問，以季度回顧、共同 KPI 與團隊培訓的方式陪你把 AI 用起來，需求也能以「天」為單位持續迭代，而不是交付完就結案。"
           }
+        ],
+        "stats": [
+          [
+            "24/7",
+            "全年無休的 AI 員工"
+          ],
+          [
+            "9 位",
+            "開箱即到職的數位員工"
+          ],
+          [
+            "3–4 個月",
+            "分階段上線交付"
+          ],
+          [
+            "12 個月",
+            "上線後保固與陪跑"
+          ]
         ]
       },
       "zh-CN": {
-        "metaTitle": "AI 数字劳动力导入服务｜AI 员工・AI 客服・营销自动化一条龙｜网联科技",
-        "metaDesc": "网联科技协助企业导入 AI 数字劳动力：以沟通云整合 AI 客服、派工、营销自动化与数据洞察，从诊断、PoC、建置到上线一条龙，让 24 小时上班的 AI 员工（数字员工）接手重复工作，人专注决策。",
+        "metaTitle": "AI 数字劳动力导入与陪跑服务｜AI 员工・AI 客服・营销自动化一条龙｜网联科技",
+        "metaDesc": "网联科技协助企业导入 AI 数字劳动力并提供长期陪跑：以沟通云整合 AI 客服、派工、营销自动化与数据洞察，从诊断、PoC、建置、上线到顾问陪跑一条龙，让 24 小时上班的 AI 员工接手重复工作，人专注决策。",
         "eyebrow": "最新服务 ・ AI 数字劳动力",
         "title": "AI 数字劳动力：帮企业“雇用”一批 24 小时上班的 AI 员工",
         "lead": "我们不只卖软件授权。网联以“沟通云”AI 商业沟通中枢，进驻你现有的 LINE 与工作流程，从诊断、提案、建置到上线一条龙——AI 接手重复的沟通与协调，人专注把关质量与决策。",
@@ -1204,6 +1263,43 @@
             ]
           },
           {
+            "title": "AI 陪跑服务：不是交付完就走，而是一起把 AI 用起来",
+            "intro": "企业导入 AI 最大的坑，往往不是建置，而是「买了不会用」。我们以长期伙伴的角色陪你走——定期顾问、共同 KPI、持续迭代，把 AI 真正变成公司的生产力。",
+            "style": "grid",
+            "cards": [
+              [
+                "🤝",
+                "专属 AI 顾问",
+                "指派熟悉你行业的顾问，定期驻点或线上，与你的团队并肩作战。"
+              ],
+              [
+                "🎯",
+                "共同 KPI 担责",
+                "一起订出可量测的目标——响应时间、转化率、节能率——对结果负责。"
+              ],
+              [
+                "📆",
+                "季度运营回顾",
+                "每季度检视数据与成效，滚动调整策略与 AI 员工的工作内容。"
+              ],
+              [
+                "🎓",
+                "团队培训赋能",
+                "手把手带你的同仁会用、敢用，把 know-how 留在公司。"
+              ],
+              [
+                "⚡",
+                "以「天」为单位迭代",
+                "上线后持续补功能，不必再等下一期项目。"
+              ],
+              [
+                "🏛",
+                "补助与资源协力",
+                "协助 AI／数字转型补助申请与查核文件，降低投入门槛。"
+              ]
+            ]
+          },
+          {
             "title": "安心与合作模式",
             "style": "grid",
             "cards": [
@@ -1259,12 +1355,34 @@
           {
             "q": "把公司数据交给 AI，数据安全如何保障？",
             "a": "采五级角色权限与对话可见性隔离、API 限流与异常侦测、审计日志全程留痕、数据库时间点还原（PITR）；客户的行业数据与知识库归客户，提供迁移文档、不绑架式锁定，并可协助政府 AI／数字转型补助计划申请。"
+          },
+          {
+            "q": "我们担心「导入 AI 后不会用」，你们会长期辅导吗？",
+            "a": "会。这正是网联「AI 陪跑服务」的核心：上线后我们指派专属顾问，以季度回顾、共同 KPI 与团队培训的方式陪你把 AI 用起来，需求也能以「天」为单位持续迭代，而不是交付完就结案。"
           }
+        ],
+        "stats": [
+          [
+            "24/7",
+            "全年无休的 AI 员工"
+          ],
+          [
+            "9 位",
+            "开箱即到岗的数字员工"
+          ],
+          [
+            "3–4 个月",
+            "分阶段上线交付"
+          ],
+          [
+            "12 个月",
+            "上线后质保与陪跑"
+          ]
         ]
       },
       "en": {
-        "metaTitle": "AI Digital Workforce for Enterprises｜AI Employees, AI Customer Service & Marketing Automation｜NETIGATE",
-        "metaDesc": "NETIGATE helps enterprises adopt an AI digital workforce: the Communication Cloud unifies AI customer service, dispatch, marketing automation and data insights, delivered end to end from diagnosis and PoC to go-live, so 24/7 AI employees take over repetitive work.",
+        "metaTitle": "AI Digital Workforce — Deployment & Ongoing Partnership | AI Agents, AI Customer Service, Marketing Automation | NETIGATE",
+        "metaDesc": "NETIGATE helps enterprises adopt an AI digital workforce and stays on as a long-term partner: our Communication Cloud unifies AI customer service, dispatch, marketing automation and data insight — from diagnosis and PoC to build, launch and advisory accompaniment — so 24/7 AI employees take over repetitive work and people focus on decisions.",
         "eyebrow": "New service · AI digital workforce",
         "title": "AI Digital Workforce: Hire a Team of AI Staff Who Work 24/7",
         "lead": "We don't just sell software licences. With our Communication Cloud, an AI-native communication hub, NETIGATE moves into your existing LINE accounts and workflows and takes you from diagnosis and proposal to build and go-live — AI handles repetitive communication and coordination, while people focus on quality and decisions.",
@@ -1383,6 +1501,43 @@
             ]
           },
           {
+            "title": "AI Accompaniment: we don't ship and leave — we make AI actually stick",
+            "intro": "The biggest pitfall in enterprise AI isn’t the build — it’s \"bought it, never used it.\" We walk alongside you as a long-term partner: a dedicated advisor, shared KPIs and continuous iteration that turn AI into real productivity.",
+            "style": "grid",
+            "cards": [
+              [
+                "🤝",
+                "Dedicated AI advisor",
+                "An advisor who knows your industry, on-site or online on a regular cadence, working shoulder to shoulder with your team."
+              ],
+              [
+                "🎯",
+                "Shared KPIs, shared ownership",
+                "We set measurable targets together — response time, conversion, energy savings — and own the results."
+              ],
+              [
+                "📆",
+                "Quarterly business reviews",
+                "Every quarter we review the data and outcomes and adjust the strategy and what your AI employees do."
+              ],
+              [
+                "🎓",
+                "Team enablement",
+                "We coach your people hands-on until they can and will use it, keeping the know-how in house."
+              ],
+              [
+                "⚡",
+                "Iterate in days, not quarters",
+                "After launch we keep adding capabilities — no waiting for the next project cycle."
+              ],
+              [
+                "🏛",
+                "Grants & resources",
+                "We help with AI / digital-transformation grant applications and audit paperwork to lower the barrier to entry."
+              ]
+            ]
+          },
+          {
             "title": "Safeguards and engagement model",
             "style": "grid",
             "cards": [
@@ -1438,12 +1593,34 @@
           {
             "q": "How is data security handled when we give data to the AI?",
             "a": "Five-tier role permissions with conversation-visibility isolation, API rate limiting and anomaly detection, full audit logging, and point-in-time database recovery (PITR). Your industry data and knowledge base stay yours, with handover documentation and no vendor lock-in; we can also help prepare government AI / digital-transformation grant applications."
+          },
+          {
+            "q": "We're worried about adopting AI and then not using it — do you provide long-term guidance?",
+            "a": "Yes. That's the heart of NETIGATE's AI Accompaniment service: after launch we assign a dedicated advisor and, through quarterly reviews, shared KPIs and team training, help you actually put AI to work — with needs iterated in days, not closed out the moment delivery ends."
           }
+        ],
+        "stats": [
+          [
+            "24/7",
+            "AI employees that never clock off"
+          ],
+          [
+            "9",
+            "AI roles ready on day one"
+          ],
+          [
+            "3–4 mo",
+            "phased go-live"
+          ],
+          [
+            "12 mo",
+            "post-launch warranty & support"
+          ]
         ]
       },
       "vi": {
-        "metaTitle": "Lực lượng lao động số AI cho doanh nghiệp｜Nhân viên AI, CSKH AI & tự động hóa marketing｜NETIGATE",
-        "metaDesc": "NETIGATE giúp doanh nghiệp triển khai lực lượng lao động số AI: Communication Cloud hợp nhất CSKH AI, điều phối, tự động hóa marketing và phân tích dữ liệu, trọn gói từ chẩn đoán, PoC, xây dựng đến vận hành, để nhân viên AI làm việc 24/7 thay cho công việc lặp lại.",
+        "metaTitle": "Lực lượng lao động số AI — Triển khai & Đồng hành dài hạn | Nhân viên AI, CSKH AI, Tự động hóa tiếp thị | NETIGATE",
+        "metaDesc": "NETIGATE giúp doanh nghiệp ứng dụng lực lượng lao động số AI và đồng hành lâu dài: Communication Cloud hợp nhất CSKH AI, điều phối, tự động hóa tiếp thị và phân tích dữ liệu — từ chẩn đoán, PoC đến xây dựng, vận hành và tư vấn đồng hành, để nhân viên AI làm việc 24/7 thay con người xử lý việc lặp lại.",
         "eyebrow": "Dịch vụ mới · Lực lượng lao động số AI",
         "title": "Lực lượng lao động số AI: “tuyển” đội ngũ nhân viên AI làm việc 24/7",
         "lead": "Chúng tôi không chỉ bán bản quyền phần mềm. Với Communication Cloud — trung tâm giao tiếp AI, NETIGATE tích hợp vào LINE và quy trình hiện có của bạn, trọn gói từ chẩn đoán, đề xuất, xây dựng đến vận hành — AI lo phần giao tiếp và điều phối lặp lại, con người tập trung vào chất lượng và quyết định.",
@@ -1562,6 +1739,43 @@
             ]
           },
           {
+            "title": "Dịch vụ đồng hành AI: không bàn giao rồi rời đi, mà cùng bạn dùng AI hiệu quả",
+            "intro": "Cạm bẫy lớn nhất khi doanh nghiệp ứng dụng AI không phải khâu xây dựng, mà là \"mua rồi không dùng\". Chúng tôi đồng hành như một đối tác dài hạn: cố vấn riêng, KPI chung và liên tục cải tiến để biến AI thành năng suất thực sự.",
+            "style": "grid",
+            "cards": [
+              [
+                "🤝",
+                "Cố vấn AI riêng",
+                "Cố vấn hiểu ngành của bạn, tại chỗ hoặc trực tuyến định kỳ, sát cánh cùng đội ngũ."
+              ],
+              [
+                "🎯",
+                "KPI chung, trách nhiệm chung",
+                "Cùng đặt mục tiêu đo lường được — thời gian phản hồi, chuyển đổi, tiết kiệm năng lượng — và chịu trách nhiệm về kết quả."
+              ],
+              [
+                "📆",
+                "Đánh giá vận hành hằng quý",
+                "Mỗi quý rà soát dữ liệu và hiệu quả, điều chỉnh chiến lược và công việc của nhân viên AI."
+              ],
+              [
+                "🎓",
+                "Đào tạo đội ngũ",
+                "Cầm tay chỉ việc đến khi nhân viên của bạn biết dùng và dám dùng, giữ know-how trong công ty."
+              ],
+              [
+                "⚡",
+                "Cải tiến theo ngày",
+                "Sau vận hành vẫn liên tục bổ sung tính năng — không phải chờ dự án kỳ sau."
+              ],
+              [
+                "🏛",
+                "Hỗ trợ trợ cấp & nguồn lực",
+                "Hỗ trợ hồ sơ xin trợ cấp chuyển đổi số/AI và tài liệu kiểm tra, giảm rào cản đầu tư."
+              ]
+            ]
+          },
+          {
             "title": "An tâm và mô hình hợp tác",
             "style": "grid",
             "cards": [
@@ -1617,12 +1831,34 @@
           {
             "q": "Bảo mật dữ liệu được đảm bảo thế nào khi giao cho AI?",
             "a": "Phân quyền năm cấp với cách ly khả kiến hội thoại, giới hạn tốc độ API và phát hiện bất thường, nhật ký kiểm toán đầy đủ, khôi phục cơ sở dữ liệu theo thời điểm (PITR). Dữ liệu ngành và cơ sở tri thức thuộc về bạn, có tài liệu bàn giao và không khóa nhà cung cấp; chúng tôi cũng hỗ trợ hồ sơ xin trợ cấp AI/chuyển đổi số của chính phủ."
+          },
+          {
+            "q": "Chúng tôi lo ứng dụng AI xong rồi không dùng — bạn có hướng dẫn dài hạn không?",
+            "a": "Có. Đó chính là cốt lõi của dịch vụ Đồng hành AI của NETIGATE: sau khi vận hành, chúng tôi chỉ định cố vấn riêng và qua đánh giá hằng quý, KPI chung và đào tạo đội ngũ, giúp bạn thực sự đưa AI vào việc — nhu cầu được cải tiến theo ngày, chứ không khép lại ngay khi bàn giao."
           }
+        ],
+        "stats": [
+          [
+            "24/7",
+            "Nhân viên AI không nghỉ"
+          ],
+          [
+            "9",
+            "vai trò AI sẵn sàng ngay"
+          ],
+          [
+            "3–4 tháng",
+            "triển khai theo giai đoạn"
+          ],
+          [
+            "12 tháng",
+            "bảo hành & hỗ trợ sau vận hành"
+          ]
         ]
       },
       "th": {
-        "metaTitle": "แรงงานดิจิทัล AI สำหรับองค์กร｜พนักงาน AI, บริการลูกค้า AI และการตลาดอัตโนมัติ｜NETIGATE",
-        "metaDesc": "NETIGATE ช่วยองค์กรนำแรงงานดิจิทัล AI มาใช้: Communication Cloud รวมบริการลูกค้า AI, การจ่ายงาน, การตลาดอัตโนมัติและการวิเคราะห์ข้อมูล แบบครบวงจรตั้งแต่วินิจฉัย PoC สร้างระบบจนขึ้นใช้งาน ให้พนักงาน AI ทำงาน 24 ชม. แทนงานซ้ำๆ",
+        "metaTitle": "แรงงานดิจิทัล AI — วางระบบและดูแลระยะยาว | พนักงาน AI, บริการลูกค้า AI, การตลาดอัตโนมัติ | NETIGATE",
+        "metaDesc": "NETIGATE ช่วยองค์กรนำแรงงานดิจิทัล AI มาใช้และดูแลต่อเนื่องระยะยาว: Communication Cloud รวมบริการลูกค้า AI การจ่ายงาน การตลาดอัตโนมัติ และการวิเคราะห์ข้อมูล ตั้งแต่วิเคราะห์ PoC ไปจนถึงการสร้าง เปิดใช้งาน และการให้คำปรึกษาแบบดูแลใกล้ชิด ให้พนักงาน AI ทำงาน 24 ชม. แทนงานซ้ำๆ",
         "eyebrow": "บริการใหม่ · แรงงานดิจิทัล AI",
         "title": "แรงงานดิจิทัล AI: “จ้าง” ทีมพนักงาน AI ที่ทำงาน 24 ชั่วโมง",
         "lead": "เราไม่ได้ขายแค่ไลเซนส์ซอฟต์แวร์ ด้วย Communication Cloud ศูนย์กลางการสื่อสารแบบ AI NETIGATE เข้าไปทำงานใน LINE และขั้นตอนงานเดิมของคุณ ครบตั้งแต่วินิจฉัย เสนอแผน สร้างระบบ จนถึงใช้งานจริง AI รับงานสื่อสารและประสานงานซ้ำ ๆ ส่วนคนโฟกัสที่คุณภาพและการตัดสินใจ",
@@ -1741,6 +1977,43 @@
             ]
           },
           {
+            "title": "บริการดูแลใกล้ชิด AI: เราไม่ส่งมอบแล้วจากไป แต่อยู่จนคุณใช้ AI ได้จริง",
+            "intro": "กับดักที่ใหญ่ที่สุดของการนำ AI มาใช้ในองค์กร มักไม่ใช่การสร้างระบบ แต่คือ \"ซื้อมาแล้วไม่ได้ใช้\" เราอยู่เคียงข้างคุณในฐานะพันธมิตรระยะยาว: ที่ปรึกษาเฉพาะทาง KPI ร่วมกัน และการพัฒนาต่อเนื่อง เพื่อเปลี่ยน AI ให้เป็นผลิตภาพจริง",
+            "style": "grid",
+            "cards": [
+              [
+                "🤝",
+                "ที่ปรึกษา AI เฉพาะทาง",
+                "ที่ปรึกษาที่เข้าใจอุตสาหกรรมของคุณ เข้าพบหรือออนไลน์ตามรอบ ทำงานเคียงข้างทีมของคุณ"
+              ],
+              [
+                "🎯",
+                "KPI ร่วม รับผิดชอบร่วม",
+                "ตั้งเป้าหมายที่วัดได้ร่วมกัน — เวลาตอบกลับ อัตราแปลง การประหยัดพลังงาน — และรับผิดชอบผลลัพธ์"
+              ],
+              [
+                "📆",
+                "ทบทวนการดำเนินงานรายไตรมาส",
+                "ทุกไตรมาสทบทวนข้อมูลและผลลัพธ์ ปรับกลยุทธ์และงานของพนักงาน AI"
+              ],
+              [
+                "🎓",
+                "เสริมศักยภาพทีม",
+                "สอนทีมของคุณแบบจับมือทำจนใช้เป็นและกล้าใช้ เก็บ know-how ไว้ในองค์กร"
+              ],
+              [
+                "⚡",
+                "พัฒนาเป็นรายวัน",
+                "หลังเปิดใช้ยังเพิ่มฟีเจอร์ต่อเนื่อง ไม่ต้องรอโครงการรอบถัดไป"
+              ],
+              [
+                "🏛",
+                "สนับสนุนทุนและทรัพยากร",
+                "ช่วยเตรียมเอกสารขอทุนเปลี่ยนผ่านดิจิทัล/AI และเอกสารตรวจสอบ ลดอุปสรรคการลงทุน"
+              ]
+            ]
+          },
+          {
             "title": "ความมั่นใจและรูปแบบความร่วมมือ",
             "style": "grid",
             "cards": [
@@ -1796,12 +2069,34 @@
           {
             "q": "ความปลอดภัยของข้อมูลเมื่อมอบให้ AI เป็นอย่างไร?",
             "a": "มีสิทธิ์ตามบทบาท 5 ระดับพร้อมแยกการมองเห็นบทสนทนา จำกัดอัตรา API และตรวจจับความผิดปกติ บันทึกการตรวจสอบครบถ้วน และกู้คืนฐานข้อมูลตามเวลา (PITR) ข้อมูลอุตสาหกรรมและฐานความรู้เป็นของคุณ มีเอกสารส่งมอบและไม่ล็อกผู้ให้บริการ อีกทั้งช่วยเตรียมคำขอทุนสนับสนุน AI/ดิจิทัลของภาครัฐได้"
+          },
+          {
+            "q": "เรากังวลว่านำ AI มาใช้แล้วจะไม่ได้ใช้จริง มีการดูแลระยะยาวไหม?",
+            "a": "มี นี่คือหัวใจของบริการดูแลใกล้ชิด AI ของ NETIGATE: หลังเปิดใช้งานเราจัดที่ปรึกษาเฉพาะทาง และผ่านการทบทวนรายไตรมาส KPI ร่วม และการอบรมทีม ช่วยให้คุณใช้ AI ได้จริง พร้อมพัฒนาเป็นรายวัน ไม่ใช่จบงานทันทีที่ส่งมอบ"
           }
+        ],
+        "stats": [
+          [
+            "24/7",
+            "พนักงาน AI ที่ไม่มีวันหยุด"
+          ],
+          [
+            "9",
+            "บทบาท AI พร้อมใช้ทันที"
+          ],
+          [
+            "3–4 เดือน",
+            "เปิดใช้งานเป็นระยะ"
+          ],
+          [
+            "12 เดือน",
+            "รับประกันและดูแลหลังเปิดใช้"
+          ]
         ]
       },
       "ja": {
-        "metaTitle": "AI デジタル労働力の導入サービス｜AI 社員・AI カスタマーサービス・マーケ自動化｜網聯科技",
-        "metaDesc": "網聯科技は企業の AI デジタル労働力導入を支援します。「コミュニケーションクラウド」で AI カスタマーサービス、ディスパッチ、マーケティング自動化、データ分析を統合し、診断・PoC・構築・本番まで一気通貫。24 時間働く AI 社員が反復業務を代行します。",
+        "metaTitle": "AI デジタル労働力の導入・伴走支援｜AI 社員・AI カスタマーサポート・マーケ自動化をワンストップ｜NETIGATE",
+        "metaDesc": "NETIGATE は企業の AI デジタル労働力導入を支援し、長期的に伴走します。コミュニケーションクラウドで AI カスタマーサポート・配車・マーケ自動化・データ分析を統合し、診断・PoC から構築・稼働・コンサル伴走までワンストップ。24 時間働く AI 社員が反復業務を担い、人は意思決定に集中できます。",
         "eyebrow": "新サービス・AI デジタル労働力",
         "title": "AI デジタル労働力：24 時間働く AI 社員を「雇用」する",
         "lead": "ソフトウェアのライセンス販売だけではありません。網聯は AI ネイティブの「コミュニケーションクラウド」で既存の LINE と業務フローに入り込み、診断・提案・構築・本稼働までワンストップで支援。繰り返しのやり取りや調整は AI が担い、人は品質と判断に集中できます。",
@@ -1920,6 +2215,43 @@
             ]
           },
           {
+            "title": "AI 伴走支援：納品して終わりではなく、AI を使いこなすまで一緒に",
+            "intro": "企業の AI 導入で最大の落とし穴は構築ではなく「買ったのに使われない」ことです。私たちは長期パートナーとして伴走します——専任アドバイザー、共通 KPI、継続的な改善で、AI を本当の生産性に変えます。",
+            "style": "grid",
+            "cards": [
+              [
+                "🤝",
+                "専任 AI アドバイザー",
+                "業界に精通したアドバイザーが、定期的に対面またはオンラインでチームに並走します。"
+              ],
+              [
+                "🎯",
+                "共通 KPI で当事者意識",
+                "応答時間・成約率・省エネ率など測定可能な目標を共に設定し、結果に責任を持ちます。"
+              ],
+              [
+                "📆",
+                "四半期ごとの運用レビュー",
+                "四半期ごとにデータと成果を見直し、戦略と AI 社員の業務を調整します。"
+              ],
+              [
+                "🎓",
+                "チームの育成",
+                "現場の社員が使える・使いたくなるまで伴走し、ノウハウを社内に残します。"
+              ],
+              [
+                "⚡",
+                "「日」単位で改善",
+                "稼働後も機能を追加し続け、次期プロジェクトを待つ必要はありません。"
+              ],
+              [
+                "🏛",
+                "補助金・リソース支援",
+                "AI／DX 補助金の申請書や検査書類の作成を支援し、導入のハードルを下げます。"
+              ]
+            ]
+          },
+          {
             "title": "安心の仕組みと契約モデル",
             "style": "grid",
             "cards": [
@@ -1975,12 +2307,34 @@
           {
             "q": "会社のデータを AI に渡す際、セキュリティは？",
             "a": "5 段階のロール権限と会話可視性の分離、API レート制限と異常検知、全操作の監査ログ、データベースのポイントインタイム復元（PITR）を備えます。御社の業界データとナレッジベースは御社に帰属し、移管ドキュメントを提供、ロックインしません。政府の AI／DX 補助金申請の支援も可能です。"
+          },
+          {
+            "q": "AI を導入しても使いこなせないのが心配です。長期的な支援はありますか？",
+            "a": "はい。それこそ NETIGATE の「AI 伴走支援」の核心です。稼働後は専任アドバイザーを配置し、四半期レビュー・共通 KPI・チーム研修を通じて AI を実際に使いこなせるよう伴走します。要望も「日」単位で改善し、納品して終わりにはしません。"
           }
+        ],
+        "stats": [
+          [
+            "24/7",
+            "休まない AI 社員"
+          ],
+          [
+            "9",
+            "初日から使える AI 職種"
+          ],
+          [
+            "3〜4か月",
+            "段階的に稼働"
+          ],
+          [
+            "12か月",
+            "稼働後の保証と伴走"
+          ]
         ]
       },
       "de": {
-        "metaTitle": "KI-Digital-Workforce für Unternehmen｜KI-Mitarbeiter, KI-Kundenservice & Marketing-Automatisierung｜NETIGATE",
-        "metaDesc": "NETIGATE unterstützt Unternehmen bei der Einführung einer KI-Digital-Workforce: Die Communication Cloud vereint KI-Kundenservice, Disposition, Marketing-Automatisierung und Datenanalyse – end-to-end von Diagnose und PoC bis Go-live, damit KI-Mitarbeiter rund um die Uhr Routinearbeit übernehmen.",
+        "metaTitle": "KI-Belegschaft — Einführung & langfristige Begleitung | KI-Mitarbeiter, KI-Kundenservice, Marketing-Automatisierung | NETIGATE",
+        "metaDesc": "NETIGATE unterstützt Unternehmen bei der Einführung einer digitalen KI-Belegschaft und begleitet langfristig: Die Communication Cloud vereint KI-Kundenservice, Disposition, Marketing-Automatisierung und Datenanalyse – von Diagnose und PoC über Aufbau und Go-live bis zur beratenden Begleitung. So übernehmen rund um die Uhr arbeitende KI-Mitarbeiter wiederkehrende Aufgaben.",
         "eyebrow": "Neuer Service · KI-Digital-Workforce",
         "title": "KI-Digital-Workforce: Stellen Sie ein KI-Team ein, das rund um die Uhr arbeitet",
         "lead": "Wir verkaufen nicht nur Softwarelizenzen. Mit unserer Communication Cloud, einem KI-nativen Kommunikationszentrum, zieht NETIGATE in Ihre bestehenden LINE-Konten und Abläufe ein – von Diagnose und Angebot bis zu Aufbau und Go-live. Die KI übernimmt wiederkehrende Kommunikation und Koordination, Menschen konzentrieren sich auf Qualität und Entscheidungen.",
@@ -2099,6 +2453,43 @@
             ]
           },
           {
+            "title": "KI-Begleitung: Wir liefern nicht und verschwinden – wir sorgen dafür, dass KI wirklich ankommt",
+            "intro": "Die größte Falle bei der KI-Einführung ist nicht der Aufbau, sondern „gekauft, aber nie genutzt\". Wir begleiten Sie als langfristiger Partner: ein fester Berater, gemeinsame KPIs und laufende Weiterentwicklung machen KI zu echter Produktivität.",
+            "style": "grid",
+            "cards": [
+              [
+                "🤝",
+                "Fester KI-Berater",
+                "Ein Berater, der Ihre Branche kennt – regelmäßig vor Ort oder online, Seite an Seite mit Ihrem Team."
+              ],
+              [
+                "🎯",
+                "Gemeinsame KPIs",
+                "Wir setzen messbare Ziele gemeinsam – Reaktionszeit, Conversion, Energieeinsparung – und stehen für die Ergebnisse ein."
+              ],
+              [
+                "📆",
+                "Quartals-Reviews",
+                "Jedes Quartal prüfen wir Daten und Ergebnisse und passen Strategie und Aufgaben der KI-Mitarbeiter an."
+              ],
+              [
+                "🎓",
+                "Team-Befähigung",
+                "Wir schulen Ihre Leute praxisnah, bis sie es können und wollen – das Know-how bleibt im Haus."
+              ],
+              [
+                "⚡",
+                "Iteration in Tagen",
+                "Nach dem Go-live kommen laufend Funktionen dazu – kein Warten auf den nächsten Projektzyklus."
+              ],
+              [
+                "🏛",
+                "Förderung & Ressourcen",
+                "Wir helfen bei Anträgen für KI-/Digitalisierungsförderung und Prüfunterlagen und senken die Einstiegshürde."
+              ]
+            ]
+          },
+          {
             "title": "Sicherheit und Zusammenarbeit",
             "style": "grid",
             "cards": [
@@ -2154,12 +2545,34 @@
           {
             "q": "Wie wird die Datensicherheit gewährleistet, wenn wir Daten an die KI geben?",
             "a": "Fünfstufige Rollenrechte mit Isolierung der Gesprächssichtbarkeit, API-Rate-Limiting und Anomalieerkennung, vollständiges Audit-Logging und Point-in-Time-Datenbankwiederherstellung (PITR). Ihre Branchendaten und Wissensdatenbank bleiben Ihr Eigentum, mit Übergabedokumentation und ohne Vendor-Lock-in; wir unterstützen auch Anträge für staatliche KI-/Digitalisierungsförderung."
+          },
+          {
+            "q": "Wir befürchten, KI einzuführen und dann nicht zu nutzen – bieten Sie langfristige Begleitung?",
+            "a": "Ja. Genau das ist der Kern der KI-Begleitung von NETIGATE: Nach dem Go-live stellen wir einen festen Berater und helfen Ihnen über Quartals-Reviews, gemeinsame KPIs und Team-Schulungen, KI wirklich einzusetzen – Anforderungen werden in Tagen umgesetzt, nicht mit der Lieferung abgeschlossen."
           }
+        ],
+        "stats": [
+          [
+            "24/7",
+            "KI-Mitarbeiter ohne Feierabend"
+          ],
+          [
+            "9",
+            "KI-Rollen ab Tag eins"
+          ],
+          [
+            "3–4 Mon.",
+            "stufenweiser Go-live"
+          ],
+          [
+            "12 Mon.",
+            "Gewährleistung & Begleitung"
+          ]
         ]
       },
       "ms": {
-        "metaTitle": "Tenaga Kerja Digital AI untuk Perniagaan｜Pekerja AI, Khidmat Pelanggan AI & Automasi Pemasaran｜NETIGATE",
-        "metaDesc": "NETIGATE membantu perniagaan menggunakan tenaga kerja digital AI: Communication Cloud menyatukan khidmat pelanggan AI, penghantaran tugas, automasi pemasaran dan cerapan data — hujung ke hujung dari diagnosis, PoC, pembinaan hingga pelancaran, supaya pekerja AI 24/7 mengambil alih kerja berulang.",
+        "metaTitle": "Tenaga Kerja Digital AI — Pelaksanaan & Pendampingan Jangka Panjang | Pekerja AI, Khidmat Pelanggan AI, Automasi Pemasaran | NETIGATE",
+        "metaDesc": "NETIGATE membantu perusahaan menerapkan tenaga kerja digital AI dan mendampingi jangka panjang: Communication Cloud menyatukan khidmat pelanggan AI, penghantaran tugas, automasi pemasaran dan analitik data — daripada diagnosis, PoC hingga pembinaan, pelancaran dan pendampingan perunding, supaya pekerja AI 24/7 mengambil alih kerja berulang.",
         "eyebrow": "Perkhidmatan baharu · Tenaga kerja digital AI",
         "title": "Tenaga Kerja Digital AI: Ambil Pasukan Pekerja AI yang Bekerja 24/7",
         "lead": "Kami bukan sekadar menjual lesen perisian. Dengan Communication Cloud, hab komunikasi asli AI, NETIGATE masuk ke akaun LINE dan aliran kerja sedia ada anda serta membawa anda dari diagnosis dan cadangan hingga pembinaan dan operasi — AI mengendalikan komunikasi dan penyelarasan berulang, manusia fokus pada kualiti dan keputusan.",
@@ -2278,6 +2691,43 @@
             ]
           },
           {
+            "title": "Khidmat Pendampingan AI: kami bukan serah lalu pergi, tetapi bersama anda sehingga AI benar-benar digunakan",
+            "intro": "Perangkap terbesar penerapan AI bukan pada pembinaan, tetapi \"dibeli tetapi tidak digunakan\". Kami mendampingi anda sebagai rakan jangka panjang: perunding khusus, KPI bersama dan penambahbaikan berterusan yang menjadikan AI produktiviti sebenar.",
+            "style": "grid",
+            "cards": [
+              [
+                "🤝",
+                "Perunding AI khusus",
+                "Perunding yang memahami industri anda, hadir di lokasi atau dalam talian secara berkala, bekerja bahu-membahu dengan pasukan anda."
+              ],
+              [
+                "🎯",
+                "KPI bersama, tanggungjawab bersama",
+                "Kami tetapkan sasaran boleh ukur bersama — masa tindak balas, penukaran, penjimatan tenaga — dan bertanggungjawab atas hasilnya."
+              ],
+              [
+                "📆",
+                "Semakan operasi suku tahunan",
+                "Setiap suku tahun kami menyemak data dan hasil, serta melaraskan strategi dan tugas pekerja AI."
+              ],
+              [
+                "🎓",
+                "Pemerkasaan pasukan",
+                "Kami membimbing pasukan anda secara praktikal sehingga mereka boleh dan yakin menggunakannya, mengekalkan know-how dalam syarikat."
+              ],
+              [
+                "⚡",
+                "Lelaran dalam hari",
+                "Selepas pelancaran kami terus menambah keupayaan — tanpa menunggu kitaran projek seterusnya."
+              ],
+              [
+                "🏛",
+                "Bantuan geran & sumber",
+                "Kami membantu permohonan geran transformasi AI/digital dan dokumen audit, merendahkan halangan pelaburan."
+              ]
+            ]
+          },
+          {
             "title": "Perlindungan dan model kerjasama",
             "style": "grid",
             "cards": [
@@ -2333,12 +2783,34 @@
           {
             "q": "Bagaimana keselamatan data dijamin apabila diberi kepada AI?",
             "a": "Kebenaran peranan lima peringkat dengan pengasingan keterlihatan perbualan, had kadar API dan pengesanan anomali, pengelogan audit penuh, dan pemulihan pangkalan data titik masa (PITR). Data industri dan pangkalan pengetahuan anda kekal milik anda, dengan dokumentasi serahan dan tiada kunci vendor; kami juga boleh membantu permohonan geran AI/transformasi digital kerajaan."
+          },
+          {
+            "q": "Kami bimbang menerapkan AI tetapi kemudian tidak menggunakannya — adakah anda memberi bimbingan jangka panjang?",
+            "a": "Ya. Itulah inti Khidmat Pendampingan AI NETIGATE: selepas pelancaran kami menugaskan perunding khusus dan, melalui semakan suku tahunan, KPI bersama dan latihan pasukan, membantu anda benar-benar menggunakan AI — keperluan dilelar dalam hari, bukan ditutup sebaik sahaja penyerahan selesai."
           }
+        ],
+        "stats": [
+          [
+            "24/7",
+            "Pekerja AI yang tidak pernah rehat"
+          ],
+          [
+            "9",
+            "peranan AI sedia pada hari pertama"
+          ],
+          [
+            "3–4 bln",
+            "pelancaran berperingkat"
+          ],
+          [
+            "12 bln",
+            "jaminan & sokongan selepas pelancaran"
+          ]
         ]
       },
       "id": {
-        "metaTitle": "Tenaga Kerja Digital AI untuk Bisnis｜Karyawan AI, Layanan Pelanggan AI & Otomasi Pemasaran｜NETIGATE",
-        "metaDesc": "NETIGATE membantu perusahaan mengadopsi tenaga kerja digital AI: Communication Cloud menyatukan layanan pelanggan AI, penugasan, otomasi pemasaran, dan wawasan data — menyeluruh dari diagnosis, PoC, pembangunan hingga peluncuran, agar karyawan AI 24/7 mengambil alih pekerjaan berulang.",
+        "metaTitle": "Tenaga Kerja Digital AI — Implementasi & Pendampingan Jangka Panjang | Karyawan AI, Layanan Pelanggan AI, Otomasi Pemasaran | NETIGATE",
+        "metaDesc": "NETIGATE membantu perusahaan mengadopsi tenaga kerja digital AI dan mendampingi jangka panjang: Communication Cloud menyatukan layanan pelanggan AI, penugasan, otomasi pemasaran, dan analitik data — dari diagnosis, PoC hingga pembangunan, peluncuran, dan pendampingan konsultan, sehingga karyawan AI 24/7 mengambil alih pekerjaan berulang.",
         "eyebrow": "Layanan baru · Tenaga kerja digital AI",
         "title": "Tenaga Kerja Digital AI: Rekrut Tim Karyawan AI yang Bekerja 24/7",
         "lead": "Kami tidak sekadar menjual lisensi perangkat lunak. Dengan Communication Cloud, pusat komunikasi berbasis AI, NETIGATE masuk ke akun LINE dan alur kerja Anda yang sudah ada, dari diagnosis dan proposal hingga pembangunan dan go-live — AI menangani komunikasi dan koordinasi berulang, manusia fokus pada kualitas dan keputusan.",
@@ -2457,6 +2929,43 @@
             ]
           },
           {
+            "title": "Layanan Pendampingan AI: kami tidak menyerahkan lalu pergi, tetapi bersama Anda sampai AI benar-benar terpakai",
+            "intro": "Jebakan terbesar adopsi AI biasanya bukan pada pembangunan, melainkan \"sudah beli tetapi tidak dipakai\". Kami mendampingi Anda sebagai mitra jangka panjang: konsultan khusus, KPI bersama, dan iterasi berkelanjutan yang mengubah AI menjadi produktivitas nyata.",
+            "style": "grid",
+            "cards": [
+              [
+                "🤝",
+                "Konsultan AI khusus",
+                "Konsultan yang memahami industri Anda, hadir di lokasi atau daring secara berkala, bekerja berdampingan dengan tim Anda."
+              ],
+              [
+                "🎯",
+                "KPI bersama, tanggung jawab bersama",
+                "Kami menetapkan target terukur bersama — waktu respons, konversi, penghematan energi — dan bertanggung jawab atas hasilnya."
+              ],
+              [
+                "📆",
+                "Tinjauan operasi triwulanan",
+                "Setiap triwulan kami meninjau data dan hasil, lalu menyesuaikan strategi dan tugas karyawan AI."
+              ],
+              [
+                "🎓",
+                "Pemberdayaan tim",
+                "Kami membimbing tim Anda langsung sampai mereka bisa dan berani memakainya, menjaga know-how tetap di perusahaan."
+              ],
+              [
+                "⚡",
+                "Iterasi dalam hitungan hari",
+                "Setelah peluncuran kami terus menambah fitur — tanpa menunggu siklus proyek berikutnya."
+              ],
+              [
+                "🏛",
+                "Dukungan hibah & sumber daya",
+                "Kami membantu pengajuan hibah transformasi AI/digital dan dokumen audit, menurunkan hambatan investasi."
+              ]
+            ]
+          },
+          {
             "title": "Pengaman dan model kerja sama",
             "style": "grid",
             "cards": [
@@ -2512,7 +3021,29 @@
           {
             "q": "Bagaimana keamanan data dijamin saat diberikan ke AI?",
             "a": "Izin peran lima tingkat dengan isolasi visibilitas percakapan, pembatasan laju API dan deteksi anomali, pencatatan audit penuh, serta pemulihan basis data titik waktu (PITR). Data industri dan basis pengetahuan Anda tetap milik Anda, dengan dokumentasi serah terima dan tanpa penguncian vendor; kami juga dapat membantu pengajuan hibah AI/transformasi digital pemerintah."
+          },
+          {
+            "q": "Kami khawatir mengadopsi AI lalu tidak memakainya — apakah Anda memberi pendampingan jangka panjang?",
+            "a": "Ya. Itulah inti Layanan Pendampingan AI NETIGATE: setelah peluncuran kami menugaskan konsultan khusus dan, lewat tinjauan triwulanan, KPI bersama, serta pelatihan tim, membantu Anda benar-benar memakai AI — kebutuhan diiterasi dalam hitungan hari, bukan ditutup begitu serah terima selesai."
           }
+        ],
+        "stats": [
+          [
+            "24/7",
+            "Karyawan AI yang tak pernah libur"
+          ],
+          [
+            "9",
+            "peran AI siap sejak hari pertama"
+          ],
+          [
+            "3–4 bln",
+            "peluncuran bertahap"
+          ],
+          [
+            "12 bln",
+            "garansi & dukungan pascapeluncuran"
+          ]
         ]
       }
     }

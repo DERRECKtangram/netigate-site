@@ -49,6 +49,19 @@ const FAQ_TITLE: Record<string, string> = { 'zh-TW': '常見問題', 'zh-CN': '�
   </div>
 </section>
 
+{p.stats.length > 0 && (
+  <section class="promo-stats">
+    <div class="container promo-stats__in">
+      {p.stats.map(([v, label]: string[]) => (
+        <div class="promo-stat">
+          <span class="promo-stat__v">{v}</span>
+          <span class="promo-stat__l">{label}</span>
+        </div>
+      ))}
+    </div>
+  </section>
+)}
+
 {p.files.length > 0 && (
   <section class="section section--soft" id="videos">
     <div class="container">
@@ -135,6 +148,13 @@ const FAQ_TITLE: Record<string, string> = { 'zh-TW': '常見問題', 'zh-CN': '�
   .promo-hero__lead { color: rgba(255,255,255,.86); font-size: 1.08rem; margin: 0 0 26px; }
   .promo-hero__cta { display:flex; gap: 12px; flex-wrap: wrap; }
   .promo-hero .btn--ghost { color:#fff; border-color: rgba(255,255,255,.6); }
+  .promo-stats { background:#0e2636; color:#fff; }
+  .promo-stats__in { display:grid; grid-template-columns: repeat(4, 1fr); gap: 24px; padding: 34px 20px; }
+  .promo-stat { text-align:center; position:relative; }
+  .promo-stat + .promo-stat::before { content:''; position:absolute; left:-12px; top:50%; transform:translateY(-50%); height:46px; width:1px; background:rgba(255,255,255,.14); }
+  .promo-stat__v { display:block; font-size: clamp(1.9rem, 3.2vw, 2.6rem); font-weight:800; color:#7fd8f2; line-height:1.1; }
+  .promo-stat__l { display:block; margin-top:8px; font-size:.92rem; color:rgba(255,255,255,.78); line-height:1.4; }
+  @media (max-width: 720px){ .promo-stats__in { grid-template-columns: repeat(2, 1fr); gap: 28px 16px; } .promo-stat + .promo-stat::before { display:none; } }
   .promo-faq { max-width: 820px; margin-top: 20px; }
   .promo-faq__item { border: 1px solid var(--line); border-radius: 12px; margin-bottom: 12px; background:#fff; overflow: hidden; }
   .promo-faq__item summary { cursor: pointer; padding: 18px 20px; font-weight: 700; color:#1c2b38; list-style: none; display:flex; justify-content: space-between; align-items:center; gap: 16px; }
