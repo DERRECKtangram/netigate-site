@@ -25,8 +25,14 @@ export const PAGES = [
 
 /** The top navigation bar (order shown left-to-right). */
 export const NAV = [
-  { slug: 'solutions', navKey: 'nav.solutions' },
-  { slug: 'cases', navKey: 'nav.cases' },
+  {
+    slug: 'solutions',
+    navKey: 'nav.solutions',
+    children: [
+      { slug: 'solutions', navKey: 'nav.solutions' },
+      { slug: 'cases', navKey: 'nav.cases' },
+    ],
+  },
   { slug: 'hardware', navKey: 'nav.hardware' },
   { slug: 'software', navKey: 'nav.software' },
   { slug: 'ai-workforce', navKey: 'nav.aiWorkforce' },

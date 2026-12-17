@@ -18,6 +18,26 @@ const currentBase = Astro.url.pathname;
         {NAV.map((item) => {
           const href = localizePath('/' + item.slug, lang);
           const active = currentBase === href || currentBase === href + '/';
+          if (item.children && item.children.length) {
+            const childActive = item.children.some((c) => {
+              const ch = localizePath('/' + c.slug, lang);
+              return currentBase === ch || currentBase === ch + '/';
+            });
+            return (
+              <li class="has-sub">
+                <a href={href} class={'sub-toggle' + (active || childActive ? ' is-active' : '')}>
+                  {t(item.navKey)}<span class="caret" aria-hidden="true">▾</span>
+                </a>
+                <ul class="subnav">
+                  {item.children.map((c) => {
+                    const ch = localizePath('/' + c.slug, lang);
+                    const ca = currentBase === ch || currentBase === ch + '/';
+                    return (<li><a href={ch} class={ca ? 'is-active' : ''}>{t(c.navKey)}</a></li>);
+                  })}
+                </ul>
+              </li>
+            );
+          }
           return (
             <li><a href={href} class={active ? 'is-active' : ''}>{t(item.navKey)}</a></li>
           );
@@ -49,6 +69,15 @@ const currentBase = Astro.url.pathname;
   }
   .nav a:hover { color: var(--brand); background: var(--bg-soft); }
   .nav a.is-active { color: var(--brand); }
+  /* dropdown (desktop hover) */
+  .nav .has-sub { position: relative; }
+  .nav .sub-toggle { display: inline-flex; align-items: center; gap: 4px; padding: 8px 9px; white-space: nowrap; border-radius: 8px; font-weight: 600; font-size: .9rem; color: var(--ink); cursor: pointer; transition: color .15s, background .15s; }
+  .nav .sub-toggle:hover, .nav .sub-toggle.is-active { color: var(--brand); background: var(--bg-soft); }
+  .nav .caret { font-size: .7em; opacity: .7; }
+  .nav .subnav { list-style: none; margin: 0; padding: 6px; position: absolute; top: calc(100% + 4px); left: 0; min-width: 170px; background: #fff; border: 1px solid var(--line); border-radius: 12px; box-shadow: var(--shadow); opacity: 0; visibility: hidden; transform: translateY(-6px); transition: all .18s ease; z-index: 60; }
+  .nav .has-sub:hover .subnav, .nav .has-sub:focus-within .subnav { opacity: 1; visibility: visible; transform: translateY(0); }
+  .nav .subnav a { display: block; padding: 9px 12px; border-radius: 8px; font-size: .9rem; white-space: nowrap; }
+  .nav .subnav a:hover { background: var(--bg-soft); color: var(--brand); }
   .site-header__right { display: flex; align-items: center; gap: 12px; }
   .burger { display: none; flex-direction: column; gap: 5px; width: 40px; height: 40px;
     align-items: center; justify-content: center; background: transparent; border: 1px solid var(--line);
@@ -67,6 +96,11 @@ const currentBase = Astro.url.pathname;
     .site-header:not(.is-wide) .nav[data-open] { max-height: 70vh; }
     .site-header:not(.is-wide) .nav ul { flex-direction: column; padding: 10px 16px; gap: 2px; }
     .site-header:not(.is-wide) .nav a { padding: 12px 10px; display: block; }
+    /* dropdown becomes a static, indented list inside the burger menu */
+    .site-header:not(.is-wide) .nav .sub-toggle { padding: 12px 10px; display: block; }
+    .site-header:not(.is-wide) .nav .caret { display: none; }
+    .site-header:not(.is-wide) .nav .subnav { position: static; opacity: 1; visibility: visible; transform: none; box-shadow: none; border: 0; border-radius: 0; padding: 0 0 4px 14px; min-width: 0; background: transparent; }
+    .site-header:not(.is-wide) .nav .subnav a { padding: 9px 10px; }
   }
   .site-header .nav { min-width: 0; }
   .site-header.is-wide .nav { flex-shrink: 0; }
