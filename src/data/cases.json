@@ -239,11 +239,11 @@
       }
     },
     {
-      "slug": "tiangang-gentrex",
+      "slug": "shoe-machine-eaas",
       "year": "2026",
       "images": [
-        "/media/slides/03-tiangang-shoe-machine-ai-service.jpg",
-        "/media/photos/tiangang-demo-event-lin-ding-hao.jpg",
+        "/media/slides/03-shoe-machine-ai-service.jpg",
+        "/media/photos/shoe-machine-demo-event.jpg",
         "/media/photos/sme-showcase-parameter-ai-talk.jpg"
       ],
       "related": [
@@ -253,10 +253,10 @@
       ],
       "i18n": {
         "zh-TW": {
-          "title": "天崗精機 × 網聯科技：製鞋設備龍頭的全球 AI 售後服務平台",
-          "customer": "天崗精機（TIENKANG，國內製鞋設備龍頭）",
+          "title": "製鞋設備龍頭 × 網聯科技：全球 AI 售後服務平台",
+          "customer": "某製鞋設備龍頭廠（國內製鞋設備龍頭）",
           "industry": "製鞋設備・發泡射出成型機",
-          "summary": "以「設備聯網 × 參數 AI × 碳足跡追蹤」，協助天崗從設備銷售延伸到碳管理、參數 AI 與全球售後服務；GENTREX 多功能物理發泡射出成型機轉型為「設備即服務（EaaS）」。",
+          "summary": "以「設備聯網 × 參數 AI × 碳足跡追蹤」，協助這家製鞋設備龍頭從設備銷售延伸到碳管理、參數 AI 與全球售後服務；多功能物理發泡射出成型機轉型為「設備即服務（EaaS）」。",
           "challenge": [
             "設備外銷後，工程師需頻繁跨國支援，海外維修成本高。",
             "跨國時差與語言問題，遠端排查效率低。",
@@ -278,10 +278,10 @@
           ]
         },
         "zh-CN": {
-          "title": "天岗精机 × 网联科技：制鞋设备龙头的全球 AI 售后服务平台",
-          "customer": "天岗精机（TIENKANG，台湾制鞋设备龙头）",
+          "title": "制鞋设备龙头 × 网联科技：全球 AI 售后服务平台",
+          "customer": "某制鞋设备龙头厂（台湾制鞋设备龙头）",
           "industry": "制鞋设备・发泡注射成型机",
-          "summary": "以“设备联网 × 参数 AI × 碳足迹追踪”，协助天岗从设备销售延伸到碳管理、参数 AI 与全球售后服务；GENTREX 多功能物理发泡注射成型机转型为“设备即服务（EaaS）”。",
+          "summary": "以“设备联网 × 参数 AI × 碳足迹追踪”，协助这家制鞋设备龙头从设备销售延伸到碳管理、参数 AI 与全球售后服务；多功能物理发泡注射成型机转型为“设备即服务（EaaS）”。",
           "challenge": [
             "设备出口后，工程师需频繁跨国支援，海外维修成本高。",
             "跨国时差与语言问题，远程排查效率低。",
@@ -303,10 +303,10 @@
           ]
         },
         "en": {
-          "title": "Tiangang Precision × NETIGATE: A Global AI After-Sales Platform for a Leading Shoe-Machine Maker",
-          "customer": "Tiangang Precision (TIENKANG), a leading Taiwanese shoe-machinery maker",
+          "title": "A Leading Shoe-Machine Maker × NETIGATE: A Global AI After-Sales Platform",
+          "customer": "A leading Taiwanese shoe-machinery maker",
           "industry": "Footwear machinery · Foam injection moulding",
-          "summary": "\"Connected equipment × parameter AI × carbon tracking\" extends Tiangang from selling machines to carbon management, parameter AI and global after-sales service, turning the GENTREX physical-foaming injection machine into Equipment-as-a-Service.",
+          "summary": "\"Connected equipment × parameter AI × carbon tracking\" extends a leading shoe-machinery maker from selling machines to carbon management, parameter AI and global after-sales service, turning a physical-foaming injection machine into Equipment-as-a-Service.",
           "challenge": [
             "Exported machines required engineers to travel abroad frequently, making overseas service expensive.",
             "Time-zone and language gaps made remote troubleshooting slow.",
@@ -328,10 +328,10 @@
           ]
         },
         "vi": {
-          "title": "Tiangang × NETIGATE: Nền tảng hậu mãi AI toàn cầu cho nhà sản xuất máy giày hàng đầu",
-          "customer": "Tiangang Precision (TIENKANG), nhà sản xuất máy giày hàng đầu Đài Loan",
+          "title": "Nhà sản xuất máy giày hàng đầu × NETIGATE: Nền tảng hậu mãi AI toàn cầu",
+          "customer": "Một nhà sản xuất máy giày hàng đầu Đài Loan",
           "industry": "Máy sản xuất giày · Ép phun tạo bọt",
-          "summary": "“Kết nối thiết bị × AI tham số × theo dõi dấu chân carbon” giúp Tiangang mở rộng từ bán máy sang quản lý carbon, AI tham số và dịch vụ hậu mãi toàn cầu; máy ép phun tạo bọt vật lý GENTREX trở thành “Thiết bị như một dịch vụ”.",
+          "summary": "“Kết nối thiết bị × AI tham số × theo dõi dấu chân carbon” giúp một nhà sản xuất máy giày hàng đầu mở rộng từ bán máy sang quản lý carbon, AI tham số và dịch vụ hậu mãi toàn cầu; máy ép phun tạo bọt vật lý trở thành “Thiết bị như một dịch vụ”.",
           "challenge": [
             "Máy xuất khẩu khiến kỹ sư phải sang nước ngoài hỗ trợ thường xuyên, chi phí bảo trì ở nước ngoài cao.",
             "Chênh lệch múi giờ và ngôn ngữ làm việc xử lý sự cố từ xa kém hiệu quả.",
@@ -353,10 +353,10 @@
           ]
         },
         "th": {
-          "title": "Tiangang × NETIGATE: แพลตฟอร์มบริการหลังการขาย AI ระดับโลกของผู้นำเครื่องจักรผลิตรองเท้า",
-          "customer": "Tiangang Precision (TIENKANG) ผู้นำเครื่องจักรผลิตรองเท้าของไต้หวัน",
+          "title": "ผู้นำเครื่องจักรผลิตรองเท้า × NETIGATE: แพลตฟอร์มบริการหลังการขาย AI ระดับโลก",
+          "customer": "ผู้นำเครื่องจักรผลิตรองเท้าของไต้หวัน",
           "industry": "เครื่องจักรผลิตรองเท้า · ฉีดขึ้นรูปโฟม",
-          "summary": "“เชื่อมต่อเครื่องจักร × AI ปรับพารามิเตอร์ × ติดตามคาร์บอนฟุตพรินต์” ช่วย Tiangang ต่อยอดจากการขายเครื่องสู่การจัดการคาร์บอน AI ปรับพารามิเตอร์ และบริการหลังการขายทั่วโลก เปลี่ยนเครื่องฉีดโฟม GENTREX เป็น “อุปกรณ์ในรูปแบบบริการ”",
+          "summary": "“เชื่อมต่อเครื่องจักร × AI ปรับพารามิเตอร์ × ติดตามคาร์บอนฟุตพรินต์” ช่วยผู้นำเครื่องจักรผลิตรองเท้ารายนี้ต่อยอดจากการขายเครื่องสู่การจัดการคาร์บอน AI ปรับพารามิเตอร์ และบริการหลังการขายทั่วโลก เปลี่ยนเครื่องฉีดโฟมเป็น “อุปกรณ์ในรูปแบบบริการ”",
           "challenge": [
             "เครื่องที่ส่งออกทำให้วิศวกรต้องเดินทางไปต่างประเทศบ่อย ค่าซ่อมบำรุงต่างประเทศสูง",
             "ความต่างของเวลาและภาษาทำให้แก้ปัญหาระยะไกลได้ช้า",
@@ -378,10 +378,10 @@
           ]
         },
         "ja": {
-          "title": "天崗精機 × 網聯科技：製靴機械トップメーカーのグローバル AI アフターサービス基盤",
-          "customer": "天崗精機（TIENKANG、台湾の製靴機械トップメーカー）",
+          "title": "製靴機械トップメーカー × 網聯科技：グローバル AI アフターサービス基盤",
+          "customer": "台湾の製靴機械トップメーカー",
           "industry": "製靴機械・発泡射出成形機",
-          "summary": "「設備の IoT 化 × パラメーター AI × カーボンフットプリント追跡」で、天崗精機を設備販売から炭素管理、パラメーター AI、グローバルなアフターサービスへと拡張。GENTREX 物理発泡射出成形機を「Equipment as a Service」に転換しました。",
+          "summary": "「設備の IoT 化 × パラメーター AI × カーボンフットプリント追跡」で、ある製靴機械トップメーカーを設備販売から炭素管理、パラメーター AI、グローバルなアフターサービスへと拡張。物理発泡射出成形機を「Equipment as a Service」に転換しました。",
           "challenge": [
             "輸出後の設備対応でエンジニアが頻繁に海外出張し、海外保守コストが高い。",
             "時差と言語の壁により、リモートでの原因調査が非効率。",
@@ -403,10 +403,10 @@
           ]
         },
         "de": {
-          "title": "Tiangang Precision × NETIGATE: Globale KI-Serviceplattform für einen führenden Schuhmaschinenhersteller",
-          "customer": "Tiangang Precision (TIENKANG), führender taiwanischer Hersteller von Schuhmaschinen",
+          "title": "Ein führender Schuhmaschinenhersteller × NETIGATE: Globale KI-Serviceplattform",
+          "customer": "Ein führender taiwanischer Hersteller von Schuhmaschinen",
           "industry": "Schuhmaschinen · Schaumspritzguss",
-          "summary": "„Vernetzte Anlagen × Parameter-KI × CO₂-Tracking“ erweitert Tiangang vom Maschinenverkauf zu CO₂-Management, Parameter-KI und globalem After-Sales-Service – die GENTREX-Spritzgießmaschine für physikalisches Schäumen wird zu Equipment-as-a-Service.",
+          "summary": "„Vernetzte Anlagen × Parameter-KI × CO₂-Tracking“ erweitert einen führenden Schuhmaschinenhersteller vom Maschinenverkauf zu CO₂-Management, Parameter-KI und globalem After-Sales-Service – die Spritzgießmaschine für physikalisches Schäumen wird zu Equipment-as-a-Service.",
           "challenge": [
             "Exportierte Maschinen erforderten häufige Auslandseinsätze der Techniker – teurer Auslandsservice.",
             "Zeitzonen und Sprachbarrieren verlangsamten die Ferndiagnose.",
@@ -428,10 +428,10 @@
           ]
         },
         "ms": {
-          "title": "Tiangang × NETIGATE: Platform Selepas Jualan AI Global untuk Pengeluar Mesin Kasut Terkemuka",
-          "customer": "Tiangang Precision (TIENKANG), pengeluar mesin kasut terkemuka Taiwan",
+          "title": "Pengeluar Mesin Kasut Terkemuka × NETIGATE: Platform Selepas Jualan AI Global",
+          "customer": "Pengeluar mesin kasut terkemuka Taiwan",
           "industry": "Mesin kasut · Pengacuan suntikan buih",
-          "summary": "“Peralatan bersambung × AI parameter × penjejakan karbon” mengembangkan Tiangang daripada menjual mesin kepada pengurusan karbon, AI parameter dan perkhidmatan selepas jualan global, menjadikan mesin suntikan buih fizikal GENTREX sebagai Peralatan-sebagai-Perkhidmatan.",
+          "summary": "“Peralatan bersambung × AI parameter × penjejakan karbon” mengembangkan seorang pengeluar mesin kasut terkemuka daripada menjual mesin kepada pengurusan karbon, AI parameter dan perkhidmatan selepas jualan global, menjadikan mesin suntikan buih fizikal sebagai Peralatan-sebagai-Perkhidmatan.",
           "challenge": [
             "Mesin yang dieksport memerlukan jurutera kerap ke luar negara, menjadikan perkhidmatan luar negara mahal.",
             "Perbezaan zon masa dan bahasa melambatkan penyelesaian masalah jarak jauh.",
@@ -453,10 +453,10 @@
           ]
         },
         "id": {
-          "title": "Tiangang × NETIGATE: Platform Purnajual AI Global untuk Produsen Mesin Sepatu Terkemuka",
-          "customer": "Tiangang Precision (TIENKANG), produsen mesin sepatu terkemuka Taiwan",
+          "title": "Produsen Mesin Sepatu Terkemuka × NETIGATE: Platform Purnajual AI Global",
+          "customer": "Produsen mesin sepatu terkemuka Taiwan",
           "industry": "Mesin sepatu · Cetak injeksi busa",
-          "summary": "“Peralatan terhubung × AI parameter × pelacakan karbon” memperluas Tiangang dari menjual mesin ke manajemen karbon, AI parameter, dan layanan purnajual global, menjadikan mesin injeksi busa fisik GENTREX sebagai Equipment-as-a-Service.",
+          "summary": "“Peralatan terhubung × AI parameter × pelacakan karbon” memperluas sebuah produsen mesin sepatu terkemuka dari menjual mesin ke manajemen karbon, AI parameter, dan layanan purnajual global, menjadikan mesin injeksi busa fisik sebagai Equipment-as-a-Service.",
           "challenge": [
             "Mesin yang diekspor membuat teknisi sering ke luar negeri, sehingga layanan luar negeri mahal.",
             "Perbedaan zona waktu dan bahasa memperlambat penanganan masalah jarak jauh.",
@@ -480,10 +480,10 @@
       }
     },
     {
-      "slug": "tpi-bearing-predictive-maintenance",
+      "slug": "bearing-predictive-maintenance",
       "year": "2026",
       "images": [
-        "/media/slides/04-tpi-bearing-predictive-maintenance.jpg"
+        "/media/slides/04-bearing-predictive-maintenance.jpg"
       ],
       "related": [
         "hardware/tgm-cme0",
@@ -491,8 +491,8 @@
       ],
       "i18n": {
         "zh-TW": {
-          "title": "TPI 軸承 × 網聯科技：旋轉設備預測維護解決方案",
-          "customer": "TPI 軸承（TPI BEARINGS）",
+          "title": "軸承大廠 × 網聯科技：旋轉設備預測維護解決方案",
+          "customer": "某軸承大廠",
           "industry": "軸承・旋轉設備",
           "summary": "從軸承銷售延伸 AI 智慧維運服務：高頻振動感測、邊緣運算與 AI 剩餘壽命（RUL）預測，創造設備全生命週期價值。",
           "challenge": [
@@ -514,8 +514,8 @@
           ]
         },
         "zh-CN": {
-          "title": "TPI 轴承 × 网联科技：旋转设备预测性维护解决方案",
-          "customer": "TPI 轴承（TPI BEARINGS）",
+          "title": "轴承大厂 × 网联科技：旋转设备预测性维护解决方案",
+          "customer": "某轴承大厂",
           "industry": "轴承・旋转设备",
           "summary": "从轴承销售延伸 AI 智能运维服务：高频振动传感、边缘计算与 AI 剩余寿命（RUL）预测，创造设备全生命周期价值。",
           "challenge": [
@@ -537,8 +537,8 @@
           ]
         },
         "en": {
-          "title": "TPI Bearings × NETIGATE: Predictive Maintenance for Rotating Equipment",
-          "customer": "TPI Bearings",
+          "title": "A Major Bearing Manufacturer × NETIGATE: Predictive Maintenance for Rotating Equipment",
+          "customer": "A major bearing manufacturer",
           "industry": "Bearings · Rotating equipment",
           "summary": "Extending bearing sales into AI maintenance services: high-frequency vibration sensing, edge computing and AI remaining-useful-life (RUL) prediction create value across the equipment life cycle.",
           "challenge": [
@@ -560,8 +560,8 @@
           ]
         },
         "vi": {
-          "title": "TPI Bearings × NETIGATE: Giải pháp bảo trì dự đoán cho thiết bị quay",
-          "customer": "TPI Bearings",
+          "title": "Nhà sản xuất vòng bi lớn × NETIGATE: Giải pháp bảo trì dự đoán cho thiết bị quay",
+          "customer": "Một nhà sản xuất vòng bi lớn",
           "industry": "Vòng bi · Thiết bị quay",
           "summary": "Mở rộng từ bán vòng bi sang dịch vụ vận hành bảo trì AI: cảm biến rung tần số cao, điện toán biên và dự đoán tuổi thọ còn lại (RUL) bằng AI, tạo giá trị suốt vòng đời thiết bị.",
           "challenge": [
@@ -583,8 +583,8 @@
           ]
         },
         "th": {
-          "title": "TPI Bearings × NETIGATE: โซลูชันบำรุงรักษาเชิงพยากรณ์สำหรับเครื่องจักรหมุน",
-          "customer": "TPI Bearings",
+          "title": "ผู้ผลิตตลับลูกปืนรายใหญ่ × NETIGATE: โซลูชันบำรุงรักษาเชิงพยากรณ์สำหรับเครื่องจักรหมุน",
+          "customer": "ผู้ผลิตตลับลูกปืนรายใหญ่",
           "industry": "ตลับลูกปืน · เครื่องจักรหมุน",
           "summary": "ต่อยอดการขายตลับลูกปืนสู่บริการบำรุงรักษาด้วย AI: เซนเซอร์สั่นสะเทือนความถี่สูง Edge Computing และการพยากรณ์อายุใช้งานคงเหลือ (RUL) ด้วย AI สร้างคุณค่าตลอดวงจรชีวิตเครื่องจักร",
           "challenge": [
@@ -606,8 +606,8 @@
           ]
         },
         "ja": {
-          "title": "TPI ベアリング × 網聯科技：回転設備の予知保全ソリューション",
-          "customer": "TPI ベアリング（TPI BEARINGS）",
+          "title": "大手ベアリングメーカー × 網聯科技：回転設備の予知保全ソリューション",
+          "customer": "大手ベアリングメーカー",
           "industry": "ベアリング・回転設備",
           "summary": "ベアリング販売から AI 保守サービスへ。高周波振動センシング、エッジコンピューティング、AI による残存寿命（RUL）予測で、設備のライフサイクル全体に価値を提供します。",
           "challenge": [
@@ -629,8 +629,8 @@
           ]
         },
         "de": {
-          "title": "TPI Bearings × NETIGATE: Vorausschauende Wartung für rotierende Anlagen",
-          "customer": "TPI Bearings",
+          "title": "Ein großer Lagerhersteller × NETIGATE: Vorausschauende Wartung für rotierende Anlagen",
+          "customer": "Ein großer Lagerhersteller",
           "industry": "Wälzlager · Rotierende Anlagen",
           "summary": "Vom Lagerverkauf zum KI-Wartungsservice: Hochfrequenz-Schwingungssensorik, Edge Computing und KI-Prognose der Restlebensdauer (RUL) schaffen Wert über den gesamten Lebenszyklus.",
           "challenge": [
@@ -652,8 +652,8 @@
           ]
         },
         "ms": {
-          "title": "TPI Bearings × NETIGATE: Penyelenggaraan Ramalan untuk Peralatan Berputar",
-          "customer": "TPI Bearings",
+          "title": "Pengeluar Galas Utama × NETIGATE: Penyelenggaraan Ramalan untuk Peralatan Berputar",
+          "customer": "Pengeluar galas utama",
           "industry": "Galas · Peralatan berputar",
           "summary": "Mengembangkan jualan galas kepada perkhidmatan penyelenggaraan AI: penderiaan getaran frekuensi tinggi, pengkomputeran pinggir dan ramalan hayat berguna baki (RUL) oleh AI mencipta nilai sepanjang kitaran hayat peralatan.",
           "challenge": [
@@ -675,8 +675,8 @@
           ]
         },
         "id": {
-          "title": "TPI Bearings × NETIGATE: Pemeliharaan Prediktif untuk Peralatan Berputar",
-          "customer": "TPI Bearings",
+          "title": "Produsen Bantalan Utama × NETIGATE: Pemeliharaan Prediktif untuk Peralatan Berputar",
+          "customer": "Produsen bantalan utama",
           "industry": "Bantalan · Peralatan berputar",
           "summary": "Memperluas penjualan bantalan ke layanan pemeliharaan AI: penginderaan getaran frekuensi tinggi, edge computing, dan prediksi sisa umur pakai (RUL) oleh AI menciptakan nilai sepanjang siklus hidup peralatan.",
           "challenge": [
