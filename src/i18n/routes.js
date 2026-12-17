@@ -30,6 +30,7 @@ export const NAV = [
   { slug: 'hardware', navKey: 'nav.hardware' },
   { slug: 'software', navKey: 'nav.software' },
   { slug: 'saas', navKey: 'nav.saas' },
+  { slug: 'ai-workforce', navKey: 'nav.aiWorkforce' },
   { slug: 'support', navKey: 'nav.support' },
   { slug: 'news', navKey: 'nav.news' },
   { slug: 'about', navKey: 'nav.about' },
