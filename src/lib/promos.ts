@@ -12,5 +12,6 @@ export function getPromo(slug: string, lang: string) {
     eyebrow: c.eyebrow, title: c.title, lead: c.lead, cta: c.cta, videosTitle: c.videosTitle,
     sections: c.sections, closing: c.closing, metaTitle: c.metaTitle, metaDesc: c.metaDesc,
     offer: (c.offer ?? null) as [string, string] | null,
+    faq: (c.faq ?? []) as { q: string; a: string }[],
   };
 }

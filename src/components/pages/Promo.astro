@@ -12,6 +12,7 @@ const related = p.related.map((k: string) => getItem(k, lang)).filter(Boolean);
 const contact = localizePath('/contact', lang) + '?subject=' + encodeURIComponent(p.title);
 // Pages with an offer lead with chat buttons in the visitor's usual app instead of the contact page.
 const chans = p.offer ? chatChannels(lang).map((c) => (c.key === 'form' ? { ...c, url: localizePath('/contact', lang) + '?subject=' + encodeURIComponent(p.offer![0]) + '#inquiry' } : c)) : [];
+const FAQ_TITLE: Record<string, string> = { 'zh-TW': '常見問題', 'zh-CN': '常见问题', en: 'FAQ', vi: 'Câu hỏi thường gặp', th: 'คำถามที่พบบ่อย', ja: 'よくある質問', de: 'Häufige Fragen', ms: 'Soalan Lazim', id: 'Pertanyaan Umum' };
 ---
 <section class="promo-hero">
   <div class="container promo-hero__in">
@@ -82,6 +83,22 @@ const chans = p.offer ? chatChannels(lang).map((c) => (c.key === 'form' ? { ...c
   </section>
 ))}
 
+{p.faq.length > 0 && (
+  <section class="section" id="faq">
+    <div class="container">
+      <h2 class="section-title">{FAQ_TITLE[lang] ?? 'FAQ'}</h2>
+      <div class="promo-faq">
+        {p.faq.map((f: { q: string; a: string }) => (
+          <details class="promo-faq__item">
+            <summary>{f.q}</summary>
+            <div class="promo-faq__a"><p>{f.a}</p></div>
+          </details>
+        ))}
+      </div>
+    </div>
+  </section>
+)}
+
 {related.length > 0 && (
   <section class="section">
     <div class="container">
@@ -118,6 +135,15 @@ const chans = p.offer ? chatChannels(lang).map((c) => (c.key === 'form' ? { ...c
   .promo-hero__lead { color: rgba(255,255,255,.86); font-size: 1.08rem; margin: 0 0 26px; }
   .promo-hero__cta { display:flex; gap: 12px; flex-wrap: wrap; }
   .promo-hero .btn--ghost { color:#fff; border-color: rgba(255,255,255,.6); }
+  .promo-faq { max-width: 820px; margin-top: 20px; }
+  .promo-faq__item { border: 1px solid var(--line); border-radius: 12px; margin-bottom: 12px; background:#fff; overflow: hidden; }
+  .promo-faq__item summary { cursor: pointer; padding: 18px 20px; font-weight: 700; color:#1c2b38; list-style: none; display:flex; justify-content: space-between; align-items:center; gap: 16px; }
+  .promo-faq__item summary::-webkit-details-marker { display:none; }
+  .promo-faq__item summary::after { content: '+'; color: var(--brand); font-weight: 700; font-size: 1.3rem; line-height: 1; flex: none; }
+  .promo-faq__item[open] summary::after { content: '–'; }
+  .promo-faq__item summary:hover { color: var(--brand); }
+  .promo-faq__a { padding: 0 20px 18px; color: var(--ink-soft); }
+  .promo-faq__a p { margin: 0; line-height: 1.8; }
   .promo-hero__video { position:relative; display:block; justify-self:center; width: min(100%, 300px); aspect-ratio: 9/16; border-radius: 18px; overflow:hidden; box-shadow: 0 20px 50px rgba(0,0,0,.35); background:#000; }
   .promo-hero__video img { width:100%; height:100%; object-fit: cover; }
   .promo-hero__play { position:absolute; inset:0; margin:auto; width:64px; height:64px; border-radius:50%; background: rgba(0,131,171,.9); color:#fff; display:grid; place-items:center; font-size: 1.5rem; padding-left:4px; }

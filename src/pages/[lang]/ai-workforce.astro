@@ -8,7 +8,10 @@ export function getStaticPaths() {
 }
 const { lang } = Astro.params;
 const p = getPromo('ai-workforce', lang);
+const faqLd = p.faq.length
+  ? [{ '@type': 'FAQPage', mainEntity: p.faq.map((f) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })) }]
+  : [];
 ---
-<BaseLayout lang={lang} title={p.metaTitle} description={p.metaDesc} image={p.image ?? undefined}>
+<BaseLayout lang={lang} title={p.metaTitle} description={p.metaDesc} image={p.image ?? undefined} jsonLd={faqLd}>
   <Promo lang={lang} slug="ai-workforce" />
 </BaseLayout>
