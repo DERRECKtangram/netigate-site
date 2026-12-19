@@ -8,7 +8,8 @@ const { video, lang, tone = 'soft' } = Astro.props;
 const v = (videos as any)[video];
 const c = v?.i18n?.[lang] ?? v?.i18n?.en;
 const id = v?.youtube;
-const thumb = `https://i.ytimg.com/vi/${id}/maxresdefault.jpg`;
+// maxresdefault is not generated for every video; sddefault (640×480, letterboxed) always exists and is cropped to 16:9 by object-fit.
+const thumb = `https://i.ytimg.com/vi/${id}/sddefault.jpg`;
 const ld = v && {
   '@context': 'https://schema.org',
   '@type': 'VideoObject',
@@ -34,7 +35,7 @@ const ld = v && {
       </div>
       <div class="ytf__player" data-yt={id} data-title={c.title}>
         <button type="button" class="ytf__btn" aria-label={`${c.play}：${c.title}`}>
-          <img src={thumb} alt={c.title} loading="lazy" width="1280" height="720" />
+          <img src={thumb} alt={c.title} loading="lazy" width="640" height="360" />
           <span class="ytf__play" aria-hidden="true"><svg viewBox="0 0 68 48" width="68" height="48"><path d="M66.5 7.7a8.5 8.5 0 0 0-6-6C55.2.3 34 .3 34 .3s-21.2 0-26.5 1.4a8.5 8.5 0 0 0-6 6C.1 13 .1 24 .1 24s0 11 1.4 16.3a8.5 8.5 0 0 0 6 6C12.8 47.7 34 47.7 34 47.7s21.2 0 26.5-1.4a8.5 8.5 0 0 0 6-6C67.9 35 67.9 24 67.9 24s0-11-1.4-16.3z" fill="#f00"/><path d="M45 24 27 14v20z" fill="#fff"/></svg></span>
           <span class="ytf__label">{c.play}</span>
         </button>
