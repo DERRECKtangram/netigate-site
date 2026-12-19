@@ -7,6 +7,7 @@ export function getPromo(slug: string, lang: string) {
   const c = p.i18n[lang] ?? p.i18n[DEFAULT_LOCALE];
   return {
     slug, image: p.image as string | null, related: p.related as string[],
+    youtube: (p.youtube ?? null) as string | null,
     files: p.videos as string[], captions: c.videos as string[],
     cta2Href: p.cta2 as string | null, cta2Label: c.cta2 as string | null,
     eyebrow: c.eyebrow, title: c.title, lead: c.lead, cta: c.cta, videosTitle: c.videosTitle,

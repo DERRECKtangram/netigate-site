@@ -1,0 +1,82 @@
+{
+  "xuanxin-aiot": {
+    "youtube": "zbaEdacqW48",
+    "uploadDate": "2026-12-17T20:00:06-08:00",
+    "duration": "PT1M40S",
+    "channel": "LCIA低碳產業永續發展聯盟",
+    "i18n": {
+      "zh-TW": {
+        "eyebrow": "客戶影片",
+        "title": "從「修空壓機」到預先知道哪裡可能出問題",
+        "desc": "看宣鑫企業如何結合 35 年空壓機實務經驗，導入 AIoT 遠端監控、AI 健康度分析與能源管理，整合多廠區設備資訊，讓異常提早預警、保養更有依據，將被動維修轉為主動管理，打造智慧節能的設備管理模式。",
+        "points": ["壓力低於安全門檻（例如 6 公斤）前就自動推播提醒", "多廠區設備集中到戰情室，手機也能同步查看", "AI 健康度低於 60% 時主動通知更換保養", "結合能源管理，把空壓機變成智慧節能資產"],
+        "play": "播放影片",
+        "source": "影片來源：LCIA 低碳產業永續發展聯盟"
+      },
+      "zh-CN": {
+        "eyebrow": "客户视频",
+        "title": "从“修空压机”到提前知道哪里可能出问题",
+        "desc": "看宣鑫企业如何结合 35 年空压机实务经验，导入 AIoT 远程监控、AI 健康度分析与能源管理，整合多厂区设备信息，让异常提早预警、保养更有依据，把被动维修转为主动管理，打造智慧节能的设备管理模式。",
+        "points": ["压力低于安全门槛（例如 6 公斤）前就自动推送提醒", "多厂区设备集中到指挥中心，手机也能同步查看", "AI 健康度低于 60% 时主动通知更换保养", "结合能源管理，把空压机变成智慧节能资产"],
+        "play": "播放视频",
+        "source": "视频来源：LCIA 低碳产业永续发展联盟"
+      },
+      "en": {
+        "eyebrow": "Customer video",
+        "title": "From fixing air compressors to knowing what will fail before it does",
+        "desc": "See how Xuan Xin, with 35 years of air-compressor experience, uses AIoT remote monitoring, AI health scoring and energy management to bring several factories into one view. Alerts arrive early, maintenance is based on data, and reactive repair becomes proactive management.",
+        "points": ["Push alerts before pressure drops below the safe limit (e.g. 6 kg)", "Equipment from several plants in one control room, also on the phone", "AI health score below 60% triggers a maintenance notice", "Energy management turns the compressor into an energy-saving asset"],
+        "play": "Play video",
+        "source": "Video: LCIA Low-Carbon Industry Sustainability Alliance (in Chinese)"
+      },
+      "de": {
+        "eyebrow": "Kundenvideo",
+        "title": "Vom Reparieren des Kompressors zum Wissen, wo ein Ausfall droht",
+        "desc": "Xuan Xin verbindet 35 Jahre Kompressor-Erfahrung mit AIoT-Fernüberwachung, KI-Zustandsbewertung und Energiemanagement und bündelt mehrere Werke in einer Ansicht. Störungen werden früh gemeldet, Wartung erfolgt datenbasiert, aus reaktiver Reparatur wird proaktives Management.",
+        "points": ["Push-Meldung, bevor der Druck unter die Grenze fällt (z. B. 6 kg)", "Anlagen mehrerer Werke in einer Leitwarte, auch auf dem Handy", "KI-Zustand unter 60 % löst eine Wartungsmeldung aus", "Mit Energiemanagement wird der Kompressor zum Energiesparobjekt"],
+        "play": "Video abspielen",
+        "source": "Video: LCIA (auf Chinesisch)"
+      },
+      "vi": {
+        "eyebrow": "Video khách hàng",
+        "title": "Từ sửa máy nén khí đến biết trước chỗ nào sắp hỏng",
+        "desc": "Xuan Xin, với 35 năm kinh nghiệm về máy nén khí, ứng dụng giám sát từ xa AIoT, chấm điểm sức khỏe bằng AI và quản lý năng lượng để gom nhiều nhà máy về một màn hình. Cảnh báo đến sớm, bảo trì dựa trên dữ liệu, chuyển từ sửa chữa bị động sang quản lý chủ động.",
+        "points": ["Thông báo đẩy trước khi áp suất xuống dưới ngưỡng an toàn (ví dụ 6 kg)", "Thiết bị nhiều nhà máy về một phòng điều hành, xem được trên điện thoại", "Điểm sức khỏe AI dưới 60% sẽ báo thay thế, bảo dưỡng", "Kết hợp quản lý năng lượng, biến máy nén thành tài sản tiết kiệm điện"],
+        "play": "Phát video",
+        "source": "Video: LCIA (tiếng Trung)"
+      },
+      "th": {
+        "eyebrow": "วิดีโอลูกค้า",
+        "title": "จากการซ่อมปั๊มลม สู่การรู้ล่วงหน้าว่าจุดไหนจะเสีย",
+        "desc": "Xuan Xin ผู้มีประสบการณ์ด้านปั๊มลม 35 ปี ใช้การเฝ้าระวังระยะไกลด้วย AIoT การประเมินสุขภาพเครื่องด้วย AI และการจัดการพลังงาน รวมข้อมูลหลายโรงงานไว้ในจอเดียว แจ้งเตือนได้เร็ว บำรุงรักษาอย่างมีข้อมูล เปลี่ยนจากการซ่อมเมื่อเสียเป็นการบริหารเชิงรุก",
+        "points": ["แจ้งเตือนก่อนแรงดันต่ำกว่าเกณฑ์ปลอดภัย (เช่น 6 กก.)", "รวมเครื่องหลายโรงงานไว้ในห้องควบคุม ดูผ่านมือถือได้", "คะแนนสุขภาพ AI ต่ำกว่า 60% จะแจ้งให้เปลี่ยนหรือบำรุงรักษา", "ผสานการจัดการพลังงาน ทำให้ปั๊มลมเป็นสินทรัพย์ประหยัดพลังงาน"],
+        "play": "เล่นวิดีโอ",
+        "source": "วิดีโอ: LCIA (ภาษาจีน)"
+      },
+      "ms": {
+        "eyebrow": "Video pelanggan",
+        "title": "Daripada membaiki pemampat udara kepada tahu lebih awal di mana kerosakan akan berlaku",
+        "desc": "Xuan Xin, dengan 35 tahun pengalaman pemampat udara, menggunakan pemantauan jauh AIoT, skor kesihatan AI dan pengurusan tenaga untuk menghimpunkan beberapa kilang dalam satu paparan. Amaran tiba awal, penyelenggaraan berasaskan data, dan pembaikan reaktif menjadi pengurusan proaktif.",
+        "points": ["Amaran sebelum tekanan jatuh di bawah had selamat (cth. 6 kg)", "Peralatan beberapa kilang dalam satu bilik kawalan, juga di telefon", "Skor kesihatan AI di bawah 60% mencetuskan notis penyelenggaraan", "Pengurusan tenaga menjadikan pemampat aset penjimatan tenaga"],
+        "play": "Main video",
+        "source": "Video: LCIA (bahasa Cina)"
+      },
+      "id": {
+        "eyebrow": "Video pelanggan",
+        "title": "Dari memperbaiki kompresor udara hingga tahu lebih dulu bagian mana yang akan rusak",
+        "desc": "Xuan Xin, dengan pengalaman kompresor udara 35 tahun, memakai pemantauan jarak jauh AIoT, skor kesehatan AI, dan manajemen energi untuk menyatukan beberapa pabrik dalam satu tampilan. Peringatan datang lebih awal, perawatan berbasis data, dan perbaikan reaktif menjadi manajemen proaktif.",
+        "points": ["Notifikasi sebelum tekanan turun di bawah batas aman (mis. 6 kg)", "Peralatan beberapa pabrik dalam satu ruang kendali, juga di ponsel", "Skor kesehatan AI di bawah 60% memicu pemberitahuan perawatan", "Manajemen energi menjadikan kompresor aset hemat energi"],
+        "play": "Putar video",
+        "source": "Video: LCIA (bahasa Mandarin)"
+      },
+      "ja": {
+        "eyebrow": "導入事例動画",
+        "title": "コンプレッサーを「直す」から、どこが壊れそうか事前に分かる管理へ",
+        "desc": "コンプレッサー業界で 35 年の実績を持つ宣鑫企業が、AIoT 遠隔監視、AI による健全度分析、エネルギー管理を導入し、複数工場の設備情報を一元化。異常を早期に警告し、根拠のある保全で、事後保全から予防保全へ移行しました。",
+        "points": ["圧力が安全下限（例：6 kg）を下回る前にプッシュ通知", "複数工場の設備を監視室に集約、スマホでも確認", "AI 健全度が 60% を下回ると交換・保守を通知", "エネルギー管理と組み合わせ、省エネ資産として運用"],
+        "play": "動画を再生",
+        "source": "動画：LCIA 低炭素産業永続発展連盟（中国語）"
+      }
+    }
+  }
+}

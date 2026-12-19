@@ -3,6 +3,7 @@ import { useTranslations, localizePath } from '../../i18n/ui';
 import { getCase, allCases } from '../../lib/cases';
 import { getItem } from '../../lib/catalog';
 import ItemCard from '../ItemCard.astro';
+import YouTubeFeature from '../YouTubeFeature.astro';
 const { lang, slug } = Astro.props;
 const t = useTranslations(lang);
 const c = getCase(slug, lang)!;
@@ -23,6 +24,8 @@ const blocks = [
     <h1>{c.title}</h1>
   </div>
 </section>
+
+{(c as any).video && <YouTubeFeature video={(c as any).video} lang={lang} />}
 
 <section class="section">
   <div class="container">

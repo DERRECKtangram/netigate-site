@@ -5,6 +5,7 @@ import { getItem } from '../../lib/catalog';
 import ItemCard from '../ItemCard.astro';
 import SocialIcon from '../SocialIcon.astro';
 import { chatChannels } from '../../lib/chat';
+import YouTubeFeature from '../YouTubeFeature.astro';
 const { lang, slug } = Astro.props;
 const t = useTranslations(lang);
 const p = getPromo(slug, lang);
@@ -48,6 +49,8 @@ const FAQ_TITLE: Record<string, string> = { 'zh-TW': '常見問題', 'zh-CN': '�
     )}
   </div>
 </section>
+
+{p.youtube && <YouTubeFeature video={p.youtube} lang={lang} tone="plain" />}
 
 {p.stats.length > 0 && (
   <section class="promo-stats">

@@ -1,0 +1,76 @@
+---
+// Featured customer video (YouTube). Loads the YouTube player only after a click
+// (thumbnail first), so pages stay fast and nothing is sent to YouTube until the visitor plays it.
+import videos from '../data/videos.json';
+
+interface Props { video: string; lang: string; tone?: 'soft' | 'plain' }
+const { video, lang, tone = 'soft' } = Astro.props;
+const v = (videos as any)[video];
+const c = v?.i18n?.[lang] ?? v?.i18n?.en;
+const id = v?.youtube;
+const thumb = `https://i.ytimg.com/vi/${id}/maxresdefault.jpg`;
+const ld = v && {
+  '@context': 'https://schema.org',
+  '@type': 'VideoObject',
+  name: c.title,
+  description: c.desc,
+  thumbnailUrl: [thumb, `https://i.ytimg.com/vi/${id}/hqdefault.jpg`],
+  uploadDate: v.uploadDate,
+  duration: v.duration,
+  embedUrl: `https://www.youtube.com/embed/${id}`,
+  contentUrl: `https://www.youtube.com/watch?v=${id}`,
+  inLanguage: 'zh-TW',
+};
+---
+{v && (
+  <section class:list={['section', 'ytf', tone === 'soft' && 'section--soft']} id="customer-video">
+    <div class="container ytf__inner">
+      <div class="ytf__text">
+        <p class="eyebrow">{c.eyebrow}</p>
+        <h2 class="section-title">{c.title}</h2>
+        <p class="ytf__desc">{c.desc}</p>
+        {c.points?.length > 0 && <ul class="ytf__points">{c.points.map((p: string) => <li>{p}</li>)}</ul>}
+        <p class="ytf__src">{c.source}</p>
+      </div>
+      <div class="ytf__player" data-yt={id} data-title={c.title}>
+        <button type="button" class="ytf__btn" aria-label={`${c.play}：${c.title}`}>
+          <img src={thumb} alt={c.title} loading="lazy" width="1280" height="720" />
+          <span class="ytf__play" aria-hidden="true"><svg viewBox="0 0 68 48" width="68" height="48"><path d="M66.5 7.7a8.5 8.5 0 0 0-6-6C55.2.3 34 .3 34 .3s-21.2 0-26.5 1.4a8.5 8.5 0 0 0-6 6C.1 13 .1 24 .1 24s0 11 1.4 16.3a8.5 8.5 0 0 0 6 6C12.8 47.7 34 47.7 34 47.7s21.2 0 26.5-1.4a8.5 8.5 0 0 0 6-6C67.9 35 67.9 24 67.9 24s0-11-1.4-16.3z" fill="#f00"/><path d="M45 24 27 14v20z" fill="#fff"/></svg></span>
+          <span class="ytf__label">{c.play}</span>
+        </button>
+      </div>
+    </div>
+    <script type="application/ld+json" set:html={JSON.stringify(ld)} />
+  </section>
+)}
+
+<script>
+  document.querySelectorAll<HTMLElement>('[data-yt]').forEach((box) => {
+    box.querySelector('button')?.addEventListener('click', () => {
+      const f = document.createElement('iframe');
+      f.src = `https://www.youtube-nocookie.com/embed/${box.dataset.yt}?autoplay=1&rel=0&playsinline=1`;
+      f.title = box.dataset.title || 'YouTube';
+      f.allow = 'accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; fullscreen';
+      f.allowFullscreen = true;
+      f.referrerPolicy = 'strict-origin-when-cross-origin';
+      box.replaceChildren(f);
+    });
+  });
+</script>
+
+<style>
+  .ytf__inner { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.25fr); gap: 40px; align-items: center; }
+  .ytf__desc { color: var(--ink-soft); line-height: 1.8; margin: 12px 0 16px; }
+  .ytf__points { margin: 0 0 14px; padding-left: 1.2em; line-height: 1.8; }
+  .ytf__points li::marker { color: var(--brand); }
+  .ytf__src { font-size: .82rem; color: var(--ink-soft); margin: 0; }
+  .ytf__player { position: relative; aspect-ratio: 16 / 9; border-radius: 16px; overflow: hidden; background: #000; box-shadow: var(--shadow); }
+  .ytf__player :global(iframe) { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
+  .ytf__btn { all: unset; cursor: pointer; position: absolute; inset: 0; display: block; }
+  .ytf__btn img { width: 100%; height: 100%; object-fit: cover; display: block; transition: transform .3s ease, filter .3s ease; }
+  .ytf__btn:hover img, .ytf__btn:focus-visible img { transform: scale(1.03); filter: brightness(.85); }
+  .ytf__btn:focus-visible { outline: 3px solid var(--brand); outline-offset: -3px; }
+  .ytf__play { position: absolute; left: 50%; top: 50%; transform: translate(-50%, -50%); filter: drop-shadow(0 4px 12px rgba(0,0,0,.4)); }
+  .ytf__label { position: absolute; left: 14px; bottom: 12px; background: rgba(0,0,0,.65); color: #fff; font-size: .85rem; font-weight: 700; padding: 5px 12px; border-radius: 999px; }
+  @media (max-width: 860px) { .ytf__inner { grid-template-columns: 1fr; gap: 22px; } .ytf__player { order: -1; } }
+</style>
